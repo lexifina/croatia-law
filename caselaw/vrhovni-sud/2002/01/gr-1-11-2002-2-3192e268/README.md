@@ -1,0 +1,12 @@
+# Gr 1-11/2002-2, Vrhovni sud Republike Hrvatske, 29.1.2002.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3192e268-8f17-40cf-b942-e2ab5341282c
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2002-01-29
+- Publication date on source: 2002-01-31
+- ECLI: ECLI:HR:VSRH:2002:304
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
