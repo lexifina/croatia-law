@@ -1,0 +1,1 @@
+Rev-1193/2000-2, Vrhovni sud Republike Hrvatske, 5.7.2000.
