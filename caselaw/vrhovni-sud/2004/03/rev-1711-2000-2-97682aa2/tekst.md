@@ -1,0 +1,87 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev 1711/00-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Tome Gložinića, kao predsjednika vijeća, te Damira Mratovića, Ljubice Munić, mr. sc. Olge Jelčić i Davorke Lukanović Ivanišević, kao članova vijeća u pravnoj stvari tužitelja J. Š. iz P., koga zastupa punomoćnik Z. V., odvjetnik u V., protiv tuženika Grad Novi Marof, koga zastupaju punomoćnici M. P. i N. M., odvjetnici u V., radi naknade štete, rješavajući revizije tužitelja i tuženika izjavljene protiv pravomoćne presude Županijskog suda u Varaždinu od 15. veljače 2000. godine, br. Gž-150/00-2, kojom je potvrđena presuda Općinskog suda u Novom Marofu od 16. studenoga 1999. godine, br. P-135/99-13, u sjednici održanoj dana 11. ožujka 2004. godine,
+
+p r e s u d i o j e :
+
+Odbijaju se revizije tužitelja J. Š. i tuženika Grada Novog Marofa kao neosnovane.
+
+Obrazloženje
+
+Presudom prvostupanjskog suda suđeno je:
+
+"I. Tuženi Grad Novi Marof dužan je tužitelju J. Š. isplatiti iznos od 27.853,50 DEM u valuti RH prema prodajnom tečaju ovlaštene banke u mjestu ispunjenja obveze koja vrijedi na dan ispunjenja sa zakonskom zateznom kamatom po stopi koju banka u mjestu ispunjenja obveze plaća na štedne uloge građana u DEM po viđenju počevši od 31. 12. 1995. g. do isplate, nadoknaditi štetu zbog nedovršenih građevinskih radova u visini od 32.099,00 kuna sa zakonskom zateznom kamatom po stopi od 18% godišnje od 20. 08. 1998. g. pa do dana isplate.
+
+II. S ostatkom tužbenog zahtjeva a preko dosuđenog u točki I ove izreke tužitelj se odbija, tj. sa zahtjevom za isplatom iznosa iznad 27.853,50 DEM u protuvrijednosti kune pa do zatraženih 196.903,91 kunu, sa zakonskom zateznom kamatom po stopi od 18% g. kao i sa tužbenim zahtjevom za isplatom iznosa od 123.270,00 kuna sa osnova gubitka najamnine od 01. 01. 1996. g. do 01. 12. 1998. g. kao i sa zahtjevom sa isplatom iznosa od 39.000,00 kuna s osnova gubitka najamnine za razdoblje od 1. 12. 1998. g. pa do 01. 06. 1999. g. kao i sa zahtjevom za isplatom daljnjih mjesečnih iznosa zakupnine u visini od 6.500,00 kuna mjesečno počevši od 01. 06. 1999. g. pa nadalje.
+
+III. Svaka stranka snosi svoje troškove postupka."
+
+Drugostupanjskom presudom potvrđena je presuda prvostupanjskog suda.
+
+Tužitelj revizijom pobija nižestupanjske presude u dijelu kojim je odbijen tužbeni zahtjev zbog bitnih povreda odredaba parničnog postupka iz čl. 354. st. 1. i st. 2.. Zakona o parničnom postupku (Narodne novine 53/91, 91/92, 112/99 i 117/03; dalje ZPP) i pogrešne primjene materijalnog prava uz prijedlog da se nižestupanjske presude ukinu i predmet vrati na ponovo suđenje ili preinače i u cijelosti prihvati tužbeni zahtjev.
+
+Tuženik je izjavio reviziju u dijelu kojim je tužbeni zahtjev prihvaćen zbog bitnih povreda odredaba parničnog postupka i pogrešne primjene materijalnog prava i predložio je da se nižestupanjske presude preinače i odbije tužbeni zahtjev.
+
+Na revizije nije odgovoreno, niti se je o njima izjasnio nadležni državni odvjetnik. Revizija tužitelja nije osnovana.
+
+Po ocjeni ovoga suda pravilno je stajalište izneseno u obrazloženju drugostupanjske presude, da okolnost što je tuženika na ročištu od 6. listopada 1999. godine zastupala punomoćnica, koja nema položen pravosudni ispit, protivno odredbi čl. 91. ZPP, nije utjecala na zakonitost nižestupanjskih presuda., jer je u daljnjem tijeku postupka u kojem se je provodilo dokazivanje tuženik bio zastupan po punomoćnici – odvjetnici.
+
+Premda je prema toč. I/ izreke prvostupanjske presude određeno da je tuženik dužan isplatiti tužitelju na iznos glavnice od 27.853,50 DEM «zakonsku» zateznu kamatu po stopi koju banka u mjestu ispunjenja plaća na štedne uloge građana u DEM po viđenju počevši od 31. prosinca 1995. godine, time što je ta kamata označena kao «zakonska zatezna kamata», izreka prvostupanjske presude nije nerazumljiva. Naime, na temelju čl. 277. st. 1. Zakona o obveznim odnosima (Narodne novine 53/91, 73/91, 3/94, 7/96 i 112/99; dalje: ZOO), Uredba o visini stope zatezne kamate (Narodne novine 19/95, 36/96, 76/96) te Zakon o zateznim kamatama (Narodne novine 28/96) odnosili su se na plaćanje zatezne kamate na novčane obveze u domaćoj valuti, pa je jasno da se ne radi o zakonskoj kamati kada je obveza izražena u stranoj valuti, nego u tom slučaju vjerovniku pripada zatezna kamata po stopi koju banka u mjestu ispunjenja plača na štedne uloge građana po viđenju na valutu obveze, kako je to odredio prvostupanjski sud. Stoga, u postupku nije učinjena bitna povreda odredaba parničnog postupka, koja bi imala za posljedicu nezakonitost pobijanih presuda, pa taj revizijski razlog nije ostvaren.
+
+Suprotno navodima u reviziji tužitelja, nižestupanjski sudovi su pravilno primijenili materijalno pravo kada su tuženika obvezali da tužitelju isplati 27.853,50 DEM u protuvrijednosti u kunama prema tečaju na dan isplate. Naime, u postupku je utvrđeno da su tužitelj i Fond za financiranje stambeno komunalnih djelatnosti Općine Novi Marof sklopili 6. studenog 1995. godine sporazum, kojim se je Fond obvezao tužitelju vratiti više uplaćeni iznos sredstava od 27.853,50 DEM u kunskoj protuvrijednosti najkasnije do 31. 12. 1995. godine. Tim sporazumom je određeno dospijeće duga tuženika, ali ne i dan konverzije DEM u domaću valutu, tako da je pravilno, uz primjenu odredbe čl. 395. st. 2. ZOO, tužitelju dosuđena isplata navedenog iznosa u kunskoj protuvrijednosti prema tečaju na dan isplate. S obzirom na ugovoreni način plaćanja uz primjenu valutne klauzule, načelo monetarnog nominalizma iz odredbe čl. 394. ZOO, primjenjuje se s obzirom na ugovorenu valutnu klauzulu.
+
+Nesumnjivo da vjerovnik odnosno kupac, u smislu odredbi čl. 266. st. 1. i 488. st. 2. ZOO, ima pravo na naknadu štete koju je pretrpio zbog neurednog izvršenja ugovora od strane dužnika odnosno prodavatelja i to kako stvarne štete tako i izgubljene koristi (čl. 155. ZOO), ali je u postupku na njemu teret dokazivanja da postoje pretpostavke za ostvarenje prava na naknadu štete, to se prije svega odnosi na dokazivanje uzročne veze između neurednog ispunjenja ugovora i određene štete, te visine štete.
+
+Nižestupanjski sudovi su utvrdili da se ugovorom od 6. studenog 1995 godine Fond za financiranje stambeno komunalnih djelatnosti Općine Novi Marof obvezao u poslovnom prostoru površine 58,70 m dovršiti radove sukladno čl. 4. i 5. ranije sklopljenog ugovora, najkasnije do 30. siječnja 1996 i predati ga tužitelju u fazi «roh-bau» izvedbe. Prodavatelj je tužitelju predao poslovni prostor u posjed, ali u njemu nije izveo ugovorene radove, pa je to učinio tužitelj o svom trošku. Tužitelju su dosuđeni troškovi izvedenih radova.
+
+Glede izgubljene dobiti za razdoblje od 1. veljače 1996. do 1. prosinca 1998. godine, kada je tužitelj prišao izvedbi radova radi prenamjene poslovnog prostora za obavljanje trgovačke djelatnosti, u postupku je utvrđeno da tužitelj u tom razdoblju ne bi ostvarivao prihod davanjem u zakup poslovnog prostora, već da bi sam u njemu obavljao gospodarsku djelatnost. Prenamjenu poslovnog prostora u prodavaonicu tužitelj da je izvršio, jer je ocijenio nerentabilnim, pored već postojećih 9 ugostiteljski objekata u neposrednoj blizini, otvoriti još jedan, pa da je s I. d.o.o. sklopio ugovor o zakupu prenamijenjenog poslovnog prostora 30. studenog 1998. godine, a potom da je tom društvu dana 16. kolovoza 1999. prenio u vlasništvo navedeni poslovni prostor.
+
+U reviziji se osporavaju činjenična utvrđenja u odnosu na namjeravani način korištenja poslovnog prostora od strane tužitelja, međutim s obzirom na odredbu čl. 385. st. 3. ZPP ovaj sud nije ovlašten ispitivati pravilnost utvrđenog činjeničnog stanja.
+
+Izmakla korist predstavlja korist koju bi vjerovnik na temelju realnih očekivanja stekao po redovnom tijeku stvari, da nije bilo štetnikove radnje. Kako je u dosadašnjem postupku utvrđeno da je tužitelj namjeravao obavljanjem gospodarske djelatnosti u kupljenom poslovnom prostoru ostvarivati prihode, u konkretnom slučaju izgubljenu korist za tužitelja predstavlja dobit koju bi tako ostvario. Budući da tužitelj nije naveo činjenice niti predložio dokaze u odnosu na tu očekivanu korist, nižestupanjski sudovi su pravilno odbili tužbeni zahtjev za naknadu štete po toj osnovi. Glede dijela tužbenog zahtjeva koji se odnosi na izgubljenu korist na ime zakupnine nakon sklapanja ugovora o zakupu, po ocjeni ovoga suda pravilno je stajalište nižestupanjskih sudova, da ni po toj osnovi tužitelj nama pravo na đenjem radova na prenamjeni poslovnog prostora nije naknadu štete, jer potreba za izvo
+
+uzrokovana neispunjenjem obveze tuženika, nego činjenicom otvaranja većeg broja ugostiteljskih objekata u neposrednoj blizini tužiteljevog poslovnog prostora.
+
+Dosljedno izloženom, nisu ostvareni razlozi zbog kojih tužitelj pobija nižestupanjske presude, zbog čega je revizija odbijena kao neosnovna na temelju čl. 393. ZPP.
+
+Revizija tuženika nije osnovana.
+
+Neosnovana je tvrdnja u reviziji tuženika da je prvostupanjski sud povrijedio odredbu čl. 251. ZPP kada je prihvatio nalaz građevinskog vještaka Ž. M., kojeg je tužitelj angažirao prije spora glede vrijednosti izvedenih radova u spornom poslovnom prostoru, kao i drugostupanjski sud što tu povredu postupka nije sankcionirao, jer je prvostupanjski sud, nakon što je tuženik prigovorio vještačkom nalazu, na zapisniku o održanoj glavnoj raspravi od 22. listopada odredio provođenje dokaza saslušanjem navedenog vještaka, koji je svoj nalaz i mišljenje glede neizvedenih radova u kupljenom poslovnom prostoru tužitelja, te načina određivanja vrijednosti potrebnih radova za otklanjanje nedostataka dao na raspravi od 16. studenog 1999. godine u nazočnosti punomoćnice tuženika, koja na taj nalaz i mišljenje nije imala primjedbi niti je predložila novo vještačenje. Prema tome, u ovoj pravnoj stvari vještačenje je obavljeno po nalogu suda u smislu odredbe čl. 251. st. 1. ZPP, a okolnost što je tužitelj prije pokretanja parnice zatražio od vještaka da mu izradi vještački nalaz, nije prepreka da isti vještak provede vještačenje u sporu.
+
+Okolnost da je tuženika protivno čl. 91. ZPP na ročištu od 6. listopada 1999. zastupala punomoćnica bez položenog pravosudnog ispita, predstavlja relativno bitnu povredu odredaba parničnog postupka, koja nije utjecala na zakonitost provedenog postupka, ovo osobito zbog toga što je u daljnjem tijeku postupka tuženik bio zastupan po punomoćniku odvjetniku.
+
+Prigovor tuženika glede ocjene vjerodostojnosti uplatnice tužitelja koja nosi nadnevak 20. 07. 1997. g. činjenične je naravi, pa kako se revizija ne može izjavljivati zbog pogrešno utvrđenog činjeničnog stanja (čl. 385. st. 3. ZPP), to izneseni prigovor tuženika ovaj sud nije ovlašten ispitivati.
+
+Suprotno navodima u reviziji, nižestupanjski sudovi su pravilno primijenili materijalno pravo utvrđujući da je tuženik u ovoj pravnoj stvari pasivno legitimiran. Naime, prema čl. 1. Zakona o fondovima u stambenom i komunalnom gospodarstvu (Narodne novine 53/90, 76/93) na dan 31. prosinca 1990. godine prestale su djelovati bivše samoupravne interesne zajednice u stambenoj i komunalnoj djelatnosti, te su nastavile s radom kao fondovi u stambenoj i komunalnoj djelatnosti, u punom opsegu dotadašnjeg rada. Zakonom o komunalnom gospodarstvu (Narodne novine 36/95) iz djelatnosti fondova u stambenom i komunalnom gospodarstvu izdvaja se komunalna djelatnost kao javna služba. Odredbom čl. 32. st. 1. navedenog zakona propisano je da fondovi u stambeno i komunalnom gospodarstvu u dijelu koji se odnosi na komunalno gospodarstvo prestaju s radom u roku od 3 mjeseca od dana stupanja na snagu tog zakona (kako je zakon stupio na snagu 8. lipnja 1995. fondovi u segmentu komunalne djelatnosti prestali su djelovati 9. rujna 1995. godine), dok su u dijelu djelatnosti koja se po tom zakonu ne smatra komunalnom, fondovi i nadalje egzistirali, dosljedno tome u fondovima je ostala imovina koja se nije odnosila na komunalnu djelatnost. Izgradnja poslovnih prostora radi prodaje ne predstavlja komunalnu djelatnost iz čl. 3. tog zakona. Stavci 2. i 3. čl. 32. Zakona o komunalnom gospodarstvu rješavaju pitanje imovine, prava i obveza fondova u dijelu u kojem su prestali postojati, pa se stoga tuženik neosnovano poziva na te zakonske odredbe i odgovarajuće Odluke Komisije Vlade Republike Hrvatske za rješavanje sporova o pravima općina, gradova i županija od 27. studenog 1995. godine i 15. ožujka 1996. godine kojima se je odlučivalo o preuzimanju nekretnina, pokretnina, financijskih sredstava te prava i obveze bivše Općine Novi Marof.
+
+Fondovi u stambenom gospodarstvu prestali su s radom na temelju čl. 386. Zakona o vlasništvu i drugim stvarnim pravima (Narodne novine 91/96, 68/98, 137/99, 22/00, 73/00 i 114/01) u roku od 12 mjeseci od stupanja na snagu tog zakona (računajući od 1. siječnja 1997. godine). Uredbom o prestanku rada fondova u stambenom gospodarstvu (Narodne novine 64/97) uređen je način raspodjele nekretnina fondova u stambenom gospodarstvu (čl. 3. st. 1. Uredbe), tako da jedinice lokalne samouprave na području kojih je fond upravljao stambenim zgradama danom prestanka fonda, preuzimaju njegove nekretnine koje se nalaze na njihovom području i preuzimaju prava i obveze u vezi s tim nekretninama. Bez obzira što se u citiranoj odredbi govori o preuzimanju stambenih zgrada, ona se odnosi i na druge nekretnine fonda odnosno prava i obveze u vezi s tim nekretninama, kojima je fond gospodario nakon odvajanja komunalne djelatnosti, jer se u biti ovime određuje njegov pravni slijednik na svoj imovini, zbog prestanka njegova rada. Dosljedno izloženom, budući su sporna prava i obveze u vezi s poslovnim prostorom koji se nalazi u zgradi autobusnog kolodvora na području tuženika, on je u ovoj pravnoj stvari pasivno legitimiran.
+
+U reviziji se dovodi u pitanje ovlaštenje direktora Fonda za financiranje stambeno komunalnih djelatnosti Općine Novi Marof F. Š. za sklapanje aneksa ugovora od 6. studenog 1995. godine sa zapisnikom od istoga datuma, s obzirom da je Fond prestao postojati 9. rujna 1995. godine kao i da je F. Š. bio izabran za direktora 1991. godine na vrijeme od četiri godine.
+
+Prema odredbi čl. 1. (čl. 5. b) Zakona o izmjenama i dopunama Zakona o fondovima u stambenom i komunalnom gospodarstvu (Narodne novine 76/93) direktori fonda koji su na dan stupanja na snagu tog zakona (24. kolovoza 1993. godine) zatečeni na radu u fondu, nastavljaju s radom, zbog čega pitanje isteka roka na koji je direktor Fonda bio izabran nije relevantno. Prethodno je izneseno stajalište ovoga suda, da je nakon izdvajanja komunalne djelatnosti, Fond i dalje egzistirao i obavljao djelatnost glede neizdvojenog dijela poslovanja, pa je njegov direktor bio ovlašten poduzimati pravne radnje u okviru djelatnosti Fonda.
+
+Zapisnikom uz aneks ugovora od 6. studenog 1995. godine Fond se je obvezao tužitelju vratiti više uplaćeni iznos od 27.853,50 DEM u kunskoj protuvrijednosti najkasnije do 31. prosinca 1995. godine, tako da je ova obveza dospjela 1. siječnja 1996. godine. Kako se radi o tražbini koja proizlazi iz ugovora, zastarni rok za podnošenje zahtjeva radi ispunjenja obveze je pet godina u skladu s odredbom čl. 371. ZOO, budući je tužba podnesena 31. svibnja 1999. godine, nije nastupila zastara zahtijevati isplatu ovog iznosa.
+
+Istim zapisnikom Fond se je obvezao izvesti i dovršiti radove sukladno čl. 4. i 5. ranije sklopljenog ugovora iz 1992. godine najkasnije do 30. siječnja 1996. godine. Priznanjem obveze iz ugovora sklopljenog 1992. godine došlo je do prekida zastare u smislu čl. 387. st. 1. ZOO. Budući da Fond nije izveo radove, to je učinio tužitelj, a vrijednost radova je 32.099,00 kn. Prema odredbi čl. 376. st. 2. ZOO potraživanje naknade štete nastale povredom ugovorne obveze zastarijeva za vrijeme određeno za zastaru te obveze, što u konkretnom slučaju znači primjenu općeg zastarnog roka od pet godina, tako da ni u odnosu na ovo potraživanje nije nastupila zastara, zbog čega nije osnovan prigovor revidenta da su nižestupanjski sudovi pogrešno primijenili materijalno pravo odlučujući o njegovom prigovoru zastare tražbine.
+
+Na temelju iznesenog ovaj sud ocjenjuje da su nižestupanjski sudovi pravilno primijenili materijalno pravo.
+
+Suprotno navodima u reviziji nižestupanjski sudovi su pravilno odlučili o naknadi troškova parničnog postupka. Naime, prema odredbi čl. 154. st. 2. ZPP ako stranka djelomično uspije u parnici, sud može, s obzirom na postignuti uspjeh, odrediti da svaka stranka podmiruje svoje troškove ili da jedna stranka nadoknadi drugoj razmjeran dio troškova. Pri odmjeravanju troškova na temelju ove zakonske odredbe ne uzima se u obzir samo kvantitativan uspjeh u parnici, već i okolnosti doprinosa stranaka nastanku troškova postupka. Iako je tužbeni zahtjev odbijen u razmjeru većem od 50%, upravo zbog neosnovanog protivljenja tuženika u cijelosti osnovi tužbenog zahtjeva, te osporavanja cijene izvedenih radova, zbog čega je bilo potrebno izvršiti vještačenje, čije troškove je snosio tužitelj, izazvan je dio parničnih troškova krivnjom tuženika, zbog čega je zakonita odluka da svaka stranka snosi svoj parnični trošak.
+
+Stoga ova sud nalazi da revizija tuženika nije osnovana, pa ju je valjalo odbiti na temelju čl. 393. ZPP.
+
+U Zagrebu, 11. ožujka 2004. godine
+
+Predsjednik vijeća:
+
+Tomo Gložinić, v. r.
