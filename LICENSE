@@ -28,3 +28,17 @@ REPRODUCE.md says.
 
 Everything that is not law text (the history as commits, the commit messages, the tools) was made by Lexifina; no
 licence is granted for it either until the question above is settled.
+
+Case law (caselaw/) - added by Lexifina's hrcaselaw build
+---------------------------------------------------------
+Decisions under caselaw/ other than caselaw/ustavni-sud/ are taken from the courts' official decision search,
+Tražilica odluka sudova Republike Hrvatske (https://sudskapraksa.csp.vsrh.hr), which publishes court decisions in
+anonymised form "sa svrhom jačanja transparentnosti i dostupnosti sudskih odluka stručnoj i općoj javnosti" (to make
+court decisions transparent and accessible to the professional and general public). The anonymisation is the
+courts' own (Pravilnik o načinu anonimizacije, objave i pretraživanja anonimiziranih sudskih odluka). Under the
+Croatian Copyright Act (Zakon o autorskom pravu i srodnim pravima) official texts, including court decisions, are
+not protected by copyright. Each decision's README.md and commit name its source page (Source:) and the SHA-256 of
+the page read. Lexifina publishes the decisions unchanged, for free, non-commercial public access, and leaves out
+decisions about minors, family matters, sexual offences, health and asylum. Lexifina's own work on the case law
+(layout, file headers, commit records) is dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
