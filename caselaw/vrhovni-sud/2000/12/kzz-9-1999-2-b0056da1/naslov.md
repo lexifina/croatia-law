@@ -1,0 +1,1 @@
+Kzz-9/1999-2, Vrhovni sud Republike Hrvatske, 19.12.2000.
