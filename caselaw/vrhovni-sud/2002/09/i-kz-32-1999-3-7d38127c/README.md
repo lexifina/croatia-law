@@ -1,0 +1,11 @@
+# I Kž-32/1999-3, Vrhovni sud Republike Hrvatske, 5.9.2002.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7d38127c-9dc2-4469-83bb-ce92d85667ca
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2002-09-05
+- Publication date on source: 2021-10-07
+- Decision type: Odluka
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
