@@ -1,0 +1,1 @@
+I Kž-496/1998-10, Vrhovni sud Republike Hrvatske, 25.4.2000.
