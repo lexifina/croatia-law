@@ -1,0 +1,23 @@
+{
+  "issue": "NN 56/1990",
+  "number": "1094",
+  "title": "Ustavni zakon za provedbu Ustava Republike Hrvatske (1990)",
+  "kind": "ustav",
+  "subkind": "-",
+  "status": "cjeloviti akt",
+  "issuer": "Hrvatski sabor",
+  "url": "https://narodne-novine.nn.hr/eli/sluzbeni/1990/56/1094",
+  "year": 1990,
+  "issue_id": "56",
+  "path": "ustav/1990/1094",
+  "in_force": "1990-12-22",
+  "in_force_basis": "istovremeno s proglašenjem Ustava (22. prosinca 1990.); Ovaj zakon stupa na snagu kad ga, istovremeno s proglašenjem Ustava, proglasi Vijeće udruženog rada, Vijeće općina i Društveno-političko vijeće Sabora Republike Hrvatske.",
+  "published": "1990-12-22",
+  "publication_basis": "NN 56/1990",
+  "enacted": "1990-12-22",
+  "source_sha256": "264b9fa781911b3ac289803173f65abcc87db3bf17cc157897772ed26ded8036",
+  "source_html": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/1990_12_56_1094.html",
+  "kind_label": "as-enacted",
+  "first_law": null,
+  "completeness": "official HTML text as enacted; later changes not consolidated"
+}
