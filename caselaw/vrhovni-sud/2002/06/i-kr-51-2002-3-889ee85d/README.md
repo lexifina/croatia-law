@@ -1,0 +1,12 @@
+# I Kr-51/2002-3, Vrhovni sud Republike Hrvatske, 6.6.2002.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=889ee85d-911e-445d-8211-d42b92dec2fe
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2002-06-06
+- Publication date on source: 2002-06-10
+- ECLI: ECLI:HR:VSRH:2002:1939
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kr upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
