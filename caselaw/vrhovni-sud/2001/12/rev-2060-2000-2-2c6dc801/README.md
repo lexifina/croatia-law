@@ -1,0 +1,11 @@
+# Rev-2060/2000-2, Vrhovni sud Republike Hrvatske, 18.12.2001.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2c6dc801-33e7-4289-b95f-ac1b4887ab5a
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2001-12-18
+- Publication date on source: 2001-12-21
+- Decision type: Odluka
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
