@@ -1,0 +1,12 @@
+# II Kž-424/2002-3, Vrhovni sud Republike Hrvatske, 24.6.2002.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6898a159-d701-46f9-851f-409d526b0802
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2002-06-24
+- Publication date on source: 2002-06-26
+- ECLI: ECLI:HR:VSRH:2002:4144
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
