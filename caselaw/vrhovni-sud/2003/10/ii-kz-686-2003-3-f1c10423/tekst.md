@@ -1,0 +1,49 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: II Kž-686/03-3
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Vrhovnog suda Ane Garačić, kao predsjednice vijeća, te Ante Potrebice i Marijana Svedrovića, kao članova vijeća i višeg sudskog savjetnika Zlatka Gledeca, kao zapisničara, u kaznenom predmetu protiv okr. M.B., zbog kaznenog djela iz čl. 218. st. 2. KZ, odlučujući o žalbi okr. M.B., podnesenoj protiv rješenja Županijskog suda u Zagrebu od 14. listopada 2003. godine, br. Kv-676/03. (Kio-I-139/03.), o produljenju pritvora u tijeku istrage nakon tri mjeseca, u sjednici održanoj dana 24. listopada 2003. godine,
+
+r i j e š i o j e:
+
+Odbija se žalba okr. M.B. kao neosnovana.
+
+Obrazloženje
+
+Prvostupanjskim rješenjem Županijskog suda u Zagrebu, na temelju čl. 106. st. 3. Zakona o kaznenom postupku (“Narodne novine”, broj 110/97, 58/99, 112/99 i 58/02. – dalje ZKP), produljen je pritvor protiv okr. M.B. iz osnove u čl. 102. st. 1. toč. 3. ZKP, nakon tri mjeseca za daljnjih mjesec dana u tijeku istrage zbog kaznenog djela iz čl. 218. st. 2. KZ.
+
+Protiv tog rješenja žali se okr. M.B. osobno i po branitelju N.M., odvjetniku iz S., s prijedlogom da se pobijano rješenje preinači i pritvor protiv njega ukine.
+
+Žalba nije osnovana.
+
+Protivno žalbenim navodima, Vrhovni sud Republike Hrvatske, kao sud drugog stupnja smatra, da pravilno prvostupanjski sud ocjenjuje opstojnost razloga za daljnju primjenu mjere pritvora protiv okr. Mi.B. iz osnove u čl. 102. st. 1. toč. 3. ZKP.
+
+Naime, na temelju pravomoćnog rješenja o provođenju istrage okr. M.B. osnovano je sumnjiv za učin kaznenog djela razbojništva iz čl. 218. st. 2. KZ, a osnovanost sumnje je, u smislu odredbe čl. 102. st. 1. ZKP, opći zakonski uvjet da se pritvor protiv njega uopće može odrediti, a potom i produljiti.
+
+Nadalje, kriminalna količina u djelatnosti okrivljenika, njegova ranija osuđivanost za različita kaznena djela, kako je to razvidno iz podataka iz kaznene evidencije za okrivljenika, te činjenica da se protiv njega vodi kazneni postupak zbog kaznenog djela ubojstva u pokušaju, o čemu postoje podaci u spisu, koje okolnosti i po ocjeni ovog suda drugog stupnja jesu, one osobite okolnosti koje opravdavaju bojazan da će okrivljenik, ukoliko bi boravio na slobodi, ponoviti isto ili slično kazneno djelo, pa je i daljnja primjena mjere pritvora protiv okr. M.B. iz osnove u čl. 102. st. 1. toč. 3. ZKP, opravdana i na zakonu utemeljena.
+
+Vrijeme od mjesec dana, za koliko je pritvor produljen, s obzirom na potrebe provođenja daljnjih istražnih radnji, ovaj sud drugog stupnja smatra dostatnim za predvidivo dovršenje predmetnog istražnog postupka.
+
+Slijedom izloženog trebalo je, na temelju čl. 398. st. 3. ZKP, odlučiti kao u izreci ovog rješenja.
+
+U Zagrebu, 24. listopada 2003.
+
+Zapisničar:
+
+Predsjednik vijeća:
+
+Zlatko Gledec, v.r.
+
+Ana Garačić, v.r.
+
+Suglasnost ovog prijepisa s izvornikom ovjerava:
+
+Voditelj Otpremne pisarnice
+
+Štefica Klepac
