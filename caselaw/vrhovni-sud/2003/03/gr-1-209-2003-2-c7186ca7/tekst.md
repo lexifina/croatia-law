@@ -1,0 +1,39 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gr1-209/03-2
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Stanka Jesenkovića, kao predsjednika vijeća, te Davorke Lukanović-Ivanišević i Ivke Zlokić, kao članova vijeća, u pravnoj stvari ovrhovoditelja K. obrt, vl. M. K., iz J., zastupanog po punomoćniku R. M., odvjetniku iz Z., protiv ovršenice M. Š. iz J., radi naplate novčane tražbine ovrhom na pokretninama ovršenika, rješavajući sukob nadležnosti između Općinskog suda u Zagrebu koji se oglasio mjesno nenadležnim svojim rješenjem od 2. rujna 2002. godine, br. Ovrv-35568/01. i Općinskog suda u Samoboru koji je taj sukob izazvao dopisom od 24. veljače 2003. godine, br. Ovrv-877/03., u sjednici održanoj dana 11. ožujka 2003. godine,
+
+r i j e š i o j e:
+
+Za postupanje u ovom predmetu mjesno je nadležan Općinski sud u Zagrebu.
+
+Obrazloženje
+
+Rješenjem Općinskog suda u Zagrebu od 2. rujna 2002. godine, br. Ovrv-35568/01. taj se sud oglasio mjesno nenadležnim i predmet ustupio Općinskom sudu u Samoboru kao mjesno nadležnom. Taj sud smatra da bi prema mjestu prebivališta ovršenika, a gdje se predmeti za ovrhu nalaze nadležan za postupanje bio Općinski sud u Samoboru.
+
+Općinski sud u Samoboru, kojem je Općinski sud u Zagrebu ustupio predmet kao mjesno nadležnom sudu, svojim je dopisom od 24. veljače 2003. godine, br. Ovrv-877/03. izazvao sukob nadležnosti smatrajući da nije nadležan jer da naselje J. gdje ovršenik prebiva spada pod poštu Zaprešić i ulazi u sastav Grada Zaprešića za čije je područje nadležan Općinski sud u Zagrebu.
+
+Odlučujući o nastalom sukobu nadležnosti ovaj Vrhovni sud je našao da je za postupanje u ovom predmetu nadležan Općinski sud u Zagrebu.
+
+U konkretnom slučaju radi se o predmetu ovrhe radi naplate novčane tražbine ovrhom na pokretninama ovršenika, pa je prema odredbi iz čl. 126. st. 1. Ovršnog zakona (“Narodne novine”, broj 57/96. i 29/99.) u takvom slučaju za postupanje nadležan sud na čijem se području, prema naznaci u prijedlogu za ovrhu, pokretnine nalaze.
+
+Prema čl. 6. Zakona o područjima županija, gradova i općina u Republici Hrvatskoj (“Narodne novine”, broj 10/97, 124/97, 68/98, 22/99, 117/99, 128/99, 44/00, 129/00 i 92/01.) naselje Jablanovac pripada području Grada Zaprešića.
+
+Odredbom iz čl. 8. Zakona o izmjenama i dopunama Zakona o područjima i sjedištima sudova (“Narodne novine”, broj 104/97.) određeno je da će za Općinski sud u Zaprešiću do početka njegovog rada poslove iz njegovog djelokruga obavljati Općinski sud u Zagrebu za područje Općina L. i M.G., te Grad Zaprešić.
+
+Slijedom navedenoga u pravu je Općinski sud u Samoboru kada smatra da je mjesno nadležan za postupanje u konkretnom predmetu Općinski sud u Zagrebu.
+
+Valjalo je zato u svemu odlučiti kao u izreci ovoga rješenja, a pozivom na odredbu iz čl. 23. st. 1. ZPP.
+
+U Zagrebu, 11. ožujka 2003.
+
+Predsjednik vijeća:
+
+Stanko Jesenković, v.r.
