@@ -1,0 +1,45 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gr1 652/04-2
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu po sucu Katarini Buljan, u pravnoj stvari tužitelja D. R. iz Č., zastupanog po punomoćniku F. O., odvjetniku u I., protiv tužene Republika Hrvatska, Ministarstvo obrane Republike Hrvatske, Zagreb, zastupane po Općinskom državnom odvjetništvu Građansko-upravni odjel u Imotskom, radi isplate plaće, rješavajući sukob nadležnosti između Općinskog suda u Imotskom koji se oglasio mjesno nenadležnim rješenjem broj: P-1138/03 od 08. travnja 2004. godine i Općinskog suda u Zagrebu koji je taj sukob izazvao dopisom broj: Pr-13989/04 od 14. listopada 2004. godine, dana 09. studenoga 2004. godine,
+
+r i j e š i o j e:
+
+Za postupanje u ovoj pravnoj stvari nadležan je Općinski sud u Imotskom.
+
+Obrazloženje
+
+Rješenjem broj: P-1138/03 od 08. travnja 2004. godine Općinski sud u Imotskom oglasio se mjesno nenadležnim za postupanje u ovoj pravnoj stvari, te po pravomoćnosti tog rješenja dopisom od 15. travnja 2004. godine predmet ustupio Općinskom sudu u Zagrebu, kao nadležnom sudu.
+
+Otklanjajući svoju nadležnost za postupanje u ovoj pravnoj stvari dopisom broj: Pr- 13989/04 od 14. listopada 2004. godine Općinski sud u Zagrebu dostavio je Vrhovnom sudu Republike Hrvatske spis da odluči o sukobu mjesne nadležnosti između Općinskog suda u Zagrebu i Općinskog suda u Imotskom, smatrajući da je u konkretnom slučaju mjesno nadležan Općinski sud u Imotskom, sve temeljem odredbe čl. 65. Zakona o parničnom postupku ("Narodne novine", broj: 53/91, 91/92, 112/99 i 117/03 – dalje: ZPP), pošto se radi o sporu iz radnog odnosa, a Općinski sud u Imotskom se nalazi na području gdje se rad obavljao.
+
+Za postupanje u ovoj pravnoj stvari mjesno je nadležan Općinski sud u Imotskom.
+
+Iz sadržaja tužbe proizlazi da tužitelj traži isplatu plaće za poslove koje je obavljao kod tužene u mjestima Cista, Aržano, Lovreć, Zmijac i dr., što su sve mjesta na područjima ćinskog suda Imotski, te se radi o radnom odnosu tužitelja kao radnika. nadležnosti Op
+
+Prema odredbi čl. 65. ZPP-a ako je u sporu iz radnog odnosa tužitelj radnik za suđenje je nadležan, pored suda koji je opće mjesno nadležan za tuženika i sud na čijem se području rad obavljao ili se obavlja odnosno sud na čijem se području rad morao obavljati, te sud na čijem je području zasnovan radni odnos.
+
+U sporovima u kojima postoji izberiva mjesna nadležnost a kao što je ovaj, tužitelj određuje pred kojim će se od mogućih mjesno nadležnih sudova voditi postupak, a to čini podnošenjem tužbe onom sudu kojeg je izabrao kao mjesno nadležnog.
+
+U konkretnom slučaju podnošenjem tužbe Općinskom sudu u Imotskom tužitelj je izabrao taj sud kao mjesno nadležan za postupanje u ovoj pravnoj stvari, sve temeljem odredbe čl. 65. ZPP-a, zbog čega više nije mogao mijenjati takvu svoju odluku o izboru suda.
+
+Općinski sud u Imotskom oglasio se mjesno nenadležnim nakon što je već stupio na snagu Zakon o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", broj: 117/03 – stupio je na snagu 01. prosinca 2003. godine), zbog čega se temeljem odredbe čl. 282. tog Zakona primjenjuje izmijenjena odredba čl. 48. st. 3. ZPP-a prema kojoj je za suđenje u sporovima protiv Republike Hrvatske opće mjesno nadležan sud na čijem području tužitelj ima prebivalište odnosno sjedište u Republici Hrvatskoj, a ako nema prebivalište (odnosno sjedište) u Republici Hrvatskoj opće mjesno nadležan je sud na čijem se području nalazi Hrvatski sabor.
+
+U smislu te odredbe Općinski sud u Zagrebu (kao sud na čijem se području nalazi Hrvatski sabor) bio bi mjesno nadležan pod pretpostavkom da tužitelj nema prebivalište u Republici Hrvatskoj, te da tužitelj podnošenjem tužbe nije izabrao Općinski sud u Imotskom.
+
+Tužitelj je međutim izabrao Općinski sud u Imotskom, kao mjesno nadležan sud temeljem odredbe čl. 65. ZPP-a, a za čiju primjenu nije bitno na kojem području tužitelj ima prebivalište.
+
+Zbog navedenog odlučeno je kao u izreci sve temeljem odredbe čl. 23. ZPP-a.
+
+U Zagrebu, 09. studenoga 2004. godine
+
+Sudac:
+
+Katarina Buljan, v.r.
