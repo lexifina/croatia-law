@@ -1,0 +1,53 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev-2014/00-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan, kao predsjednice vijeća, Vjere Delić, dr. sc. Ivana Kaladića, Gordane Matasić- Špoljarić i mr. sc. Andrije Erakovića, kao članova vijeća, u pravnoj stvari tužitelja R., d.d. R. G., kojeg zastupaju punomoćnici iz Odvjetničkog društva M. & P. iz Z., protiv tuženika A.- O. d.d. Z., kojeg zastupa punomoćnica B. H., odvjetnica iz Z., radi ispražnjenja poslovnog prostora, odlučujući o reviziji tuženika protiv pravomoćne presude Županijskog suda u Rijeci broj: Gž-915/95-2 od 26. srpnja 1995. godine, kojom je potvrđena presuda Općinskog suda u Crikvenici broj: P-266/94 od 12. svibnja 1995. godine, u sjednici održanoj dana 14. siječnja 2004. godine
+
+p r e s u d i o j e:
+
+Revizija tuženika odbija se kao neosnovana.
+
+Obrazloženje
+
+Drugostupanjskom presudom odbijena je žalba tuženika i potvrđena presuda suda prvog stupnja kojom je suđeno:
+
+"Nalaže se tuženiku da isprazni poslovni prostor tužitelja koji se nalazi u suterenu depadanse odmarališta R. d.d. u C., površine 80 m2, a koja depadansa se nalazi na k.č.br. 859/1 iz z.k.ul.br. 2081 k.o. Crikvenica, te iste prostorije slobodne od osoba i stvari preda na korištenje tužitelju kao i da tužitelju naknadi trošak ovog postupka u iznosu od 1.750,00 kuna, a sve u roku od 15 dana".
+
+Protiv pravomoćne drugostupanjske presude reviziju je izjavio tuženik zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava s prijedlogom da se preinači ili ukine i predmet vrati na ponovno suđenje.
+
+Tužitelj nije podnio odgovor na reviziju, a ni nadležni državni odvjetnik, kojem je revizija dostavljena temeljem čl. 390. Zakona o parničnom postupku (“Narodne novine” broj 53/91, 91/92, 112/99. i 117/03 - dalje ZPP), nije se izjasnio o sadržaju revizije.
+
+Revizija nije osnovana.
+
+Nije učinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 10. ZPP, na koje ovaj sud pazi po službenoj dužnosti (čl. 386. ZPP), a ni iz točke 3. toga stavka na koju ukazuje revident tvrdnjom da odlučivanje u ovoj pravnoj stvari spada u nadležnost upravnog tijela. Pravilno zaključuju sudovi nižeg stupnja da je u pitanju vlasnička tužba u smislu čl. 37. Zakona o osnovnim vlasničkopravnim odnosima ("Narodne novine", br. 53/91, 9/92 i 77/92), koji je tada bio na snazi, jer tužitelj čije je pravo vlasništva upisano u zemljišnoj knjizi traži da mu tuženik preda u posjed sporni poslovni prostor kojeg koristi bez pravne osnove, pa odlučivanje o takvom zahtjevu spada u sudsku nadležnost. Zakon o poslovnim zgradama i prostorijama ("Narodne novine", br.57/65 i 52/71), koji je bio na snazi u vrijeme nastanka spornog odnosa, uređuje, između ostalog, zasnivanje zakupa odredbama čl. 15. do 27., među kojima se nalazi odredba čl. 23. na koju se poziva revident. Tom odredbom je određeno da zakupac ne smije useliti u poslovne prostorije prije zaključenja ugovora o zakupu, a ako to ipak učini upravno tijelo na zahtjev ovlaštene osobe nalaže ispražnjenje. Bez obzira na to što se odnosi na situaciju koja nastaje prije zaključenja ugovora o zakupu, ta odredba uređuje zakupni odnos u fazi sklapanja ugovora o zakupu, a odnos između stranaka u ovom sporu nije zakupni odnos. Presude nižih sudova mogu se ispitati i sadrže jasne razloge o odlučnim činjenicama. Drugostupanjski sud je u smislu čl. 375. st. 1. ZPP ocijenio žalbene navode koji su od odlučnog značaja i nije svoju odluku zasnovao na drugim činjeničnim utvrđenjima u odnosu na činjenično utvrđenje iz prvostupanjske presude kako se tvrdi u reviziji, pa stoga nije učinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 13. ZPP.
+
+U postupku je utvrđeno da tuženik koristi sporni poslovni prostor bez pravne osnove, a tužitelj kao vlasnik čije je pravo vlasništva upisano u zemljišnoj knjizi ima pravo tražiti da mu tuženik preda poslovni prostor u posjed. Prema obrazloženju prvostupanjske presude te činjenice su utvrđene uvidom u izvadak iz zemljišne knjige od 20. rujna 1993. (list 3), presudu Okružnog privrednog suda u Rijeci broj P-9122/93 od 29. 09. 1993., presudu Visokog trgovačkog suda Republike Hrvatske br. Pž-3363/93, Ugovor o zamjeni poslovnog prostora od 12. 07. 1991. (list 17) i izvod iz sudskog registra (list 23-24).
+
+Tuženik nije prema utvrđenju prvostupanjskog suda, a što prihvaća i drugostupanjski sud, stekao pravo vlasništva spornog poslovnog prostora temeljem ugovora o zamjeni kojeg je sklopio dana 12. 07. 1991. godine s tvrtkom K., i. p. k., B. iz razloga što je u tom ugovoru određeno da se zamjena poslovnog prostora "vrši na vrijeme od jedne (1) godine dana", pa je u pitanju samo zamjena korištenja na rok od godine dana koji je istekao 12. 07. 1992. godine, a ne o disponiranju pravom vlasništva.
+
+Na utvrđeno činjenično stanje pravilno su sudovi nižeg stupnja primijenili materijalno pravo. Na izvod iz sudskog registra se pozvao i sud prvog stupnja, pa stoga navod u obrazloženju drugostupanjske odluke - da je iz te isprave vidljivo da je došlo do pretvaranja poslovne jedinice poduzeća K. iz B. u društveno poduzeće K. C., da je upisano pripajanje toga društvenog poduzeća tužitelju i da je cjelokupan postupak pretvaranja obavljen uz suglasnost Agencije za restruktuiranje i razvoj Republike Hrvatske – ne znači drugo činjenično utvrđenje. Treba reći da te činjenice (koje su utvrđene i pravomoćnom presudom Okružnog privrednog suda u Rijeci broj: P-9712/92-10 od 29. 09. 1993. donesenoj u parnici u kojoj je tuženik bio u ulozi tužitelja, a kojom je odbijen tužbeni zahtjev za utvrđenje ništavosti Odluke o organiziranju poduzeća – poslovne jedinice poduzeća K., odmaralište C. u društveno poduzeće pod tvrtkom K. od 13. ožujka 1992. i tužbeni zahtjev za brisanje iz sudskog registra tako nastalog društvenog poduzeća i njegovog pripajanja poduzeću R., tj. tužitelju u ovom sporu) među strankama i nisu sporne, ali tuženik smatra da nisu relevantne za ishod spora. Tako u podnesku od 02. 01. 1995. g. (list 14) tuženik navodi da pozivanje tužitelja na spor koji je vođen pred Okružnim privrednim sudom nije od pravnog značaja, "jer organiziranje i zatim pripojenje organizacione jedinice K. tužitelju, kako to tvrdi tužitelj ne može biti od utjecaja na prava koja je tuženica već tada bila stekla valjanim ugovorom", a u podnesku kojeg je predao u spis na ročištu od 25.siječnja 1995.godine (list 45) ponavlja da je ugovor o zamjeni nekretnina sklopljen prije "pretvaranja poslovne jedinice K. u društveno poduzeće K. i njegovog pripajanja tužitelju"
+
+Tuženik i u reviziji ponavlja tvrdnju da je stekao pravo vlasništva spornog poslovnog prostora temeljem ugovora o zamjeni od 12. 07. 1991., pa da kasnije "novo osnovano društveno poduzeće K. C. nije moglo steći više prava od svog pravnog prednika, pa nije bilo pravni slijednik u pogledu navedenih poslovnih prostorija koje je poduzeće K. već ranije otuđilo tuženiku ugovorom o zamjeni".
+
+Pravilno su sudovi nižeg stupnja zaključili da tuženik nije dokazao svoju tvrdnju da je izvanknjižni vlasnik sporne nekretnine (vlasništvo tužitelja se presumira jer je upisano u zemljišnoj knjizi). Tuženik pravo vlasništva ni po ocjeni ovog suda nije stekao temeljem ugovora o zamjeni poslovnog prostora od 12. 07. 1991. godine, već je stekao pravo korištenja poslovnog prostora na rok od godine dana. Stoga nije u pravu revident kada tvrdi da je drugostupanjski sud pogrešno primijenio materijalno pravo time što je primijenio odredbe Uredbe o zabrani raspolaganja i prijenosa sredstava određenih pravnih osoba na teritoriju Republike Hrvatske ("Narodne novine", br.52/91, dalje: Uredba). Obje stranke u ovom sporu tvrde da su pravo vlasništva stekle od poduzeća K. iz B.; tužitelj tako što mu je pripojeno društveno poduzeće nastalo organiziranjem iz poslovne jedinice poduzeća K., a tužnik temeljem ugovora o zamjeni kojeg je sklopio s poduzećem K.
+
+Temeljem ugovora o zamjeni od 12. 07. 1991. godine tuženik nije stekao pravo vlasništva, pa tužitelj na toj nekretnini ima ista prava koja je imalo poduzeće K. iz B. Pozivanje na odredbe Uredbe u obrazloženju drugostupanjske presude predstavlja primjenu materijalnog prava na utvrđeno činjenično stanje, a ne mijenjanje utvrđenih činjenica. Drugostupanjski sud je samo ponovio utvrđenje prvostupanjskog suda da je tužitelj stekao pravo vlasništva, detaljnije obrazlažući pravnu osnovu stjecanja, tj. da je pravo vlasništva stekao ex lege (po Uredbi). Prema čl. 6. st. 1. Uredbe poslovne jedinice i drugi organizacijski oblici pravnih osoba sa sjedištem na teritoriju Republike Srbije, Autonomnih pokrajina Kosova i Vojvodine, Republike Crne Gore, te organa i institucija federacije mogu se odlukom zaposlenih u jedinici odnosno organizacijskom obliku donesenom osobnim izjašnjavanjem organizirati kao društveno poduzeće ili druga odgovarajuća pravna osoba u društvenom vlasništvu. Nije sporno da je na taj način od poslovne jedinice poduzeća K. u C. nastalo društveno poduzeće koje se pripojilo tužitelju. U smislu čl. 8. st. 1. Uredbe sredstva pravnih osoba čije je sjedište na teritoriju, između ostalog, Republike Srbije, a koja se nalaze na teritoriju Republike Hrvatske prenose se na pravne osobe nastale organiziranjem njihovih poslovnih jedinica i drugih organizacijskih oblika.
+
+Prema tome, na društveno poduzeće K. C. nastalo iz poslovne jedinice poduzeća K. iz B. prenesene su i sporne poslovne prostorije. U pravu je tuženik kada tvrdi da je u srpnju 1991. godine poduzeće K. iz B. moglo raspolagati poslovnim prostorom, jer tada Uredba još i nije bila donesena. Kasnijim organiziranjem društvenog poduzeća iz poslovne jedinice tužitelj zaista ne bi stekao pravo vlasništva, ali samo pod pretpostavkom da je prethodno poduzeće K. otuđilo spornu nekretninu, u konkretnom slučaju ugovorom o zamjeni od 12. 07. 1991. godine kako to tvrdi tuženik i u tom slučaju kasnije donesena Uredba (01.10.1991.) tuženika se ne bi ticala i ne bi se mogla primijeniti na konkretni slučaj. Poduzeće K. nije međutim prenijelo na tuženika pravo vlasništava na spornoj nekretnini ugovorom o zamjeni i taj poslovni prostor je ostao u "sredstvima" koja su mu pripadala (unatoč tome što je tuženiku poslovni prostor dao na korištenje na rok od godine dana), a ta sredstva su prema čl. 8. st. 1. Uredbe prenesena na osnovano poduzeće K. C. koje je nakon toga pripojeno tužitelju.
+
+Valjalo je zbog rečenih razloga temeljem čl. 393. ZPP odbiti reviziju kao neosnovanu.
+
+U Zagrebu, 14. siječnja 2004. godine
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
