@@ -1,0 +1,93 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: I Kž-343/01-8
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Vrhovnog suda mr. Branka Zmajevića, kao predsjednika vijeća, te Vesne Vrbetić, Milivoja Mikora, Ante Potrebice i Josipa Budinskog, kao članova vijeća, uz učestvovanje višeg sudskog savjetnika Vojimira Katića, kao zapisničara, u kaznenom predmetu protiv opt. V. H. i dr., zbog kaznenih djela iz čl. 173. st. 2. KZ, odlučujući o žalbama državnog odvjetnika, te opt. V. H. i opt. M. R., podnesenih protiv presude Ž. suda u Bjelovaru od 26. ožujka 2001. broj K-1/01-51, u nazočnosti zamjenika Glavnog državnog odvjetnika Republike Hrvatske Tomislava Dujmića, te branitelja opt. V. H., odvjetnice N. R.iz G.P.i branitelja opt. M. R., odvjetnika Z. L.iz G.u sjednici održanoj dana 07. svibnja 2003. godine
+
+p r e s u d i o j e :
+
+I Prihvaćaju se djelomično žalbe optuženika V.H. i M.R., a u povodu žalbi i po službenoj dužnosti, preinačuje se prvostupanjska presuda u pravnoj oznaci djela i u odluci o kazni, te se izriče da su opt. V.H. i opt. M.R. djelom opisanom u osuđujućem dijelu te presude počinili kazneno djelo zlouporabe opojnih droga iz čl. 173. st. 2. KZ ("Narodne novine" broj 110/97) u svezi čl. 25. Zakona o izmjenama i dopunama Kaznenog zakona ("Narodne novine" broj 129/00), pa se za to kazneno djelo, na temelju istog zakonskog propisa, a opt. M.R. i uz primjenu čl. 57. st. 1. i 2. toč. b/ KZ o s u đ u j u i to: opt. V.H. na kaznu zatvora u trajanju od 1 (jedne) godine, a opt. M.R. na kaznu zatvora u trajanju od 8 (osam) mjeseci.
+
+II Odbijaju se žalba državnog odvjetnika u cijelosti i žalbe optuženika V.H. i M.R. u preostalom dijelu kao neosnovane, te se prvostupanjska presuda u preostalom pobijanom, a nepreinačenom dijelu potvrđuje.
+
+Obrazloženje
+
+Županijski sud u Bjelovaru je presudom od 26. ožujka 2001. broj K-1/01-51
+
+činili kazneno djelo iz čl. 173. st. 2. KZ, te optuženike V.H. i M.R. proglasio krivim da su po
+
+ih je osudio i to opt. V.H. na kaznu zatvora u trajanju od 1 godine i 2 mjeseca, a opt. M.R. na kaznu zatvora u trajanju od 1 godine, a na temelju čl. 173. st. 3. KZ od optuženika je oduzeo 38 stabljika indijske konoplje – marihuane visine od 1,60 m do 2,20 m, koje se imaju uništiti. Po čl. 22. st. 1. u vezi čl. 119. st. 2. toč. 1.-6. ZKP optuženike V.H. i M.R. obavezao je da naknade troškove kaznenog postupka u iznosu od 210,00 kn solidarno i svaki još i paušalni iznos od po 500,00 kn.
+
+Nasuprot tome, po čl. 354. toč. 3. ZKP je opt. R.H. i opt. M.G. oslobodio od optužbe da bi počinile kazneno djelo iz čl. 173. st. 3. KZ, kako je ono pobliže činjenično i pravno opisano u oslobađajućem dijelu te presude, a po čl. 123. st. 1. ZKP glede opt. R.H. i opt. M.G. odlučio da troškovi kaznenog postupka iz čl. 119. st. 2. toč. 1.-5. ZKP, te nužni izdaci optuženica i nužni izdaci nagrada branitelja padaju na teret proračunskih sredstava.
+
+Protiv navedene prvostupanjske presude žalbe su podnijeli državni odvjetnik, te opt.
+
+V.H. po braniteljici N.R., odvjetnici iz G.P., i opt. M.R. po branitelju Z.L., odvjetniku iz G. Državni odvjetnik prvostupanjsku presudu pobija u odnosu na opt. V.H. zbog odluke o kazni, a u odnosu na opt. R.H. zbog pogrešno utvrđenog činjeničnog stanja, s prijedlogom da se prvostupanjska presuda preinači u odluci o kazni, tako da se opt. V.H. izrekne stroža kazna, a u odnosu na opt. R.H. da se ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+Opt. V.H. prvostupanjsku presudu pobija zbog bitne povrede odredaba kaznenog postupka, zbog povrede kaznenog zakona, pogrešno i nepotpuno utvrđenog činjeničnog stanja, te zbog odluke o kaznenoj sankciji i troškovima postupka, s prijedlogom da se u odnosu na žalitelje prvostupanjska presuda ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje ili pak preinači tako da ga se oslobodi od optužbe, odnosno da mu se izrekne blaža kazna. Naknadnim podneskom braniteljica ovog optuženika zatražila je da je se obavijesti o sjednici vijeća drugostupanjskog suda.
+
+Opt. M.R. prvostupanjsku presudu pobija zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja i zbog odluke o kazni, s prijedlogom da se u odnosu na žalitelja pobijana presuda ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje, odnosno da se preinači i ovom optuženiku izrekne blaža kazna, uz primjenu odredaba KZ o ublažavanju kazne. U žalbi je postavljen zahtjev da se branitelja optuženika obavijesti o sjednici vijeća drugostupanjskog suda.
+
+Vrhovni sud Republike Hrvatske je, kao drugostupanjski sud, po čl. 373. st. 1. ZKP spise dostavio Državnom odvjetništvu Republike Hrvatske na dužno razgledanje, koje ih je sudu vratilo uz podnesak od 12. srpnja 2001. broj KŽ-DO-1009/01, s prijedlogom da se žalba državnog odvjetnika uvaži, a žalbe opt. V.H. i opt. M.R. odbiju kao neosnovane.
+
+Drugostupanjski sud je po čl. 373. st. 2. te čl. 374. st. 1. ZKP o sjednici vijeća izvijestio Glavnog državnog odvjetnika Republike Hrvatske, te branitelje opt. V.H. i opt. M.R.
+
+Na sjednici vijeća drugostupanjskog suda nazočili su zamjenik Glavnog državnog odvjetnika Republike Hrvatske, te branitelj opt. V.H., odvjetnica N.R., te opt. M.R., odvjetnik Z.L., koji su se očitovali da ustraju kod navoda razloga i prijedloga iz svojih podnesaka u žalbenom postupku.
+
+Žalbe optuženika V.H. i M.R. osnovane su samo djelomično i to zbog odluka o kazni, dok u preostalom dijelu, kao i žalba državnog odvjetnika u cijelosti, nisu osnovane.
+
+Drugostupanjski sud je po čl. 379. st. 1. ZKP prvostupanjsku presudu ispitao u dijelu u kojem se žalbama pobija i iz osnova iz kojih je žalbama pobijana, a po službenoj dužnosti ispitao je postoje li povrede odredaba kaznenog postupka iz toč. 1., odnosno je li na štetu optuženika povrijeđen kazneni zakon u smislu toč. 2. navedenog stavka čl. 379. ZKP.
+
+Pri ispitivanju prvostupanjske presude po službenoj dužnosti drugostupanjski sud nije našao da bi bile počinjene one povrede odredaba kaznenog postupka koje su predviđene u toč. 1. čl. 379. ZKP, ali je našao da je na štetu opt. V.H. i opt. M.R. povrijeđen kazneni zakon. Naime, prema izreci osuđujućeg dijela prvostupanjske presude, opt. V.H. i opt. M.R. kazneno djelo zlouporabom opojnih droga iz čl. 173. st. 2. KZ počinili su u vremenu od proljeća, pa sve do kolovoza 2000. godine. Prvostupanjski sud je predmetno djelo pravno označio po čl. 173. st. 2. KZ, međutim, u vrijeme donošenja prvostupanjske presude od 26. ožujka 2001. kazneno djelo iz čl. 173. st. 2. KZ (objavljenog u "Narodnim novinama" broj 110/97) bilo je propisano u odredbi čl. 25. Zakona o izmjenama i dopunama Kaznenog zakona (objavljenog u "Narodnim novinama" broj 129/00), kojom izmjenom je, od prvotno propisane kazne zatvora od 1 do 10 godina ili kazne dugotrajnog zatvora, propisana kazna zatvora u trajanju od 1 do 12 godina, pa se ta nova, izmijenjena odredba kaznenog zakonodavstva prema počiniteljima pokazuje blažom.
+
+Zbog toga je po čl. 3. st. 2. KZ, uz primjenu čl. 390. st. 1. ZKP, drugostupanjski sud po službenoj dužnosti preinačio prvostupanjsku presudu u pravnoj oznaci djela, kao što je to navedeno u točki I ove drugostupanjske presude.
+
+Drugostupanjski sud, slijedom preinake prvostupanjske presude u pravnoj oznaci djela na blaže, a također i uvažavajući žalbene razloge opt. V.H. i opt. M.R. u dijelu žalbi kojim pobijaju prvostupanjsku odluku o kazni, prihvaćajući kao pravilna utvrđenja onih okolnosti koje po čl. 56. KZ utječu na izbor vrste i mjere kazne počinitelju kaznenih djela, smatraju da će se svrha kažnjavanja iz čl. 50. KZ, uz uvažavanje opće svrhe kaznenopravnih sankcija u smislu čl. 6. KZ, ostvariti i blažim kaznama nego što ih je izrekao prvostupanjski sud i to u odnosu na opt. V.H. kaznom zatvora u trajanju od 1 godine, dakle kaznom koja je propisana kao posebni minimum za predmetno kazneno djelo po čl. 25. Zakona o izmjenama i dopunama Kaznenog zakona, jer to opravdavaju utvrđene olakotne okolnosti i to priznanje ovog optuženika, te njegove obiteljske prilike i učestvovanje u Domovinskom ratu, dok ranija njegova osuđivanost i to zbog kaznenih djela druge vrste ne zahtijeva izricanje strože kazne, pogotovo ako se uzme u obzir da je otkrivanjem kaznenog djela izostala štetna posljedica. U odnosu na opt. M.R. utvrđene olakotne okolnosti i to priznanje djela, sudjelovanje u Domovinskom ratu i teške imovinske prilike, a posebno njegovo zdravstveno stanje koje je branitelj optuženika posebno dokumentirao u žalbenom postupku, prilažući otpusno pismo Internog odjela – Odsjeka za plućne bolesti Opće bolnice u V. od 24. siječnja 2003., matični broj 665, čime u svojoj ukupnosti posebno izražene olakotne okolnosti koje čine opravdanom ocjenu da se svrha kažnjavanja može postići i blažom kaznom od one zakonom propisane kao minimalne kazne za predmetno kazneno djelo i to kaznom zatvora u trajanju od 8 mjeseci.
+
+Žalbe optuženika zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, odnosno zbog povrede kaznenog zakona po čl. 382. ZKP, sadrže i žalbe, ne samo zbog odluke o kazni, nego i zbog odluke o sigurnosnoj mjeri, iako ih žalitelji izričito ne ističu. Zbog toga je drugostupanjski ispitao i pravilnost te zakonitost izrečene sigurnosne mjere po čl. 173. st. 7. KZ o oduzimanju u izreci presude točno navedene vrste i količine marihuane, te našao da je takva sigurnosna mjera utemeljena na potpuno i pravilno utvrđenom činjeničnom stanju i izrečena sukladno navedenoj odredbi KZ.
+
+Iz prethodno navedenih razloga nije osnovana žalba državnog odvjetnika zbog odluke o kazni glede opt. V.H.
+
+Naime, iako je točna tvrdnja da je ovaj optuženik inicijator za poduzimanje radnji opisanih u osuđujućem dijelu izreke pobijane presude, preuveličane su tvrdnje da se ovaj optuženik, zbog ranije osuđivanosti zbog kaznenih djela krivotvorenja iz čl. 311. st. 1. KZ, krivotvorenja znakova od vrijednosti iz čl. 276. st. 1. KZ i nedozvoljene trgovine iz čl. 297. st. 1. KZ, pokazao kao "kriminalni poduzetnik", zatim da je cilj uzgoja marihuane bilo ostvarenje dobiti i da se radi o takvoj količini opojne droge čijom bi se prodajom moglo ostvariti imovinsku korist od 200.000,00 kn. Takve, potonje tvrdnje nisu bile predmetom dokazivanja tijekom glavne rasprave, niti za njih uporišta u sadržaju izvedenih dokaza, pa zbog toga ne mogu predstavljati niti osnovu za odmjeru visine kazne.
+
+Neosnovano opt. V.H. u žalbi ističe bitnu povredu odredaba kaznenog postupka iz čl. 367. st. 2. ZKP, ističući da se prvostupanjska presuda temelji na zakonitom dokazu i to iskazu okr. M.R. datog pred redarstvenim vlastima, navodno uzetom pod prisilom i bez prisutnosti branitelja. Suprotno tome, u spisu stoji da je okr. M.R. iskaz dao u nazočnosti branitelja odvjetnika Z.L., a tijekom postupka nisu isticane bilo kakve okolnosti koje bi ukazivale na prisilu. Zbog toga se, po ocjeni drugostupanjskog suda, ovaj dokaz mora uzeti valjano pribavljenim dokazom, a ne dokazom u smislu odredbe čl. 9. ZKP. Osim toga, unatoč okolnosti da je opt. M.R. tijekom postupka u pojedinostima mijenjao svoj iskaz, kao što je to činio i opt. V.H., te unatoč okolnosti da se iskaz ove dvojice optuženika u pojedinostima razlikuju, sadržaj njihovih obrana je u onom bitnom dijelu podudaran i odgovara utvrđenom činjeničnom stanju u prvostupanjskoj presudi.
+
+Neosnovano u žalbi opt. V.H. prvostupanjsku presudu pobija i zbog bitne povrede odredaba kaznenog postupka iz čl. 367. st. 1. toč. 9. ZKP, smatrajući da je sud optužbu prekoračio time što je iz činjeničnog opisa u optužnici ispustio navode o stjecanju prihoda, a iz pravnog opisa navode o udruživanju radi neovlaštene proizvodnje pripravaka koji su propisom proglašeni opojnom drogom. Takva bitna povreda odredaba kaznenog postupka nije ostvarena zbog toga što sud po čl. 350. st. 2. ZKP nije vezan za prijedloge tužitelja o pravnoj ocjeni djela, a vezan je samo na osobu koja je optužena i samo na djelo koje je predmet optužbe u smislu st. 1. tog članka Zakona, što nije prekoračeno jer se radi o presuđenju povodom istog događaja, osobama optuženika i njihovim radnjama, i to do mjere i na temelju činjenica koje su dokazane sa sigurnošću, mada u drugačijem, blažem kvalifikatornom obliku. Prvostupanjskom presudom opt. V.H. nije presuđen za drugo djelo od onoga zbog kojeg je optužen.
+
+Neosnovano opt. V.H. u žalbi prigovara povredi kaznenog zakona na štetu optuženika, ističući tvrdnju da pronađene sadnice indijske konoplje nisu bile dozrele i da se od njih ne bi mogla dobiti opojna droga marihuana. Takav žalbeni navod pokazuje da se u stvari prvostupanjska presuda ne pobija zbog povrede kaznenog zakona u smislu odredbe čl. 366. toč. 2. ZKP, nego ovo tek posredno, kroz pobijanje presude zbog pogrešno utvrđenog činjeničnog stanja u smislu toč. 3. navedenog članka ZKP, ali i ovo bez uporišta u sadržaju izvedenih dokaza. Naime, iz izvješća o preliminarnom vještačenju privremeno izuzete materije (list 21) proizlazi da je izazvana pozitivna reakcija na reagens i na prisutnost supstance THC, a u nalazu Centra za krim. vještačenja ... MUP-a RH (list 79) navodi se da materija dostavljena na vještačenje sadrži više od 0,3% tetrahidrocanabinola, te da se radi o tipu droge marihuana. Nasuprot navedenim dokazima tijekom glavne rasprave nisu bili ponuđeni, niti izvedeni dokazi koji bi sadržajno predstavljali protudokaz.
+
+Neosnovano opt. V.H. u žalbi prvostupanjsku presudu pobija zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, a zapravo samo zbog pogrešno utvrđenog činjeničnog stanja, jer ne ukazuje na nikakove nove odlučne činjenice koje prvostupanjski sud nije utvrđivao, već, slijedeći sadržaj svoje obrane, nastoji osporiti utvrđeno činjenično stanje, ali to navodima žalbe, niti sadržajem isprava, odnosno zapisnika o izvedenim dokazima u smislu čl. 369. st. 2. ZKP, nije uspio osporiti, jer ozbiljnije nije doveo u sumnju pravilnost i pouzdanost utvrđenja odlučnih činjenica iz pobijane presude. Sud prvog stupnja u obrazloženju pobijane presude dao je iscrpne i jasne razloge o tome koje činjenice uzima dokazanima, a koje nedokazanima, daje ocjenu vjerodostojnosti proturječnih dokaza i razloge zbog kojih nije prihvatio dokazne prijedloge stranaka, a između ostalog i kojim se razlozima vodio pri rješavanju pravnih pitanja, sve sukladno odredbi iz čl. 359. st. 7. ZKP. Zbog toga drugostupanjski sud te razloge prihvaća i žalitelja iznova upućuje na iste, smatrajući da navodi žalbe, kojima se samo ponavlja obrana ovog optuženika, ne dovodi u pitanje pravilnost i zakonitost prvostupanjske presude.
+
+I opt. M.R., kada prvostupanjsku presudu žalbom pobija zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, pobija je zapravo jedino zbog pogrešno utvrđenog činjeničnog stanja, jer ne ukazuje niti na jedno od odlučnih činjenica koju prvostupanjski sud ne bi utvrdio, te također u žalbenim navodima samo ponavlja svoju obranu, koju je već prvostupanjski sud cijenio, te dao razloge za svoje zaključke o postojanju odlučnih činjenica, nakon savjesno ocijenjenog svakog dokaza pojedinačno i u svezi s ostalim dokazima, što je bilo sukladno odredbi iz čl. 351. ZKP, a i glede ovog optuženika dao je jasne i potpune razloge sukladno odredbi iz čl. 359. st. 7. ZKP.
+
+Zbog toga drugostupanjski sud smatra da su razlozi pobijane presude i glede ovog optuženika glede utvrđenja odlučnih činjenica prihvatljivi, žalitelja iznova upućuje na njih i ne nalazi da bi navodima žalbe u ozbiljniju sumnju bila dovedena pravilnost i stupanj pouzdanosti utvrđenog činjeničnog stanja u pobijanoj presudi.
+
+Zaključno, glede žalbenih prigovora opt. V.H. i opt. M.R., kojima prvostupanjsku presudu pobijaju zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, drugostupanjski sud daje ocjenu da su ti navodi bez oslonca u sadržaju izvedenih dokaza, a u bitnom dijelu čak i u sadržaju njihovih iskaza danih tijekom postupka.
+
+Zbog navedenih razloga drugostupanjski sud je, glede žalbi opt. V.H. i opt. M.R., te državnog odvjetnika zbog odluke o kazni, ujedno i po službenoj dužnosti u odnosu na osuđujući dio prvostupanjske presude riješio kao u točki I i II izreke ove drugostupanjske presude (čl. 390. st. 1. i čl. 387. ZKP).
+
+Neosnovano državni odvjetnik pobija prvostupanjsku presudu u oslobađajućem dijelu glede opt. R.H., ukazujući jedino na to da ocjena prvostupanjskog suda, kako je obrazložena u pobijanoj presudi (stranica 14, zadnji odlomak), obzirom da je sud uzeo da obrana ove optuženice da nije znala o čemu se radi kada je sadila sjemenke, nije uvjerljiva, jer da nije životno da ona opt. V.H., svojeg supruga, ne bi pitala o kakvim se sjemenkama radi i što će iz njih izrasti, a uz to je ovoga i pratila kada je vozio sadnice opt. M.R., gdje su bile presađene.
+
+Po ocjeni drugostupanjskog suda, takvim navodima žalbe, a niti postojećim ispravama, odnosno sadržajem zapisnika o izvedenim dokazima tijekom glavne rasprave nije u sumnju na ozbiljan način dovedena pravilnost i stupanj pouzdanosti i utvrđenja činjeničnog stanja. Naime, niti iz sadržaja bilo kojeg dokaza izvedenom tijekom glavne rasprave ne proizlazi neposredan zaključak da je opt. R.H. znala da se radi o sjemenkama indijske konoplje, biljke iz koje se dobija opojna droga marihuana. Nasuprot tome, iz obrana opt. V.H. i opt. M.R. proizlazi da nitko njoj o tome nije govorio i da ova optuženica nije imala takva saznanja. Niti iz obrane opt. M.G. ne bi slijedio takav zaključak.
+
+Odlučne činjenice koje čine obilježja kaznenog djela, odnosno o kojima ovisi primjena pojedine odredbe kaznenog zakonodavstva, pa i one koje su u subjektivnoj sferi, dakle svijesti i volji počinitelja kaznenog djela, prema odredbi čl. 3. st. 2. ZKP moraju biti utvrđene s potpunom sigurnošću, što znači da ne smije ostati makar i takva mogućnost, u razumnoj stvari, da takve činjenice ne postoje. Zbog toga je prvostupanjski sud pravilno, poštujući smisao odredbe čl. 3. ZKP, dvojbu glede postojanja odlučne činjenice saznanja opt. R.H., kakve sjemenke joj je opt. V.H. dao da zasadi, te kakve sadnice je on prenosio kod opt. M.R. gdje su bile presađene, riješio presudom na način koji je povoljniji za opt. R.H. Obrana ove optuženice da ona o tome nije imala saznanja, dakle ničim nije uvjerljivo bila osporena.
+
+Slijedom navedenih razloga drugostupanjski sud je odlučio žalbu državnog odvjetnika, podnesenu protiv oslobađajućeg dijela prvostupanjske presude u odnosu na opt. R.H. odbiti kao neosnovanu i u tom dijelu tu presudu potvrditi (čl. 387. ZKP).
+
+U Zagrebu, 07. svibnja 2003. godine
+
+Zapisničar:
+
+Predsjednik vijeća:
+
+Vojimir Katić, v. r.
+
+mr. Branko Zmajević, v. r.
