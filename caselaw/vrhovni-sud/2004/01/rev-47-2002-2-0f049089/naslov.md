@@ -1,0 +1,1 @@
+Rev-47/2002-2, Vrhovni sud Republike Hrvatske, 20.1.2004.
