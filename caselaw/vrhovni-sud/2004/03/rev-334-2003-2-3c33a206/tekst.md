@@ -1,0 +1,59 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev 334/03-2
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Vlatke Potočnjak-Radej, kao predsjednice vijeća, te Borisa Guttmanna, Ivana Mikšića, Marijana Ramušćaka i Gordane Gasparini, kao članova vijeća, u pravnoj stvari tužiteljice F. H. iz S., koju zastupaju punomoćnici E. K.-B. i B. B.-P., odvjetnice u S., protiv tuženika pod 1) K. d.d. S., koga zastupa punomoćnik D. B., 2) S. C. iz S., 3) I. T. iz S., 4) Z. M. iz S., 5) L. A. iz S., koju zastupa punomoćnik, Ž. M., odvjetnik u S., 6) S. P.-L. iz S., i 7) E. V. iz S., time da tuženike navedene pod 2), 4) i 7) zastupa punomoćnik G. M., odvjetnik u S., radi poništenja odluke o dodjeli stana na korištenje i predaju stana, rješavajući reviziju izjavljenu po tužiteljici protiv pravomoćne presude Županijskog suda u Splitu od 21. rujna 2001. godine broj Gž-1093/01, kojom je preinačena presuda Općinskog suda u Splitu od 23. studenog 2000. godine broj I P-720/1997, u sjednici održanoj dana 31. ožujka 2004. godine,
+
+r i j e š i o j e:
+
+Prihvaća se revizija tužiteljice, te ukida pobijana drugostupanjska presuda Županijskog suda u Splitu od 21. rujna 2001. godine broj Gž-1093/01 i predmet u navedenom dijelu vraća spomenutom drugostupanjskom sudu na ponovno odlučivanje o žalbi tuženice izjavljenoj protiv prvostupanjske presude Općinskog suda u Splitu broj I P-720/1997 od 23. studenog 2000. godine u dijelu pod toč. I i III navedene prvostupanjske presude.
+
+Obrazloženje
+
+Prvostupanjskom presudom presuđeno je kako slijedi:
+
+"I. Poništavaju se kao nezakonite odluke tuženika ad 1) sa 15. sjednice Radničkog savjeta od 30.10.1989. g., a kojom su dodijeljeni stanovi na korištenje tuženicima ad 2) S. C. i ad 7) E. V., jednako kao i odluka tuženika ad 1) sa 18. sjednice Radničkog savjeta od 28.12.1989. g. kojom je odbijen prigovor tužiteljice uložen protiv odluke istog Radničkog savjeta tuženika ad 1) o dodjeli stanova na korištenje.
+
+II. Poništavaju se kao nezakonite odluke glavnog direktora tuženika ad 1) obje od 20.04.1993. g., a kojima je tuženoj ad 2) S. C. dodijeljen na korištenje stan u S. na lokaciji Ž. i to stan broj …, ulaz …, objekt …, površine 63,93 m2, sadašnje anagrafske oznake R. …, a tuženiku ad 7) E. V. dodijeljen na korištenje stan u S., na lokaciji Ž., objekt …, stan broj …, ulaz …, kat … površine 78,30 m2, sadašnja anagrafska oznaka K. ….
+
+III. Dužan je tuženik ad 1) u roku od 15 dana i pod prijetnjom ovrha, predati tužiteljici stan u S., površine od najmanje 63,93 m2, s time da se ove obveze može osloboditi na način da u istom roku isplati tužiteljici iznos od 140.000 DEM, protuvrijednost u kunama po srednjem tečaju NBH na dan plaćanja.
+
+IV Dužni su tuženici ad 1), 2) i 7) solidarno i u roku od 15 dana naknaditi tužiteljici parnični trošak u iznosu od 17.189,80 kn.
+
+V. Dužna je tužiteljica u roku od 15 dana i pod prijetnjom ovrhe naknaditi parnični trošak tuženoj ad 5) A. A. u iznosu od 1.220,00 kn.
+
+VI. Dužna je tužiteljica u roku od 15 dana i pod prijetnjom ovrhe naknaditi tuženiku ad 4) Z. M. parnični trošak u iznosu od 660,00 kn."
+
+Drugostupanjskom presudom preinačena je povodom žalbe tuženice prvostupanjska presuda u dijelu pod toč. I i III izreke na način da se tužbeni zahtjevi navedeni u spomenutim točkama odbijaju kao neosnovani, dok je pobijana presuda u preostalom dijelu pod toč. II i IV izreke ukinuta i u tom dijelu predmet vraćen sudu prvog stupnja na ponovno suđenje.
+
+Protiv navedena pravomoćne drugostupanjske presude u dijelu u kojem je preinačena prvostupanjska presuda i odbijen tužbeni zahtjev reviziju je izjavila tužiteljica zbog pogrešne primjene materijalnog prava s prijedlogom, da se pobijana presuda preinači u pravcu odbijanja žalbe tuženice, odnosno u pravcu prihvaćanja tužbenog zahtjeva, ili podredno da se pobijana drugostupanjska presuda u pobijanom dijelu ukine i predmet vrati sudu drugog stupnja na ponovno odlučivanje o žalbi tužiteljice.
+
+Na pravovremenu i potpunu reviziju tužiteljice protivna strana nije odgovorila, niti se o izjavljenoj reviziji izjasnio državni odvjetnik nadležan za podizanje zahtjeva za zaštitu zakonitosti.
+
+Revizija tužiteljice je osnovana.
+
+Predmet spora u dijelu koji je obuhvaćen revizijom tužiteljice predstavljaju zahtjevi tužiteljice radi poništenja kao nezakonite odluke Radničkog savjeta tuženika od 30. listopada 1989. godine kojom su dodijeljeni na korištenje stanovi radnicima tuženika S. C. i E. V. kao i odluka tuženice kojom je odbijen prigovor tužiteljice uložen protiv spomenute odluke Radničkog savjeta tuženika kao i zahtjev tužiteljice da joj tuženik preda stan u S. površine od najmanje 63,98 m2 koje se obveze može osloboditi isplatom kunske protuvrijednosti 140.000 DEM.
+
+Revizija je dopuštena.
+
+Naime, prema pravnom shvaćanju ovog Vrhovnog suda sporovi između radnika i poslodavca u svezi pobijanja odluke o dodjeli stana na korištenje i stambenog kredita u smislu ranijeg Zakona o stambenim odnosima ("Narodne novine" br. 51/85, 42/86, 37/88, 22/92 i 70/93 – u daljnjem tekstu: ZSO) smatraju se radnim sporovima kad je u pitanju dodjela stana na korištenje ili stambenog kredita po osnovu prava iz radnog odnosa kao u ovom slučaju. U takvom slučaju kad se primjeni novelirana odredba čl. 382. st. 2. i 3. Zakona o parničnom postupku (“Narodne novine” br. 53/91, 91/92 i 112/99– dalje: ZPP), a primjenjuje se na ovaj slučaj jer je pobijana drugostupanjska odluka donesena 21. rujna 2001. godine – revizija je prema citiranoj odredbi uvijek dopuštena u sporovima iz radnog odnosa koje pokreće radnik protiv odluke o prestanku radnog odnosa, a u ostalim slučajevima revizija u sporovima iz radnih odnosa za dopuštenost revizija mjerodavan je imovinski kriterij na način da je revizija dopuštena ako vrijednost predmeta spora pobijanog dijela prelazi 100.000,00 kn. Kako tužiteljica nije naznačila vrijednost predmeta spora to je prema stajalištu ovog revizijskog suda revizija dopuštena napose u pogledu nenovčanog zahtjeva sadržanog u toč. I izreke prvostupanjske presude (pobijanje odluke o dodjeli stana), dok u pogledu zahtjeva pod toč. III izreke prvostupanjske presude (zahtjev za predaju stana koje se obveze tuženica može osloboditi plaćanjem kunske protuvrijednost od 140.000,00 DEM) očigledno da vrijednost predmeta spora utvrđenog prema vrijednosti iznosa kojim tužiteljica pristaje primiti umjesto udovoljenju zahtjeva (čl. 40. st. 1. ZPP) prelazi 100.000,00 kn pa je i glede odluke o tom tužbenom zahtjevu (radi predaje stana) nesumnjivo revizija dopuštena.
+
+Revidentica prvenstveno pobija odluke Radničkog savjeta tuženika od 30. listopada 1989. godine o dodjeli stana radnicima tuženika S. C. i E. V., jer smatra da su te odluke nezakonite, budući da je tuženik povrijedio pravo tužiteljice na dodjelu stana pogrešnim bodovanjem tužiteljice, jer je pogrešno ocijenio tužiteljicu kao radnika koji ima stan koji ne odgovara potrebama njezinog obiteljskog domaćinstva, dočim tužiteljica smatra da je ona osoba bez stana, pa tvrdi da pravilnim bodovanjem stambenih prilika tužiteljice i tuženih radnika kojima je dodijeljen stan na korištenje treba biti tužiteljica ispred tih radnika na listi reda prvenstvena za dodjelu stana što je i prihvatio prvostupanjski sud koji je poništio navedene odluke o dodjeli stana radnicima tuženima S. C. i E. V. Drugostupanjski sud preinačuje u tom dijelu prvostupanjsku presudu i odbija tužbeni zahtjev, jer je našao da spomenute odluke Radničkog savjeta tuženika od 30. listopada 1989. godine o dodjeli stana radnicima S. C. i E. V. stvarno su prestale postojati odlukama glavnog direktora tuženika od 20. travnja 1993. godine kojima su istim radnicima S. C. i E. V. dodijeljeni na korištenje stanovi koji odgovaraju potrebama njihovog porodičnog domaćinstva, jer stanovi koji su im bili dodijeljeni odlukom Radničkog savjeta tuženika od 30. listopada 1989. godine nisu odgovarali potrebama njihovih obiteljskih domaćinstava.
+
+Takav pravni pristup suda drugog stupnja po nalaženju ovog Vrhovnog suda je pogrešan. Naime, iz odredbe čl. 88. ZSO proizlazi da radnik nije dužan primiti stan koji ne odgovara potrebama njegovog obiteljskog domaćinstva, a ako ga primi zadržava utvrđeno mjesto na listi reda prvenstva za dodjelu drugog stana.
+
+Nema sumnje, da je radnicima tuženika S. C. i E. V. odlukom direktora tuženika od 20. travnja 1993. godine dodijeljen odgovarajući stan upravo na temelju pobijane odluke Radničkog savjeta tuženika od 30. listopada 1989. godine, pri čemu je u toj odluci direktora tuženika posebno spomenuta ranija odluka Radničkog savjeta tuženika od 30. listopada 1989. godine u pogledu utvrđenog mjesta na listi reda prvenstva. U tom postupku u kojem je donesena odluka direktora tuženika 20. travnja 1993. godine – koja nije prema podacima u spisu predmeta donesena povodom natječaja za dodjelu stanova na korištenje niti je tužiteljica učestvovala u postupku donošenja te odluke po tuženiku direktora, pa je pravo na dodjelu stana tužiteljice moglo biti povrijeđeno samo donošenjem odluke Radničkog savjeta od 30. listopada 1989. godine te je pogrešno zaključivanje u pobijanoj drugostupanjskoj odluci, da su donošenjem odluka direktora tuženika od 20. travnja 1993. stavljene izvan snage odluke Radničkog savjeta tuženika od 30. listopada 1989. godine. Naime, odluke direktora tuženika od 20. travnja 1993. godine donesene su upravo pozivom na ranije odluke Radničkog savjeta tuženice od 30. listopada 1989. godine i te se odluke ne mogu smatrati samostalnim odlukama, jer su donesene upravo pozivom na raniju odluku Radničkog savjeta tuženice od 30. listopada 1989. godine te se u odluci direktora tuženice upućuje da se one temelje na odluci Radničkog savjeta tuženika od 30. listopada 1989. godine, te stoga u odnosu na tužiteljicu i radnike kojima je dodijeljen stan nije promijenjen red prvenstva na listi za dodjelu stanova. Stoga, po ocjeni ovog Vrhovnog suda niti su odluke Radničkog savjeta tuženika od 30. listopada 1989. spomenutom odlukom direktora tuženika od 20. travnja 1993. godine stavljene van snage niti je tužiteljica izgubila mogućnost pobijanja spomenutih odluka Radničkog savjeta tuženice od 30. listopada 1989. godine. Upravo stoga, jer je zbog pogrešnog pravnog pristupa utvrđeno, da tužiteljica nije više ovlaštena pobijati odluku Radničkog savjeta tuženika od 30. listopada 1989. godine kojom su dati na korištenje stanovi radnicima tuženika i to tuženima S. C. i E. V. valjalo je ukinuti pobijanu drugostupanjsku odluku kojom je odbijen tužbeni zahtjev tužiteljice radi poništenje odluke Radničkog savjeta tuženika od 30. listopada 1989. godine, odnosno odluke Radničkog savjeta tuženika od 28. prosinca 1989. godine kojom je odbijen prigovor tužiteljice u tom dijelu kao i u dijelu kojim je odbijen tužbeni zahtjev radi predaje stana čija osnovanost prvenstveno ovisi o osnovanosti zahtjeva za poništenje odluke Radničkog savjeta tuženika od 30. listopada 1989. godine o dodjeli stanova radnicima S. C. i E. V., pa je ujedno predmet vraćen drugostupanjskom sudu radi ponovnog odlučivanja o izjavljenoj žalbi tuženice u tom dijelu (čl. 395. st. 2. ZPP). Naime, zbog pogrešnog pravnog pristupa drugostupanjski sud žalbu tuženice nije razmatrao niti ispitivao pobijanu prvostupanjsku presudu u svezi ostalih razloga koji se tiču navodne nezakonitosti i nepravilnosti pobijanih odluka Radničkog savjeta tuženika od 30. listopada i 28. prosinca 1989. godine budući je pogrešno zaključio da su takve odluke stavljene van snage i shodno tome ne mogu više pobijati nakon donošenja odluke direktora tuženika od 20. travnja 1993. godine, pa stoga nije bilo uvjeta za preinaku pobijane drugostupanjske odluke.
+
+Stoga je valjalo odlučiti kao u izreci.
+
+U Zagrebu, 31. ožujka 2004. godine
+
+Predsjednik vijeća:
+
+Vlatka Potočnjak-Radej, v.r.
