@@ -1,0 +1,53 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revt 121/03-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Miroslave Vekić, kao predsjednice vijeća, te Tome Gložinića, Damira Mratovića, Ljubice Munić i mr.sc. Olge Jelčić, kao članova vijeća, u pravnoj stvari tužitelja S. d.d. u stečaju, R., protiv tuženih 1. Državna agencija za osiguranje štednih uloga i sanaciju banaka, Zagreb, i 2. D. b. d.d. D., oboje zastupani po M. D., odvjetniku iz Z., radi 3,700.000,00 kn, odlučujući o reviziji tuženika protiv presude Visokog trgovačkog suda Republike Hrvatske od 21. siječnja 2003. godine broj Pž-3069/02-2, kojom je potvrđena presuda Trgovačkog suda u Rijeci od 18. listopada 2001. godine broj P-1436/01-3, u sjednici održanoj dana 22. siječnja 2004. godine,
+
+p r e s u d i o j e:
+
+Odbija se revizija kao neosnovana.
+
+Obrazloženje
+
+Visoki trgovački sud Republike Hrvatske, kao drugostupanjski sud je svojom presudom od 21. siječnja 2003. godine broj Pž-3069/02-2 potvrdio presudu Trgovačkog suda u Rijeci od 18. listopada 2001. godine broj P-1436/01, kojom je tužitelj odbijen s tužbenim zahtjevom na utvrđenje da je ništav ugovor o osiguranju tražbine tužene D. b. d.d. sklopljen u obliku ovršnog javnobilježničkog akta dana 25. svibnja 2000. godine između Državne agencije za osiguranje štednih uloga i sanaciju banaka Zagreb, kao predlagatelja osiguranja i S. d.d. iz R., tj. tužitelja kao protivnika osiguranja uz suglasnost D. b. d.d. iz D., dok je prihvaćen tužbeni zahtjev na utvrđenje, da je prije spomenuti ugovor bez pravnog učinka, odnosno nepravovaljan i tuženima je naloženo da tužitelju nadoknade parnični trošak u svoti od 200.000,00 kn.
+
+Protiv te presude izjavili su reviziju tuženi zbog bitnih povreda odredaba parničnog postupka i pogrješne primjene materijalnog prava. Što se tiče bitnih povreda odredaba parničnog postupka revident ističe da je održano samo jedno ročište, da sud nije proveo potrebne dokaze, obrazloženja presude ne sadrže razloge o odlučnim činjenicama. Što se tiče primjene materijalnog prava revident smatra da nisu bile ispunjene pravne pretpostavke za donošenje presude o nepravovaljanosti ugovora o osiguranju, jer sud nije utvrdio da je došlo do oštećenja vjerovnika u stečajnom postupku protiv tužitelja. Zbog toga predlaže da ovaj sud prihvati reviziju, ukine presude nižestupanjskih sudova i predmet vrati na ponovno suđenje pred izmijenjenim vijećem, odnosno da presudu preinači na način da tužitelja u cijelosti odbije s tužbom i tužbenim zahtjevom.
+
+Protivna strana nije dala odgovor na reviziju, a državni odvjetnik, kojemu je revizija također dostavljena u smislu čl. 390. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99 – dalje ZPP) radi očitovanja, nije se očitovao na sadržaj revizije.
+
+Revizija nije osnovana.
+
+Ispitujući pobijanu presudu u smislu čl. 386. u svezi sa čl. 508. st. 1. ZPP ovaj sud je utvrdio da u provedenom postupku nije ostvarena bitna povreda odredbe ZPP iz čl. 354. st. 2. toč. 10., dakle nije ostvaren taj razlog za reviziju u bitnoj povredi odredbi ZPP na čije ostvarenje ovaj sud pazi po službenoj dužnosti. Također nije ostvarena niti koja druga od bitnih povreda odredaba ZPP iz čl. 354. u svezi sa čl. 385. st. 1. toč. 1. i 2. ZPP, a posebno ne na način kako to navodi revident.
+
+Istina je da je u ovom predmetu prvostupanjski sud na prvom ročištu za glavnu raspravu, raspravu zaključio, nakon što je proveo provedene dokaze i odlučio presudu donijeti pismenim putem. Tuženi su se usprotivili tužbi i tužbenom zahtjevu, međutim nisu stavili primjedbe na provedene dokaze, niti su predložili provođenje dokaza na okolnosti, koje bi upućivale na suprotne zaključke od onih koje je sud mogao izvesti na temelju provedenih dokaza. Zbog toga činjenica da su tuženi tražili rok u kojemu bi se očitovali na provedene dokaze, sama po sebi nije odlučna. Prema odredbi čl. 299. ZPP stranka treba u svojim izlaganjima iznijeti sve činjenice potrebne za obrazloženje svojih prijedloga, ponuditi dokaze potrebne za utvrđivanje njezinih navoda, te se izjasniti o navodima i ponuđenim dokazima protivne stranke. Predmet spora je nedvojbeno proizlazio iz sadržaja tužbe, a tužbeni zahtjevi bili su jasni i određeni. To se također može reći i za izvedene dokaze. Zbog toga prvostupanjski sud zaključivši glavnu raspravu već nakon prvog ročišta nije ostvario bitne povrede odredbi ZPP na štetu tuženih. Obrazloženja presuda sadrže razloge o odlučnim činjenicama o kojima ovisi zakonitost presude u ovom pravnom odnosu.
+
+Revizijski razlog u pogrješnoj primjeni materijalnog prava iz čl. 356. u svezi sa čl. 385. st. 1. toč. 3. ZPP također nije ostvaren. Na utvrđeno činjenično stanje nižestupanjski sudovi su pravilno primijenili materijalno pravo. U provedenom postupku je utvrđeno da je prijedlog za otvaranje stečajnog postupka stavljen 17. prosinca 1999. godine, a sporni ugovor o osiguranju je sklopljen 25. svibnja 2000. godine. Dakle, nema dvojbe, da su stranke znale odnosno mogle znati u kakvom se poslovnom položaju nalazi tuženi. Revident nije u pravu kada tvrdi da je tužitelj bio dužan predočiti obrazac BON-2. Tužitelj je bio dužnik, a u pravnom prometu je za očekivati i u pravilu se događa, da obrazac BON-2, koji sadrži podatke o poslovnom stanju i aktivnosti pravne osobe na koje se odnose pribavlja vjerovnik, odnosno ona strana u pravnom odnosu čija su prava koja postoje ili koja bi se ostvarila predmetnim ugovorom bila ugrožena. Međutim, već sam prijedlog za pokretanje stečajnog postupka je navijestio mogućnost nastupanja pravnih posljedica otvaranja stečajnog postupka, a time i dvojbenost pravovaljanosti pravnog posla koji bi bio sklopljen nakon što je stavljen prijedlog za otvaranje stečajnog postupka. Stavljanje prijedloga za otvaranje stečajnog postupka moguće je provjeriti u svako vrijeme na nadležnom trgovačkom sudu.
+
+Prema općoj odredbi za pobijanje pravnih radnji stečajnog dužnika iz čl. 127. Stečajnog zakona ("Narodne novine", broj 44/96, dalje SZ) pravne radnje poduzete prije otvaranja stečajnog postupka, kojima se remeti ujednačeno namirenje vjerovnika, odnosno kojima se pojedini vjerovnici stavljaju u povoljniji položaj, stečajni upravitelj u ime stečajnog dužnika i stečajni vjerovnici mogu pobijati u skladu s odredbama Stečajnog zakona. Prema odredbi čl. 128. st. 2. SZ pobojna je pravna radnja, kojom se jednom stečajnom vjerovniku daje ili omogućava osiguranje ili namirenje u skladu sa sadržajem njegova prava, ako je poduzeta nakon podnošenja prijedloga za otvaranje stečajnog postupka i ako je vjerovnik u vrijeme njenog poduzimanja znao za nesposobnost za plaćanje ili za prijedlog za otvaranje stečajnog postupka. Stavljanje prijedloga za otvaranje stečajnog postupka je takva činjenica za koju je tužena strana znala odnosno morala znati. Ta se činjenica mogla utvrditi uvidom u upisnik ST na Trgovačkom sudu u Rijeci, a pored toga sadržaj pravnog odnosa između tužitelja i drugotuženoga počevši od ugovora o bankovnoj garanciji od 17. ožujka 1997. godine, kojim je drugotužena dala tužitelju bankovnu garanciju za osiguranje kredita u svoti od 1,000.000,00 DEM, koji je tužitelj dobio od K. L. und H. A. K., te ugovora od 20. ožujka 1997. godine sklopljenim između tužitelja i drugotužene o osiguranju tražbine drugotužene prema tužitelju s naslova prije spomenutog ugovora o garanciji, kojim je tužitelj prenio na drugotuženu vlasništvo na nekretninama, u svrhu osiguranja spomenute tražbine kako u odnosu na glavnicu tako i u odnosu na kamate i troškove, aneksa toga ugovora od 8. rujna 1997. godine, gdje se utvrđuje da tražbina drugotužene prema tužitelju tada glasi na svotu od 1,343.827,30 DEM s naslova prije spomenutog ugovora o garanciji, pa sve do ugovora o osiguranju koji je predmet ove parnice nedvojbeno upućuje na zaključak, da je tužena strana znala kakvo je stanje tužitelja u odnosu na podmirenje tražbine drugotužene, odnosno da je ono takovo da već prije dano osiguranje neće biti dovoljno za podmirenje duga, već da je potrebno dodatno osiguranje prijenosom vlasništva pokretnina, koje su pripadale tužitelju prema popisu od 31. prosinca 1999. godine. Dakle, popis pokretnina, koji je sastavni dio ugovora je sastavljen nakon podnošenja prijedloga za pokretanje stečajnog postupka protiv tužitelja od strane R. b. d.d.. Dakle, tužena strana je nedvojbeno znala za takove okolnosti iz kojih se nužno moglo zaključiti da kod tužitelja postoji nesposobnost za plaćanje, te da sklapanje spornog ugovora o osiguranju znači pogodovanje vjerovnika kod namirenja tražbine u stečajnom postupku, odnosno oštećenje drugih vjerovnika u postupku namirenja tražbina. Sklapanje spornog ugovora je baš imalo svrhu osigurati povoljnije uvjete namirenja u odnosu na druge vjerovnike.
+
+Revident nije u pravu, kada ističe da je u provedenom postupku trebalo utvrditi da bi ugovorom bili oštećeni drugi vjerovnici, pa da je u tu svrhu bilo potrebno utvrditi vrijednost stečajne mase.
+
+Okolnost, koja se sastoji u tome da bi tužena D. b. d.d. imala mogućnost namirenja svoje tražbine na temelju svog razlučnog prava sama po sebi nedvojbeno znači pogodovanje vjerovnika, odnosno D. b. d.d. bi tim bila stavljena u povoljniji položaj u postupku namirenja u odnosu na druge vjerovnike.
+
+Sadržaj pravnog odnosa između tužitelja i D. b. d.d. počevši od ugovora o bankovnoj garanciji do spornog ugovora o osiguranju nedvojbeno upućuje na zaključak da su stranke spornog ugovora bile svjesne pravnog položaja stranaka, tužitelja kao dužnika, a tužene D. b. d.d. kao vjerovnika u odnosu na podmirenje tražbine, pa je pogodovanje tužene D. b. d.d. u postupku namirenja bilo svrha sklapanja ugovora, koji je predmet ove parnice. Utvrđeno činjenično stanje, odnosno spomenuti sadržaj pravnog odnosa između tužitelja i D. b. d.d. nedvojbeno navodi na takav zaključak.
+
+Ukoliko sporni ugovor o osiguranju nije na štetu ostalih vjerovnika, odnosno ukoliko ne predstavlja pogodovanje tužene D. b. d.d. kao vjerovnika u odnosu na druge vjerovnike u stečajnom postupku sa svojim pravnim posljedicama, onda on nema nikakvog značaja odnosno nije odlučno da li je pravovaljan ili je nepravovaljan.
+
+Zbog toga ovaj sud smatra da su nižestupanjski sudovi pravilno primijenili materijalno pravo, kada su prihvatili tužbeni zahtjev.
+
+Prema tome, nisu ostvareni razlozi za reviziju, kako oni na koje upućuje revizija, tako ni oni na koje ovaj sud pazi po službenoj dužnosti. Zbog toga je ovaj sud na temelju čl. 393. ZPP reviziju odbio kao neosnovanu.
+
+U Zagrebu, 22. siječnja 2004. godine.
+
+Predsjednica vijeća:
+
+Miroslava Vekić, v.r.
