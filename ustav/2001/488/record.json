@@ -1,0 +1,23 @@
+{
+  "issue": "NN 28/2001",
+  "number": "488",
+  "title": "Ustavni zakon za provedbu Ustava Republike Hrvatske (2001)",
+  "kind": "ustav",
+  "subkind": "-",
+  "status": "cjeloviti akt",
+  "issuer": "Hrvatski sabor",
+  "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2001/28/488",
+  "year": 2001,
+  "issue_id": "28",
+  "path": "ustav/2001/488",
+  "in_force": "2001-03-28",
+  "in_force_basis": "danom proglašenja (Klasa: 012-02/01-01/02, Zagreb, 28. ožujka 2001.); Ovaj Ustavni zakon stupa na snagu danom proglašenja.",
+  "published": null,
+  "publication_basis": "NN 28/2001",
+  "enacted": "2001-03-28",
+  "source_sha256": "9e0ec9f0492d8a81259b526350cad55ed394ca605fea314b159a6708c03bc453",
+  "source_html": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2001_04_28_488.html",
+  "kind_label": "as-enacted",
+  "first_law": null,
+  "completeness": "official HTML text as enacted; later changes not consolidated"
+}
