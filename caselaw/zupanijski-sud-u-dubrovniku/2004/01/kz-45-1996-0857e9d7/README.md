@@ -1,0 +1,11 @@
+# Kž-45/1996, Županijski sud u Dubrovniku, 1.1.2004.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0857e9d7-c1a8-4e15-bde4-475b13c9f58e
+- Court: Županijski sud u Dubrovniku
+- Decision date: 2004-01-01
+- Publication date on source: 2004-11-30
+- Decision type: Odluka
+- Finality: Pravomoćna odluka
+- Registry: Kž - Upisnik za drugostupanjske kaznene predmete
+
+Text is the anonymised text as published by the official court-practice portal.
