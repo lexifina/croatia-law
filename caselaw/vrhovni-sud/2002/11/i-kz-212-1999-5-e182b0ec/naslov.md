@@ -1,0 +1,1 @@
+I Kž-212/1999-5, Vrhovni sud Republike Hrvatske, 6.11.2002.
