@@ -1,0 +1,12 @@
+# III Kr-216/2002-2, Vrhovni sud Republike Hrvatske, 21.5.2002.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=744eced4-8e0f-4980-a900-4aa07593fa63
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2002-05-21
+- Publication date on source: 2004-03-22
+- ECLI: ECLI:HR:VSRH:2002:3703
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: III Kr upisnik (izvanredno preispitivanje pravomoćne presude)
+
+Text is the anonymised text as published by the official court-practice portal.
