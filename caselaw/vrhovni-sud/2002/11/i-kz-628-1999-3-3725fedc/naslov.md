@@ -1,0 +1,1 @@
+I Kž-628/1999-3, Vrhovni sud Republike Hrvatske, 12.11.2002.
