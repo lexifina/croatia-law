@@ -1,0 +1,12 @@
+# I Kž-710/2003-6, Vrhovni sud Republike Hrvatske, 25.5.2004.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=04d009aa-6a5f-4317-825d-eb8383d6ea50
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2004-05-25
+- Publication date on source: 2004-11-19
+- ECLI: ECLI:HR:VSRH:2004:385
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
