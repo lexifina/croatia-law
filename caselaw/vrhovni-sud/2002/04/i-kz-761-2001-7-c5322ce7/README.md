@@ -1,0 +1,12 @@
+# I Kž-761/2001-7, Vrhovni sud Republike Hrvatske, 23.4.2002.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c5322ce7-0891-4a0c-9a5c-9eced18d5ecf
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2002-04-23
+- Publication date on source: 2002-04-24
+- ECLI: ECLI:HR:VSRH:2002:461
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
