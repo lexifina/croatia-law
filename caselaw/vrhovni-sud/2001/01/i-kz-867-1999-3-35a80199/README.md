@@ -1,0 +1,12 @@
+# I Kž-867/1999-3, Vrhovni sud Republike Hrvatske, 9.1.2001.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=35a80199-b01a-4737-b0c7-d82c2d44ab89
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2001-01-09
+- Publication date on source: 2021-10-06
+- ECLI: ECLI:HR:VSRH:2001:4815
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
