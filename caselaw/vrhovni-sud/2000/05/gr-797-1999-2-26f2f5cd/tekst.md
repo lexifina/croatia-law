@@ -1,0 +1,33 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gr-797/1999-2
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca dr. Ive Grbina kao predsjednika vijeća, te Miroslave Vekić i Ljubice Munić kao članova vijeća, u pravnoj stvari tužitelja N. R. iz B., zastupanog po punomoćniku R. A., odvjetniku iz O., protiv tuženika H. zavod za mirovinsko osiguranje - P. služba O., radi isplate, odlučujući o sukobu mjesne nadležnosti između Općinskog suda u Osijeku, koji se oglasio mjesno nenadležnim rješenjem od 6. svibnja 1999. godine broj P-1620/97 i Općinskog suda u Vukovaru koji je taj sukob izazvao i dopisom od 22. studenog 1999. godine broj P-602/99 dostavio predmet ovom sudu radi donošenja odluke o sukobu nadležnosti, u sjednici održanoj dana 11. svibnja 2000. godine,
+
+r i j e š i o j e :
+
+Za suđenje u ovom predmetu mjesno je nadležan Općinski sud u Osijeku.
+
+Obrazloženje
+
+Povodom prigovora tuženika Općinski sud u Osijeku oglasio se mjesno nenadležnim rješenjem od 6. svibnja 1999. godine broj P-1620/97 i predmet ustupio Općinskom sudu u Vukovaru. Tuženik je u prigovoru naveo da tužitelj ima prebivalište na području za koje je u listopadu 1998. godine osnovana i počela s radom Područna služba tuženika u V. sa sjedištem u B., pa da je stoga za suđenje u ovom predmetu općemjesno nadležan Općinski sud u Vukovaru.
+
+Općinski sud u Vukovaru nije prihvatio nadležnost i dopisom od 22. studenog 1999. godine broj P-602/99 dostavio je predmet ovom sudu radi donošenja odluke o sukobu nadležnosti. U dopisu se ističe da je u ovom predmetu tužen Hrvatski zavod za mirovinsko osiguranje - Područna služba O., a ne Područna služba V., pa da je stoga za suđenje mjesno nadležan Općinski sud u Osijeku.
+
+Rješavajući sukob nadležnosti ovaj sud ocjenjuje, da je za suđenje u ovom predmetu mjesno nadležan Općinski sud u Osijeku.
+
+U ovoj parnici tužena stranka je Hrvatski zavod za mirovinsko osiguranje, a Područne službe u O. i V. su poslovne jedinice tog zavoda. U smislu odredbe čl. 59. Zakona o parničnom postupku ("Narodne novine", broj 53/91 i 91/92 - dalje: ZPP) za suđenje u sporovima protiv pravne osobe, koja ima poslovnu jedinicu izvan svog sjedišta, ako spor proizlazi iz pravnog odnosa te poslovne jedinice, pored suda opće mjesne nadležnosti nadležan je i sud na čijem se području ta poslovna jedinica nalazi. Iz tužbenih navoda, kao i iz isprava u spisu nedvojbeno proizlazi, da je spor nastao iz pravnog odnosa između Poslovne jedinice tuženika u O. i tužitelja. Zbog toga je na temelju odredbe čl. 59. ZPP za suđenje u ovom predmetu mjesno nadležan Općinski sud u Osijeku.
+
+Iz navedenih razloga odlučeno je o nastalom sukobu mjesne nadležnosti kao u izreci ovog rješenja temeljem odredbe čl. 23. st. 1. ZPP.
+
+U Zagrebu, 11. svibnja 2000. godine
+
+Predsjednik vijeća:
+
+dr. Ivo Grbin, v.r.
