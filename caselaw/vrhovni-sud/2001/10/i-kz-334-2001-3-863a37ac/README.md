@@ -1,0 +1,12 @@
+# I Kž-334/2001-3, Vrhovni sud Republike Hrvatske, 17.10.2001.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=863a37ac-fc08-4a91-b4d0-f591e54f6454
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2001-10-17
+- Publication date on source: 2001-11-28
+- ECLI: ECLI:HR:VSRH:2001:667
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
