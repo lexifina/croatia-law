@@ -1,0 +1,12 @@
+# I Kž-806/2001-3, Vrhovni sud Republike Hrvatske, 9.1.2002.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=64320a8e-e4b0-4c80-9965-0098b224b791
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2002-01-09
+- Publication date on source: 2002-01-11
+- ECLI: ECLI:HR:VSRH:2002:2687
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
