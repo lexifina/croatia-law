@@ -1,0 +1,12 @@
+# II Kž-434/2004-3, Vrhovni sud Republike Hrvatske, 14.6.2004.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=36c1e69e-360d-4af9-9546-a33d70e0475e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2004-06-14
+- Publication date on source: 2004-12-06
+- ECLI: ECLI:HR:VSRH:2004:770
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
