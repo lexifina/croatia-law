@@ -1,0 +1,12 @@
+# I Kž-711/2003-5, Vrhovni sud Republike Hrvatske, 18.2.2004.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=393df9bd-9725-411f-9416-7c75169bd220
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2004-02-18
+- Publication date on source: 2004-04-19
+- ECLI: ECLI:HR:VSRH:2004:6815
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
