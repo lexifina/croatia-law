@@ -1,0 +1,12 @@
+# II Kž-867/2001-3, Vrhovni sud Republike Hrvatske, 5.12.2001.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=15bb32dd-aaf5-4cb3-8843-efd0689ecdfa
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2001-12-05
+- Publication date on source: 2001-12-05
+- ECLI: ECLI:HR:VSRH:2001:5771
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
