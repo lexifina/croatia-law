@@ -1,0 +1,53 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gzz 284/03-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan, kao predsjednice vijeća, te Jakoba Miletića, Gordane Matasić-Špoljarić, mr. sc. Andrije Erakovića i Nenada Perina, kao članova vijeća, u pravnoj stvari tužitelja D. D. iz O., kojeg zastupa punomoćnik T. F., odvjetnik iz O., protiv tužene Republike Hrvatske, koju zastupa Općinsko državno odvjetništvo, Građansko-upravni odjel Vinkovci, radi isplate, odlučujući o zahtjevu za zaštitu zakonitosti broj G-DO-1191/03 od 28. 8. 2003. podignutog protiv presude Županijskog suda u Vukovaru broj: Gž-292/03-3 od 24. lipnja 2003. godine, kojom je potvrđena presuda Općinskog suda u Vinkovcima broj: P-1287/02-7 od 20. studenog 2002. godine, u sjednici održanoj dana 15. rujna 2004. godine,
+
+p r e s u d i o j e:
+
+Zahtjev za zaštitu zakonitosti se prihvaća, preinačuje se presuda Županijskog suda u Vukovaru broj: Gž-292/03-3 od 24. lipnja 2003. godine i Općinskog suda u Vinkovcima broj:
+
+P-1287/02-7 od 20. studenog 2002. godine i sudi:
+
+Odbija se tužbeni zahtjev da je tužena dužna platiti tužitelju iznos od 17.429, 29 kuna sa zakonskom zateznom kamatom.
+
+Odbija se tužena sa zahtjevom za naknadu parničnog troška.
+
+Obrazloženje
+
+Drugostupanjskom presudom odbijena je žalba tužene i potvrđena presuda suda prvog stupnja kojom je tužena obvezana tužitelju platiti 17.429,29 kuna po osnovi prava na uvećanu plaću od 50% za razdoblje od kolovoza 2000. do kolovoza 2001. godine sa zakonskom zateznom kamatom na pojedine mjesečne iznose.
+
+Protiv pravomoćne drugostupanjske presude Državni odvjetnik Republike Hrvatske podigao je zahtjev za zaštitu zakonitosti zbog pogrešne primjene materijalnog prava s prijedlogom da se presude sudova nižeg stupnja preinače i tužbeni zahtjev odbije.
+
+Tužitelj je podnio odgovorio na zahtjev za zaštitu zakonitosti s prijedlogom da se odbije kao neosnovan.
+
+Zahtjev za zaštitu zakonitosti je osnovan.
+
+Predmet spora je zahtjev tužitelja da mu tužena plati iznos od 17.429,29 kn po osnovi prava na uvećanu plaću od 50% a za razdoblje od kolovoza 2000. do kolovoza 2001. godine temeljem Zakona o područjima posebne državne skrbi ("Narodne novine", broj 44/96, 57/96, 124/97, 73/00, 69/01, 94/01 i 88/02 – dalje: ZPPDS).
+
+Utvrđeno je da je tužitelj bio raspoređen na poslove policajca u Policijskoj upravi vukovarsko-srijemskoj, Ispostava granične policije Tovarnik, koja se nalazi na području posebne državne skrbi, u spornom razdoblju za koje traži uvećanu plaću, pri čemu nije sporno da ima prebivalište koje je naveo u tužbi, tj. Otok koje mjesto je izvan područja posebne državne skrbi.
+
+Sudovi nižeg stupnja su prihvatili pravno shvaćanje tužitelja da on ima pravo na uvećanu plaću u smislu odredbe čl. 19. ZPPDS na temelju same činjenice da je upućen na rad na područje od posebne državne skrbi, a da nije potrebno i da ima prebivalište (boravište) na tom području.
+
+Na sporni odnos među strankama, a s obzirom na vremensko razdoblje za koje tužitelj traži uvećanu plaću (od kolovoza 2000. do kolovoza 2001.) primjenjuju se odredbe Zakona o izmjenama i dopunama Zakona o područjima posebne državne skrbi ("Narodne novine" broj 73/00), koji je stupio na snagu 29. srpnja 2000. godine, a kojim je u članku 2. ZPPDS dodan novi stavak 2. koji glasi: »Prava iz ovoga Zakona ostvaruju fizičke osobe koje imaju prebivalište i borave na područjima posebne državne skrbi, i pravne osobe koje imaju sjedište na područjima posebne državne skrbi (u daljnjem tekstu: korisnici).«
+
+Pravo na uvećanu plaću po čl. 19. ZPPDS mogu dakle ostvarivati samo fizičke osobe kod kojih su kumulativno ispunjene dvije pretpostavke, tj. (a) da rade na području posebne državne skrbi i (b) da imaju prebivalište i boravište na području posebne državne skrbi.
+
+Ove pretpostavke u odnosu na tužitelja nisu ispunjene, jer ima prebivalište u Otoku koje se ne nalazi na području posebne državne skrbi, pa njegov tužbeni zahtjev nije osnovan. Stoga je preinačena drugostupanjska i prvostupanjska presuda kao u izreci temeljem čl. 408. st. 2. u vezi s čl. 395. st. 1. Zakona o parničnom postupku (“Narodne novine” broj 53/91, 91/92 i 112/99 – dalje: ZPP), koje odredbe se u ovom slučaju primjenjuju u smislu čl. 284. st. 5. Zakona o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", br. 117/03) s obzirom na činjenicu da je glavna rasprava pred prvostupanjskim sudom zaključena prije stupanja na snagu toga Zakona.
+
+Odluka o parničnom trošku temelji se na odredbi čl. 166. st. 2. ZPP. U zapisniku sa ročišta za glavnu raspravu od 20. studenog 2002. godine na kojem je glavna rasprava zaključena navedeno je da tužena "potražuje trošak prema troškovniku kojeg će dostaviti u roku od 3 dana". O naknadi troškova odlučuje sud na određen zahtjev stranke, bez raspravljanja (čl. 164. st. 1. ZPP). Zahtjev za naknadu troškova stranka je u smislu odredbe čl. 164. st. 3. ZPP dužna staviti najkasnije do završetka raspravljanja koje prethodi odlučivanju o troškovima. Kako tužena nije postavila određen zahtjev do završetka raspravljanja koje je prethodilo odlučivanju o troškovima, to joj nisu mogli biti dosuđeni troškovi koje je zatražila nakon toga (u troškovniku predanom u sud dana 22.11. 2002.).
+
+U Zagrebu, 15. rujna 2004. godine
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
