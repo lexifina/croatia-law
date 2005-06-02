@@ -1,0 +1,1 @@
+Gzz-140/2005-2, Vrhovni sud Republike Hrvatske, 2.6.2005.
