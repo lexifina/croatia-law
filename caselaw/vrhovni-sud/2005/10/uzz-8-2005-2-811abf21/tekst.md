@@ -1,0 +1,81 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Uzz 8/05-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan, kao predsjednice vijeća, te Jakoba Miletića, dr. sc. Ivana Kaladića, Gordane Matasić- Špoljarić i mr sc.Andrije Erakovića, kao članova vijeća, u upravnom sporu tužitelja D. d.o.o. Z., kojeg zastupa punomoćnica D. D., odvjetnica iz Z., protiv rješenja tuženog Ministarstva pomorstva, prometa i veza, Uprava telekomunikacija i pošte, klasa: UP/II-344-03/03-01/1, urbroj: 530-01-03-1 od 31. listopada 2003., radi ukidanja po pravu nadzora, odlučujući o zahtjevu za zaštitu zakonitosti Državnog odvjetnika Republike Hrvatske broj UZ-DO-26/05 od 21. lipnja 2005. godine protiv presude Upravnog suda Republike Hrvatske od 26. veljače 2005. godine broj: Us-10907/03-9, kojom je tužba uvažena i pobijano rješenje poništeno, u sjednici održanoj dana 11. listopada 2006. godine,
+
+p r e s u d i o j e
+
+Zahtjev za zaštitu zakonitosti se prihvaća, preinačuje se presuda Upravnog suda Republike Hrvatske d 26. veljače 2005. godine broj: Us-10907/03-9 i sudi:
+
+Odbija se tužba da se poništi rješenje Ministarstva pomorstva, prometa i veza Republike Hrvatske, Uprava telekomunikacija i pošte, klasa: UP/II-344-03/03-01/1, urbroj: 530-01-03-1 od 31. listopada 2003. godine.
+
+Obrazloženje
+
+Rješenjem Ministarstva pomorstva, prometa i veza, Uprava telekomunikacija i pošte, klasa: UP/II-344-03/03-01/1, urbroj: 530-01-03-1 od 31. listopada 2003. godine ukinuta je po pravu nadzora Odluka Vijeća za telekomunikacije klasa: UP/I-344-08/03-04/06, Ur. Broj: 376-03-10 od 20. listopada 2003. godine kojom je dozvola za obavljanje javnih govornih usluga za koje nije potrebna uporaba radiofrekvencijskog spektra na razini Republike Hrvatske dodijeljena tužitelju.
+
+Presudom Upravnog suda Republike Hrvatske broj Us-10907/2003-9 od 26. veljače 2005. godine uvažena je tužba trgovačkog društva D. d.o.o. Z. i poništeno rješenje drugostupanjskog tijela.
+
+Protiv te presude Državni odvjetnik Republike Hrvatske podigao je zahtjev za zaštitu zakonitosti pobijajući je zbog pogrešne primjene materijalnog prava s prijedlogom da se preinači i odbije tužbu ili da je ukine i predmet vrati Upravnom sudu Republike Hrvatske na ponovno odlučivanje.
+
+Tužitelj je podnio odgovor na zahtjev za zaštitu zakonitosti s prijedlogom da se odbije kao neosnovan.
+
+Zahtjev za zaštitu zakonitosti je osnovan.
+
+Prema odredbi čl. 21. st. 1. Zakona o upravnim sporovima («Narodne novine» broj: 53/91, 9/92. i 72/92. dalje: ZUS) zahtjev za zaštitu zakonitosti nadležni državni odvjetnik može podnijeti protiv odluke suda ako je tom odlukom povrijeđen zakon, drugi propis ili opći akt. U smislu čl. 49. st. 1. ZUS ovaj sud je ovlašten pobijanu odluku ispitati samo u granicama zahtjeva.
+
+U provedenom upravnom postupku utvrđeno je da je zahtjev za koncesiju za javne govorne usluge na državnoj razini u nepokretnoj mreži podnijela dana 07. srpnja 2003. godine tvrtka N. W. S.-a, zastupana po predsjedniku uprave R. P. Na poziv prvostupanjskog tijela podnositelj zahtjeva je u podnesku od 09. listopada 2003. godine naveo da će nositelj koncesije biti tvrtka D. d.o.o. Z.
+
+Ujedno je Vijeću za telekomunikacije dopis uputio i tužitelj u kojem je navedeno da je D. d.o.o Z. hrvatska tvrtka u 100% vlasništvu A. K. iz Z., ali da je tog istog dana 9. listopada 2003. godine predao zahtjev „za promjenu vlasničke strukture, sjedišta i upravljanja tvrtkom“ Trgovačkom sudu u Zagrebu te da to trgovačko društvo „predstavlja N. W.“ i da je nositelj zahtjeva za koncesiju koju je dana 7. srpnja 2003. godine zatražila ta strana tvrtka.
+
+Vijeće za telekomunikacije je donijelo odluku kojom se dozvola za obavljanje javnih govornih usluga za koje nije potrebna uporaba radiofrekvencijskog spektra dodjeljuje trgovačkom društvu D. d.o.o. Z., a u obrazloženju se navodi da je N. W. podnio zahtjev za koncesiju s tim da je ova tvrtka dana 9. listopada 2003. godine upotpunila zahtjev i Vijeću dostavila dokaze o „pravnoj osobnosti budućeg nositelja koncesije, tvrtke D. d.o.o. Z.“.
+
+Treba reći da je u ovom slučaju podnesen zahtjev za koncesiju 07. srpnja 2003. godine u vrijeme kada je bio na snazi Zakon o telekomunikacijama («Narodne novine» broj 76/99, 128/99, 68/01. i 109/01.), ali je upravni postupak dovršen prema Zakonu o telekomunikacijama iz 2003. godine («Narodne novine» broj 122/03. – dalje: ZT), koji je stupio na snagu 1. kolovoza 2003. godine, što je u skladu s odredbom čl. 119. st. 10. toga Zakona, jer je ocijenjeno da je to povoljnije za stranku u postupku, a to se u zahtjevu za zaštitu zakonitosti i ne dovodi u pitanje. U smislu odredbe čl. 25. st. 1. ZT pravo obavljanja telekomunikacijskih usluga za koje nije potrebna uporaba radiofrekvencijskog spektra stječe se na temelju dozvole (prema ranije važećim propisima se tražila koncesija), pri čemu nije sporno da se ranije koncesija, a sada dozvola, za ovakvu vrstu usluga daje na zahtjev (nije propisan postupak javnog natječaja).
+
+Prema navodima u zahtjevu za zaštitu zakonitosti pobijanom presudom povrijeđen je zakon (pogrešno primijenjeno materijalno pravo) zbog toga:
+
+- što zahtjev za koncesiju nije mogla podnijeti inozemna pravna osoba, jer je to suprotno odredbi čl. 612. Zakona o trgovačkim društvima («Narodne novine» broj 111/93, 34/99. i 118/03.- dalje: ZTD).
+
+- što trgovačko društvo D. d.o.o. Z. u vrijeme podnošenja zahtjeva, a ni 09. listopada 2003., kada je uputilo dopis da je ono nositelj zahtjeva za koncesiju ni u trenutku kada je Vijeće za Telekomunikacije odlučivalo o zahtjevu nije bilo registrirano kod Trgovačkog suda u Zagrebu za obavljanje telekomunikacijskih usluga,
+
+- što uz zahtjev za koncesiju, odnosno dozvolu nije priložena dokumentacija koja glasi na D. d.o.o. Z., već isključivo dokumentacija koja je pribavila strana pravna osoba i koja na nju glasi,
+
+- što inozemna tvrtka nije bila ovlaštena prema odredbi čl. 25. st. 10. ZT prenijeti pravo obavljanja telekomunikacijskih usluga na drugu osobu.
+
+Upravni sud Republike Hrvatske je pogrešno primijenio materijalno pravo kada je uvažio tužbu i poništio rješenje drugostupanjskog tijela.
+
+Prema odredbi čl. 263. st. 2. Zakona o općem upravnom postupku («Narodne novine» broj 53/91. i 103/96. – dalje: ZUP) rješenje koje je konačno u upravnom postupku može se ukinuti po pravu nadzora ako je njime očito povrijeđen materijalni zakon.
+
+Temeljno je pitanje u ovom upravnom sporu može li se dozvola za obavljanje javnih govornih usluga u smislu odredbi Zakona o telekomunikacijama dati osobi različitoj od osobe koja je podnijela zahtjev za dobivanje te dozvole. Prema pravnom shvaćanju Upravnog suda Republike Hrvatske odlukom prvostupanjskog tijela nije očito povrijeđen materijalni zakon da bi mogla biti ukinuta po pravu nadzora, jer je dozvola izdana na zahtjev tužitelja, a ne na zahtjev inozemne tvrtke s obzirom na to da se tužitelj u podnesku od 9. listopada 2003. godine izričito suglasio s podnesenim zahtjevom inozemne pravne osobe, a okolnost da je tužitelj tek 22. listopada 2003. godine, dva dana nakon donošenja prvostupanjske odluke, upisao u sudski registar i djelatnost obavljanja telekomunikacijskih usluga nije relevantna. Sve i da nije podnesen zahtjev za izdavanje koncesije, odnosno dozvole, stranka može naknadno dati pristanak bilo izričito, pred nadležnim tijelom, usmeno na zapisnik ili pisanim podneskom, odnosno prešutno tako da izvrši koju od radnji sukladno izdanom rješenju, a što proizlazi iz odredbe čl. 267. toč. 4. ZUP-a, prema kojoj će se ništavim proglasiti rješenje koje je donijelo tijelo bez prethodnog zahtjeva stranke, a na koje rješenje stranka nije naknadno pristala.
+
+Prema pravnom shvaćanju ovog suda te odredbe nije moguće primijeniti na konkretni postupak dobivanja dozvole, odnosno koncesije za obavljanje telekomunikacijskih usluga sukladno Zakonu o telekomunikacijama. Pravo na uporabu telekomunikacijskih usluga stječe trgovačko društvo na temelju odluke o davanju koncesije, koja se daje na temelju provedenog postupka javnog natječaja, te potpisanog ugovora o koncesiji (čl. 24. st. 1. ZT) ili na temelju odluke o davanju koncesije, koja se daje na zahtjev, te potpisanog ugovora o koncesiji (čl. 24. st. 2. ZT). Pravo na obavljanje telekomunikacijskih usluga, za koje nije potrebna uporaba radiofrekvencijskog spektra, stječe se na temelju dozvole (čl. 25. st. 1.ZT).
+
+U sva tri slučaja nadležno tijelo ne može dati koncesiju, odnosno dozvolu trgovačkom društvu koje nije ni zatražilo koncesiju, jer se ne vidi kako bi bilo moguće provjeriti ispunjava li neko apstraktno trgovačko društvo (koje nije poznato u stadiju utvrđivanja relevantnih činjenica) propisane uvjete za dobivanje koncesije, odnosno dozvole.
+
+Dozvola za obavljanje telekomunikacijskih usluga, o kojima je riječ u konkretnom slučaju, izdaje se na zahtjev pravne osobe, a mora se temeljiti na načelima objektivnosti, nediskriminacije, transparentnosti i razmjernosti (čl. 25. st. 3. ZT). Ova propisana načela jasno ukazuju na to da se dozvola ne može dati pravnoj osobi koja nije podnijela zahtjev. U konkretnom slučaju zahtjev je podnijela strana pravna osoba (N. W.) dana 7. srpnja 2003. godine, koja nije pružila dokaz da na području Republike Hrvatske ima osnovanu podružnicu u smislu čl. 612. ZTD, pa dakle nije ispunjavala uvjete za obavljanje bilo koje gospodarske djelatnosti na području Republike Hrvatske, a što uključuje i pružanje telekomunikacijskih usluga. Vijeće za telekomunikacije nije moglo razmatrati zahtjev za dobivanje dozvole, ni dokumentaciju priloženu uz zahtjev, osobe koja ne može dobiti dozvolu. Zahtjev, naime, mora sadržavati dokaz o pravnoj osobnosti podnositelja zahtjeva, a to podrazumijeva da podnositelj zahtjeva mora dokazati ne samo da je pravna osoba, već i da može obavljati djelatnost za koju traži dozvolu na području Republike Hrvatske, tj. da je upisana kao pravna osoba u sudskom registru nadležnog trgovačkog suda u Republici Hrvatskoj ili da ima osnovanu podružnicu koja je upisana u registru. U konkretnom slučaju prvostupanjsko tijelo je međutim na temelju zahtjeva i dokumentacije priložene uz zahtjev jedne pravne osobe, kojoj se uopće ne može izdati dozvola, jer ne može obavljati gospodarsku djelatnost na području Republike Hrvatske, izdalo dozvolu drugoj pravnoj osobi (tužitelju). To je suprotno načelima određenim u čl. 25. st. 3. ZT, posebno načelu transparentnosti.
+
+Prema odredbi čl. 25. st. 4. ZT zahtjev za izdavanje dozvole mora osobito sadržavati (a) naziv i adresu podnositelja zahtjeva, (b) dokaz o pravnoj osobnosti podnositelja zahtjeva te (c) vrstu i opis telekomunikacijske usluge. Odredbom čl. 25. st. 5. ZT određeno je da se podrobniji uvjeti, koje mora sadržavati zahtjev, ovisno o vrsti i složenosti telekomunikacijske usluge, propisuju Pravilnikom o koncesijama i dozvolama za obavljanje telekomunikacijskih usluga iz članka 24. stavka 9. toga Zakona. U pitanju je Pravilnik koji temeljem odredbe čl. 24. st. 9. ZT donosi ministar, s tim da se do njegovog stupanja na snagu u smislu čl. 122. st. 2. ZT primjenjuju podzakonski propisi, koji uređuju odnosna pitanja, ako nisu u suprotnosti s odredbama ZT, a u ovom slučaju to znači da se primjenjuje Pravilnik o koncesijama za obavljanje djelatnosti u javnim telekomunikacijama („Narodne novine“ broj 88/01. – dalje: Pravilnik). Prema odredbi čl. 5. st. 3. Pravilnika koncesija za obavljanje telekomunikacijskih usluga može se dati trgovačkom društvu koje pruži uvjerljive dokaze da može u primjereno određenom roku ispuniti (1) tehničke, (2) tehnološke, (3) prostorne, (4) financijske i (5) kadrovske uvjete za obavljanje određene vrste telekomunikacijske usluge, kao i uvjete propisane posebnim propisima koji se primjenjuju na trgovačka društva, te ako pruži jamstva da će obavljati telekomunikacijsku uslugu u skladu s propisima.
+
+Dopis tužitelja od 9. listopada 2003. godine upućen Vijeću za telekomunikacije ne može se u konkretnom slučaju prema ocjeni ovog suda smatrati zahtjevom za izdavanje dozvole u smislu citiranih propisa. Vijeće za telekomunikacije je od 7. srpnja 2003. godine pa do tada (9. listopada 2003.) razmatralo zahtjev i dokumentaciju strane pravne osobe, koja uopće nije dolazila u obzir za dobivanje dozvole, a onda je temeljem dopisa tužitelja od 9. listopada 2003. godine ovome dalo dozvolu za obavljanje telekomunikacijskih usluga, već dana 20. listopada 2003. godine. U pobijanoj presudi Upravnog suda Republike Hrvatske navedeno je da nije odlučno to što je tužitelj tek dva dana nakon donošenja prvostupanjske odluke u sudskom registru Trgovačkog suda u Zagrebu upisan i za obavljanje telekomunikacijskih usluga. Međutim, u dopisu od 9. listopada 2003. godine tužitelj nije naveo bilo koji podatak ni priložio dokaz u smislu čl. 25. st. 4. ZT i čl. 5. st. 3. Pravilnika. Tužitelj je naveo da je tek pokrenuo postupak za „promjenu vlasničke strukture, sjedišta i upravljanja tvrtkom“, a nema ni riječi o tehničkim, tehnološkim, prostornim, financijskim i kadrovskim uvjetima za obavljanje telekomunikacijske usluge za koju se traži dozvola. Vijeće za telekomunikacije dalo je, dakle, dozvolu trgovačkom društvu čiji će članovi („vlasnička struktura“), sjedište i uprava („upravljanje tvrtkom“, kako je navedeno u dopisu) biti poznati tek u budućnosti, a bez podataka o tome kakvi su mu tehnički, tehnološki, prostorni, financijski i kadrovski uvjeti za obavljanje telekomunikacijske usluge za koju traži dozvolu.
+
+Iz obrazloženja prvostupanjske odluke proizlazi da je Vijeće za telekomunikacije zapravo razmatralo zahtjev tvrtke N.W. i dokumentaciju koju je ta pravna osoba priložila uz svoj zahtjev. Tako je, između ostalog, navedeno da je u pogledu ispunjavanja financijskih uvjeta priložen detaljno obrazložen poslovni plan, zatim pismo te strane tvrtke, te pismo namjere izdano od dioničkog društva Ingra s iskazanom financijskom i stručnom podrškom „tvrtki N. W.“.
+
+Promjena stranke u upravnom postupku dobivanja dozvole za obavljanje telekomunikacijskih usluga na način na koji je to učinjeno u konkretnom slučaju, tj. da se razmatra zahtjev i dokumentacija jedne pravne osobe (kojoj nije bilo ni moguće dati dozvolu), a da se dozvola dade drugoj pravnoj osobi (tužitelju) protivno je smislu i svrsi propisa kojima se uređuje pružanje tih usluga. Bez obzira na to što se dozvola ne daje na temelju provedenog javnog natječaja, već na zahtjev, ona se mora prema odredbi čl. 25. st. 3. ZT temeljiti na načelima objektivnosti, nediskriminacije, transparentnosti i razmjernosti, a to podrazumijeva da se o trgovačkom društvu čiji se zahtjev razmatra moraju znati svi propisani podaci. Ne može se temeljem činjenice da uvjete ispunjava jedno trgovačko društvo prihvatiti kao da te uvjete ispunjava drugo trgovačko društvo. Konkretno, činjenica da N. W., koja ima sjedište u SAD, ispunjava tehničke, tehnološke, prostorne, financijske i kadrovske uvjete za obavljanje telekomunikacijskih usluga ne znači da te uvjete ispunjava i tužitelj, bez obzira na to što je u dopisu tužitelja od 9. listopada 2003. godine navedeno da je on hrvatska tvrtka koja „predstavlja N. W. i koja je nositelj zahtjeva za koncesiju“. Neodlučno je jesu li i u kakvim poslovnim odnosima tužitelj i ta strana tvrtka (u obrazloženju prvostupanjske odluke je navedeno je da je ta tvrtka „partner podnositelja zahtjeva“, a bez objašnjenja na čemu se to partnerstvo temelji i u čemu se ono sastoji) jer je dozvola izdana tužitelju pa je bilo nužno ispitati ispunjava li tužitelj propisane uvjete.
+
+Suprotno pravnom shvaćanju Upravnog suda Republike Hrvatske drugostupanjsko tijelo je zbog navedenih razloga pravilno postupilo kada je odluku prvostupanjskog tijela ukinulo po pravu nadzora, jer se prema odredbi čl. 263. st. 2. ZUP rješenje koje je konačno u upravnom postupku može ukinuti po pravu nadzora ako je njime očito povrijeđen materijalni zakon, a u ovom slučaju se radi se o očitoj povredi materijalnog zakona.
+
+Zbog tih razloga je temeljem čl. 50. st. 2. ZUS zahtjev za zaštitu prihvaćen te je pobijan presuda preinačena kao u izreci.
+
+U Zagrebu, 11. listopada 2006. godine
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
