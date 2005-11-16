@@ -1,0 +1,12 @@
+# Gr 1-557/2005-2, Vrhovni sud Republike Hrvatske, 16.11.2005.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=53879054-c7cd-4661-b285-7c3f86cea9bd
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2005-11-16
+- Publication date on source: 2006-04-14
+- ECLI: ECLI:HR:VSRH:2005:4865
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
