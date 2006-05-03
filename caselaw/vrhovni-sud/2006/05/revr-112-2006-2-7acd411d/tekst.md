@@ -1,0 +1,71 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 112/06-2
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan, kao predsjednice vijeća, Jakoba Miletića, Vjere Delić, dr. sc. Ivana Kaladića i mr. sc. Andrije Erakovića, kao članova vijeća, u pravnoj stvari tužitelja G. R. iz S., kojeg zastupa punomoćnik S. V., odvjetnik iz V., protiv tuženika INA industrija nafte d.d. Zagreb, kojeg zastupa punomoćnica A. P., dipl. pravnica iz V., radi utvrđenja nedopuštenosti otkaza ugovora o radu, odlučujući o reviziji tuženika izjavljenoj protiv pravomoćne presude Županijskog suda u Virovitici od 3. listopada 2005. godine broj: Gž-861/05-2, kojom je potvrđena presuda Općinskog suda u Virovitici od 14. ožujka 2005. godine broj: P-1243/04, u sjednici održanoj dana 3. svibnja 2006. godine,
+
+r i j e š i o j e:
+
+Revizija tuženika se prihvaća, djelomično se ukida presuda Županijskog suda u Virovitici od 3. listopada 2005. godine broj: Gž-861/05-2 i Općinskog suda u Virovitici od 14. ožujka 2005. godine broj: P-1243/04 u pobijanom djelu u kojem utvrđen nedopuštenim i nezakonitim otkaz ugovora o radu, tuženiku naloženo da tužitelja vrati na posao i da mu naknadi parnični trošak u iznosu od 6.866,00 kuna te se predmet u tom dijelu vraća prvostupanjskom sudu na ponovno suđenje.
+
+Obrazloženje
+
+Drugostupanjskom presudom odbijena je žalba tuženika i potvrđena presuda suda prvog stupnja kojom je:
+
+(a)utvrđeno da je nedopušten i nezakonit izvanredni otkaz ugovora o radu kojeg je tuženik dao tužitelju odlukom od 7. listopada 2004. godine te da radni odnos nije prestao,
+
+(b) naloženo tuženiku da tužitelja vrati na posao na dosadašnje radno mjesto prodavača-vođe smjene na Benzinskoj pumpi III Suhopolje i
+
+e za mjesece za koje nije radio zbog izvanrednog otkaza (c) da mu isplati naknadu plać
+
+ugovora o radu, zajedno sa važećom zakonskom zateznom kamatom od dospijeća svakog pojedinog iznosa pa do isplate u visini prosječne plaće isplaćene mu u prethodna tri mjeseca kada je radio, te
+
+(d) da mu naknadi parnični trošak u iznosu od 6.866,00 kuna.
+
+Protiv pravomoćne drugostupanjske presude reviziju je izjavio tuženik pobijajući je u dijelu u kojem je potvrđena presuda suda prvog stupnja u dijelu kojim je utvrđen nedopuštenim i nezakonitim izvanredni otkaz ugovora o radu i tuženiku naloženo da tužitelja vrati na posao te mu naknadi parnične troškove, zbog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. Zakona o parničnom postupku (“Narodne novine” broj 53/91, 91/92, 111/99. i 117/03 – dalje: ZPP), pogrešne primjene materijalnog prava i zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja.
+
+Odgovor na reviziju nije podnesen.
+
+Revizija je osnovana.
+
+Ispitujući pobijanu presudu u smislu odredbe čl. 392. a ZZP ovaj sud je ustanovio da je učinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP koja je kao revizijski razlog određeno navedena. Presude sudova nižeg stupnja imaju nedostataka uslijed kojih se ne mogu ispitati jer nisu navedeni razlozi o odlučnim činjenicama, a oni koji su navedeni nejasni su i u suprotnosti s ispravama u spisu.
+
+Nije sporno da je tuženik odlukom od 10. listopada 2004. godine tužitelju izvanredno otkazao ugovor o radu. U obrazloženju odluke o otkazu tuženik je naveo da je tužitelj radio dana 18. rujna 2004. godine u drugoj smjeni i nakon završetka rada nije položio utržak od prodaje u iznosu od 27.697,14 kn u noćni trezor FINE u Virovitici, već je taj iznos zadržao. Navedenu svotu novca tužitelj je predao u trezor tek dana 23. rujna 2004. godine nakon upozorenja od strane rukovoditelja Poslovne jedinice Bjelovar. Postupajući na taj način tužitelj se nije pridržavao odredbi Priručnika za poslovanje benzinske postaje broj 1359-041- 04, Postupka prodaje robe na benzinskoj postaji broj: …, koji u točci 1.5 određuje da se polog utrška svake smjene obavlja po završetku smjene, a najmanje jednom dnevno. Prvostupanjski sud utvrđuje:
+
+- da tužitelj u periodu od 20. rujna do 24. rujna 2004. godine nije bio sposoban za bilo kakve poslove, pa ni da se osobno javi liječniku (iskaz tužitelja, potvrda liječnika D. M. i njegov iskaz kao svjedoka),
+
+- da u trenutku donošenja odluke o izvanrednom otkazu tuženik nije imao saznanja o zdravstvenom stanju tužitelja, jer nije dostavio bilo kakav dokaz o bolovanju niti je bolest spomenuo prilikom razgovora s tuženikom,
+
+- da se tužitelj od 20. rujna 2004. nalazio na godišnjem odmoru,
+
+- da je praksa kod tuženika bila na benzinskoj postaji u Suhopolju da se utržak od subote predavao ponedjeljkom (iskaz svjedoka M. J.),
+
+- da su D. B. i G. Ć. pronašle u vremenskim razmacima sav novac od dnevnog utrška i to jedan dio svjedokinja D. B. u srijedu navečer (kada se vratila u kuću tužitelja), a drugi dio u četvrtak ujutro, a tužitelj je to obrazložio time da je torba u kojoj se novac nalazio u vrlo lošem stanju.
+
+Polazeći od tako utvrđenih činjenica prvostupanjski sud zaključuje da tužitelj nije učinio osobito tešku povredu obveze iz radnog odnosa u smislu odredbe čl. 114. st. 1. Zakona o radu (“Narodne novine” broj 137/04 – pročišćeni tekst, - dalje: ZR) jer je kod tuženika bila praksa da se polog od subote (a u konkretnom slučaju je u pitanju utržak od subote) mogao položiti u ponedjeljak. Tužitelj utržak nije položio u ponedjeljak zbog bolesti, već je to “učinjeno od strane njegovog šefa uz pomoć članova obitelji 23. 9. 2004. g. ujutro”.
+
+Drugostupanjski sud prihvaća ova utvrđenja prvostupanjskog suda, ali izvodi i zaključak da bi prvostupanjska presuda bila ista (da bi tužbeni zahtjev bio prihvaćen) pod pretpostavkom da je prvostupanjski sud primjenom čl. 117. st. 2. ZR izvedene dokaze na okolnost postupka otkazivanja pravilno ocijenio. Tada bi prema shvaćanju drugostupanjskog suda odluka o otkazu bila ništava.
+
+Sudovi nižeg stupnja utvrđuju da je praksa bila da se utržak od subote položi u trezor u ponedjeljak. Ne može se ispitati temeljem čega je to utvrđeno. Prvostupanjski sud se, istina, pozvao na iskaz svjedoka M. J.. Ovaj svjedok je iskazao da je “bilo slučajeva kada se utržak od subote predavao u ponedjeljak” (list 84), a što bi ukazivalo na pojedinačne slučajeve, a ne na ustaljenu praksu. Prvostupanjski sud pritom nije cijenio sadržaj tuženikovog Priručnika za poslovanje benzinske postaje, posebno toč. 1.5. postupka prodaje robe na benzinskoj postaji (list 53) prema kojoj se polog utrška svake smjene obavlja neposredno po završetku smjene, a najmanje jednom dnevno. Ako je tužitelj (a i ostali radnici) u pojedinim slučajevima odstupao od obveze polaganja dnevnog utrška u trezor ne znači i da je to bila stalna praksa koju je tuženik odobrio. Za postojanje takve prakse bilo bi potrebno utvrditi da su osobe koje u ime tuženika rukovode poslovanjem benzinskih postaja znale da se dnevni utržak od subote polaže u depozit u ponedjeljak te da su to odobrili (izrijekom ili prešutno).
+
+Nejasni su razlozi navedeni u obrazloženju prvostupanjske presude o tome da tužitelj u ponedjeljak u 20. rujna 2004. godine nije mogao predati utržak u trezor ni obavijestiti tuženika o svom zdravstvenom stanju. Prema iskazu svjedoka liječnika D. M. (koji nije tužiteljev osobni liječnik) tužitelj ga je pozvao dana 20. rujna 2004. u 14 sati, te je tužitelju išao u kućne posjete od 20. do 24. rujna 2004. godine. Prema potvrdi ovog liječnika (list 10) tužitelj u vremenu od 20. do 24. rujna 2004. godine nije bio “sposoban za obavljanje radnih funkcija”. U obrazloženju prvostupanjske presude se navodi da tužitelj, prema liječničkom iskazu, medicinskoj dokumentaciji te prema iskazu samog tužitelja, nije mogao o svom zdravstvenom stanju obavijestiti tuženika. U pisanoj potvrdi liječnik je naveo da tužitelj nije bio sposoban za obavljanje radnih funkcija, a iz toga se ne može izvoditi zaključak da nije bio sposoban obavijestiti tuženika o svom zdravstvenom stanju i o tome gdje se nalazi novac (utržak od subote). Liječnik D. M. je u pisanoj potvrdi naveo i usmeno iskazao da ga je tužitelj nazvao telefonom dana 20. rujna 2004. godine u 14 sati, pa je, dakle, tužitelj bio u stanju obaviti razgovor putem telefona. Osim toga, tuženik s pravom ukazuje da je takvo utvrđenje i u suprotnosti s onim što je sam tužitelj naveo u zahtjevu za zaštitu prava od 20. listopada 2004. godine (list 6). Tužitelj je naime kao razlog zbog kojeg nije uplatio novac u ponedjeljak 20. rujna 2004. godine naveo: “a u ponedjeljak 20. 9., radi toga što se radnik loše osjećao i nije se snašao u prostorima FINE radi navedenog preuređenja, novac nije predat, držeći da će to učiniti kasnije”. Sudovi nižeg stupnja ove navode tužitelja nisu cijenili ni otklonili proturječnosti na koje je tuženik ukazivao i ponavlja ih u reviziji. Iz zahtjeva za zaštitu prava proizlazi da je tužitelj bio u ponedjeljak dana 20. rujna 2004. godine u Virovitici u prostorijama FINE, ali da novac nije predao iz navedenih razloga. Saslušan u svojstvu stranke iskazao je međutim da je novac pokušao predati u srijedu nakon razgovora s gospodinom I. Tužitelj je nadalje u tužbi kao razlog što novac nije predao u trezor u Virovitici (10 km udaljenosti od benzinske postaje) naveo i to da nema automobil, a u svom stranačkom iskazu je iskazao da je novac bio u njegovom osobnom automobilu do srijede popodne i samo je on za njega znao.
+
+Prvostupanjski sud je u obrazloženju presude naveo da je izvršio uvid u izjavu tužitelja od 24. 9. 2004. godine (list 9 spisa), kojom je dao svoju obranu u postupku otkazivanja ugovora o radu, te je s obzirom na zdravstveno stanje tužitelja i navode iz medicinske dokumentacije prihvatio iskaz tužitelja da nije bio u stanju shvatiti značenje izjave i razgovora kod voditelja poslovne jedinice gospodina C. Treba reći da sud u smislu odredbe čl. 250. ZPP ne raspolaže stručnim znanjem potrebnim za utvrđenje ili razjašnjenje takve činjenice. Medicinsku dokumentaciju predstavlja jedino povijest bolesti liječnika D. M. (list 10) od 24. rujna 2004. godine. U toj ispravi navedeno je da pacijent u vremenu od 20. – 24. rujna 2004. godine nije bio sposoban “za obavljanje radnih funkcija” . Prvostupanjski sud iz toga izvodi zaključak najprije da tužitelj nije bio u stanju ni obavijestiti nadređenog, a što je u suprotnosti s iskazom samog tužitelja da je u srijedu (22. rujna 2004.) razgovarao s I., a u četvrtak (23. rujna 2004.) s C. To je i u suprotnosti s činjenicom da je tužitelj došao dana 24. rujna 2004. u tuženikovu poslovnu jedinicu u Bjelovaru i dao pisanu izjavu rukovoditelju I. C. Dakle, navod iz povijesti bolesti da tužitelj od 20.- 24. rujna 2004. godine nije bio sposoban “za obavljanje radnih funkcija” ne može upućivati na zaključak da fizički nije bio u mogućnosti u tom vremenskom periodu predati novac ili makar obavijestiti tuženika o tome gdje se novac nalazi i omogućiti mu da ga preuzme, a kraj činjenice da je sam tužitelj iskazao da je 22. rujna i 23. rujna razgovarao s radnicima tuženika (I., C.).
+
+U povijesti bolesti liječnik D. M. je za dan 24. rujna 2004. godine naveo da je tužitelj subjektivno bolje. Tužitelj je toga dana došao u Bjelovar te je u izjavi danoj rukovoditelju poslovne jedinice C. izjavio da se u ponedjeljak našao s prijateljima i da je konzumirao alkohol, da je došao kući u srijedu navečer i vidio da mu nedostaje novca od utrška, pa ga stoga nije odmah mogao predati u trezor. Nadalje je izjavio da je u četvrtak, kada ga je rukovoditelj poslovne jedinice nazvao, zajedno sa suprugom od prijatelja i rodbine pozajmio novca koliko je nedostajalo. Sudovi nižeg stupnja unatoč činjenici da je u povijesti bolesti za dan 24. rujna 2004. godine liječnik naveo da se tužitelj osjeća bolje i da je toga dana fizički mogao doći u poslovnu jedinicu u Bjelovar utvrđuju da tužitelj zbog zdravstvenog stanja nije mogao shvatiti značenje te svoje izjave, a bez da je zatraženo mišljenje vještaka o tome može li otrovanje želuca (prema iskazu liječnika D. M. dijagnoza je bila da je tužitelj otrovao želudac) i to peti dan liječenja kada se tužitelj subjektivno osjećao bolje utjecati na njegovo psihičko stanje u toj mjeri da nije mogao shvatiti značenje svoje izjave.
+
+Obrazloženje drugostupanjskog suda da bi odluka o izvanrednom otkazu bila ništava pod pretpostavkom da je prvostupanjski sud pravilno ocijenio izvedene dokaze na okolnost provedenog postupka otkazivanja ugovora o radu u smislu čl. 117. st. 2. ZR nejasno je i u suprotnosti s utvrđenim činjenicama. Time je drugostupanjski sud i sam u postupku povodom žalbe učinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP, na koju ukazuje tuženik u reviziji. Odluka tuženika o izvanrednom otkazu je ništava ili nije ništava. Njezina ništavost ne može ovisiti o tome kako je prvostupanjski sud ocijenio postupak otkazivanja ugovora o radu. Drugostupanjski sud pritom navodi da zapisnik o uzimanju obrane i dopis sindikalnom povjereniku nisu dokaz da je tuženik postupak prije otkazivanja pravilno proveo. Tuženik da nije dokazao da je tužitelj “upozoren na svoja prava u pogledu zastupanja prigodom uzimanja obrane”. Prema odredbi čl. 117. st. 2. ZR prije redovitog ili izvanrednog otkazivanja uvjetovanog ponašanjem ili radom radnika, poslodavac je dužan omogućiti radniku da iznese svoju obranu, osim ako postoje okolnosti zbog kojih nije opravdano očekivati od poslodavca da to učini. Poslodavac je dakle u pravilu dužan omogućiti radniku da iznese svoju obranu, ali nije propisano da je dužan savjetovati radnika ili ga upozoravati da ima pravo uzeti zastupnika. Nadalje, drugostupanjski sud navodi da je tuženik priložio dopis od 24. rujna 2004. godine upućen sindikalnom povjereniku, ali nije dokazao da je dopis i dostavljen sindikalnom povjereniku. Pravilno tuženik u reviziji navodi da ta činjenica nije bila sporna i da tužitelj u tužbi ni tijekom postupka nije tvrdio da tuženik o namjeri otkazivanja ugovora nije obavijestio sindikalnog povjerenika koji obavlja funkcije radničkog vijeća.
+
+Valjalo je zbog tih razloga temeljem čl. 394. st. 1. ZPP odlučiti kao u izreci s tim da je u ponovnom postupku potrebno razjasniti sporna pitanja na koja je ukazano.
+
+U Zagrebu, 3. svibnja 2006. godine
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
