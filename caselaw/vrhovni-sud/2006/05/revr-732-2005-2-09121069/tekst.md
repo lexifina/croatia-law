@@ -1,0 +1,63 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 732/05-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan, kao predsjednice vijeća, te Jakoba Miletića, Vjere Delić, dr.sc. Ivana Kaladića i Gordane Matasić-Špoljarić, kao članova vijeća, u pravnoj stvari tužitelja M. V. iz S., koga zastupa T. R., odvjetnik u V., protiv tuženika Republike Hrvatske Ministarstvo obrane, koga zastupa Općinsko državno odvjetništvo Građansko-upravni odjel, radi isplate razlike plaće i gardijskog dodatka, rješavajući reviziju tužitelja podnesenu protiv pravomoćne presude Županijskog suda u Varaždinu od 9. kolovoza 2005. godine, br. Gž 876/05-2, kojom je potvrđena presuda Općinskog suda u Varaždinu od 4. travnja 2005. godine, br. P 381/04-5, u sjednici održanoj dana 24. svibnja 2006. godine,
+
+p r e s u d i o j e:
+
+Revizija tužitelja odbija se kao neosnovana.
+
+Obrazloženje
+
+Prvostupanjskom presudom odbijen je tužbeni zahtjev na ime naknade štete zbog neisplaćene plaće od 1. siječnja 2001. godine do 20. studenog 2003. godine u iznosu od 318.399,58 kn i gardijskog dodatka za razdoblje od 1. prosinca 2000. do 20. studenog 2003. godine u iznosu od 27.216,00 kn, sa zateznim kamatama, te je tužitelj obvezan tuženiku naknaditi parnične troškove u iznosu od 8.750,00 kn.
+
+Drugostupanjskom presudom odbijena je tužiteljeva žalba i potvrđena prvostupanjska presuda.
+
+Protiv pravomoćne drugostupanjske presude pravovremenu, dopuštenu i potpunu reviziju izjavio je tužitelj zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava bez određenog revizijskog prijedloga.
+
+Tuženik na reviziju nije odgovorio.
+
+Revizija nije osnovana.
+
+Suprotno tvrdnji revidenta nižestupanjskim presudama primjena materijalnog prava je pravilno obrazložena, a zaključci u njima nisu konfuzni, nerazumljivi i proturječni nespornim činjenicama utvrđenim u postupku.
+
+Sporno je ima li tužitelj pravo na isplatu plaće prema ugovoru o službi u Hrvatskoj vojsci – Gardijskim brigadama koji je sklopio s tuženom 1994. godine, te slijedom toga je li mu tužena dužna isplatiti razliku plaće za utuženo razdoblje između one koju je primao i one koje bi ga po ugovoru pripadala.
+
+Revizijski sud pak ispituje pobijanu presudu samo u onom dijelu kojom se ona pobija revizijom i u granicama razloga određeno navedenih u reviziji (čl. 392. a) Zakona o parničnom postupku (“Narodne novine”, broj 53/91, 91/92, 112/99 i 117/03. – dalje ZPP).
+
+Nije se ostvario ni istaknuti revizijski razlog pogrešne primjene materijalnog prava.
+
+U postupku je utvrđeno da je tužitelj s tuženom sklopio ugovor o službi u Hrvatskoj vojsci – Gardijskim brigadama 1994. godine, a kroz utuženo razdoblje od 1. srpnja 2000. godine do 11. veljače 2003. godine da plaću nije primao prema ugovoru već u skladu sa Zakonom o službi u oružanim snagama Republike Hrvatske (“Narodne novine”, broj 23/95, 33/95 i 105/99) odnosno Odlukom o plaćama i drugim berivima djelatnih vojnih osoba, vojnih službenika i vojnih namještenika koju je donio Vrhovni komandant temeljem tog Zakona, te u skladu sa Zakonom o službi u oružanim snagama Republike Hrvatske (“Narodne novine”, broj 33/02, 58/02 – dalje ZSOSRH/02.), te na temelju tog Zakona donesenom Uredbom o vrijednosti koeficijenta osobnog čina za izračun plaće djelatne vojne osobe Vlade Republike Hrvatske (“Narodne novine”, broj 144/02).
+
+Ugovor je sklopljen temeljem čl. 22. st. 2. toč. 12. Zakona o obrani ("Narodne novine", broj 49/91, 43. a)/91, 73/91, 19/92 i 55/92) prema kojem Ministarstvo obrane obavlja poslove koji se odnose na provođenje i utvrđivanje kadrovske politike.
+
+U vrijeme sklapanja ugovora bio je na snazi Zakon o preuzimanju saveznih zakona ("Narodne novine", broj 52/91) kojim je preuzet Zakon o službi u oružanim snagama („Službeni list“, broj 7/85, 20/89, 40/89 i 26/90) time da nisu preuzete neke odredbe tog Zakona, pa tako i odredbe Glave XII, članci od 308 do 351 koji govore o osobnim dohodcima, naknadama i drugim primanjima.
+
+Dakle, nije bilo zakonskog propisa koji bi regulirao visinu plaće i drugih primanja djelatnih vojnih osoba.
+
+Tek Zakon o službi u oružanim snagama ("Narodne novine", broj 23/95, 33/95 i 105/99 koji je stupio na snagu 13. travnja 1995. godine) odredbom čl. 136. propisuje da plaće i druga beriva djelatnih vojnih osoba određuje Vrhovni zapovjednik na prijedlog ministra obrane.
+
+U skladu s navedenom zakonskom odredbom Vrhovni zapovjednik je donio Odluku o plaćama i drugim berivima djelatnih vojnih osoba od 21. svibnja 1995. godine, te 10. listopada 2000. i 21. svibnja 2001. godine prema kojoj su isplaćivane plaće i ostala beriva djelatnim vojnim osobama.
+
+Nakon pak donošenja Zakona o službi u oružanim snagama Republike Hrvatske (“Narodne novine”, broj 32/02 i 58/02. – dalje ZSOSRH/02) plaće su isplaćivane u skladu s odredbom čl. 169. tog Zakona i Uredbom o vrijednosti koeficijenta osobnog čina za izračun plaće djelatne vojne osobe (“Narodne novine”, broj 144/02) koju je Vlada Republike Hrvatske donijela temeljem čl. 169. tog Zakona.
+
+Budući je utvrđeno da su tužitelju kroz utuženo razdoblje isplaćivana plaća koja ga je pripadala u skladu sa Zakonom o službi u oružanim snagama, odnosno propisima donesenim na temelju tog Zakona pravilno je odbijen tužbeni zahtjev za isplatu razlike plaće.
+
+Naime, nakon što je zakonom propisana visina plaće djelatnih vojnih osoba ima se primijeniti zakon, a ne odredbe ranije sklopljenog ugovora koji je sklopljen u vrijeme kada nije bilo zakona koji bi propisivao visinu primanja djelatnih vojnih osoba.
+
+Ovo jer kada je zakonom nešto izričito propisano ima se primijeniti zakon. Tužitelj kao ugovorna stranka ugovora o službi u Hrvatskoj vojsci – Gardijskim brigadama sklopljenog 1994. godine, nakon što su se njegova primanja počela isplaćivati u skladu sa Zakonom mogao je tražiti raskid ugovora, koji je inače prema odredbi čl. 9. Ugovora sklopljen na vrijeme od tri godine i produžavao se za naredne tri godine, ako ni jedna od stranaka u roku od 30 dana prije isteka ugovora ne zatraži raskid. Radi naprijed navedenog temeljem čl. 393. ZPP-a, odlučeno je kao u izreci.
+
+U Zagrebu, 24. svibnja 2006. godine
+
+Predsjednica vijeća:
+
+Katarina Buljan, v. r.
