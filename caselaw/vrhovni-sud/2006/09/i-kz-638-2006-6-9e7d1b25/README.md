@@ -1,0 +1,12 @@
+# I Kž-638/2006-6, Vrhovni sud Republike Hrvatske, 5.9.2006.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9e7d1b25-6e5a-4458-9505-3cf2149f3615
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2006-09-05
+- Publication date on source: 2007-04-04
+- ECLI: ECLI:HR:VSRH:2006:4979
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
