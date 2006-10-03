@@ -1,0 +1,12 @@
+# I Kž-617/2005-7, Vrhovni sud Republike Hrvatske, 3.10.2006.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3dd216c5-7d6b-49e2-8083-7d74a77b09bd
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2006-10-03
+- Publication date on source: 2007-01-05
+- ECLI: ECLI:HR:VSRH:2006:4665
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
