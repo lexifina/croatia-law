@@ -1,0 +1,12 @@
+# II Kž-904/2006-3, Vrhovni sud Republike Hrvatske, 15.11.2006.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0baf3053-6d1a-4b58-a41e-903d7d503417
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2006-11-15
+- Publication date on source: 2007-11-29
+- ECLI: ECLI:HR:VSRH:2006:4769
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
