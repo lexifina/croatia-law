@@ -1,0 +1,35 @@
+XXVIII Pž-5371/06-3
+
+R J E Š E N J E
+
+Visoki trgovački sud Republike Hrvatske, po sucu toga suda Vesni Buljan, sucu pojedincu, u pravnoj stvari ovrhovoditelja C. P. d.o.o. iz Garešnice, Kolodvorska bb, kojeg zastupa punomoćnica I. B. A., odvjetnica u Garešnici, Trg hrvatskih branitelja 8, protiv ovršenika K. O., autoprijevoznika iz Kloštar Ivanića, Stjepana Radića 96, radi 7.897,06 kn, odlučujući o ovrhovoditeljevoj žalbi protiv rješenja Trgovačkog suda u Zagrebu od 3. svibnja 2006. godine broj XLVI Ovrv-169/2003, 11. prosinca 2006. godine
+
+r i j e š i o j e
+
+Odbija se ovrhovoditeljeva žalba kao neosnovana i potvrđuje rješenje Trgovačkog suda u Zagrebu broj XLVI Ovrv 169/2003 od 3. svibnja 2006. godine.
+
+Obrazloženje
+
+Pobijanim rješenjem označenim u izreci ovog rješenja sud prvog stupnja je obustavio ovrhu. Tako je sud riješio temeljem odredbe članka 14. stavak 2. Ovršnog zakona s obzirom na to da ovrhovoditelj nije postupio po zaključku suda od 10. studenoga 2005. godine kojim ga je sud pozvao da predujmi troškove ovršnog postupka.
+
+Protiv tog rješenja žalbu je podnio ovrhovoditelj zbog bitne povrede odredaba postupka i pogrešne primjene materijalnog prava. Žalitelj u žalbi u bitnom navodi da je podneskom predložio odgodu predmetne ovrhe do 1. ožujka 2006. godine, te da je sukladno odredbi članka 66. Ovršnog zakona odgođena ovrha nastavljena nakon proteka vremena za koje je odgođena. Međutim, prema mišljenju žalitelja, s obzirom na to da je u roku u kojem je morao uplatiti predujam predložio odgodu ovrhe, sud je morao nakon proteka tog roka donijeti rješenje o nastavku ovrhe i ponovno pozvati ovrhovoditelja zaključkom na uplatu predujma troškova ovršnog postupka. Budući da sud prvog stupnja nije donio takve odluke, to žalitelj smatra da nije bilo mjesta obustavi predmetne ovrhe.
+
+Ovrhovoditeljeva žalba nije osnovana.
+
+Ispitavši pobijano rješenje temeljem odredbe članka 365. stavak 1. i 2. te članka 381. Zakona o parničnom postupku (“Narodne novine” broj 53/91, 91/92, 112/99, 88/01 i 117/03) u svezi članka 19. stavak 1. Ovršnog zakona (“Narodne novine” broj 57/96, 29/99, 173/03 i 88/05) u granicama razloga navedenih u žalbi, te pazeći po službenoj dužnosti na apsolutno bitne povrede odredaba parničnog postupka i na pravilnu primjenu materijalnog prava, ovaj sud nalazi da je pobijana odluka pravilna i na zakonu osnovana.
+
+Iz spisa proizlazi da je sud izdao rješenje o ovrsi na temelju vjerodostojne isprava broj Ovrv-169/2003 od 8. rujna 2005. godine kojim je odredio ovrhu zapljenom, procjenom i prodajom ovršenikovih pokretnina te namirenjem ovrhovoditelja iz iznosa dobivenog prodajom. Budući da je navedeno rješenje o ovrsi postalo pravomoćno 18. listopada 2005. godine jer ovršenik protiv tog rješenja o ovrsi u zakonskom roku nije izjavio prigovor, sud prvog stupnja je zaključkom od 10. studenoga 2005. godine (list 21. spisa) pozvao ovrhovoditelja da u roku od 8 dana predujmi troškove ovršnog postupka (uredovanja) u iznosu od 500,00 kn. Navedeni zaključak ovrhovoditelj je zaprimio 18. studenoga 2005. godine, ali u sudskom roku nije postupio po zaključku suda, već je 28. studenoga 2005. godine predložio sudu odgodu ovrhe do 1. ožujka 2006. godine što je sud prvog stupnja rješenjem od 9. prosinca 2005. godine i prihvatio. Nakon proteka roka za koji je ovrha odgođena sud prvog stupnja je donio pobijano rješenje.
+
+Odredbom članka 14. stavak 1. Ovršnog zakona propisano je da troškove postupka u svezi s određivanjem i provedbom ovrhe i osiguranja prethodno snosi ovrhovoditelj odnosno predlagatelj osiguranja. Prema članku 14. stavak 2. Ovršnog zakona ovrhovoditelj, odnosno predlagatelj osiguranja dužan je troškove postupka predujmiti u roku koji sud odredi. Sud će obustaviti ovrhu, odnosno osiguranje ako troškovi ne budu predujmljeni u tom roku, a bez toga se ovrha ili osiguranje ne mogu provesti.
+
+Iz spisa proizlazi nespornim da je sud prvog stupnja, nakon što je rješenje o ovrsi postalo pravomoćno, zaključkom od 10. studenoga 2005. godine pozvao ovrhovoditelja da u roku od 8 dana predujmi troškove ovršnog postupka (uredovanja) u iznosu od 500,00 kn te da ovrhovoditelj u tom roku nije postupio po zaključku suda. To uostalom niti žalitelj u svojoj žalbi ne osporava. Prema tome, sud prvog stupnja je pravilno primijenivši odredbu članka 14. stavak 2. Ovršnog zakona donio pobijano rješenje.
+
+U odnosu na navod žalitelja da je prvostupanjski sud trebao, nakon proteka roka za koji je odgoda određena, ponovno zaključkom pozvati ovrhovoditelja da predujmi troškove ovršnog postupka, ovaj sud napominje da rješenje suda prvog stupnja od 9. prosinca 2005. godine o odgodi ovrhe do 1. ožujka 2006. godine nema nikakvog utjecaja na rok u kojem je ovrhovoditelj bio dužan uplatiti predujam troškova ovršnog postupka. Naime, odredbom članka 61. stavak 5. Ovršnog zakona propisane su pravne posljedice odgode ovrhe (iako se odredba članka 61. Ovršnog zakona odnosi na odgodu ovrhe na prijedlog ovršenika, a ne na prijedlog ovrhovoditelja). Te pravne posljedice odgode ovrhe su da se za vrijeme odgode ne poduzimaju (ovršne) radnje kojima se ovrha provodi. S obzirom da je ovrha određena na ovršenikovim pokretninama, to u ovom ovršnom postupku znači da se za vrijeme odgode ovrhe ne poduzimaju ovršne radnje pljenidbe, procjene i prodaje ovršenikovih pokretnina te namirenje ovrhovoditelja. Međutim, suprotno mišljenju žalitelja, a budući da odgoda ovrhe nije i prekid ovršnog postupka, ne prestaju teći rokovi u kojima je ovrhovoditelj morao postupiti po nalozima suda kao što je to slučaj kod prekida postupka (članak 214. stavak 1. Zakona o parničnom postupku). Prema tome, ovrhovoditelj je neovisno o svom prijedlogu za odgodu ovrhe morao u sudskom roku od 8 dana od dana dostave zaključka kojim ga je sud pozvao da predujmi troškove ovršnog postupka uplatiti taj predujam. Kako on to nije učinio, sud prvog stupnja je pravilno donio pobijano rješenje. Upravo zbog navedenog, sud prvog stupnja je već nakon proteka sudskog roka za uplatu predujma troškova ovršnog postupka mogao donijeti pobijano rješenje o obustavi ovrhe, a ne donositi rješenje o odgodi ovrhe. Međutim, time što sud prvog stupnja nije tako postupio nije počinio povredu odredaba postupka koja bi utjecala na pravilnost i zakonitost pobijane odluke.
+
+Osim toga, Ovršnim zakonom nije propisana dužnost suda da, nakon što ovrhovoditelj u sudskom roku nije uplatio predujam troškova ovršnog postupka, mora ovrhovoditelja ponovno pozivati zaključkom na uplatu predujma tog postupka kako to smatra žalitelj. Naprotiv, ako žalitelj iz opravdanih razloga nije mogao u sudskom roku uplatiti predujam troškova ovršnog postupka mogao je sukladno odredbi članka 111. stavak 2. Zakona o parničnom postupku u svezi s člankom 19. stavak 1. Ovršnog zakona podnijeti sudu prijedlog za produljenje roka. To međutim žalitelj nije učinio. Slijedom navedenog, valjalo je temeljem odredbe članka 380. točka 2. Zakona o parničnom postupku, u svezi s člankom 19. stavak 1. Ovršnog zakona, odbiti ovrhovoditeljevu žalbu kao neosnovanu i potvrditi pobijano rješenje.
+
+U Zagrebu 11. prosinca 2006. godine
+
+SUDAC
+
+VESNA BULJAN, v.r.
