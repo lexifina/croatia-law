@@ -1,0 +1,12 @@
+# III Kr-61/2005-3, Vrhovni sud Republike Hrvatske, 28.12.2006.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b956131a-a208-46b8-8e6e-e5ea641ec764
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2006-12-28
+- Publication date on source: 2007-07-16
+- ECLI: ECLI:HR:VSRH:2006:1843
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: III Kr upisnik (izvanredno preispitivanje pravomoćne presude)
+
+Text is the anonymised text as published by the official court-practice portal.
