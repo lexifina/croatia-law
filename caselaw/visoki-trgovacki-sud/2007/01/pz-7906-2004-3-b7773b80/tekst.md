@@ -1,0 +1,39 @@
+XLVI Pž-7906/04-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, po sucu toga suda mr. sc. Borislavu Blaževiću, sucu pojedincu, u pravnoj stvari tužitelja HT - HRVATSKE TELEKOMUNIKACIJE d.d. Zagreb, Jurišićeva 13, protiv tuženika G.I.N.C. d.o.o. Split, Trg Gaje Bulata 6, kojeg zastupa punomoćnik V. D., odvjetnik u Splitu, Ivana Gundulića 18, radi isplate iznosa od 11.663,20 kn, odlučujući o tuženikovoj žalbi protiv presude Trgovačkog suda u Splitu poslovni broj XIII P-82/2004 od 18. listopada 2004., 12. siječnja 2007.
+
+p r e s u d i o j e
+
+Odbija se tuženikova žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Splitu poslovni broj XIII P-82/2004 od 18. listopada 2004.
+
+Obrazloženje
+
+Trgovački sud u Splitu presudom poslovni broj P-82/2004 od 18. listopada 2004. naložio je tuženiku da plati tužitelju iznos od 11.663,20 kn sa zakonskom zateznom kamatom od dana dospijeća pojedinačno određenog iznosa do dana plaćanja te da tužitelju naknadi trošak postupka u iznosu od 800,00 kn.
+
+Protiv presude žalbu je pravovremeno podnio tuženik zbog bitne povrede odredaba parničnog postupka i zbog pogrešne primjene materijalnog prava. U bitnom navodi da tuženiku nije bila namjera osporavati potraživanje tužitelja, a niti mu je namjera bila dokazivati da je potraživanje tužitelja namirio. Štoviše tuženik ne osporava postojanje duga prema tužitelju osim u dijelu tužbenog zahtjeva za koji je nastupila zastara, a to je račun za lipanj 2002. koji je dospio na naplatu 15. srpnja 2002. u iznosu od 2.915,80 kn. Međutim, tuženik tvrdi da je istaknuo prigovor kompenzacije uzajamno dospjelih tražbina. Tuženik navodi da i on ima tražbinu prema tužitelju te da su stranke dogovorile prijeboj uzajamnih tražbina. Tuženikova tražbina temelji se na uslugama reklamiranja tužitelja na radio postajama Radio M i Radio Gradska mreža. Stranke su sklopile pisani ugovor o prijeboju tražbina kojeg tuženik ne može dostaviti sudu, jer je uništen. Tuženik tvrdi da navedeni ugovor posjeduje tužitelj. Na okolnost pružanja reklamnih usluga tuženik je predložio saslušanje parničnih stranaka i to zakonskog zastupnika tuženika G. F. te zakonskog zastupnika tužitelja i svjedoka J. F.. Sud je odredio izvođenje dokaza saslušanjem G. F. i J. F.. Nakon što G. F. nije pristupio na ročište 11. listopada 2004., a dostava poziva za svjedoka J. F. nije bila uredna sud je zaključio glavnu raspravu. Prema žaliteljevom mišljenju sud je trebao odgoditi ročište te upotrijebiti druge mogućnosti kako bi izveo dokaz saslušanjem navedenih osoba. Tuženik obrazlaže da osnovanost njegove tražbine proizlazi iz navoda samog tužitelja s ročišta od 11. listopada 2004. koji je izjavio da tuženik obavlja usluge za tužitelja i da su potraživanja tužitelja prema tuženika znatno veća. Navedenom izjavom tužitelj je priznao tuženikovu tražbinu, što je sud propustio utvrditi. Žalitelj tvrdi da je prvostupanjski sud pogrešno primijenio materijalno pravo kada je usvojio tužbeni zahtjev. O protupotraživanju tuženika presuda uopće nema razloga, pa se ista u tom dijelu ne može ispitati. Tuženik tvrdi da je tijekom postupka istaknuo prigovor zastare dijela tužbenog zahtjeva u iznosu od 2.915,80 kn po osnovi računa za lipanj 2002. Račun za lipanj 2002. dospio je na naplatu 16. srpnja 2002., ali je tužitelj tek 17. srpnja 2003. predao prijedlog za ovrhu. Prema stajalištu tuženika zastarni rok iznosi godinu dana, pa je za navedeni dio zahtjeva nastupila zastara. Tuženik osporava da je prijedlog za ovrhu predan sudu 16. lipnja 2003. godine niti se to može utvrditi iz pečata primitka Trgovačkog suda u Splitu na kojem piše datum primitka 17. srpanj 2003. bez naznake da je predaja izvršena putem pošte. Ako u spisu postoji dokaz da je prijedlog za ovrhu predan putem pošte tada je prvostupanjski sud povrijedio odredbe o dostavi dokaza tuženiku i tuženik je onemogućen u obavljanju uvida u cjelokupnu dokumentaciju koja je priložena spisu. Zbog svega navedenog sud prvog stupnja počinio je bitne povrede odredaba parničnog postupka, pa tuženik predlaže da se žalba prihvati, pobijana presuda preinači i tužbeni zahtjev odbije kao neosnovan ili da se presuda ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+Odgovor na žalbu nije podnesen.
+
+Tuženikova žalba nije osnovana.
+
+Ispitavši pobijanu presudu na temelju čl. 365. st. 1. i 2. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01 i 117/03 – nastavno ZPP) u granicama razloga navedenih u žalbi pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8., 9. i 11. ZPP-a te na pravilnu primjenu materijalnog prava, ovaj sud je utvrdio da prvostupanjski sud nije počinio bitne povrede odredaba parničnog postupka i da je pravilno primijenio materijalno pravo.
+
+Iz podataka u spisu proizlazi da je na tužiteljev prijedlog sud donio rješenje o ovrsi na temelju vjerodostojne isprave pod brojem Ovrv-2175/2003 od 21. kolovoza 2003. Tuženik je pravovremeno podnio prigovor u kojem navodi da su stranke postigle dogovor da će tuženik putem radio postaja emitirati reklame tužitelja i da će stranke izvršiti prijeboj uzajamnih tražbina. Međutim, tuženik tijekom postupka uopće nije naveo koliko iznosi njegova tražbina, kada je obavio reklamiranje tužitelja na radio postajama niti je svoje tvrdnje dokazao. Sukladno tome, a imajući u vidu da tuženik ne osporava tužiteljevo potraživanje, sud prvog stupnja pravilno je tužiteljev zahtjev utvrdio osnovanim.
+
+Tuženik u žalbi navodi da tužiteljevo potraživanje nije namireno, a s druge strane navodi da je istakao prigovor kompenzacije uzajamnih dospjelih tražbina. Žalbeni navodi tuženika su u koliziji. Ako je točna tuženikova tvrdnja da je izjavio prigovor kompenzacije tada bi tužiteljevo potraživanje prestalo prijebojem onog dana kad su se tražbine susrele, pod uvjetom da je tražbina osnovana. Tijekom postupka tuženik nije dokazao postojanje tražbine kao ni činjenicu da je tužitelju izjavio da vrši prijeboj pa je prigovor kompenzacije neosnovan.
+
+Ako je tuženikova namjera bila isticanje prigovora radi prijeboja, bio je dužan tražbinu koju ima prema tužitelju odrediti i dokazati. Budući da tuženik tijekom postupka nije istaknuo određen prigovor radi prijeboja (nije odredio iznos tražbine) niti je predložio izvođenje dokaza radi utvrđivanja osnovanosti tražbine, može se zaključiti da tuženik nije istaknuo prigovor radi prijeboja, pa sud nije bio u obvezi odlučivati o tom prigovoru.
+
+Točna je žaliteljeva tvrdnja da je tijekom postupka isticao prigovor zastare dijela tužbenog zahtjeva u iznosu od 2.915,80 kn po osnovi računa za mjesec lipanj 2002. uz obrazloženje da je zastarni rok godinu dana. Odredba čl. 374. Zakona o obveznim odnosima ("Narodne novine" br. 53/91, 73/91, 3/94, 7/96, 112/99 i 35/05 – nastavno: ZOO) određuje zastarni rok od tri godine za međusobne tražbine iz ugovora o prometu roba i usluga. Zastarni rok od godinu dana za potraživanja pošte, telegrafa i telefona za upotrebu telefona i drugih potraživanja koja se naplaćuju u tromjesečnim ili kraćim rokovima (čl. 378. ZOO-a) ne primjenjuje se na međusobne tražbine iz ugovora u privredi, već se primjenjuje za tražbine prema fizičkim osobama sukladno odredbi čl. 25. st. 1. i 2. ZOO-a. Tražbina tužitelja u iznosu od 2.915,80 kn dospjela je 16. srpnja 2002. Prijedlog za ovrhu podnesen je sudu 16. srpnja 2003. odnosno prije proteka zastarnog roka, pa ni ovaj žalbeni razlog nije osnovan.
+
+Zbog svih navedenih razloga ne postoje razlozi zbog kojih se presuda pobija, a ni razlozi na koje sud pazi po službenoj dužnosti, pa je tužiteljevu žalbu trebalo odbiti kao neosnovanu i potvrditi pobijanu presudu na temelju čl. 368. st. 1. ZPP-a.
+
+U Zagrebu 12. siječnja 2007.
+
+SUDAC
+
+MR. SC. BORISLAV BLAŽEVIĆ, v. r.
