@@ -1,0 +1,12 @@
+# I Kž-235/2004-5, Vrhovni sud Republike Hrvatske, 24.1.2007.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f4a1d301-9f67-4741-809f-60b7c247bf1f
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2007-01-24
+- Publication date on source: 2007-07-19
+- ECLI: ECLI:HR:VSRH:2007:978
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
