@@ -1,0 +1,12 @@
+# Rev-92/2007-2, Vrhovni sud Republike Hrvatske, 15.2.2007.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=bac67dcd-bc50-4747-a0f8-7776eccd7ba9
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2007-02-15
+- Publication date on source: 2007-07-26
+- ECLI: ECLI:HR:VSRH:2007:5101
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
