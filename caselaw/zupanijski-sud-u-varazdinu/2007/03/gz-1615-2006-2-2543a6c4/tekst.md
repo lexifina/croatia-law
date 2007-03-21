@@ -1,0 +1,71 @@
+Broj: Gž.1615/06-2
+
+R J E Š E N J E
+
+Županijski sud u Varaždinu, u vijeću sastavljenom od sudaca toga suda Dubravke Vinceković kao predsjednice vijeća, te Zlatka Lodete i Damira Kontreca, kao članova vijeća, u pravnoj stvari tužiteljice T. B. iz Ž., sada na adresi S. P., zastupana po punomoćnici mr. D. K., odvjetnici iz L., protiv tuženika R. B. iz L., zastupanog po punomoćniku mr. M. R., odvjetniku iz V., radi povrata automobila, povodom žalbe tužiteljice, izjavljene protiv presude Općinskog suda u Ludbregu od 10.srpnja 2006.g. br. P.126/06-14, u sjednici vijeća održanoj dana 21.ožujka 2007.g. r i j e š i o j e :
+
+Prihvaća se žalba tužiteljice, ukida se presuda Općinskog suda u Ludbregu br.P.126/06-14 od 10.srpnja 2006.g., te se predmet vraća istom sudu na ponovno suđenje, time da će novom odlukom o glavnoj stvari, prvostupanjski sud odlučiti i o cjelokupnim troškovima postupka.
+
+Obrazloženje
+
+Pobijanom presudom, stavak I izreke, naloženo je tuženiku predati tužiteljici u suposjed osobni automobil marke „Opel Astra“ reg. oznake …, broj šasije: …, knjižicu vozila i prometnu dozvolu za taj automobil, sve u roku od 15 dana. Stavkom II izreke odbijen je dio tužbenog zahtjeva, preko dosuđenog, a do zatraženog, tj. za predaju u isključivi posjed predmetnog automobila, knjižice vozila i prometne dozvole. Stavkom III izreke naloženo je tuženiku naknaditi tužiteljici parnični trošak u iznosu od 1.830,00 kn, u roku od 15 dana.
+
+Pravovremeno podnesenom žalbom tužiteljica pobija prvostupanjsku presudu u cijelosti, iz svih zakonskih žalbenih razloga navedenih u čl.353.st.1. Zakona o parničnom postupku (dalje ZPP), uz prijedlog da drugostupanjski sud prihvati žalbu tužiteljice, ukine pobijanu presudu i predmet vrati istom sudu na ponovno suđenje.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba tužiteljice je osnovana.
+
+Obrazlažući pobijanu presudu, prvostupanjski sud navodi da je tužiteljica tužbom zatražila predaju u posjed predmetnog automobila, knjižice vozila i prometne dozvole, tvrdeći da je samovlasnica predmetnog automobila, a da je tuženik, prilikom napuštanja bračne zajednice (brak stranaka pravomoćno je razveden presudom prvostupanjskog suda br.P.35/06-10 od 21.veljače 2006.g.), uzeo osobni automobil i dokumente koji se odnose na taj automobil i ne želi ih vratiti tužiteljici, radi čega ona, kao vlasnica tog automobila (isti je na tužiteljicu registriran, kupljen je na kredit, a tužiteljica uredno otplaćuje dospjele obroke kredita), traži njegovu predaju u posjed, uz pripadajuću dokumentaciju.
+
+Prvostupanjski sud konstatira da se tuženik protivio tužbenom zahtjevu, tvrdeći da je predmetni automobil spadao u bračnu stečevinu stranaka, ali da su stranke sporazumno podijelile pokretnine koje su spadale u bračnu stečevinu, time da je predmetni automobil pripao tuženiku.
+
+Temeljem provedenog dokaznog postupka prvostupanjski sud je utvrdio da je predmetni automobil kupljen za vrijeme trajanja bračne zajednice, putem kredita podignutog kod „M. b.“ d.d. Č., 31.ožujka 2004.g., te da tužiteljica kredit podmiruje putem administrativne zabrane. Nadalje je prvostupanjski sud utvrdio da je tužiteljica prije predmetnog kredita imala drugi kredit u visini od 5.000,00 EUR, za čije podmirenje je tuženik dao iznos od 29.370,02 kn, na osnovu čega je tužiteljica ostvarila pravo na podizanje predmetnog kredita. Prvostupanjski sud je utvrdio i da su stranke za vrijeme trajanja bračne zajednice podigle još jedan kredit (od 10.000,00 EUR), koji je dijelom iskorišten za vraćanje kredita koji je prethodio tužiteljičinom dizanju kredita za predmetni automobil, a dio za uređenje tavanskog prostora u kući u kojoj su stranke živjele (odnosno za kupnju namještaja; prema tvrdnji tuženika).
+
+Na osnovu činjenice da su svi navedeni krediti podignuti za stjecanje zajedničke imovine, prvostupanjski sud je ocijenio da su sve pokretnine stečene tijekom trajanja bračne zajednice zajednička imovina stranaka u smislu odredbe čl.248. i čl. 249.st.1. Obiteljskog zakona, tj. da su parnične stranke suvlasnici pokretnina stečenih u braku, pa i predmetnog automobila, u ½ dijela. Činjenica da automobil nije otplaćen može, po ocjeni prvostupanjskog suda, biti jedino osnovom za isticanje eventualnog obveznopravnog zahtjeva, za povrat sredstava koje je tužiteljica isplatila za predmetni osobni automobil, u dijelu u kojem bi tuženik trebao sudjelovati u vraćanju tog kredita (kao suvlasnik predmetnog automobila). Pri tome prvostupanjski sud ističe da je predmetni automobil bio u suposjedu stranaka, tj. obje su ga koristile, oko godinu dana. Prvostupanjski sud pri tome navodi da nije prihvatio osnovanom tužiteljičinu tvrdnju da joj njena sestra pomaže u otplati kredita za navedeni automobil, slanjem odgovarajućih novčanih iznosa iz Njemačke, jer je prvostupanjski sud utvrdio da tužiteljica izravno od svoje plaće otplaćuje kredit, tako da novac, koji joj eventualno šalje sestra, može služiti za druge potrebe.
+
+Prvostupanjski sud je ocijenio da stranke nisu izvršile podjelu pokretnina stečenih temeljem bračne stečevine, te da, temeljem odredbe čl. 46.st.1. Zakona o vlasništvu i drugim stvarnim pravima (dalje ZV), svaki suvlasnik ima pravo na suposjed stvari koju suvlasnici nisu podijelili, radi čega je prvostupanjski sud, temeljem odredbe čl. 42.st.1. ZV-a, samo djelomično prihvatio tužbeni zahtjev tužiteljice, naloživši tuženiku predaju u suposjed automobila i dokumentacije u vezi tog automobila, pri čemu je ocijenio da je u zahtjevu za predaju u posjed cijele stvari sadržan i zahtjev za predaju u suposjed, pri čemu , ukoliko se stranke ne mogu sporazumjeti o načinu vršenja suposjeda predmetnog automobila, preostaje mogućnost stranaka obratiti se sudu koji će u izvanparničnom postupku raspraviti i odlučiti o načinu vršenja suposjeda (u smislu paragrafa 266. bivšeg Zakona o sudskom izvanparničnom postupku).
+
+U žalbi tužiteljica ističe žalbeni razlog bitne povrede odredaba parničnog postupka iz čl.354.st.2.toč.13. ZPP-a (sada toč.11 ZPP, prema noveliranom ZPP-u iz NN.117/03), navodeći da prvostupanjski sud nije raspravio i utvrdio sve bitne činjenice o kojima ovisi odluka o osnovanosti tužbenog zahtjeva, a prigovara i da po prvostupanjskom sudu nisu pravilno ocijenjeni provedeni dokazi (sukladno kriterijima iz čl.8. ZPP-a), tvrdeći da nedostaju uvjerljivi i logični razlozi za odluku o tužbenom zahtjevu.
+
+Tužiteljica navodi da je od prvostupanjskog suda zatražila predaju u isključivi posjed predmetnog automobila i pripadajuće dokumentacije, dok je prvostupanjski sud odlučio na način da je odredio predaju u suposjed automobila i pripadajuće dokumentacije. Obrazloženje pobijane presude tužiteljica smatra nerazumljivim i proturječnim.
+
+Tužiteljica ocjenjuje da su tuženikove tvrdnje, iznijete tijekom prvostupanjskog postupka, proturječne, odnosno da su proturječni navodi iz njegovog iskaza, u odnosu na sadržaj odgovora na tužbu. Naime, tvrdi da je tuženik u odgovoru na tužbu tvrdio da su se stranke dogovorile o diobi pokretnina, na način da svakom pripadnu u samovlasništvo određene pokretnine (tužiteljici namještaj, a tuženiku automobil), dok je tužiteljica poricala da bi takva dioba bila izvršena, tvrdeći da je predmetni automobil njena posebna imovina. Prvostupanjski sud, na osnovu analize tuženikovih tvrdnji u vezi svrhe i načina podizanja kredita, i načina njihove otplate, utvrđuje da je automobil u suvlasništvu stranaka, svakog u ½ dijela, a ne utvrđuje tko je vlasnik (suvlasnik) namještaja (pokretnina u kući u Ž.).
+
+Nadalje, tužiteljica smatra da je prvostupanjski sud pogrešno i nepotpuno utvrdio činjenično stanje, kada je na osnovu površne ocjene provedenih dokaza (stranačkih iskaza i iskaza svjedoka), utvrdio suvlasništvo stranaka na predmetnom automobilu, svake u ½ dijela. Pri tome tužiteljica inzistira na istinitosti svoje tvrdnje,
+
+će joj ona
+
+da joj je sestra predložila da kupi auto na svoje ime i da ga otplaćuje, a da pomoći u isplati mjesečnih obroka, te da je kupnja automobila na taj način i realizirana, pri čemu je tužiteljica u svom iskazu navela i da je tuženik htio, temeljem sporazuma o diobi pokretnina, postati samovlasnikom predmetnog automobila, ali je takav prijedlog tužiteljica odbila. Tužiteljica ističe da, temeljem samovlasništva predmetnog automobila traži predaju automobila, ističući da na nju glasi knjižica vozila i prometna dozvola, a da bi se tuženik tužbenom zahtjevu mogao protiviti samo suprotstavljajući se tužbenim (ili protutužbenim) zahtjevom za utvrđenje svog suvlasništva u ½ dijela, ukoliko smatra da je predmetni automobil bračna stečevina. Navodi da bi se izvanparnični postupak, radi uređenja suposjedovnih odnosa, mogao voditi, prema paragrafu 266 Zakona o bivšem izvanparničnom postupku, samo u slučaju da su suvlasnički omjeri nesporni, a što ovdje nije slučaj.
+
+Po ocjeni ovog suda, osnovano tužiteljica u žalbi ističe da ona u postupku tvrdi da je samovlasnica predmetnog automobila, tražeći od tuženika predaju istog u posjed, dok se tuženik takvom zahtjevu protivio, tvrdeći da je on samovlasnik predmetnog automobila (jer da je između stranaka izvršena dioba pokretnina koje su predstavljale predmete bračne stečevine u kojoj diobi mu je pripao predmetni automobil).
+
+Tužiteljica svoje pravo vlasništva predmetnog automobila temelji na tvrdnji da je automobil formalno kupila na kredit, na svoje ime, ali da joj njena sestra daje novac za otplatu kredita, radi čega predmetni automobil predstavlja njezinu posebnu imovinu (prema njenim tvrdnjama, stečen je sukcesivnim darivanjem novčanih iznosa u visini rata kredita).
+
+Tuženik tvrdi da je samovlasnik predmetnog automobila, time da isti potječe od bračne stečevine, ali da je izvršena dioba pokretnina koje pripadaju bračnoj stečevini, na način da je predmetni automobil u njegovom samovlasništvu.
+
+Prema tome, sporna činjenična osnova glede relevantnih činjenica za primjenu materijalnog prava ne daje osnovu za izravnu primjenu zakonske presumpcije o predmetnom automobilu kao predmetu bračne stečevine, za koji Obiteljski zakon, u čl.249.st.1. i 250., veže neoborivu pretpostavku o suvlasništvu stranaka, predmetnog automobila, svake u ½ dijela.
+
+Radi navedenoga, prvostupanjsko utvrđenje suvlasništva iz obrazloženja prvostupanjske presude, može imati značaj rješavanja prethodnog pitanja, u odnosu na postavljeni zahtjev za predaju u posjed predmetnog automobila, dakle, odluka o suvlasništvu ima pravni učinak samo u ovoj parnici.
+
+Prvostupanjski sud je o postavljenom tužbenom zahtjevu odlučio na način da je obvezao tuženika na predaju u suposjed tužiteljici predmetnog automobila i pripadajuće dokumentacije, ne određujući, izrekom odluke, pri tome kriterije (kvantifikaciju) za vršenje tog suposjeda.
+
+Prema sadržaju predmeta spora, te prema žalbenim navodima tužiteljice, očito je da je vlasništvo (suvlasništvo) predmetnog automobila i nadalje sporno, a prihvaćenim dijelom tužbenog zahtjeva nije riješeno niti pitanje vlasničkih odnosno suvlasničkih prava na predmetnom automobilu, niti je odlučeno o načinu vršenja suposjeda, niti o tome može biti odlučeno temeljem pobijane presude u izvanparničnom postupku, radi činjenice da je o suvlasništvu stranaka riješeno samo kao o prethodnom pitanju, u obrazloženju pobijane presude, pri čemu, po ocjeni ovog suda, nisu na pravilan način iznijete, te utvrđene sve relevantne činjenice, te da je, kako to tužiteljica osnovano u žalbi ističe, pretpostavka za mogućnost uređenja suposjedovnih odnosa u izvanparničnom postupku, nužno da su nesporni suvlasnički omjeri suvlasnika glede predmeta suvlasništva.
+
+Dakle, pobijanom presudom nije niti dijelom razriješen sporni odnos između stranaka glede predmetnog automobila, ako se uzme u obzir da nisu konačno utvrđeni suvlasnički omjeri (odnosno vlasništvo predmetnog automobila), a niti način eventualnog vršenja suposjeda, radi čega dosuđujući dio izreke prvostupanjske presude, koja predstavlja kondemnatornu odluku (na činidbu), nema jasno određen predmet činidbe, odnosno ne može se odrediti što znači predaja u suposjed automobila i dokumentacije, ukoliko meritorno nisu određeni suvlasnički omjeri, a niti način vršenja suposjeda.
+
+Radi navedenoga, izreka prvostupanjske presude je nerazumljiva, neodređena i neovršiva, te je, i po ocjeni ovog suda, time počinjena bitna povreda odredaba parničnog postupka iz čl. 354.st.2.toč.11. ZPP-a.
+
+Radi navedenoga, ovaj sud je temeljem odredbe čl. 369.st.1. ZPP-a ukinuo pobijanu presudu i predmet vratio istom sudu na ponovno suđenje.
+
+U ponovnom postupku prvostupanjski sud će uputiti stranke na potrebu da, uz postojeći kondemnatorni zahtjev, istaknu u obliku tužbenog ili protutužbenog zahtjeva (u obliku tzv. deklaratornog preambula), zahtjev na utvrđenje prava vlasništva (suvlasništva) na predmetnoj pokretnini, jer će samo u tom slučaju, u situaciji djelomičnog uspjeha stranaka u sporu, biti moguće na relevantan način ostvariti procesne pretpostavke za pružanje tražene pravne zaštite u ovršnom postupku koji će eventualno slijediti iza ovog postupka, ili u eventualnom izvanparničnom postupku radi uređenja suvlasničkih odnosa između stranaka.
+
+Nadalje, u nastavku postupka prvostupanjski sud će između stranaka raspraviti sve, po njima iznijete, činjenične tvrdnje tijekom postupka, uključujući i žalbene tvrdnje, ponovno će provesti sve već provedene dokaze, te donijeti novu odluku o glavnoj stvari, uzimajući u obzir iznijeta činjenična i materijalnopravna shvaćanja ovog suda (pod pretpostavkom prethodnog procesnopravnog sređenja tužbenog (odnosno postavljanja protutužbenog) zahtjeva. Pri tome treba istaći da je, po ocjeni ovog suda, tužiteljica žalbom osnovano pobijala presudu u cijelosti, dakle i u odbijajujućem dijelu, jer se uz konkretne činjenične i materijalnopravne tvrdnje stranaka o predmetu spora može riješiti samo cjelovitom odlukom, dakle, odlukom koja se odnosi na cjeloviti predmet spora, predmetni automobil i pripadajuću dokumentaciju, pri čemu bi, za slučaj utvrđenja suvlasništva, bilo potrebno i definirati način vršenja suposjeda (a preporučljivo tražiti razvrgnuće takve suvlasničke zajednice).
+
+Novom odlukom o glavnoj stvari, prvostupanjski sud će odlučiti i o cjelokupnim troškovima postupka (čl.166.st.3. ZPP-a).
+
+U Varaždinu, dne 21.ožujka 2007.g.
+
+PREDSJEDNIK VIJEĆA:
+
+Dubravka Vinceković.v.r.
