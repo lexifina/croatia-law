@@ -1,0 +1,12 @@
+# Rev-62/2007-2, Vrhovni sud Republike Hrvatske, 23.5.2007.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9665b4aa-aa1b-4f86-9c72-6a2430330b57
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2007-05-23
+- Publication date on source: 2007-07-26
+- ECLI: ECLI:HR:VSRH:2007:2906
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
