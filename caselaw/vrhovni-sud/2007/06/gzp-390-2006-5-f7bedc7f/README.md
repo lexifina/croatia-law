@@ -1,0 +1,11 @@
+# Gzp-390/2006-5, Vrhovni sud Republike Hrvatske, 27.6.2007.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f7bedc7f-643c-40f6-ad03-38164511d278
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2007-06-27
+- Publication date on source: 2007-11-15
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
