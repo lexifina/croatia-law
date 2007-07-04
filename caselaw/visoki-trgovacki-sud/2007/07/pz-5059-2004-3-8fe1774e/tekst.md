@@ -1,0 +1,53 @@
+XLVII Pž-5059/04-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, u vijeću sastavljenom od sudaca Viktorije Lovrić, predsjednice vijeća, te mr. sc. Srđana Šimca i Branke Ćiraković, članova vijeća, u pravnoj stvari tužitelja L. U. S., Gat Sv. Duje 1, Split, protiv tuženika S.-M. T. A. d.d. Split, Boktuljin put b.b., kojeg zastupaju punomoćnici R. P. I. i V. Č., odvjetnici u Splitu, Domovinskog rata 29b, radi isplate iznosa od 48.547,75 kn, odlučujući o tuženikovoj žalbi protiv presude Trgovačkog suda u Splitu, poslovni broj IX P-3181/02 od 9. ožujka 2004., u sjednici vijeća održanoj 4. srpnja 2007.
+
+p r e s u d i o j e
+
+Odbija se tuženikova žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Splitu, poslovni broj IX P-3181/02 od 9. ožujka 2004.
+
+Obrazloženje
+
+Pobijanom presudom prvostupanjski sud je naložio tuženiku platiti tužitelju iznos od 48.547,75 kn zajedno sa zakonskim zateznim kamatama, kao i trošak u iznosu od 11.630,00 kn.
+
+U obrazloženju pobijane presude sud je naveo da je tužitelj od tuženika tražio plaćanje iznosa od 239.506,61 kn po osnovi lučkih pristojbi za upotrebu obale luke Split, za period od 1. lipnja 2001. do 31. siječnja 2002. Tuženikovi putnički brodovi su u tom periodu dolazili u luku radi ukrcaja i iskrcaja putnika, za što je tužitelj tuženiku ispostavio utužene račune, u skladu s Tarifom lučkih pristojbi. Tuženik je prigovarao tužbenom zahtjevu tvrdnjom da je dio računa platio, a dio tužitelju vratio zbog krivog obračuna. Svoj stav o nepravilnosti tužiteljevog obračuna, tuženik je obrazlagao time što mu je tužitelj obračunao lučke pristojbe u iznosu od 0,30 USD u kunskoj protuvrijednosti po ukrcanom i iskrcanom putniku, dok je drugom domaćem brodaru za to naplaćivao nižu naknadu u visini od 7% bruto cijene putničke karte na katamaranima, čime ga je doveo u neravnopravan položaj. Tuženik je osporavao i dio tužbenog zahtjeva po osnovi zakonskih zateznih kamata, smatrajući da tužitelj nije pravilno primijenio odredbu čl. 312. st. 1. Zakona o obveznim odnosima („Narodne novine“ broj 53/91, 73/91, 111/93, 3/94, 7/96, i 91/96; dalje: ZOO), jer je on prilikom plaćanja označio koju obvezu plaća. Tužitelj je kasnije svoj zahtjev uskladio s rezultatima provedenog knjigovodstvenog vještačenja, uzevši u obzir i tuženikovo djelomično plaćanje utuženog duga. Nakon provedenog dokaznog postupka, prvostupanjski sud je otklonio osnovanost tuženikovog prigovora utvrđenjem da je tužiteljev obračun lučkih pristojbi izrađen u skladu sa Tarifom lučkih pristojbi i naknada. Ocjenom vještačkog nalaza i mišljenja, prvostupanjski sud je zaključio da je utužena tražbina postavljena u skladu s brojem putnika po podacima Lučke kapetanije Split, te da je tuženik na isti način zatvarao svoj dug prema tužitelju. Primjenom odredbi čl. 463. i 27. ZOO-a, sud je tuženika obvezao platiti tužitelju iznos od 48.547,75 kn po osnovi neplaćenog dijela prvotno utuženih računa, sa zakonskim zateznim kamatama na pojedine iznose preostalih neplaćenih glavnica iz utuženih računa, za razdoblje od dospijeća pojedinog računa do isplate. Za dio glavnog duga koji je podmiren uplatom iznosa od 90.845,65 kn 19. svibnja 2003. i uplatom iznosa od 56.279,21 kn 14. siječnja 2004., tužitelju je dosuđena zatezna kamata na pojedinačne plaćene iznose, za razdoblja od dospijeća računa do izvršenog plaćanja. O trošku postupka sud je odlučio na temelju odredbi čl. 154. st. 1. i čl. 155. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01 i 117/03; dalje: ZPP).
+
+Protiv navedene presude žalbu je podnio tuženik zbog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 11. ZPP-a i pogrešne primjene materijalnog prava, s prijedlogom da ju ovaj sud preinači ili ukine i predmet vrati na ponovno suđenje.
+
+Obrazlažući žalbu, tuženik tvrdi da pobijana presuda ima nedostataka zbog kojih se ne može ispitati, jer sud nije naveo razloge o odlučnim činjenicama i takve odluke. Tuženik ponavlja svoje ranije tvrdnje, naročito onu prema kojoj je tužitelj drugom brodaru u istom periodu, za istu obvezu naplaćivao niži iznos od onog propisanog Tarifom. Žalitelj ne spori da su se ti povoljniji uvjeti počeli primjenjivati i na njega, ali tek zaključenjem Ugovora 20. siječnja 2003. Iako tužiteljevo Upravno vijeće može odobriti komercijalni popust u plaćanju tih naknada ako to ocijeni potrebnim s obzirom na promet i urednost plaćanja, stav je žalitelja kako je tužitelj već samim zaključenjem ugovora s Jadrolinijom Rijeka, zapravo izmijenio svoju Tarifu. Žalitelj je naglasio sadržaj odredbe čl. 27. ZOO-a te status i značaj lučkih uprava, dodajući kako je zaključenjem ugovora s J. R. pod povoljnijim uvjetima, tužitelj trebao iste uvjete primijeniti i na tuženika i za utuženo razdoblje, neovisno o tome što je takav ugovor (pod povoljnijim uvjetima), s tuženikom zaključen kasnije.
+
+Odgovarajući na tuženikove žalbene navode, tužitelj ih je osporio s pozivom na njegovu zakonsku mogućnost snižavanja Tarife, koja je realizirana prema J. R., a potom i prema tuženiku. Ovdje se nije radilo o komercijalnim popustima, već o olakšicama kojima se stimulira rad i razvoj prometa.
+
+Tuženikova žalba nije osnovana.
+
+Ispitujući pobijanu presudu na temelju odredbe čl. 365. st. 2. ZPP-a, u granicama dopuštenih žalbenih razloga, pazeći pritom po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz odredbe čl. 354. st. 2., t. 2., 4., 8., 9. i 11. ZPP-a, kao i na pravilnu primjenu materijalnog prava, ocijenjeno je kako je prvostupanjski sud pravilno i zakonito odlučio kada je tužiteljev zahtjev prihvatio. U postupku koji je prethodio donošenju pobijane presude, kao ni u pobijanoj odluci, ovaj sud nije našao bitne povrede odredaba parničnog postupka na koje pazi po službenoj dužnosti, pa tako ni one iz odredbe čl. 354. st. 2. t. 11. ZPP-a.
+
+Ocjena je ovog suda kako pobijana presuda suprotno žalbenim navodima, sadrži valjane razloge o odlučnim činjenicama.
+
+Iz izvedenih dokaza proizlazi kako je predmet ovog spora tužiteljev zahtjev za plaćanje lučkih pristojbi za period od 1. lipnja 2001. do 31. siječnja 2002. Utuženi iznos glavnog duga predstavlja razliku između iznosa lučke pristojbe za prijevoz putnika u domaćem lokalnom prometu u visini od 0,30 USD u kn (koliko je tužitelj fakturirao tuženiku po Tarifi lučkih pristojbi i naknada) i naplaćivanih 7% bruto cijene putničke karte na katamaranima (koliko je tužitelj za tu uslugu naplaćivao od drugog domaćeg brodara).
+
+Tuženikovo osporavanje tužbenog zahtjeva, koje ponavlja i svojim žalbenim navodima, u bitnome se svodi na tvrdnju da se samim tim što je u spornom periodu i za istu uslugu tužitelj naplaćivao drugom brodaru nižu naknadu, njena visina po sili zakona ima primijeniti i na tuženika. Njegov je stav i da mu takvo pravo pripada neovisno o tome što je s tužiteljem zaključio Ugovor pod istim uvjetima kao s drugim brodarom tek 20. siječnja 2003., a to iz razloga što je zaključenjem povoljnijeg ugovora sa drugim brodarom, tužitelj u naravi promijenio svoju Tarifu. Takve tuženikove navode ne prihvaća niti ovaj sud.
+
+Zakon o morskim lukama („Narodne novine“ broj 108/95, 6/96, 97/00; dalje: ZML) uređuje plaćanje lučkih pristojbi (čl. 47. i 48.). Osnovu njihove naplate propisuje ministar na prijedlog Upravnog vijeća lučke uprave (čl. 47. st. 2. ZML-a). Nadležni ministar pomorstva, prometa i veza, Pravilnikom o kriterijima za određivanje lučkih pristojbi od 23. srpnja 1998. („Narodne novine“ broj 104/98), propisao je kriterije za određivanje lučkih pristojbi u lukama otvorenim za javni promet i tako postavio kriterij naplate pristojbe za upotrebu obale za putničke brodove, u ukupnom broju ukrcanih i/ili iskrcanih putnika. Time su Upravna vijeća lučkih uprava obvezana u roku od 60 dana od dana stupanja na snagu tog akta, donijeti odluku o visini lučkih pristojbi. Nije sporno da je tužitelj postupio u skladu sa tim Pravilnikom i donio Tarifu o visini lučkih pristojbi i naknada.
+
+Pitanje je pripada li tuženiku pravo da mu tužitelj obračunava lučku pristojbu po uvjetima iz ugovora zaključenog između tužitelja i drugog brodara, ili je njegova obveza platiti lučke pristojbe u skladu s Tarifom lučkih pristojbi? Odgovor na ovo pitanje sadržan je u odgovoru na pitanje predstavlja li plaćanje lučkih pristojbi ispunjenje ugovorne obveze ili je to spisak vrijednosti javnih davanja čija se obveza plaćanja temelji na zakonu?
+
+Plaćanje lučkih pristojbi predstavlja zakonsku obvezu koja izvire iz činjenice korištenja luke od strane broda. Dakle, za nastanak takve obveze nije potrebno zaključivati poseban ugovor. Istina, određeni subjekti koji obavljaju neku djelatnost u općem interesu, obično u funkciji neke javne službe, obvezni su sklopiti ugovore sa zainteresiranim osobama, ako je to posebno propisano (čl. 27. ZOO-a). ZML kao lex specialis, ne određuje takvu obvezu. Ulaskom brodova u luku Split i njihovim zadržavanjem, nastala je tuženikova zakonska obveza platiti odgovarajuće lučke pristojbe (čl. 47. st. 2. ZML-a). Dakle, ovdje se ne radi o ugovornoj (ili izvanugovornoj) obvezi, već o obvezi utemeljenoj na Zakonu. Zato, činjenica što je tužitelj zaključio pisani Ugovor s drugim brodarom, ne može utjecati na tuženikovu zakonsku obvezu niti ga to može od nje osloboditi. Odatle i neosnovanost tuženikovih žalbenih navoda.
+
+Tužitelj je obračunao utuženi dug na temelju broja ukrcanih i iskrcanih putnika, dakle, po propisanom kriteriju. Podatke za izradu tog obračuna, tužitelju je dostavio sam tuženik, a njihovu točnost potvrdila Lučka kapetanija Split. Takve je pravno relevantne činjenice prvostupanjski sud pravilno utvrdio, a ocjenom izvedenih dokaza pravilno zaključio da je sporni obračun lučkih pristojbi sačinjen u skladu s važećom Tarifom lučkih pristojbi i naknada. Zato ni ovaj sud ne nalazi nepravilnosti u tužiteljevom obračunu tuženikovog duga za sporni period.
+
+U konkretnom slučaju nema mjesta primjeni odredbe čl. 463. ZOO-a kojom se reguliraju odnosi iz kupoprodajnog ugovora. Pozivanje prvostupanjskog suda na taj propis ne čini pobijanu presudu nezakonitom, zato što bi i primjenom odredbi čl. 47. i 48. ZML-a bila donesena jednaka odluka. Tuženik je osnovano obvezan i na plaćanje zakonskih zateznih kamata u skladu s odredbom čl. 277. st. 1. ZOO-a.
+
+Pravilna i zakonita je i odluka o troškovima postupka, kako po osnovi (čl. 154. st. 1. ZPP-a) tako i po visini (čl. 155. ZPP-a).
+
+Slijedom navedenog, tuženikova je žalba odbijena kao neosnovana i pobijana presuda potvrđena, na temelju odredbe čl. 368. ZPP-a.
+
+U Zagrebu 4. srpnja 2007.
+
+PREDSJEDNICA VIJEĆA
+
+VIKTORIJA LOVRIĆ v.r.
