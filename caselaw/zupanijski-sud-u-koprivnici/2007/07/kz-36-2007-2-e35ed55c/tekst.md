@@ -1,0 +1,59 @@
+Kž. 36/07-2.
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Koprivnici kao sud drugog stupnja, u vijeću sastavljenom od sudaca toga suda i to Dragutina Srečec kao predsjednika vijeća, te Krešimira Kraljic i Josipa Ivančević kao članova vijeća, uz sudjelovanje zapisničara Željke Guslov, u kaznenom predmetu protiv okrivljenika C. J., radi kaznenih djela iz čl. 200. st. 2. Kaznenog zakona (KZ-a), odlučujući povodom žalbe okrivljenika, izjavljene protiv presude Općinskog suda u Križevcima broj K. 116/06-35 od 12. prosinca 2006. godine, u nejavnoj sjednici vijeća održanoj dana 27. srpnja 2007. godine,
+
+p r e s u d i o j e
+
+Odbija se žalba okrivljenika C. J. kao neosnovana i potvrđuje se presuda Općinskog suda u Križevcima broj K. 116/06-35 od 12. prosinca 2006. godine.
+
+Obrazloženje
+
+Presudom Općinskog suda u Križevcima K. 116/06 od 12. prosinca 2006. godine okrivljenik C. J. proglašen je krivim za dva kaznena djela klevete, koja su činjenično i pravno opisana u izreci pobijane prvostupanjske presude i izrečena mu je jedinstvena novčana kazna u iznosu od 50 dnevnih dohodaka, što ukupno iznosi 7.100,00 kn. Određeno je da je okrivljenik dužan ovu novčanu kaznu platiti u roku 60 dana računajući od dana pravomoćnosti presude. Okrivljenik je dužan naknaditi trošak postupka u paušalnom iznosu od 300,00 kn te privatnim tužiteljima zajedno troškove kaznenog postupka u iznosu od 17.414,00 kn. Navedenom presudom okrivljenik C. J. oslobođen je od optužbe da bi počinio dva kaznena djela uvrede, koja su također činjenično i pravno opisana u izreci pobijane presude.
+
+Protiv ove presude žalbu je podnio okrivljenik po svom branitelju mr. sci. R. M. iz V. i to zbog pogrešno utvrđenog činjeničnog stanja i zbog povrede Kaznenog zakona. U žalbi je predloženo da se pobijana presuda ukine i predmet vrati na ponovni postupak prvostupanjskom sudu.
+
+Na žalbu okrivljenika podnijet je odgovor na žalbu po punomoćniku privatnih tužitelja odvjetnici L. J. – P. iz K. i u odgovoru na žalbu je predloženo da se žalba okrivljenika odbije kao neosnovana i da se potvrdi presuda prvostupanjskog suda.
+
+Žalba nije osnovana.
+
+Žalbeni osnov zbog pogrešno utvrđenog činjeničnog stanja žalitelj obrazlaže time da prepisana Informacija u knjizi ne završava njegovim imenom i prezimenom, kako to pogrešno zaključuje prvostupanjski sud, te da stavljanje sadržaja Informacije u objavljenu knjigu nije imalo za cilj klevetanje privatnih tužitelja.
+
+Sud prvog stupnja je potpuno i pravilno utvrdio činjenično stanje u provedenom postupku. U razlozima svoje presude prvostupanjski sud detaljno obrazlaže zbog čega zaključuje da je objavljivanjem Informacije u svojoj knjizi okrivljenik upravo imao namjeru prenijeti za privatne tužitelje neistinite činjenice, koje objektivno mogu škoditi njihovoj časti i ugledu. Prvostupanjski sud to detaljno obrazlaže u razlozima svoje presude i to na stranicama 7., 8. i 9. Da se izbjegne nepotrebno ponavljanje, potrebno je ukazati samo na neke odlučne činjenice.
+
+Već iz obrane okrivljenika proizlazi da je namjera objavljivanja knjige … bila ta da se čitatelji upoznaju s razvojem školstva u k. kraju K. županije. Ako se pažljivo pročita knjiga, onda je vidljivo da se doista iznose određeni povijesni dokumenti, analizira se razvoj školstva, ali na sasvim drugačiji način je prikazivan razvoj školstva u k. kraju od početka 2003. godine. Iz sadržaja spisa predmeta doista iz niza dokumenata proizlazi da je u to vrijeme došlo do poremećaja u odnosima između okrivljenika i privatnih tužitelja. Ovdje se neće sada posebno analizirati razlog nastupa poremećenih odnosa na relaciji okrivljenik i privatni tužitelji, ali doista nije sporno da je do poremećenih odnosa došlo, ti poremećeni odnosi su prezentirani i u lokalnim novinama u više navrata i to prije svega od strane okrivljenika. U takvoj situaciji kada okrivljenik, očito po nekoj svojoj ocjeni, smatra da načelnik Općine K., župan K. županije i predstojnica Ureda za državnu upravu rade osobno protiv njega ili protiv školstva na području Općine K., dolazi do objavljivanja ove knjige koje je autor okrivljenik, a koja nosi naslov … . To svakako treba imati u vidu, jer je to bitna činjenica, koju je pravilno cijenio i sud prvog stupnja. Naime, objavljivanje te knjige je uslijedilo upravo u takvim okolnostima kada već traje i medijski je ispoljeno nezadovoljstvo okrivljenika, kako svojim položajem, tako i položajem svoje supruge, a njegovo nezadovoljstvo se proteže i općenito na stanje u školstvu u Općini K. . Kao što je već navedeno, u početku sadržaja objavljene knjige doista se iznosi razvoj školstva u k. kraju, međutim sasvim drugačije je intoniran sadržaj knjige kada se obrađuju školske godine 2002. – 2004., a posebno je značajan sadržaj knjige od stranice 154. pa nadalje s podnaslovom «Suradnja sa lokalnim vlastima» i «Školska godina 2003/2004.». U tom dijelu knjige od stranice 154. do stranice 158. okrivljenik oštro polemizira sa ponašanjem načelnika Općine K., te županom K. županije. Nakon toga se dalje na nekoliko stranica ponovno iznose određeni događaji, da bi se onda ponovno na stranici 168. pa nadalje prenio sadržaj Informacije, koja je navodno sastavljena nakon raspuštanja školskog odbora. Iz sadržaja spisa proizlazi da se ta Informacija nalazi u spisu predmeta na listu 130-133, da je podijeljena novinarima na tiskovnoj konferenciji 12. svibnja 2004.g., a sastavljena je vezano uz raspuštanje školskog odbora i kampanje koju protiv OŠ K. vode župan J. F. i načelnik Općine K. M. K.. Također proizlazi da je tu informaciju sastavila 12. svibnja 2005. godine ravnateljica OŠ K., supruga okrivljenika, D. C.
+
+Pravilno je sud prvog stupnja uočio i ocijenio namjeru okrivljenika da se objavi sadržaj ove Informacije. Sud prvog stupnja je pravilno zaključio da je objavljivanje sadržaja ove Informacije u njegovoj knjizi učinjeno upravo u namjeri da prenese za privatne tužitelje nešto neistinito što objektivno može škoditi njihovoj časti i ugledu. Prije svega okrivljenik je znao, a i sam iznosi tu tvrdnju, da je ta Informacija već bila dostupna javnosti i nije ju trebalo ponovno spominjati, odnosno prezentirati javnosti. Inkriminirani sadržaj iz Informacije nije istinit i okrivljeniku je to svakako bilo poznato. Naime, tijekom postupka je utvrđeno da su primijenjene zakonske odredbe u vezi raspuštanja i formiranja školskog odbora te u vezi ukidanja ili određivanja dodataka od 20 % za otežane uvjete rada. Okrivljenik je znao da niti župan K. županije, a niti predstojnica državne uprave nisu nekim svojim nezakonitim radnjama učinili ono što se tvrdi u objavljenoj Informaciji, a koju je okrivljenik uvrstio u svoju knjigu. Ne samo da je okrivljenik tu Informaciju uvrstio u svoju knjigu, nego iznosi i svoje zaključke o tome da je bio nezakonit rad župana i predstojnice uprave.
+
+Upravo tekst koji je naveden u izreci pobijane presude je takvog sadržaja da doista objektivno može škoditi časti i ugledu privatnih tužitelja. Prenoseći za nekoga da stvara političku urotu neviđenog urotničkog djelovanja, da je župan raspustio školski odbor, da se radi o namještenoj političkoj igri da se školi nanese šteta, da je županova odluka vrhunac politikantske kampanje u koalicijskoj sprezi s M. Š., da intervencijom župana F. i predstojnice Š. je Osnovnoj školi K. uskraćen dodatak na plaću, da su se upravo njih dvoje dogovorili da naštete ovoj školi, itd. jasno upućuju da se radi o sadržaju koji doista objektivno šteti časti i ugledu privatnih tužitelja.
+
+Okrivljenik je osoba kojoj su jako dobro poznati zakonski propisi o školstvu, okrivljenik zna na koji način se sastavlja školski odbor, dobro mu je poznato koji sve uvjeti moraju postojati da bi se ostvario posebni dodatak na plaću, no očito je da to okrivljenik nije imao u vidu kada je upravo u namjeri klevetanja privatnih tužitelja objavio sadržaj te Informacije u svojoj knjizi. Ponovno se ističe da se čitanjem knjige stječe dojam da se okrivljenik ovakvim sadržajem svoje knjige obračunava s načelnikom Općine K., županom K. županije i predstojnicom državne uprave.
+
+Prema tome, pravilan je zaključak suda prvog stupnja da se ovdje radi o počinjenju kaznenog djela klevete iz čl. 200. st. 2. KZ-a. Dio sadržaja Informacije koja je navedena u izreci osuđujućeg dijela presude je prenošenje za neke osobe nečega što objektivno može škoditi časti i ugledu tih osoba, a kako je to objavljeno u knjizi koja je tiskana u 600 primjeraka i dostupna je javnosti, radi se o izvršenju kaznenog djela klevete iz čl. 200. st. 2. KZ-a.
+
+Prema tome, sud prvog stupnja je potpuno i pravilno utvrdio činjenično stanje i na tako utvrđeno činjenično stanje pravilno je primijenio Kazneni zakon kada je okrivljenika proglasio krivim za navedeno kazneno djelo.
+
+Žalitelj nadalje u svojoj žalbi tvrdi da je prvostupanjski sud povrijedio Kazneni zakon jer nije razmatrao primjenu odredbe čl. 203. KZ-a.
+
+Odredba čl. 203. KZ-a govori o razlozima koji isključuju protupravnost kod kaznenih djela protiv časti i ugleda, pa dakle i o razlozima isključenja protupravnosti za kazneno djelo iz čl. 200. st. 2. KZ-a. Sud prvog stupnja je pravilno ocijenio da se u konkretnom slučaju ne može primijeniti odredba čl. 203. KZ-a i tu svoju ocjenu je i obrazložio na stranici 8. pobijane presude. Tijekom postupka utvrđena je upravo ta namjera okrivljenika da objavljivanjem te Informacije prenese za privatne tužitelje nešto što je neistinito i što objektivno može škoditi njihovoj časti i ugledu. Kada postoji upravo takav cilj da se nešto objavi samo zbog toga da se naškodi nečijoj časti i ugledu, onda nema mjesta primjeni odredbi čl. 203. st. 1. KZ-a.
+
+Kada se objavljuju knjige ovakvog sadržaja u kojima se želi doista na jedan objektivni način prikazati razvoj određenog segmenta društvenog života u nekom kraju, onda treba koristiti istinite podatke ili se eventualno ograditi od nekog sadržaja čija istinitost se nije mogla provjeriti. Okrivljenik nije tako učinio, nego je velik dio objavljene knjige posvetio upravo sebi i svojoj supruzi, u situaciji kada je osobno došao u sukob s načelnikom općine, županom i predstojnicom Ureda državne uprave, koristi objavljivanje svoje knjige na način da u knjigu stavlja i neku Informaciju, koja doista nema nikakve veze s razvojem školstva, ali očito je da tu Informaciju objavljuje jer se u njoj iznose neistinite činjenice koje po svom sadržaju objektivno mogu škoditi časti i ugledu privatnih tužitelja. Htijući se ponovno obračunati s privatnim tužiteljima, okrivljenik stavlja u knjigu sadržaj te Informacije, a ne u namjeri da prikaže određene probleme u školstvu u Općini K., jer na te probleme je dovoljno ukazao na nekoliko stranica ranije prije objavljivanja inkriminiranog sadržaja Informacije.
+
+Prvostupanjski sud je dakle pravilno zaključio da u konkretnom slučaju nema mjesta primjeni odredbe čl. 203. st. 2. KZ-a.
+
+Temeljem čl. 382. Zakona o kaznenom postupku (dalje ZKP) ovaj drugostupanjski sud ispitao je pobijanu prvostupanjsku presudu i u odluci o kaznenoj sankciji. Ovaj sud smatra da je prvostupanjski sud pravilno odmjerio visinu novčane kazne okrivljeniku za kaznena djela koja je počinio. Okrivljenik je počinio dva kaznena djela iz čl. 200. st. 2. KZ-a i za oba kaznena djela izrečena mu je novčana kazna od 25 prosječnih dnevnih dohodaka, odnosno 3.550,00 kn, a jedinstvena novčana kazna odmjerena je u iznosu od 50 dnevnih dohodaka ili 7.100,00 kn. Visina novčane kazne primjerena je imovinskim prilikama okrivljenika te težini počinjenih kaznenih djela. Blažom novčanom kaznom ne bi bila ispunjena svrha kažnjavanja propisana odredbom čl. 50. KZ-a.
+
+Iz iznijetih razloga trebalo je žalbu okrivljenika odbiti kao neosnovanu, a temeljem čl. 387. ZKP-a.
+
+U Koprivnici, 27. srpnja 2007. godine
+
+Zapisničar:
+
+Predsjednik vijeća:
+
+Željka Guslov, v.r.
+
+Dragutin Srečec, v.r.
