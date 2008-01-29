@@ -1,0 +1,59 @@
+Broj: Kv-278/07.
+
+K-18/01.
+
+R J E Š E N J E
+
+Županijski sud u Vukovaru, u izvanraspravnom vijeću sastavljenom od sudaca toga suda: Milana Kojića kao predsjednika vijeća, te Zlate Sotirov i Nevenke Zeko, kao članova vijeća, uz sudjelovanje Melite Tandara, kao zapisničara, u kaznenom predmetu protiv osuđenog A. K., zbog kaznenog djela protiv života i tijela - ubojstvo, opisano i kažnjivo po čl. 90. Kaznenog zakona («NN», broj 110/97., 27/9., 50/00., 129/00., 51/01., 111/03., 190/03., 105/04., 84/05.,71/06. i 110/07.- nastavno: KZ) odlučujući o zahtjevu za obnovu kaznenog postupka izjavljenom po osuđenom A. K. putem branitelja mr. sc. L. M. iz O., na sjednici vijeća održanoj 29. siječnja 2008. godine, temeljem članka 410. stavak 1. Zakona o kaznenom postupku («NN», broj 110/97., 27/98., 58/99., 112/99., 58/02., 143/02., 115/06., nastavno: ZKP),
+
+r i j e š i o j e
+
+O d b i j a se zahtjev za obnovu kaznenog postupka osuđenog A. K..
+
+Obrazloženje
+
+Presudom Županijskog suda u Vukovaru broj K-18/01-141. od 07. ožujka 2003. godine osuđenik A. K. proglašen je krivim zbog kaznenog djela iz čl. 90. KZ-a te primjenom čl. 50., 56., 57. i 90. KZ-a osuđen je na kaznu zatvora u trajanju od 4 godine i 6 mjeseci. Temeljem čl. 63. KZ-a u izrečenu kaznu zatvora ima se uračunati vrijeme provedeno u pritvoru počevši od 04. 06. 2000. godine pa do 23. 08. 2000. godine.
+
+Temeljem čl. 80. KZ-a osuđeniku je izrečena sigurnosna mjera oduzimanja predmeta – džepni nož.
+
+Temeljem čl. 122. st. 1. ZKP-a osuđenik je obvezan da snosi trošak kaznenog postupka.
+
+Temeljem čl. 132. st. 1. i 2. ZKP-a oštećenik M. P. je upućen da imovinsko- pravni zahtjev može ostvarivati u parničnom postupku.
+
+Ova presuda Županijskog suda u Vukovaru je preinačena presudom Vrhovnog suda RH broj Kž-891/03-3. od 02. veljače 2005. godine, tako da se osuđenik A. K. zbog kaznenog djela iz čl. 90. KZ-a, za koje je proglašen krivim temeljem istog zakonskog propisa, osuđuje na kaznu zatvora u trajanju od 7 godina, u koju mu se temeljem čl. 63. st. 1. KZ-a uračunava vrijeme provedeno u pritvoru od 04. lipnja 2000. do 23. kolovoza 2000. godine, kao i vrijeme lišenja slobode prema rješenju istog suda broj Kž-71/05-03. od 02. veljače 2005. godine, o određivanju pritvora.
+
+Temeljem članka 405. stavak 1. točka 1. ZKP-a osuđenik A. K. putem branitelja podnio je zahtjev za obnovu kaznenog postupka, tvrdeći da se pravomoćna presuda Županijskog suda u Vukovaru broj K-18/01. od 07. ožujka 2003. godine temelji na lažnom iskazu svjedokinje R. J.. Svoju tvrdnju potkrjepljuje priloženom pravomoćnom presudom Općinskog suda u Vukovaru broj K-566/06. od 08. veljače 2007. godine protiv opt. R. J., koja je osuđena zbog kaznenog djela iz čl. 303. st. 3. u svezi st. 1. KZ-a zbog iskaza kojeg je dala 22. travnja 2002. godine na glavnoj raspravi u kaznenom predmetu protiv osuđ. A. K., a koji je suglasan iskazu iz istrage od 28. ožujka 2001. godine, gdje je izjavila: „Kada je prozor I. razbio „vanglom“, ja sam vidjela da je na sebi imao kožnu vindjaknu i iz unutrašnjeg džepa te vindjakne izvadio je nož i počeo njime prijetiti govoreći: „ Kurvo, zaklat ću i tebe i T.“.
+
+Županijski sud u Vukovaru je u presudi broj K18-01. utvrdio činjenično stanje prihvaćajući u cijelosti: sadržaj zapisnika o sekciji broj …. od 04. 06. 2000. godine, nalaz i mišljenje vještaka dr. M. M., nalaz vještaka Centra za krim. vještačenja … od 07. 09. 2000. godine iz kojeg proizlazi da je sa sigurnošću utvrđeno da tragovi krvi s oštrice preklopnog noža drvene drške ukupne dužine 20,5 cm, dužine oštrice 86,5 cm potječu od pok. I. P. i osumnjičenog A. K.. Trag krvi koji se nalazi na nožu – bajuneti ser. br. …, ukupne dužine 29,5 cm, dužine oštrice 18,5 cm potječe od krvi osumnjičenog A. K. i najvjerojatnije od krvi ženske osobe, ali sigurno ne potječe od krvi pok. I. P.. Sud je prihvatio sadržaj zapisnika o očevidu Kir-316/00., sadržaj zapisnika o pretrazi stana i drugih prostorija od 04. 06. 2000. i potvrdu o privremenom oduzimanju predmeta od 04. 06. 2000. godine, sadržaj zapisnika o pretrazi stana i drugih prostorija od 04. 06. 2000. godine i potvrdu o privremenom oduzimanju predmeta od 04. 06. 2000.godine, prihvatio je sadržaj povijesti bolesti OB V. za R. J., sadržaj kvantitativno-kemijske analize krvi za pok. I. P., sadržaj analize alkohola u krvi i mokraći za opt. A. K., analizu alkohola u krvi i mokraći za svjedokinju R. J., priloženi fotoelaborat, kao i nalaz i mišljenje dr. N. M., kao i izvod iz kaznene evidencije Ministarstva …. Sud je djelomično prihvatio obranu optuženika.
+
+Prvostupanjski sud je također prihvatio i iskaze svjedoka M. Š., K. M., I. N., i svjedokinje R. J. zvane E. jer je isti jasan, logičan, okolnosno uvjerljiv i potkrijepljen sadržajem činjenica utvrđenih zapisnikom o očevidu, medicinskom dokumentacijom o ozljedama.
+
+Iz iskaza R. J., kojega je dala na ročištu u istrazi 28. ožujka 2001. godine, a kod kojega je u cijelosti ostala na ročištu na glavnoj raspravi od 22. travnja 2002. godine, utvrđeno je da je ista živjela u kući na kraju sela, a koju joj je na raspolaganje dao M. Š.. U navedenoj kući nije bilo struje. Navedena svjedokinja je znala ići raditi kod drugih obitelji, a tako je radila i kod obitelji M. P.. Nedvojbena je činjenica da je ona „uhvatila“ I., tj. da je bila s istim u vezi. Popodne prije kritičnog događaja bila je u birtiji kod „F.“ te se tu upoznala i zbližila s T. (optuženim K.). Noću su došli u kuću koju je koristila, a vrata su bila zaključana. Plašila se da I. ne dođe, ali je čula I. glas koji je vikao i tražio da izađe van. I. je razbio prozor na navedenoj kući. Također je prihvaćeno da je I. svjedokinju tukao rukama i nogama dok je bila na zemlji, o čemu postoji medicinska dokumentacija. Vidjela je da se I. i T. jedan drugom „ suprotstavljaju“ te je čula pljuske. 10 – 15 minuta nakon što je vidjela da se I. i T. jedan drugom „suprotstavljaju“, stigao je T. do automobila te ju je na njezin prijedlog odvezao automobilom do Š.. Kod Š. su došli nešto iza 3 ujutro, a policija je po nju došla negdje oko 9,00 sati ujutro. Nije znala da je I. nastradao sve dok policija nije došla po nju. Dakle, ovo je dio iskaza svjedokinje R. J. koji je sud prihvatio.
+
+U istražnom postupku na zapisniku od 28. ožujka 2001. godine, a kod kojeg iskaza je ostala i na glavnoj raspravi od 22. travnja 2002. godine, R. J. je pored ostalog navela …. „ kada je prozor I. razbio „vanglom“, ja sam vidjela da je na sebi imao kožnu vindjaknu i iz unutrašnjeg džepa te vindjakne izvadio je nož i počeo njime prijetiti govoreći; „Kurvo, zaklat ću i tebe i T.……“, a kojim iskazom je počinila kazneno djelo iz čl. 303. st. 3. u svezi st. 1. KZ-a, a što je utvrđeno pravomoćnom presudom Općinskog suda u Vukovaru broj K-566/06. od 08. veljače 2007. godine.
+
+Dio iskaza optuženice (svjedokinje) R. J. za koji je presudom Općinskog suda u Vukovaru broj K-566/06. utvrđeno da predstavlja lažni iskaz, Županijski sud u Vukovaru, u presudi broj K-18/01. od 07. ožujka 2003. godine nije dio iskaza oštećenice kojemu je poklonjena vjera i na kojem je između ostalih dokaza utvrđeno činjenično stanje u kaznenom predmetu protiv osuđ. A. K.. Taj dio iskaza optuženice odnosi se na nebitne činjenice, tj. na činjenice koje nisu bile od odlučnog značaja za donošenje odluke - presude.
+
+Prvostupanjski sud je na temelju iskaza optuženice R. J. i ostalih dokaza koje je prihvatio utvrdio da je sukob između osuđ. A. K. i oštećenog I. P. nastao nakon što je oštećeni zatekao u kući R. J. istu s osuđenim K. te lupao prozore na kući pokušavajući izvući svjedokinju J., da bi tu ispred kuće nogama i rukama tukao svjedokinju J. ( što je vidio osuđeni K.). U sukobu koji je nastao iz naprijed navedenih razloga osuđeni je svojim nožem dužine oštrice 8,5 - 9 cm, zadao smrtonosnu ozljedu oštećenom I. P.. Inzistiranje obrane da osuđeni A. K. nije imao motiv za ubojstvo, iz naprijed navedenih razloga je irelevantno jer nedvojbena je činjenica da se osuđeni i oštećeni nisu poznavali i da osuđeni nije ranije znao i planirao da će doći do sukoba između njega i oštećenog P..
+
+Prvostupanjski sud je također iz iskaza R. J. zaključio da je I. razbio prozor na njezinoj kući i da je svjedokinju tukao rukama i nogama dok je bila na zemlji, o čemu postoji medicinska dokumentacija. Prvostupanjski sud je također iz iskaza optuženice prihvatio da su se I. (oštećeni) i T. (osuđenik) jedan drugom suprotstavili i da je čula pljuske. 10 -15 minuta nakon što je vidjela da se I. i T. jedan drugom suprotstavljaju, stigao je T. do automobila….. dakle, onaj dio iskaza optuženice koji je utvrđen presudom Općinskog suda u Vukovaru broj K-566/06. kao lažni iskaz, nije dio iskaza na kojem prvostupanjski sud (Županijski sud u Vukovaru) zasniva presudu kojom je osuđ. A. K. proglašen krivim i osuđen kaznom zatvora od 7 godina.
+
+Obnova postupka po čl. 405. st. 1. t. 1. ZKP-a je moguća ako su ispunjena dva uvjeta kumulativno. Mora postojati lažni iskaz svjedoka koji je u ovom slučaju ispunjen jer je svjedok – optuženica R. J. proglašena krivom za kazneno djelo iz čl. 303. st. 3. u svezi st. 1. KZ-a i da se presuda zasniva baš na tom lažnom iskazu, a koji uvjet nije ispunjen, jer je već naprijed navedeno na osnovi kojih sve materijalnih dokaza i čijih iskaza svjedoka se presuda Županijskog suda u Vukovaru (prvostupanjska presuda) temelji. Ta presuda se temelji i na djelomičnom iskazu svjedoka – optuženice R. J., ali onaj dio njezinog iskaza koji je presudom Općinskog suda u Vukovaru proglašen lažnim iskazom, ne odnosi se na bitne činjenice, a to je vidljivo i iz ocjene iskaza svjedokinje R. J. (list 18 presude Županijskog suda u Vukovaru K-18/01).
+
+Općinski sud u Vukovaru je optuženicu – svjedokinju R. J. proglasio krivom za dio iskaza koji upućuje da je ista vidjela da je oštećenik - I. P. imao na sebi vindjaknu i u džepu iste nož, a koji dio iskaza u presudi Županijskog suda u Vukovaru nije uzet kao utvrđen jer se radi o nebitnim činjenicama koje nisu bile od odlučnog značaja za donošenje odluke u kaznenom predmetu protiv optuženog A. K., i stoga je vijeće zaključilo da nema zakonskih uvjeta za obnovu postupka.
+
+Napominje se da je osuđenik A. K. putem branitelja odvjetnika mr. sc. L. M. podnio prvi put kaznenu prijavu protiv R. J. dana 20. 02. 2003. godine Općinskom državnom odvjetništvu u Vukovaru zbog kaznenog djela iz čl. 303. st. 1. i 3. KZ-a, koju je ODO u Vukovaru odbacio rješenjem od 18. travnja 2003. godine. Osuđenik Antun Knežević je dana 06. 05. 2003. godine podnio optužni prijedlog protiv opt. R. J. koji se postupak vodi kod Općinskog suda u Vukovaru broj K-227/03., u kojem je donesena oslobađajuća presuda protiv opt. R. J. zbog kaznenog djela iz čl. 303. st. 3. u svezi st. 1. KZ-a. Županijski sud u Vukovaru je u predmetu broj Kž-269/06. (K- 227/03) donio presudu kojom se optužba odbija jer je za isto kazneno djelo optuženica R. J. proglašena krivom u predmetu Općinskog suda u Vukovaru broj K-566/06. Optuženici R. J. je stavljeno na teret da je 28. 03. 2001. godine u Vukovaru dala iskaz pred istražnim sucem, a kod kojeg je ostala i na ročištu od 22. travnja 2002. godine u kaznenom predmetu protiv opt. A. K. zbog kaznenog djela iz čl. 90. KZ-a. U tom predmetu je optuženici stavljeno na teret da je dala više lažnih izjava u kaznenom predmetu protiv opt. A. K., i to 9 lažnih izjava, ali među njima nije i ova izjava za koju je u predmetu broj K-566/06. Općinskog suda u Vukovaru proglašena krivom i pravomoćno osuđena.
+
+Slijedom izloženog, temeljem odredaba članka 410. stavak 1. ZKP-a, odlučeno je kao u izrjeci rješenja.
+
+Vukovar, 29. siječnja 2008.
+
+Zapisničar
+
+Predsjednik vijeća
+
+Melita Tandara,v.r.
+
+Milan Kojić,v.r.
+
+PRAVNA POUKA: Protiv ove odluke nezadovoljna stranka ima pravo žalbe u roku od tri dana od primitka pismenog otpravka, s tim da se žalba podnosi pisano u tri istovjetna primjerka ovome sudu, a o žalbi odlučuje Vrhovni sud Republike Hrvatske u Zagrebu.
