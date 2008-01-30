@@ -1,0 +1,12 @@
+# I Kž-728/2007-5, Vrhovni sud Republike Hrvatske, 30.1.2008.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=194307a2-5a2a-4906-b1e8-19cb25a56e70
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2008-01-30
+- Publication date on source: 2008-04-09
+- ECLI: ECLI:HR:VSRH:2008:4866
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
