@@ -1,0 +1,75 @@
+REPUBLIKA HRVATSKA
+
+ŽUPANIJSKI SUD U VARAŽDINU
+
+Br oj: Gž.210/08-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Varaždinu u vijeću sastavljenom od sudaca toga suda Jadranke Majcen-Horvat, kao predsjednice vijeća, te Dubravke Vinceković i Damira Kontreca, kao članova vijeća, u pravnoj stvari tužiteljice V. B. iz N. M., zastupane po punomoćniku B. P., odvjetniku u V., protiv tužene SPECIJALNE BOLNICE ZA KRONIČNE BOLESTI N. M., zastupane po punomoćniku T. V., dipl. iur., radi poništenja odluke o otkazu ugovora o radu, a povodom žalbe tužene izjavljene protiv presude Općinskog suda u Novom Marofu od 03. prosinca 2007. g. broj P.207/07-14, u sjednici vijeća održanoj dana 25. veljače 2008. godine,
+
+p r e s u d i o j e :
+
+Žalba tužene odbija se kao neosnovana i potvrđuje se presuda Općinskog suda u Novom Marofu broj P.207/07-14 od 03. prosinca 2007. godine.
+
+Obrazloženje
+
+Pobijanom presudom u toč. I. izreke utvrđeno je da otkaz ugovora o radu sklopljen između stranaka 29. ožujka 1996. g., koji otkaz je tužena dala tužiteljici odlukom od 02. svibnja 2007. g., nije dopušten i da radni odnos tužiteljici nije prestao, pa je naloženo tuženoj da tužiteljicu vrati na radno mjestu voditelja računovodstva.
+
+Istom presudom u toč. II. izreke tužena je obvezana naknaditi tužiteljici trošak postupka u iznosu od 3.050,00 kn.
+
+Pravodobno izjavljenom žalbom tužena pobija navedenu presudu zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava, s prijedlogom da se „njezina žalba usvoji ili predmet vrati prvostupanjskom sudu na ponovno odlučivanje“.
+
+Na žalbu tužene nije odgovoreno.
+
+Žalba tužene nije osnovana.
+
+Prvostupanjski sud je udovoljio tužbenom zahtjevu tužiteljice, utvrdivši odluku tužene o redovitom otkazu ugovora o radu uvjetovanom skrivljenim ponašanjem tužiteljice od 02. svibnja 2007. g., nedopuštenom, zaključivši na temelju ocjene provedenih dokaza da tužena nije izvršila svoju obvezu savjetovanja s radničkim vijećem prije donošenja odluke o otkazu, jer je u smislu odredbe čl. 153 st. 1 Zakona o radu (dalje: ZR) tužena bila ovlaštena otkazati tužiteljici ugovor o radu kao radnici starijoj od 55 godina (u vrijeme otkazivanja tužiteljica je bila stara 63 godine) samo uz prethodnu suglasnost radničkog vijeća, a iz očitovanja radničkog vijeća od 16. travnja 2007. g. u odnosu na namjeru otkazivanja ugovora o radu tužiteljici, ne proizlazi da se radničko vijeće suglasilo s otkazivanjem ugovora o radu, jer se sadržaj izjašnjenja radničkog vijeća, prema mišljenju prvostupanjskog suda, može tumačiti samo kao uskrata suglasnosti, pa je tužena bila u mogućnosti u roku od 15 dana od dana dostave izjave o uskrati suglasnosti (17. travnja 2007. g.) tražiti da tu suglasnost nadomjesti sudska ili arbitražna odluka, sukladno odredbi čl. 153 st. 3 ZR. Prvostupanjski sud ujedno zaključuje da je tužena u postupku prije otkazivanja ugovora o radu propustila postupiti u smislu odredbe čl. 117 st. 2 ZR, propustivši omogućiti tužiteljici da iznese svoju obranu, smatrajući da okolnost da je tužiteljica, prema tvrdnji tužene, na održanim radnim sastancima prije nego što je tužiteljici upućeno pismeno upozorenje na obveze iz radnog odnosa, bila usmeno opomenuta od strane ravnateljice, a i nakon pisanog upozorenja, na svoje radne obveze, ne predstavlja okolnost zbog koje ne bi bilo opravdano očekivati od tužene da tužiteljici omogući iznošenje obrane, niti navedenu okolnost prvostupanjski sud smatra odlučnom kraj činjenice da iz personalnih i materijalnih dokaza proizlazi da se primjedbe na rad tužiteljice odnose na vremensko razdoblje od 2002. do 2006. g., odnosno prije pisane opomene od 16. veljače 2007. g., a da iz niti jednog provedenog dokaza ne proizlazi da je tužiteljica nakon pisane opomene od 16. veljače 2007. g. bila pismeno upozorena na kršenje radnih obveza, bilo od strane ravnateljice, bilo od strane neposrednog rukovoditelja.
+
+Prvostupanjski sud također smatra da se razlozi otkazivanja ugovora o radu tužiteljici ne mogu smatrati opravdanim razlozima za otkaz, da se u obrazloženju odluke o otkazu navode općeniti razlozi, bez konkretizacije kršenja radnih obveza koje se tužiteljici stavljaju na teret, da napuštanje radnog mjesta za vrijeme radnog vremena pravilnikom tužene nije propisano kao kršenje obveza iz radnog odnosa, a da je kazneno djelo koje je tužiteljica počinila na štetu ravnateljice tužene počinjeno daleko prije nego što je tužiteljici upućeno pisano upozorenje.
+
+Stajalište prvostupanjskog suda o nedopuštenosti pobijane odluke o otkazu u cijelosti prihvaća pravilnim i ovaj sud, a njegova pravilnost nije dovedena u sumnju niti žalbenim navodima tužene.
+
+Pobijajući prvostupanjsku presudu iz žalbenog razloga pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava, tužena ukazuje u žalbi na činjenicu da je i nakon pisanog upozorenja tužiteljica nastavila kršiti obveze iz radnog odnosa i da je svakodnevno napuštala radno mjesto unatoč upozorenju nadređenih, pozivajući se na evidenciju izlazaka iz bolnice, priloženu u spisu, i iskaze svjedoka. Ukazujući na odredbu čl. 117 ZR, tužena ističe da je tužiteljica bila nazočna na dva sastanka na kojima su radnici upozoreni da ne smiju napuštati radno mjesto, da je tužiteljica učestalo usmeno upozoravana na odlaske s radnog mjesta i da je i pisanom opomenom upozorena na mogućnost otkaza za slučaj nastavka kršenja radnih obveza, zbog čega smatra da nije bilo opravdano očekivati od poslodavca da tužiteljicu još jednom pismeno ili usmeno upozorava na obveze iz radnog odnosa. Tužena u žalbi ustraje kod tvrdnje da je postupila u smislu odredaba čl. 124 i čl. 153 ZR i da je o namjeri otkazivanja ugovora o radu tužiteljici obavijestila radničko vijeće, da se u ranijim slučajevima radničko vijeće decidirano izjašnjavalo o davanju ili uskrati suglasnosti, a da u konkretnom slučaju radničko vijeće apelira na moralnoj gesti, pa smatra da radničko vijeće nije uskratilo suglasnost, posebno ukazujući na prvu rečenicu očitovanja radničkog vijeća, smatrajući da je njome dana suglasnost na otkaz, a u krajnjoj liniji, obzirom na način izjašnjavanja u ranijim slučajevima, smatra da se radničko vijeće, eventualno, nije očitovalo o namjeri poslodavca, u kojem slučaju je poslodavac, sukladno odredbi čl. 153 st. 2 ZR, mogao smatrati da je radničko vijeće suglasno s odlukom poslodavca.
+
+Tužena osporava i stajalište prvostupanjskog suda u odnosu na neopravdanost razloga za otkazivanje ugovora o radu, pozivajući se na sadržaj iskaza svjedoka saslušanih tijekom postupka iz kojih proizlazi da tužiteljica zbog posla nije imala potrebe napuštati radno mjesto, iz čega proizlazi da su njezini odlasci bili vezani uz privatne potrebe i da se moraju smatrati ranijim odlaskom s posla, koji u smislu odredbe čl. 51 Pravilnika o radu tužene predstavlja kršenje obveza iz radnog odnosa. Također smatra da i kazneno djelo u vezi s radnim odnosom predstavlja osobito tešku povredu radne obveze u smislu odredbe čl. 52 Pravilnika o radu tužene i da, bez obzira na činjenicu da se događaj zbog kojeg je tužiteljica proglašena krivom dogodio prije 20. ožujka 2006. g., odnosno više od godinu dana prije donošenja pobijane odluke o otkazu, kazneni postupak protiv tužiteljice pravomoćno je okončan 27. ožujka 2007. g., a postupak otkazivanja ugovora o radu tužiteljici je uslijedio nakon toga.
+
+Žalbenim navodima tužene činjenično stanje na kojem je temeljena prvostupanjska presuda, nije dovedeno u sumnju, jer je prvostupanjski sud na temelju iscrpne i detaljne ocjene svih provedenih dokaza u dovoljnoj mjeri raspravio i utvrdio sve relevantne činjenice, pa činjenični supstrat na kojem je temeljena prvostupanjska presuda i ovaj sud u cijelosti prihvaća pravilnim.
+
+Žalbeni navodi tužene svode se na osporavanje ocjene dokaza izvršene po prvostupanjskom sudu i na osnovi nje utvrđenog činjeničnog stanja, pri čemu tužena u žalbi iznosi vlastitu interpretaciju i ocjenu provedenih dokaza, iznoseći pojedine tvrdnje u odnosu na postojanje određenih činjenica koje, prema tvrdnji tužene, ukazuju na drugačije činjeničnog stanje od onog utvrđenog po prvostupanjskom sudu, koje tvrdnje prema ocjeni ovoga suda predstavljaju subjektivni prikaz sadržaja dokaza provedenih tijekom prvostupanjskog postupka koji nema objektivnog uporišta u sadržaju postupka.
+
+Tuženu valja upozoriti da relevantne činjenice prvostupanjski sud utvrđuje prema svom uvjerenju, na osnovi savjesne i brižljive ocjene svakog dokaza zasebno i svih dokaza zajedno, odnosno na temelju rezultata cjelokupnog postupka, pri čemu je stečeno uvjerenje u odnosu na ocjenu provedenih dokaza, dužan opravdati uvjerljivim i logičnim razlozima, kako bi se moglo provjeriti da li ocjena provedenih dokaza izvršena po sudu prvoga stupnja ima pravnu i činjeničnu osnovu.
+
+Kako je prvostupanjski sud, po ocjeni ovoga suda, bitne činjenice o kojima ovisi ocjena nedopuštenosti pobijane odluke o otkazu, utvrdio na način određen odredbom čl. 8 Zakona o parničnom postupku (dalje: ZPP) i kako, suprotno takvoj ocjeni provedenih dokaza, analiza i interpretacija dokaza provedenih tijekom postupka izvršena po tuženoj u žalbi, nema uporišta u provedenim dokazima, to se niti interpretacija iskaza svjedoka i osobni zaključci tužene u odnosu na postojanje određenih činjenica, ne mogu prihvatiti utemeljenim, jer se radi očigledno o subjektivnom iznošenju mišljenja tužene u vezi pravilnosti zaključaka prvostupanjskog suda, koje mišljenje objektivno nema uporišta u sadržaju prvostupanjskog postupka, odnosno u načinu ocjene provedenih dokaza prvostupanjskog suda i na osnovi nje utvrđenih relevantnih činjenica.
+
+Valja ukazati da je u smislu odredbe čl. 124 ZR namjeru da otkaže određeni ugovor o radu poslodavac dužan priopćiti radničkom vijeću, te je dužan o toj odluci savjetovati se s radničkim vijećem, u slučaju, na način i pod uvjetima propisanim Zakona o radu.
+
+Prema odredbi čl. 152 st. 1 ZR prije donošenja odluke važne za položaj radnika, poslodavac se mora s radničkim vijećem savjetovati o namjeravanoj odluci, te mora radničkom vijeću priopćiti podatke važne za donošenje odluke o sagledavanje njezina utjecaja na položaj radnika, a prema st. 2 iste odredbe, važnim odlukama, o kojima je poslodavac dužan se savjetovati sa radničkim vijećem, smatra se i odluka o otkazu ugovora o radu.
+
+Prema odredbi čl. 153 st. 1 ZR poslodavac može samo uz prethodnu suglasnost radničkog vijeća donijeti odluku, između ostalog o otkazu radniku starijem od 60 godina (muškarac), odnosno 55 godina (žena).
+
+Imajući u vidu sadržaj citirane odredbe čl. 153 st. 1 ZR, mora se zaključiti da je otkaz ugovora o radu radnici starijoj od 55 godina dopušten samo uz obavezu suodlučivanja s radničkim vijećem, pa, dakle, uskrata suglasnosti radničkog vijeća, onemogućuje donošenje valjane odluke o otkazu, jer u tom slučaju poslodavac može, sukladno odredbi čl. 153 st. 3 ZR, u roku od 15 dana od dana dostave izjave o uskrati suglasnosti tražiti da tu suglasnost nadomjesti sudska ili arbitražna odluka.
+
+To, dakle, znači da se radnici starijoj od 55 godina može otkazati ugovor o radu ako se radničko vijeće prethodno suglasi s otkazom ili ako se u roku od 8 dana od dana kada je poslodavac zahtijevao tu suglasnost, ne izjasni o davanju suglasnosti, obzirom da u tom slučaju nastupa zakonska presumpcija da je radničko vijeće suglasno s odlukom poslodavca.
+
+Tijekom postupka nije bila sporna činjenica da je tužena, prije donošenja odluke o redovitom otkazu ugovora o radu tužiteljici, uputila dopis radničkom vijeću 11. travnja 2007. g. obavještavajući ga o namjeri otkazivanja ugovora o radu tužiteljici.
+
+Bez obzira na djelomično nejasan i kontradiktoran sadržaj navedene obavijesti tužene, radničko vijeće je dostavilo poslodavcu svoje očitovanje od 16. travnja 2007. g. u odnosu na namjeru otkazivanja ugovora o radu tužiteljici, koje se, obzirom na njegov sadržaj, može i mora smatrati jedino uskratom suglasnosti.
+
+Činjenica da radničko vijeće u uvodu očitovanja navodi da „nema namjeru pobijati krivnju radnice utvrđenu pravomoćnom sudskom presudom“, ne može se, protivno žalbenoj tvrdnji tužene, smatrati suglasnošću na otkaz ugovora o radu, jer se radi isključivo o očitovanju radničkog vijeća u odnosu na sadržaj pravomoćne kaznene presude kojom je tužiteljica proglašena krivom. Međutim, iz daljnjeg sadržaja očitovanja radničkog vijeća koje, ukazujući na dugogodišnji staž tužiteljice i činjenicu da je godinama bila na čelu jedne službe i generacije mladih uvodila u posao, moli ravnateljicu da povuče namjeravani izvanredni (?) otkaz ugovora o radu, apelirajući na moralnoj gesti, obzirom da je tužiteljici ozbiljno narušeno zdravlje, pa da joj se omogući rad do odlaska u mirovinu radi ostvarenja materijalnih prava, može se zaključiti da radničko vijeće nije suglasno s otkazivanjem ugovora o radu tužiteljici, pa se, bez obzira na način izjašnjavanja radničkog vijeća, njihovo očitovanje mora tumačiti kao uskrata suglasnosti.
+
+Stoga se način na koji tužena tumači očitovanje radničkog vijeća ne može prihvatiti osnovanim, jer tužena prvu rečenicu očitovanja radničkog vijeća izvlači iz konteksta, ne sagledavajući cjelovito sadržaj njihovog izjašnjenja, koje se i po ocjeni ovoga suda mora smatrati uskratom suglasnosti na otkaz, zbog čega niti primjena odredbe čl. 153 st. 2 ZR u konkretnom slučaju ne dolazi u obzir.
+
+Kako je odluka poslodavca donesena protivno odredbama Zakona o radu o obvezi savjetovanja sa radničkim vijećem, ništava, sukladno odredbi čl. 152 st. 11 ZR, prvostupanjski sud je, na temelju činjeničnih utvrđenja koja žalbenim navodima tužene nisu dovedena u sumnju, pravilno primijenio materijalno pravo udovoljivši zahtjevu tužiteljice za utvrđenje nedopuštenom pobijane odluke o otkazu.
+
+Kako je, dakle, pobijana odluka tužene ništava u smislu odredbe čl. 152 st. 11 ZR, obzirom na činjenicu da je odluka o otkazu donesena bez prethodne suglasnosti radničkog vijeća, okolnosti vezane uz eventualni propust tužene u odnosu na omogućavanje tužiteljici prava na iznošenje obrane u smislu čl. 117 st. 2 ZR, kao i postojanje ili nepostojanje opravdanih razloga za otkaz ugovora o radu, ne mogu imati nikakav značaj u odnosu na ocjenu nedopuštenosti pobijane odluke o otkazu.
+
+Stoga i ovaj sud smatra, ne upuštajući se u ocjenu opravdanosti ili neopravdanosti razloga za otkazivanje ugovora o radu i postupanje ili nepostupanje tužene u smislu odredbe čl. 117 st. 2 ZR, da je prvostupanjski sud pravilnom primjenom odredbe čl. 152 st. 11 ZR osnovano udovoljio tužbenom zahtjevu tužiteljice.
+
+Obzirom na navedeno, ovaj sud ne nalazi osnovanim niti jedan od žalbenih razloga zbog kojih tužena pobija prvostupanjsku presudu, pa je valjalo žalbu tužene kao neosnovanu odbiti i potvrditi presudu prvostupanjskog suda temeljem odredbe čl. 368 st. 1 ZPP-a, uključujući i odluku o troškovima postupka koju je prvostupanjski sud pravilno temeljio na odredbi čl. 154 st. 1 ZPP-a i iscrpno je obrazložio. U Varaždinu, 25. veljače 2008. godine.
+
+PREDSJEDNIK VIJEĆA:
+
+Jadranka Majcen-Horvat, v. r.
