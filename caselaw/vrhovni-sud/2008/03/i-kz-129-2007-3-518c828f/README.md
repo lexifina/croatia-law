@@ -1,0 +1,12 @@
+# I Kž-129/2007-3, Vrhovni sud Republike Hrvatske, 25.3.2008.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=518c828f-e8bf-4ea0-921b-dfb0c7c353ae
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2008-03-25
+- Publication date on source: 2008-09-23
+- ECLI: ECLI:HR:VSRH:2008:1671
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
