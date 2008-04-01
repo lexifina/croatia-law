@@ -1,0 +1,12 @@
+# I Kž-839/2007-5, Vrhovni sud Republike Hrvatske, 1.4.2008.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5654b6fc-3eb3-4fd5-8389-e7a94bb3029e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2008-04-01
+- Publication date on source: 2008-09-23
+- ECLI: ECLI:HR:VSRH:2008:150
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
