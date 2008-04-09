@@ -1,0 +1,57 @@
+Broj: Gž.116/08-2
+
+R J E Š E N J E
+
+Županijski sud u Varaždinu, u vijeću sastavljenom od sudaca toga suda Damira Kontreca, kao predsjednika vijeća, te Zlatka Lodete i Dijane Hofer, kao članova vijeća, u pravnoj stvari tužiteljice A. B. iz I., zastupane po punomoćniku K. H., odvjetniku iz V., protiv tuženika S. B. iz V., zastupanog po punomoćniku T. C., odvjetniku iz V., radi isplate, povodom žalbe tuženika, protiv presude Općinskog suda u Ivancu od 21.studenog 2007.g. br.P.294/06-17, vijeća održanoj dana 09.travnja 2008.g.
+
+r i j e š i o j e :
+
+Prihvaća se žalba tuženika, ukida se presuda Općinskog suda u Ivancu br.P.294/06-17 od 21.studenog 2007.g. u pobijanom dosuđujućem dijelu, stavak I izreke, te se u tom, ukinutom dijelu, predmet vraća istom sudu na ponovno suđenje, te se predmet ustupa Općinskom sudu u Varaždinu, kao stvarno i mjesno nadležnom sudu, radi održavanja nove glavne rasprave.
+
+U nepobijanom, odbijajućem dijelu, stavak II izreke, navedena presuda ostaje neizmijenjena.
+
+Obrazloženje
+
+Pobijanim dosuđujućim dijelom prvostupanjske presude, stavak I, naloženo je tuženiku isplatiti tužiteljici ukupan iznos od 30.428,98 kn, uz zakonsku zateznu kamatu na mjesečne iznose od po 490,79 kn u razdoblju od 1.studenog 2001.g. do 15.prosinca 2006.g., time da zatezna kamata započinje teći na svaki pojedini mjesečni iznos desetog u mjesecu za tekući mjesec, te iznosi 18% godišnje za razdoblje od 10.11.2001.g. do 30.06.2002.g., a 15% godišnje za razdoblje od 1.07.2002.g. do isplate, te teče do isplate, a tuženik je obvezan tužiteljici naknaditi i parnični trošak u iznosu od 2.540,07 kn, u roku od 15 dana. Nepobijanim dijelom stavka II izreke presude, odbijen je dio tužbenog zahtjeva tužiteljice za isplatu (daljnjeg) iznosa od 490,79 kn uz zakonsku zateznu kamatu po stopi od 15% godišnje, tekućom od 10.studenog 2006.g. do isplate.
+
+Pravovremeno podnesenom žalbom tuženik pobija prvostupanjsku presudu u em dijelu iz svih zakonskih žalbenih razloga navedenih čl.353.st.1. Zakona dosuđujuć
+
+o parničnom postupku (dalje ZPP), uz prijedlog da drugostupanjski sud prihvati žalbu tuženika, preinači pobijanu presudu i odbije tužbeni zahtjev tužiteljice.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba tuženika je osnovana.
+
+U ovom predmetu tužiteljica je A. B. iz I., …, a tuženik je S. B., čija je adresa, prema tužbi: I., …, ali je tužba, tuženiku dostavljena na njegovu novu (sadašnju) adresu u V., …, a tuženik je u odgovoru na tužbu prvenstveno istakao prigovor mjesne nenadležnosti Općinskog suda u Ivancu, jer je V. na području nadležnosti Općinskog suda u Varaždinu; tuženik je, uz odgovor na tužbu, dostavio presliku svoje osobne iskaznice, s adresom prebivališta: V., ….
+
+Prvostupanjski sud je, odlučujući o prigovoru mjesne nenadležnosti, na raspravi 11.prosinca 2006.g. donio rješenje kojim je odbio prigovor mjesne nenadležnosti, navodeći da će rješenje obrazložiti u odluci o glavnoj stvari.
+
+U odluci o glavnoj stvari prvostupanjski sud je naveo da je prigovor mjesne nenadležnosti odbio kao neosnovan temeljem odredbe čl.56. ZPP-a (NN.117/03), ocjenjujući da se radi o sporu o nekretninama, u koji spor spada i zahtjev za isplatu najamnine, te da se stoga radi o isključivoj nadležnosti općinskog suda nadležnog na području na kojem se nalazi nekretnina.
+
+U žalbi tuženik navodi da je predmet spora stjecanje bez osnove, u kojem sporu se primjenjuje pravilo o općoj mjesnoj nadležnosti, obzirom da je stjecanje bez osnove obveznopravni zahtjev.
+
+Pregledom tužbe jasno proizlazi da je tužiteljica podnijela zahtjev s naslova stjecanja bez osnove (u tužbi navodi da se tuženik neosnovano, na njen račun, obogatio), dok se najamnina spominje samo kao kriterij visine tužbenog zahtjeva.
+
+Stjecanje bez osnove regulirano je čl.210. do 219. Zakona o obveznim odnosima (NN.53/91; 73/91; 111/93; 3/94; 7/96; 91/96; 112/99; 88/01 – dalje ZOO), koji se na predmetni pravni odnos primjenjuje temeljem čl.1163. ZOO-a (NN.35/05). Za obveznopravne zahtjeve (na isplatu) ne može se primijeniti kriterij iz čl.56. ZPP-a, te se ne radi o sporu o pravu vlasništvu na nekretninama ili nekom stvarnom pravu na nekretninama (pa tako ni zakupnom ili najamnom odnosu na nekretnini visina najamnine primijenjena je samo kao kriterij za utvrđivanje visine naknade za stjecanje bez osnove). U tom smislu postoji opća mjesna nadležnost redovnog suda opće nadležnosti, dakle, nadležan je, prema mjestu prebivališta tuženika, u smislu odredbe čl.46.st.1. i čl.47.st.1. ZPP-a, Općinski sud u Varaždinu.
+
+Pogrešna odluka o mjesnoj nadležnosti prvostupanjskog suda, koja je unijeta u odluku o glavnoj stvari, a protiv koje se, kao u konkretnom slučaju, tuženik (stranka) žali, predstavlja bitnu povredu odredaba parničnog postupka iz čl. 354.st.3. ZPP-a, slijedom koje je, a temeljem čl.369.st.1. ZPP-a, ovaj sud ukinuo prvostupanjsku presudu i predmet ustupio mjesno i stvarno nadležnom prvostupanjskom sudu, Općinskom sudu u Varaždinu, radi održavanja nove glavne rasprave.
+
+Neovisno o naprijed iznijetom razlogu ukidanja prvostupanjske odluke, treba navesti i da je prvostupanjski sud dosuđujući dio prvostupanjske presude, kojim je tuženika obvezao na isplatu naknade tužiteljici za korištenje, po tuženiku, cijele nekretnine, dakle i tužiteljičinog suvlasničkog dijela od ½, u vrijeme dok su stranke bile stvarni i formalni suvlasnici nekretnine, utemeljio na činjenicama da je tuženik predmetni stan, u cijelosti, koristio u utuženom periodu, pri čemu je prvostupanjski sud izričito naveo da: „obzirom na odnose između stranaka volja napuštanja stana od strane tužiteljice nije od utjecaja na rješenje ovog spora između stranaka“. U daljnjem dijelu obrazloženja prvostupanjski sud navodi da su stranke bivši supružnici, te da se radi o relativno malom prostoru (radi se o stanu od 59,49 m2), gdje bi se stranke svakodnevno susretale, te da „po mišljenju ovog suda postoji opasnost od eventualno svakodnevnog verbalnog, a možda i fizičkog sukoba stranaka“, radi čega se, po mišljenju prvostupanjskog suda, ne može govoriti da je tužiteljica samovoljno napustila stan, nego da su je na to prisilile okolnosti, a naročito ponašanje tuženika u parničnom predmetu br. P.30/00. Nadalje, prvostupanjski sud navodi da nije od biti da li je tužiteljica mogla doći u taj stan ili ne.
+
+U žalbi tuženik navodi da prema čl.14. st.1.ZOVO-a suvlasnik ima pravo stvar posjedovati i njome se koristiti zajedno s drugim suvlasnicima, razmjerno svom suvlasničkom dijelu, ne povređujući prava drugih suvlasnika, time da je svaki suvlasnik u isključivom vršenju vlasničkih prava glede cijele stvari ograničen pravom drugih suvlasnika. Navodi da je tužiteljica, kao suvlasnica, u svako doba imala pravo na posjed cijelog stana, te na sudsku zaštitu tog prava, koje pravo je mogla štititi podizanjem posjedovne i vlasničke tužbe, a mogla se vratiti u stan u svako doba. Navodi da tužiteljica nema pravo na novčanu naknadu jer iz korištenja stana nije ubirana najamnina, a da nisu ispunjene pretpostavke odgovornosti za štetu, te da je mogla imati samo pravo na stvarnopravni, a ne i na obveznopravni zahtjev. Po ocjeni ovog suda, žalbenim navodima tuženik je doveo u sumnju i pravilnost činjeničnog i materijalnopravnog utemeljenja pobijane presude, jer, iako se tuženik u žalbi pogrešno poziva na primjedbu odredaba čl.14. ZOVO-a, koji se u konkretnom slučaju ne može primijeniti, jer je sada na snazi Zakon o vlasništvu i drugim stvarnim pravima (NN.91/96; 68/98; 137/99; 22/00; 73/00; 114/01; 79/06 – dalje ZV), koji, glede stvarnopravnih ovlaštenja suvlasnika na predmet spora u utuženom periodu, treba primijeniti, odnosno, koje odredbe treba imati u vidu. ZV u čl.36. regulira pojam suvlasništva, dok prava suvlasnika regulira čl.37.st.4. ZV-a i određuje da suvlasnik glede svog suvlasničkog dijela ima sve ovlasti koje pripadaju vlasniku, ako ih može izvršavati s obzirom na narav idealnog dijela. Ovlasti vlasnika regulirane su čl.30.st.1. i 2. ZV-a, kojim je propisano da vlasnik ima ovlast na određenoj stvari i s koristima od nje činiti što ga je volja, te da svakog drugog od toga isključi ako to nije protivno tuđim pravima ni zakonskim ograničenjima. U granicama tih prava vlasnik ima, među ostalim, pravo posjedovanja, uporabe, korištenja i raspolaganja svojom stvari. Prema tome, iz navedenih zakonskih odredbi proizlazi pravo suposjedovanja stranaka predmetnom nekretninom, odnosno u smislu odredbe čl.38.st.1. ZV-a svaki suvlasnik smije izvršavati ovlasti glede cijele stvari koje ima kao nositelj dijela prava vlasništva i bez suglasnosti ostalih suvlasnika, ako time ne vrijeđa prava ostalih suvlasnika.
+
+U navedenom smislu tuženik žalbenim navodima dovodi u sumnju pravilnost činjeničnog i materijalnopravnog utemeljenja pobijane presude, isticanjem svojih osnovanih činjeničnih navoda, ali pozivom na pogrešan materijalnopravni propis, jer je prvostupanjski sud, glede pravnog osnova dosuđenja naknade s naslova stjecanja bez osnove, zbog nekorištenja (nesuposjedovanja) stvari po tužiteljici, pošao od nepotpuno utemeljenog (u činjeničnom smislu) osnova, navodeći da je tužiteljica napustila stan zbog ponašanja tuženika u parničnom predmetu br.P.30/00, pri čemu uopće ne objašnjava koje je (odnosno kakvo) to ponašanje tuženika (bilo) u tom predmetu, i zbog čega je tužiteljica, zbog tako nedefiniranog ponašanja tuženika, morala napustiti stan. Nadalje, prvostupanjski sud, isto tako bez isticanja logičke osnove za to, navodi da (za ishod spora) „nije od biti da li je tužiteljica mogla doći u taj stan ili ne“.
+
+Po ocjeni ovog suda, upravo su odlučne činjenice za eventualno dosuđenje naknade s naslova stjecanja bez osnove, da li je tuženik tužiteljicu protupravno isključio iz suposjeda predmetne nekretnine, ili nije, jer ukoliko je ona bila u mogućnosti vršiti suposjed nekretnine neposredno ili sporazumno odrediti drugačiji način suposjedovanja predmetne nekretnine, tada ne bi bile niti ispunjene pretpostavke za dosuđenje naknade po toj osnovi, jer u protivnom bi trebalo zaključiti da je tužiteljica mogla vršiti svoje pravo suposjeda, a temeljem svog ranijeg suvlasništva na suposjed odnosno na posjed predmetnog stana bio je ovlašten i tuženik, i to u mjeri u kojoj posjed može vršiti i vlasnik stana, ali time da ne vrijeđa suvlasnička (suposjedovna) prava tužiteljice. Dakle, odlučno je da li je tuženik svojim postupcima izravno ili neizravno isključio tužiteljicu iz suposjeda predmetne nekretnine u spornom periodu, a o tim odlučnim činjeničnim pitanjima prvostupanjski sud u obrazloženju presude nije dao nikakav odgovor, radi čega su ostvareni i žalbeni razlozi pogrešno ili nepotpuno utvrđenog činjeničnog stanja, i, za sada, pogrešne primjene materijalnog prava.
+
+Radi navedenoga, ovaj sud je temeljem čl.369.st.1. i čl. 370.st.1. ZPP-a ukinuo pobijanu presudu, time da je temeljem odredbe čl.369.st.1. ZPP-a ustupio predmet nadležnom sudu radi održavanja nove glavne rasprave.
+
+U ponovnom postupku stvarno i mjesno nadležan sud ponovno će raspraviti predmet spora, provesti sve potrebne dokaze, utvrditi sve relevantne činjenice, uzimajući u obzir iznijeta činjenična i materijalnopravna shvaćanja ovog suda, te će nakon toga donijeti novu odluku o glavnoj stvari, kojom će odlučiti i o cjelokupnim troškovima postupka (čl.166.st.3. ZPP-a).
+
+U nepobijanom odbijajućem dijelu, st.II izreke, navedena presuda ostala je neizmijenjena.
+
+U Varaždinu, dne 09.travnja 2008.g.
+
+PREDSJEDNIK VIJEĆA:
+
+Damir Kontrec.v.r.
