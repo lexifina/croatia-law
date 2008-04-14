@@ -1,0 +1,1 @@
+Gž-522/2008-2, Županijski sud u Varaždinu, 14.4.2008.
