@@ -1,0 +1,51 @@
+Broj: Uzp 188/08-5
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu po sucu Đuri Sessi, u pravnoj stvari predlagateljice S. K. iz Z. K., kojoj je punomoćnik za prijem pismena Z. K. iz Z., protiv protustranke Republike Hrvatske, koju zastupa Državno odvjetništvo Republike Hrvatske, Građansko-upravni odjel, radi zaštite prava na suđenje u razumnom roku, rješavajući o zahtjevu predlagateljice od 17. lipnja 2008., dana 31. listopada 2008.,
+
+r i j e š i o j e:
+
+I. Određuje se predlagateljici S. K. primjerena naknada zbog povrede prava na suđenje u razumnom roku u iznosu od 5.100,00 (pettisućasto) kuna.
+
+II. Nalaže se Republici Hrvatskoj isplatiti primjerenu naknadu iz točke I. izreke ovog rješenja u roku od 3 (tri) mjeseca od dana podnošenja zahtjeva stranke Ministarstvu financija Republike Hrvatske za njezinu isplatu.
+
+Obrazloženje
+
+Predlagateljica je 17. lipnja 2008. podnijela Vrhovnom sudu Republike Hrvatske zahtjev za zaštitu prava na suđenje u razumnom roku u kojem navodi da Upravni sud Republike Hrvatske do dana podnošenja zahtjeva nije donio odluku u predmetu koji se pred tim sudom vodi pod poslovnim brojem Us-7163/05.
+
+Zahtjev je osnovan.
+
+Prema odredbi članka 27. stavka 1. Zakona o sudovima ("Narodne novine" broj 150/05, 16/07 i 113/08, dalje: ZS) stranka u sudskom postupku koja smatra da nadležni sud nije odlučio u razumnom roku o njezinom pravu ili obvezi ili o sumnji ili optužbi za kažnjivo djelo, može neposredno višem sudu uputiti zahtjev za zaštitu prava na suđenje u razumnom roku, dok je odredbom iz stavka 2. navedenog članka propisano da će o zahtjevu koji se odnosi na postupak koji je u tijeku pred Upravnim sudom Republike Hrvatske odlučiti Vrhovni sud Republike Hrvatske.
+
+U provedenom postupku Vrhovni sud Republike Hrvatske je na temelju navoda predlagateljice u zahtjevu, pribavljene preslike spisa Upravnog suda Republike Hrvatske poslovni broj Us-7163/05 i očitovanja Upravnog suda od 25. rujna 2008. utvrdio slijedeće činjenice odlučne za ocjenu osnovanosti predmetnog zahtjeva.
+
+Predlagateljica je 14. srpnja 2005. podnijela tužbu Upravnom sudu Republike Hrvatske protiv rješenja Hrvatskog zavoda za mirovinsko osiguranje, Središnje službe u Zagrebu klasa: 140-03/05-01/OB, ur.broj: 341-99-05/3-05/3655 od 8. lipnja 2005.
+
+Rješenjem Upravnog suda Republike Hrvatske od 20. srpnja 2005. tuženo tijelo je pozvano da dostavi odgovor na tužbu sa spisom predmeta.
+
+Odgovor na tužbu sa spisom predmeta tuženog tijela je zaprimljen 7. rujna 2005.
+
+Dana 20. srpnja 2006. zaprimljena je požurnica predlagateljice.
+
+Upravni sud Republike Hrvatske je rješenjem broj Us-7163/05-4 od 30. travnja 2008. tužbu predlagateljice odbacio.
+
+Dopisom od 26. lipnja 2008. sud je zatražio od Ministarstava pravosuđa da rješenje dostavi predlagateljici diplomatskim putem, a potvrda o uručenju još nije vraćena sudu.
+
+Pravno relevantno razdoblje odlučno kod ocjene pripada li predlagateljici pravo na zaštitu prava na suđenje u razumnom roku u ovom slučaju teče od dana podnošenja tužbe 14. srpnja 2005. i traje do 31. listopada 2008. kao dana donošenja odluke o zahtjevu predlagateljice što ukupno iznosi 3 (tri) godine, 3 (tri) mjeseca i 17 (sedamnaest) dana.
+
+Prema ocjeni ovog suda ne radi se o složenom predmetu koja okolnost bi eventualno mogla opravdati duljinu trajanja postupka, a niti je predlagateljica svojim ponašanjem doprinijela duljini trajanja predmetnog sudskog postupka.
+
+Slijedom navedenog, Vrhovni sud Republike Hrvatske ocjenjuje da je zbog duljine trajanja postupka pred Upravnim sudom Republike Hrvatske došlo do povrede prava na suđenje u razumnom roku zajamčenog odredbom članka 29. stavka 1. Ustava Republike Hrvatske ("Narodne novine" broj 41/01-pročišćeni tekst, 55/01-ispravak) posebno imajući na umu potpunu neaktivnost suda od 7. rujna 2005. do 30. travnja 2008.
+
+Visinu naknade (5.100,00 kn) Vrhovni sud Republike Hrvatske je odredio uzimajući u obzir sve navedene okolnosti, a uvažavajući pri tom i gospodarske prilike u Republici Hrvatskoj.
+
+Stoga je, temeljem odredbe iz članka 28. ZS-a, valjalo prihvatiti zahtjev predlagateljice te odlučiti kao u izreci ovog rješenja.
+
+U Zagrebu, 31. listopada 2008.
+
+SUDAC:
+
+Đuro Sessa, v.r.
