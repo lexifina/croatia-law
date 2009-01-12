@@ -1,0 +1,59 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Kzp 53/08-6
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu po sucu tog suda mr. sc. Branku Brkiću, uz sudjelovanje sudske savjetnice Martine Slunjski kao zapisničara, u pravnoj stvari predlagatelja D. F. iz Š., kojeg zastupa punomoćnik S. R., odvjetnik iz V., protiv protustranke Republike Hrvatske, koju zastupa Državno odvjetništvo Republike Hrvatske, Građansko- upravni odjel, zbog povrede prava na suđenje u razumnom roku, dana 12. siječnja 2009.,
+
+r i j e š i o j e:
+
+I. Prihvaća se zahtjev predlagatelja D. F. te mu se određuje primjerena naknada zbog povrede prava na suđenje u razumnom roku u iznosu 2.000,00 kuna (slovima: dvijetisuće kuna i nula lipa).
+
+II. Nalaže se Republici Hrvatskoj isplatiti primjerenu naknadu iz točke I. izreke ovog rješenja u roku 3 (tri) mjeseca od dana podnošenja zahtjeva predlagatelja Ministarstvu … Republike Hrvatske za njezinu isplatu.
+
+Obrazloženje
+
+Kod ovog je suda 12. studenoga 2008. zaprimljen zahtjev predlagatelja D. F., podnesen putem punomoćnika S. R., odvjetnika iz V., na temelju članka 27. Zakona o sudovima („Narodne novine“ broj 150/05., 16/07. i 113/08. – dalje u tekstu: ZS), za zaštitu prava na suđenje u razumnom roku. Zahtjev se odnosi na prekršajni postupak koji se prema navodima zahtjeva pred Visokim prekršajnim sudom Republike Hrvatske vodi pod brojem Gž-5416/07, povodom žalbe predlagatelja u svojstvu okrivljenika, protiv rješenja Prekršajnog suda u Belom Manastiru od 11. listopada 2007. broj II-G-117/06, a kojom je predlagatelj proglašen krivim zbog prekršaja iz članka 30. stavak 1., članak 10. stavak 3. i članka 13. stavak 1., sve u svezi s člankom 81. stavak 3. Zakona o slatkovodnom ribarstvu („Narodne novine“ broj 106/01., 174/04., 7/03., 10/05. – ispravak i 49/05. – pročišćeni tekst – dalje u tekstu: ZSR). U zahtjevu se navodi da bez obzira na broj predmeta koji se nalaze pred sudovima, navedeno ne može opravdati vremensko razdoblje kroz koje sud prvog stupnja nije izradio odluku te neaktivnost drugostupanjskog suda, a što je u konačnici rezultiralo činjenicom da u trenutku podnošenja ovog zahtjeva postupak traje dvije godine, šest mjeseci i pet dana. Pri tome osobito valja imati na umu odredbu članka 72. stavak 3. ZSR-a o hitnosti postupka. Slijedom navedenog, predlagatelj smatra da mu je takvim postupanjem sudova povrijeđeno pravo na suđenje u razumnom roku. Stoga predlaže da se Visokom prekršajnom sudu Republike Hrvatske naloži da u predmetu koji se pred tim sudom vodi pod brojem Gž- 5416/07 donese odluku u najkraćem mogućem roku, ali ne duljem od tri mjeseca, a njemu da se odredi primjerena naknada zbog povrede prava na suđenje u razumnom roku i to u iznosu ne manjem od 8.000,00 kuna.
+
+Postupajući povodom zahtjeva predlagatelja, Vrhovni sud Republike Hrvatske zatražio je očitovanje Visokog prekršajnog suda Republike Hrvatske na navode zahtjeva. Traženo očitovanje, zajedno s preslikama spisa Visokog prekršajnog suda Republike Hrvatske broj Gž-5416/07 te Prekršajnog suda u Belom Manastiru broj II-G-117/06 zaprimljeno je kod ovog suda 10. prosinca 2008. Navedeno je izvješće, zajedno s predlagateljevim zahtjevom, proslijeđeno Državnom odvjetništvu Republike Hrvatske na očitovanje koje se, do dana donošenja ovog rješenja, nije očitovalo o osnovanosti zahtjeva predlagatelja.
+
+Na temelju pribavljenog izvješća, imajući na umu činjenice relevantne za odlučivanje o povredi prava predlagatelja na suđenje u razumnom roku, zajamčenog člankom 29. stavak 1. Ustava Republike Hrvatske („Narodne novine“ broj 41/01. – pročišćeni tekst, 55/01. – ispravak – dalje u tekstu: Ustav), Vrhovni sud Republike Hrvatske je utvrdio da je 9. svibnja 2006. kod Prekršajnog suda u Belom Manastiru zaprimljen zahtjev za pokretanje prekršajnog postupka Zajednice … B., protiv predlagatelja D. F., zbog prekršaja iz članka 30. stavak 1., članka 10. stavak 3. i članka 13. stavak 1. ZSR-a, kažnjivih po članku 81. stavak 1. točke 6. i 3. ZSR-a. Rješenjem Prekršajnog suda u Belom Manastiru od 10. svibnja 2006. od predlagatelja su u predmetnom postupku privremeno oduzeti do pravomoćnog okončanja postupka alati i pribor za ribolov. Protiv tog je rješenja predlagatelj putem branitelja (ovdje punomoćnika) S. R., odvjetnika iz V. podnio žalbu koju je Visoki prekršajni sud Republike Hrvatske rješenjem od 24. svibnja 2006. broj IR-139/06 odbio kao neosnovanu.
+
+Sud prvog stupnja u predmetnom je postupku prvu glavnu raspravu odredio za 5. rujna 2006. No, ova rasprava nije održana jer je predlagatelj odselio s adrese kojom je sud raspolagao, a njegov punomoćnik je u vrijeme slanja poziva koristio godišnji odmor. Zatražena je terenska provjera adrese predlagatelja, utvrđena je njegova adresa te je u narednom razdoblju od šest mjeseci u pet navrata određena glavna rasprava (30. listopada 2006., 16. studenoga 2006., 12. prosinca 2006., 29. siječnja 2007. i 23. ožujka 2007.), koja je 23. ožujka 2007. zaključena. Prekršajni sud u Belom Manastiru je rješenje kojim je predlagatelj proglašen krivim zbog prekršaja za koje se tereti izradio 11. listopada 2007., a sukladno priloženim preslikama dostavnica, predlagatelj i njegov punomoćnik navedeno su rješenje primili 16. listopada 2007. Predlagatelj je putem novoizabranog branitelja M. U., odvjetnika iz Z. protiv tog rješenja 26. listopada 2007. podnio žalbu te je predmet 29. listopada 2007. povodom žalbe otpremljen Visokom prekršajnom sudu Republike Hrvatske. Kod tog je suda zaprimljen 2. studenoga 2007., a na sjednici održanoj 27. studenoga 2008. doneseno je rješenje pod brojem Gž-5416/07 kojim se obustavlja postupak zbog nastupanja zastare prekršajnog gonjenja. U trenutku donošenja ovog rješenja predlagatelj još nije primio odluku suda drugog stupnja.
+
+Zahtjev predlagatelja je osnovan.
+
+Odredbom članka 27. stavak 1. ZS-a propisano je da stranka u sudskom postupku koja smatra da nadležni sud nije odlučio u razumnom roku o njezinom pravu ili obvezi ili o sumnji ili optužbi za kažnjivo djelo, može neposredno višem sudu uputiti zahtjev za zaštitu prava na suđenje u razumnom roku. Iz navedenog proizlazi da se zaštita prava na suđenje u razumnom roku može ostvariti samo u postupku koji je u tijeku pred nadležnim sudom i u kojem se meritorno odlučuje o predlagateljevu pravu ili obvezi građanskopravne prirode ili sumnji ili optužbi protiv njega za kažnjivo djelo, jer samo u toj situaciji pravo predlagatelja na suđenje u razumnom roku može biti povrijeđeno.
+
+Budući da iz podataka u spisu proizlazi da je predmetni prekršajni postupak u trenutku zaprimanja zahtjeva iz članka 27. stavak 1. ZS-a bio u tijeku, kao i da predlagatelj u tom postupku ima svojstvo okrivljenika, to su ispunjene pretpostavke za podnošenje zahtjeva za zaštitu prava na suđenje u razumnom roku. Pravno relevantno razdoblje započelo je danom podnošenja zahtjeva za pokretanje prekršajnog postupka protiv predlagatelja, odnosno 9. svibnja 2006. S obzirom na to da se u konkretnoj situaciji kao kraj pravno relevantnog razdoblja uzima datum donošenja odluke o zahtjevu predlagatelja zbog zaštite prava na suđenje u razumnom roku (predlagatelj u trenutku donošenja ove odluke nema saznanja o odluci suda drugog stupnja povodom njegove žalbe), kao kraj tog razdoblja valja uzeti datum 12. siječnja 2009. Stoga pravno relevantno razdoblje traje 2 (dvije) godine, 8 (osam) mjeseci i 3 (tri) dana. Osim neobavještavanja suda o promjeni adrese na početku postupka, nije utvrđen drugi doprinos predlagatelja duljini trajanja ovog razdoblja.
+
+Tijekom tog razdoblja šest puta je određena glavna rasprava i samo jednom nije održana (predlagatelju se nije mogao uručiti poziv jer je odselio s adrese). Prva glavna rasprava određena je u roku četiri mjeseca od pokretanja postupka, s time da je u tom razdoblju doneseno rješenje o privremenom oduzimanju predmeta, kao i drugostupanjsko rješenje povodom žalbe protiv navedenog rješenja. U daljnjem razdoblju šest mjeseci i 18 dana od termina prve glavne rasprave određeno je i održano ukupno pet glavnih rasprava te je u konačnici deset mjeseci i 18 dana od pokretanja postupka glavna rasprava zaključena. U ih šest mjeseci i 19 dana sud je izradio pisani otpravak prvostupanjskog rješenja koje sljedeć
+
+su u roku pet dana primili i predlagatelj i njegov punomoćnik. Dakle, prvostupanjska odluka donesena je jednu godinu, pet mjeseci i dva dana od pokretanja postupka. U roku dva tjedna od dostavljanja rješenja kojim je predlagatelj proglašen krivim, predmet je povodom žalbe protiv tog rješenja otpremljen Visokom prekršajnom sudu Republike Hrvatske na nadležno odlučivanje. Ovaj je sud rješenje drugog stupnja donio jednu godinu i 25 dana od zaprimanja spisa povodom žalbe, odnosno dvije godine, šest mjeseci i 22 dana od pokretanja postupka. U razdoblju tijekom kojeg se predmet nalazio kod suda drugog stupnja, nastupila je zastara prekršajnog gonjenja (šest mjeseci nakon zaprimanja predmeta na sudu).
+
+Iz ovakve dinamike postupanja Prekršajnog suda u Belom Manastiru i Visokog prekršajnog suda Republike Hrvatske proizlazi da je u pravno relevantnom razdoblju u duljini 2 (dvije) godine, 8 (osam) mjeseci i 3 (tri) dana, postupak bio u zastoju pred sudom prvog stupnja nešto više od šest mjeseci (šest mjeseci i 19 dana) što se odnosi na vrijeme od zaključenja glavne rasprave do izrade odluke (u ostalom dijelu postupka ne uočavaju se zastoji u radu suda, već naprotiv, efikasno i ažurno postupanje sukladno načelu koncentracije i ekonomičnosti postupka) te pred sudom drugog stupnja nešto više od jedne godine (jedna godina i 25 dana) u kojem je razdoblju nastupila zastara. Prema tome, više od polovine pravno relevantnog razdoblja (jedna godina, sedam mjeseci i 14 dana) postupak je bio u zastoju. Tu posebno valja istaknuti da je predmet sudu drugog stupnja dostavljen šest mjeseci prije nastupa zastare, a što po ocjeni Vrhovnog suda Republike Hrvatske, s obzirom na prirodu i složenost postupka, predstavlja razumno vrijeme za donošenje drugostupanjske odluke.
+
+Stoga je zbog izloženog postupanja sudova došlo je do neopravdanih zastoja u radu, zbog čega Vrhovni sud Republike Hrvatske ocjenjuje da duljina trajanja ovog sudskog postupka ukazuje na to da je predlagatelju povrijeđeno pravo na suđenje u razumnom roku, zajamčeno odredbom članka 29. stavak 1. Ustava. Ovo osobito stoga što se u konkretnoj situaciji sukladno odredbi članka 72. stavak 3. ZSR-a radi o hitnom postupku.
+
+Određujući visinu naknade primjerene povredi prava na suđenje u razumnom roku koju predlagatelj trpi neefikasnim postupanjem Prekršajnog suda u Belom Manastiru i Visokog prekršajnog suda Republike Hrvatske, Vrhovni sud Republike Hrvatske uzeo je u obzir duljinu trajanja pravno relevantnog razdoblja u kojem su donesene prvostupanjska i drugostupanjska odluka, a posebno okolnost da je postupak bio u zastoju jednu godinu sedam mjeseci i 14 dana, kao i težinu i složenost predmeta. Prilikom odluke o visini naknade valjalo je uzeti u obzir i sasvim mali doprinos predlagatelja duljini postupka (u roku jednog mjeseca utvrđena je njegova adresa o čijoj promjeni nije obavijestio sud, iako je znao da se protiv njega vodi predmetni postupak), kao i značaj koji je vođenje predmetnog postupka imalo na njegova druga prava i obveze. S obzirom na navedeno, a imajući na umu ukupne gospodarske i socijalne prilike u Republici Hrvatskoj, ovaj sud ocjenjuje da naknada primjerena povredi prava na suđenje u razumno roku koji predlagatelj trpi iznosi 2.000,00 kuna.
+
+Slijedom svega navedenog, valjalo je zahtjev predlagatelja D. F. prihvatiti i na temelju članka 28. stavak 1. ZS-a riješiti kao u izreci ovog rješenja.
+
+U Zagrebu 12. siječnja 2009.
+
+Zapisničar:
+
+Sudac:
+
+Martina Slunjski, v.r.
+
+mr. sc. Branko Brkić, v.r.
+
+Pouka o pravnom lijeku:
+
+Protiv ovog rješenja nije dopuštena žalba, ali se može pokrenuti ustavna tužba (članak 28. stavak 3. ZS-a).
