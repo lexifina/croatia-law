@@ -1,0 +1,1 @@
+Gzp-1238/2009-6, Vrhovni sud Republike Hrvatske, 15.2.2009.
