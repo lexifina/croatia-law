@@ -1,0 +1,127 @@
+Broj: Gzp 1507/08-4
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Vrhovni sud Republike Hrvatske, po sucu Aleksandru Peruzoviću, u pravnoj stvari predlagatelja H. Š. iz D., protiv protustranke Republike Hrvatske, koju zastupa Državno odvjetništvo Republike Hrvatske (Građansko-upravni odjel), radi zaštite prava na suđenje u razumnom roku, rješavajući o zahtjevu predlagatelja upućenom 29. listopada 2008, dana 19. ožujka 2009,
+
+r i j e š i o j e:
+
+I. Županijski sud u Dubrovniku je dužan donijeti odluku u predmetu koji se vodi pred tim sudom pod poslovnim brojem Gž-327/08 u roku od 3 (tri) mjeseca, računajući od dana dostave ovog rješenja.
+
+II. Predlagatelju H. Š. se određuje primjerena naknada zbog povrede prava na suđenje u razumnom roku u iznosu od 11.500,00 (jedanaesttisućaipetstotina) kuna.
+
+III. Nalaže se Republici Hrvatskoj isplatiti naknadu iz točke I. izreke ovog rješenja u roku od 3 (tri) mjeseca od dana podnošenja zahtjeva za njezinu isplatu Ministarstvu financija Republike Hrvatske.
+
+Obrazloženje
+
+Predlagatelj je 29. listopada 2008. uputio ovom sudu, temeljem čl. 27. Zakona o sudovima ("Narodne novine" broj 150/05, 16/07 i 113/08; dalje: ZS), zahtjev za zaštitu prava na suđenje u razumnom roku, smatrajući da mu je povrijeđeno pravo na suđenje u razumnom roku zbog dugog trajanja postupka koji se u vrijeme podnošenja zahtjeva vodio kod Županijskog suda u Dubrovniku pod poslovnim brojem Gž-327/08.
+
+Zahtjev je osnovan.
+
+U skladu s čl. 27. st. 1. ZS-a stranka u sudskom postupku koja smatra da nadležni sud nije odlučio u razumnom roku o njezinom pravu ili obvezi ili o sumnji ili optužbi za kažnjivo djelo, može neposredno višem sudu uputiti zahtjev za zaštitu prava na suđenje u razumnom roku.
+
+U provedenom postupku Vrhovni sud Republike Hrvatske je na temelju navoda predlagatelja iz zahtjeva, pribavljene preslike spisa Općinskog suda u Dubrovniku P-511/07 i očitovanja Županijskog suda u Dubrovniku, utvrdio sljedeće pravno relevantne činjenice za odlučivanje o povredi prava predlagatelja na suđenje u razumnom roku:
+
+- dana 19. prosinca 2003. predlagatelj H. Š. je kao tužitelj (uz druge tužitelje) podnio tužbu Općinskom sudu u Zagrebu protiv Hrvatske elektroprivrede d.d. Zagreb, radi isplate, koji predmet je, zajedno s drugim tužbama, ustupljen na rješavanje Općinskom sudu u Dubrovniku, gdje je primljen 07. srpnja 2004;
+
+- rješenjem od 06. listopada 2004. tužba je poslana tuženiku na odgovor;
+
+- podneskom od 22. listopada 2004. tuženik je odgovorio na tužbu;
+
+- dana 13. prosinca 2004. primljen je podnesak tužitelja kojim se očituju na navode tuženikovog odgovora na tužbu;
+
+- na ročištu 15. prosinca 2004. razdvojen je postupak nekoliko tužitelja (među kojima je i predlagatelj) u poseban spis koji je dobio broj Pz-938/04;
+
+- rješenjem od 10. siječnja 2005. pozvan je tuženik u roku od 8 dana dostaviti obračune o povećanju plaće za tužitelje;
+
+- rješenjem od 19. rujna 2005. određeno je izvesti dokaz vještačenjem po vještaku financijske struke, koji je obvezan u roku od 15 dana po primitku rješenja dostaviti nalaz i mišljenje, a tužiteljima je naloženo u roku od 8 dana uplatiti predujam za troškove vještačenja; to je rješenje otpremljeno 06. listopada 2005;
+
+- dana 11. studenog 2005. vještak je dostavio nalaz i mišljenje;
+
+- dana 14. studenog 2005. tužitelji su dostavili podnesak i dokaz o uplati predujma za troškove vještačenja;
+
+- rješenjem od 15. studenoga 2005, otpremljenim 03. siječnja 2006, određeno je ročište za 17. siječanj 2006, uz dostavu punomoćnicima stranaka nalaza i mišljenja;
+
+- ročište zakazano za 17. siječanj 2006. je odgođeno za 27. veljače 2006. jer je 16. siječnja 2006. primljen faksirani podnesak punomoćnika tužitelja kojim moli odgodu ročišta;
+
+- dana 18. siječnja 2006. primljen je tuženikov podnesak kojim prigovara na nalaz i mišljenje vještaka;
+
+- na ročištu 27. veljače 2006. naloženo je sudskom vještaku dopuniti nalaz i mišljenje u skladu s prigovorima stranaka;
+
+- dana 17. ožujka 2006. vještak je dostavio dopunu nalaza i mišljenja;
+
+- rješenjem od 13. travnja 2006, otpremljenim dan kasnije, zakazano je ročište za 15. svibnja 2006. te je istovremeno strankama otpremljena dopuna nalaza i mišljenja;
+
+- podneskom od 27. travnja 2006. tuženik ponovo prigovara nalazu i mišljenju vještaka;
+
+- na ročištu 15. svibnja 2006. punomoćnik tužitelja je predao u spis podnesak kojim specificira prethodno postavljeni tužbeni zahtjev u skladu s nalazom i mišljenjem vještaka, nakon čega je ročište odgođeno za 09. lipnja 2006. radi pozivanja vještaka;
+
+- podneskom od 24. svibnja 2006. vještak je opravdao nedolazak na ročište zakazano za 09. lipnja 2006. zbog ranije preuzetih obveza;
+
+- rješenjem od 30. svibnja 2006. ročište zakazano za 09. lipnja 2006. odgođeno je za 30. lipnja 2006;
+
+- ročište od 30. lipnja 2006. odgođeno je za 08. rujna 2006. jer u spisu nema dokaza da je tuženikov punomoćnik primio poziv;
+
+- na ročištu 08. rujna 2006. saslušan je vještak i zaključena glavna rasprava, a ročište za objavu odluke je zakazano za 15. rujan 2006;
+
+- na ročištu 15. rujna 2006. donesena je i objavljena presuda Pz-938/04;
+
+- pisani otpravak presude je punomoćnicima stranaka dostavljen 05, odnosno 09. listopada 2006;
+
+- dana 12. listopada 2006. je primljena žalba tuženika;
+
+- rješenjem Gž-34/07 od 08. ožujka 2007. Županijski sud u Dubrovniku, kao žalbeni sud, prihvaća žalbu i ukida presudu Pz-938/04 od 15. rujna 2006. u pobijanom dijelu; to je rješenje primljeno u Općinskom sudu u Dubrovniku 30. ožujka 2007. i otpremljeno punomoćnicima stranaka 03. travnja 2007; spis dobiva novi broj P-511/07;
+
+- rješenjem od 20. travnja 2007. je zakazano ročište za 21. svibanj 2007;
+
+- na ročištu 21. svibnja 2007. odlučeno je da će se vještaku naložiti dopuna nalaza i mišljenja, nakon čega je ročište odgođeno;
+
+- podneskom od 21. svibnja 2007. tuženik je dostavio podatke o iznosima koji bi u slučaju osnovanosti tužbenog zahtjeva pripadali tužiteljima;
+
+- rješenjem od 21. svibnja 2007. naloženo je vještaku dopuniti nalaz i mišljenje od 11. studenog 2005, a tužiteljima je naloženo uplatiti predujam u roku od 8 dana od primitka rješenja;
+
+- dana 27. lipnja 2007. vještak je dostavio dopunu nalaza i mišljenja;
+
+- rješenjem od 06. kolovoza 2007. zakazano je ročište za 10. rujan 2007;
+
+- ročište od 10. rujna 2007. je odgođeno za 27. rujan 2007. jer nije bilo potvrda o uručenju poziva punomoćnicima stranaka;
+
+- podneskom od 13. rujna 2007. tuženik prigovara nalazu i mišljenju vještaka;
+
+- ročište od 27. rujna 2007. je odgođeno za 09. studenog 2007. jer u spisu nema dokaza da je punomoćnik tuženika primio poziv;
+
+- na ročištu 09. studenog 2007. saslušan je vještak, te je glavna rasprava zaključena, a ročište za objavu presude je zakazano za 16. studenog 2007;
+
+- na ročištu 16. studenog 2007. je donesena i objavljena presuda P-511/07;
+
+- presuda je izrađena i otpremljena strankama 14. prosinca 2007;
+
+- dana 31. prosinca 2007. je primljena žalba tuženika protiv presude;
+
+- predmet je dostavljen na rješavanje Županijskom sudu u Dubrovniku 07. veljače 2008, te se i dalje vodi na tom sudu.
+
+Kao pravno relevantno razdoblje, odlučno za ocjenu pripada li predlagatelju pravo na zaštitu prava na suđenje u razumnom roku, u pravilu se smatra razdoblje od podnošenja tužbe pa do donošenja odluke povodom upućenog zahtjeva za zaštitom prava na suđenje u razumnom roku.
+
+U konkretnom je slučaju tužba podnesena 19. prosinca 2003, pa u tom slučaju pravno relevantno razdoblje za ocjenu osnovanosti zahtjeva predlagatelja teče do 19. ožujka 2009, kao dana donošenja odluke povodom zahtjeva predlagatelja za zaštitom prava na suđenje u razumnom roku, što ukupno iznosi 5 godina i 3 mjeseca.
+
+Prema ocjeni ovog suda, iako je Općinski sud u Dubrovniku u pravno relevantnom razdoblju postupao uglavnom ažurno zakazujući rasprave i provodeći dopune vještačenja te poduzimajući druge procesne aktivnosti koje su rezultirale donošenjem prvostupanjske meritorne odluke, to postupanje ipak nije bilo dovoljno učinkovito jer sud nije u dovoljnoj mjeri koncentrirao glavnu raspravu i nastojao je dovršiti na što manje ročišta (čl. 311. st. 2. Zakona o parničnom postupku; dalje: ZPP), bez odugovlačenja i sa što manje troškova (čl. 10. st. 1. ZPP-a).
+
+Osim toga, uočeno je razdoblje neaktivnosti od 10. siječnja do 06. listopada 2005. Nekoliko puta ročište nije moglo biti održano jer dostavnice za punomoćnike stranaka nisu bile u spisu. Sudu je tri puta trebalo oko mjesec dana da primljeni nalaz i mišljenje vještaka proslijedi strankama te još toliko da žalbu protiv prve presude (kasnije ukinute) proslijedi na odgovor. Također, dva puta sud nije odmah proslijedio podneske tuženika kojima on prigovara vještvu (podnesci od 18. siječnja i 27. travnja 2006.), čime na narednim ročištima vještak nije mogao biti pripremljen na davanje usmenog iskaza. Prvostupanjski je sud mogao uz dostavu strankama ukidnog drugostupanjskog rješenja (03. travnja 2007.) dostaviti i poziv na ročište (20. travnja 2007.). Županijski sud u Dubrovniku već preko godinu dana ne rješava po žalbi na presudu. Uslijed takvog postupanja sudova utvrđena duljina trajanja postupka ne zadovoljava zahtjev suđenja u razumnom roku.
+
+Postupak nije bio složen. Tužitelj (predlagatelj) je tražio isplatu novčanih iznosa iz radnog odnosa po pravilima kolektivnog ugovora.
+
+Predlagatelj nije u pravno relevantnoj mjeri pridonio duljini trajanja postupka. Samo je ročište zakazano za 17. siječanj 2006. na zahtjev tužitelja odgođeno za 27. veljače 2006. Slijedom navedenog, Vrhovni sud Republike Hrvatske ocjenjuje da je uslijed utvrđene duljine trajanja tijeka predmetnog sudskog postupka (5 godina i 3 mjeseca) i postupanja nadležnih sudova, predlagatelju povrijeđeno pravo na suđenje u razumnom roku, posebno uzevši u obzir da se radi o radnom sporu, za koji je propisana hitnost u postupanju i u vezi kojeg se od sudova očekuje posebno ažurno i ekspeditivno postupanje.
+
+Visinu primjerene novčane naknade zbog povrede prava na suđenje u razumnom roku ovaj je sud odmjerio u iznosu 11.500,00 kn, imajući u vidu sve relevantne okolnosti konkretnog slučaja, naročito vrstu postupka i prava koja se u tom postupku štite, uz istodobno uvažavanje gospodarskih prilika u Republici Hrvatskoj. Stoga je temeljem čl. 28. st. 1. i 2. ZS-a odlučeno kao u izreci ovog rješenja.
+
+U Zagrebu, 19. ožujka 2009.
+
+S U D A C
+
+Aleksandar Peruzović, v.r.
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja žalba nije dopuštena, ali se može podnijeti ustavna tužba.
