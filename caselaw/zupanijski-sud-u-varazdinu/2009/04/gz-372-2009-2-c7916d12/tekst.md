@@ -1,0 +1,61 @@
+Broj: Gž.372/09-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Varaždinu u vije ć u sastavljenom od sudaca toga suda Zlatka Lodete, kao predsjednika vije ć a, te Dubravke Vincekovi ć i Damira Kontreca, kao č lanova vije ć a, u pravnoj stvari tužitelja B. R. iz N. M., vlasnika obrta B. -R., zastupanog po punomo ć niku F. Š., odvjetniku u V., protiv tuženika C. V. d.d., zastupanog po punomo ć nici L. H., odvjetnici iz O. K., H. i U. u V., radi utvr đ enja i č inidbe, a povodom žalbe tužitelja izjavljene protiv presude Op ć inskog suda u Varaždinu od 16. lipnja 2006. g. broj P.234/05-15, ispravljene rješenjem istog suda broj P.234/05-20 od 23. velja č e 2009.g., u sjednici vije ć a održanoj dana 06. travnja 2009. g.
+
+p r e s u d i o j e :
+
+Žalba tužitelja odbija se kao neosnovana i potvr đ uje se presuda Op ć inskog suda u Varaždinu broj P.234/05-15 od 16. lipnja 2006. godine, ispravljena rješenjem istog suda br. P.234/05-20 od 23. velja č e 2009.g.
+
+Obrazloženje
+
+Pobijanom presudom u to č . I. izreke odbijen je tužbeni zahtjev tužitelja radi utvr đ enja da su bianco zadužnice br. Ov-7715/4 i Ov-7716/04 izdane od strane tužitelja i ovjerene po javnom bilježniku J. V. S. dana 15. lipnja 2004. g. ispunjene i predane na naplatu po tuženiku, prije ispunjenja uvjeta i protivno odredbi č l. 6 st. 4 al. 3 Ugovora br. 123/04 za asfaltiranje karting staze u N. M. od 16. lipnja 2004. g., a odbijen je i zahtjev tužitelja kojim traži da se naloži tuženiku da vrati tužitelju zadužnice br. Ov.7715/04 i Ov-7716/04, te da izvrši povrat napla ć enih sredstava po istim zadužnicama na žiro-ra č un tužitelja br… . kod R. A. d.d. Poslovnica V., kao i zahtjev za naknadu troškova postupka.
+
+Istom presudom u to č . II. izreke naloženo je tužitelju da tuženiku s osnove parni č nog troška isplati iznos od 67.732,40 kn.
+
+Rješenjem istog suda od 23. velja č e 2009.g. ispravljena je pobijana presuda u uvodu u odnosu na osobu tužitelja, protiv kojeg rješenja niti jedna od stranaka nije ulagala žalbu.
+
+Pravovremeno podnesenom žalbom tužitelj pobija prvostupanjsku presudu iz svih žalbenih razloga iz č l. 353 Zakona o parni č nom postupku, uz prijedlog da drugostupanjski sud preina č i pobijanu presudu na na č in da u cijelosti usvoji tužbeni zahtjev tužitelja, te obveže tuženika na snašanje parni č nih troškova.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba tužitelja je neosnovana.
+
+Pobijaju ć i prvostupanjsku presudu iz svih žalbenih razloga iz č l. 353 Zakona o parni č nom postupku (dalje: ZPP) tužitelj u žalbi u odnosu na žalbeni razlog bitne povrede odredaba parni č nog postupka iz č l. 354 st. 2 to č . 11 ZPP-a obrazlaže osnovanost navedenog žalbenog razloga samo tvrdnjom da svi provedeni dokazi upu ć uju na osnovanost tužbenog zahtjeva, ne navode ć i pri tome u č emu nalazi ostvarenje bitne povrede odredaba parni č nog postupka na koju se poziva u žalbi.
+
+Ispituju ć i obrazloženje prvostupanjske presude u smislu ocjene osnovanosti navedenog žalbenog razloga, ovaj sud nije našao nikakvih nedostataka na koje tužitelj ukazuje u žalbi, a zbog kojih se pravilnost i zakonitost prvostupanjske presude ne bi mogla ispitati, jer ovaj sud smatra, suprotno tvrdnjama tužitelja, da je prvostupanjski sud u obrazloženju opširno i detaljno obrazložio svoje stajalište u pogledu ocjene neosnovanosti tužbenog zahtjeva tužitelja, pri č emu se pozvao i na odgovaraju ć e materijalnopravne propise, zbog č ega navedena presuda nedvojbeno sadrži valjane i iscrpne razloge na kojima je temeljeno stajalište prvostupanjskog suda o neosnovanosti tužbenog zahtjeva tužitelja.
+
+Tako đ er, ispituju ć i prvostupanjsku presudu u smislu odredbe č l. 365 st. 2 ZPP-a ovaj sud je utvrdio da nije po č injena niti jedna od bitnih povreda odredaba parni č nog postupka iz č l. 354 st. 2 to č ., 2, 4, 8 i 9 ZPP-a, na koje bitne povrede ovaj sud pazi po službenoj dužnosti, zbog č ega žalbeni razlog bitne povrede odredaba parni č nog postupka ovaj sud nalazi u cijelosti neosnovanim.
+
+Isto tako, ovaj sud ne nalazi osnovanim niti žalbeni razlog pogrešno, odnosno nepotpuno utvr đ enog č injeni č nog stanja, jer je prvostupanjski sud tijekom postupka u dovoljnoj mjeri raspravio i utvrdio sve relevantne č injenice od kojih zavisi ocjena osnovanosti tužbenog zahtjeva tužitelja, a č injeni č ni supstrat na kojem je temeljena prvostupanjska presuda nije doveden u sumnju niti žalbenim navodima tužitelja.
+
+Prvostupanjski sud je na temelju ocjene provedenih dokaza utvrdio neosnovanim zahtjev tužitelja radi utvr đ enja da su bjanko zadužnice br.Ov- 7715/04 i Ov-7716/04 izdane od strane tužitelja i ovjerene po javnom bilježniku J. V. S. dana 15. lipnja 2004. g. ispunjene i predane na naplatu po tuženiku prije ispunjenja uvjeta i protivno odredbi č l. 6 st. 4 al. 3 Ugovora br. 123/04 za asfaltiranje karting staze u N. M. od 16. lipnja 2004. g., te da tužitelju ne pripada pravo na vra ć anje predmetnih zadužnica i povrat napla ć enih sredstava po istim zadužnicama na žiro-ra č un tužitelja, utvrdivši da iako nije izvršen okon č ani obra č un i ispostavljena okon č ana situacija, da tuženik kao izvoditelj radova nije trebao najaviti naplatu svog potraživanja od tužitelja kao naru č itelja radova, budu ć i zadužnica sukladno odredbama Ovršnog zakona (dalje: OZ) i to č l. 183a st. 1 i 2, ima u č inak pravomo ć nog rješenja o ovrsi, tim više što je i sam tužitelj sukladno odredbi č l. 120 Posebnih uzanci o gra đ enju bio ovlašten obaviti kona č ni obra č un i o tome obavijestiti tuženika, budu ć i da je odredbom č l. 15 Ugovora propisano da se ima smatrati da je primopredaja izvršena na dan po č etka korištenja ako je naru č itelj po č eo koristiti objekt prije primopredaje, a tijekom postupka je nesporno utvr đ eno da je po č etak korištenja predmeta ugovora – karting staze bio 04. srpnja 2004. g. Utvrdivši postojanje zakonske osnove, odnosno pravo tuženika da se naplati od tužitelja temeljem predmetnih bjanko zadužnica u smislu odredbe č l. 183a OZ-a, prvostupanjski sud je ocijenio da je tužbeni zahtjev tužitelja u cijelosti neosnovan.
+
+Stajališta prvostupanjskog suda u pogledu ocjene neosnovanosti tužbenog zahtjeva tužitelja u cijelosti prihva ć a pravilnim i ovaj sud, a njegova pravilnost nije dovedena u sumnju niti žalbenim navodima tužitelja.
+
+Osporavaju ć i stajalište prvostupanjskog suda u pogledu ocjene neosnovanosti zahtjeva tužitelja u žalbi isti č e da je tijekom postupka po prvostupanjskom sudu nedvojbeno utvr đ eno da nije izvršen okon č ani obra č un i ispostavljena kona č na situacija, što je po tužitelju ujedno jedino i temeljno pitanje ovog spora, zbog č ega smatra da tuženik nije mogao aktivirati sredstva osiguranja – zadužnice, prije ispostave situacije i proteka roka od 60 dana od njezine ispostave, a što je izri č ito navedeno u č l. 6 st. 4 al. 3 Ugovora. Naime, tužitelj smatra da se u konkretnom slu č aju radi o uvjetnoj i uvjetovanoj obvezi iz č l. 30 Ovršnog zakona, budu ć i da je njegova obveza uvjetovana prethodnom izradom okon č anog obra č una i ispostavom okon č ane situacije od strane tuženika, te protekom roka od 60 dana od ispostave te situacije, kao i da situaciju, koja po svojoj prirodi predstavlja ra č un, može ispostaviti jedino onaj koji je vršio radove, odnosno tuženik. Zbog navedenog, tužitelj smatra da obzirom na č injenicu da nije izvršen okon č ani obra č un ni sa č injena okon č ana situacija sukladno tom obra č unu da nema obveze, njezina dospije ć a ni prava na aktiviranje sredstava osiguranja pla ć anja, zbog č ega smatra da je sud prvog stupnja pogrešno primijenio materijalno pravo ocijenivši da je č injenica primopredaje objekta bitna za odlu č ivanje u ovom sporu.
+
+Žalbeni navodi tužitelja, prema ocjeni ovoga suda, bez ikakve su pravne i č injeni č ne osnove i nemaju nikakvog uporišta, kako u odredbama Posebnih uzanci o gra đ enju, tako i u Ovršnom zakonu koji u č l. 183a odre đ uje pravnu prirodu bjanko zadužnice.
+
+Naime, tužitelj je kao naru č itelj radova sa tuženikom kao izvoditeljem radova zaklju č io dana 16. lipnja 2004. g. Ugovor br. 123/4 (dalje: Ugovor) za izvo đ enje radova na asfaltiranju karting staze u N. M. u vezi č ega je tužitelj tuženiku predao dvije bianco zadužnice ovjerene po javnom bilježniku pod br. Ov-7715/04 i 7716/04, a radi osiguranja pla ć anja izvedenih radova. Predmetnim ugovorom tužitelj se obvezao tuženiku isplatiti beskamatni avans (u iznosu od 350.000,00 kn), te iznos od 450.000,00 kn (do 15. srpnja 2004. g.), a ostatak troškova izvo đ enja radova u roku od 60 dana od dana ispostave situacije. Tužiteljeva je tvrdnja da tuženik nije izvršio okon č ani obra č un i ispostavio okon č anu situaciju, a aktivirao je predmetne zadužnice i izvršio blokadu žiro-ra č una tužitelja. Budu ć i da nije izvršen kona č ni obra č un i ispostavljena kona č na situacija, tužitelj smatra da nije nastupio uvjet za naplatu u smislu odredbe č l. 30 OZ-a.
+
+Me đ utim, tužitelja valja upozoriti da je odredbom č l. 183a st. 1 OZ-a propisano da dužnik može ispravom na kojoj je javno ovjerovljen njegov potpis dati suglasnost da se radi naplate tražbine č iji ć e iznos biti naknadno upisan u ispravi, zaplijene svi njegovi ra č uni kod pravnih osoba koje obavljaju poslove platnog prometa, te da se nov č ana sredstva s tih ra č una, u skladu s njegovom izjavom sadržanom u toj ispravi, izravno s ra č una isplate vjerovniku koji je odre đ en u ispravi ili koji ć e naknadno biti u nju upisan (bjanko zadužnica). Stavkom 2 istog č lanka propisano je da ispravu iz st. 1 s naknadno upisanim iznosom tražbine i podacima o vjerovniku pravnoj osobi koja obavlja poslove platnog prometa dostavlja vjerovnik s u č incima dostave pravomo ć nog sudskog rješenja o ovrsi, neposredno u prijamnom uredu pravne osobe koja obavlja poslove platnog prometa, preporu č enom pošiljkom s povratnicom ili preko javnog bilježnika, te da se dostavom te isprave zapljenjuje tražbina po ra č unu i prenosi se na vjerovnika.
+
+Naime, bjanko zadužnica predstavlja instrument osiguranja pla ć anja, time da ista ima i ambivalentno svojstvo, tj. sadrži u č inke pravomo ć nog rješenja o ovrsi kada se plijeni tražbina po ra č unu i prenosi na vjerovnika iz ovršne isprave, kvazipresude, kada se traži ovrha na drugim predmetima, a ne na nov č anoj imovini, tj. na tražbini po ra č unu. Za pravni zna č aj i odgovaraju ć e implikacije zadužnice bitno je zakonsko odre đ enje da se radi o ispravi koja se daje „radi naplate tražbine“, a zatim da se u svom u č inku zadužnica izjedna č ava s pravomo ć nim rješenjem o ovrsi odnosno sudskom odlukom.
+
+Zbog navedenog i po ocjeni ovoga suda sudsku zaštitu zbog eventualno neosnovane naplate po zadužnici tužitelj može ostvarivati samo u parni č nom postupku temeljem odgovaraju ć eg zahtjeva za povrat nov č anih sredstava (temeljem stjecanja bez osnove).
+
+Kako je, dakle, ranije citiranim propisima u cijelosti ure đ eno pitanje pravne prirode bjanko zadužnice, to je tuženik bio ovlašten aktivirati sredstva osiguranja – bjanko zadužnice isklju č ivo u skladu s navedenim propisom, zbog č ega je sud prvog stupnja pravilno primijenio materijalno pravo odbivši tužbeni zahtjev tužitelja.
+
+Neutemeljeno tužitelj navodi u žalbi da okon č anu situaciju može ispostaviti jedino onaj koji je vršio radove, odnosno tuženik, budu ć i da je odredbom č l. 120 Posebnih uzanci o gra đ enju propisano da ako naru č ilac bez opravdanog razloga odbije da sudjeluje u kona č nom obra č unu ili sa svojim sudjelovanjem odugovla č i u izradi obra č una, izvo đ a č može sam obaviti obra č un i o tome obavijestiti naru č ioca, a to pravo pripada i naru č iocu . Dakle, iz navedene odredbe proizlazi da je tužitelj, ukoliko je smatrao da tuženik odugovla č i u izradi obra č una, bio ovlašten sam izraditi obra č un i okon č anu situaciju dostaviti tuženiku.
+
+Kako na temelju svega naprijed navedenog ovaj sud ne nalazi osnovanim niti jedan od istaknutih žalbenih razloga, valjalo je žalbu tužitelja kao neosnovanu odbiti i potvrditi presudu prvostupanjskog suda temeljem odredbe č l. 368 st. 1 ZPP-a, uklju č uju ć i i odluku o troškovima postupka koju je prvostupanjski sud pravilno temeljio na odredbi č l. 154 st. 1 ZPP-a.
+
+U Varaždinu, 06. travnja 2009. godine.
+
+PREDSJEDNIK VIJE Ć A:
+
+Zlatko Lodeta, v.r.
