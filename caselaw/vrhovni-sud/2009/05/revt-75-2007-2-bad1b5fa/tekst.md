@@ -1,0 +1,81 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revt 75/07-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Ivana Mikšića kao predsjednika vijeća, Vlatke Potočnjak Radej, Gordane Gasparini, Aleksandra Peruzovića i mr. sc. Jadranka Juga kao članova vijeća, u pravnoj stvari tužitelja DI V. d.d., u stečaju, iz N. V., zastupanog po punomoćniku mr. sc. P. D., odvjetniku iz O., protiv tuženika M. d.o.o. iz Z., zastupanog po punomoćniku Z. S. dipl. iur., radi isplate, odlučujući o reviziji tuženika protiv presude Visokog trgovačkog suda Republike Hrvatske broj Pž-4809/03 od 6. prosinca 2005., kojom su potvrđene presuda Trgovačkog suda u Rijeci broj P-826/01-44 od 3. prosinca 2002. i rješenje Trgovačkog suda u Rijeci broj P-826/01-47 od 16. svibnja 2003., u sjednici održanoj 27. svibnja 2009.,
+
+p r e s u d i o j e:
+
+I. Djelomično se prihvaća revizija tuženika te se preinačuju presuda Visokog trgovačkog suda Republike Hrvatske broj Pž-4809/03-3 od 6. prosinca 2005. i Trgovačkog suda u Rijeci broj P-826/01-44 od 3. prosinca 2002. u dijelu u kojem je naloženo tuženiku da tužitelju plati iznos od 1.736.514,77 kuna sa zakonskom zateznom kamatom propisanom uredbom o visini stope zatezne kamate počev od 1. siječnja 2001. pa do isplate, kao i zakonsku zateznu kamatu na iznos od 460.829,50 DEM za razdoblje od 1. siječnja 1995. do 31. prosinca 2001. koje su banke u mjestu ispunjenja plaćale na štedne uloge u DEM po viđenju, plativo u kunama po srednjem tečaju HNB na dan 31. prosinca 2001., te se u tom dijelu sudi:
+
+„Tuženik je dužan tužitelju platiti 229.278,87 EUR sa zakonskom zateznom kamatom tekućom za razdoblje od 1. siječnja 1995. do 28. veljače 2002. po stopi koju banke u mjestu ispunjenja obveze plaćaju na štedne uloge po viđenju u DEM, za razdoblje od 1. ožujka 2002. do 31. prosinca 2005. po stopi koje banke u mjestu ispunjenja obveze plaćaju na štedne uloge po viđenju u EUR, za razdoblje od 1. lipnja 2006. do 31. prosinca 2007. po stopi od 15% godišnje, te od 1. siječnja 2008. pa nadalje po stopi od 17% godišnje, a u slučaju promjene stope zateznih kamata po eskontnoj stopi Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećano za osam postotnih poena, sve plativo u kunskoj protuvrijednosti navedenih iznosa po prodajnom tečaju ovlaštene banke u mjestu ispunjenja obveze na dan isplate, u roku od 8 dana.“
+
+II. U preostalom dijelu revizija tuženika se odbija kao neosnovana.
+
+Obrazloženje
+
+Prvostupanjskom presudom prihvaćen je tužbeni zahtjev tužitelja, te je naloženo tuženiku da tužitelju plati iznos od 1.996.514,77 kuna sa zateznom kamatom koja teče na iznos od 1.736.514,77 kuna od 1. siječnja 2001., i na iznos od 260.000,00 kuna od 1. siječnja 1995., sve do isplate i sve po stopi propisanoj uredbom o visini stope zatezne kamate, zatim iznos od 312.598,06 kuna, kao i zateznu kamatu na iznos od 460.829,50 DEM za razdoblje od 1. siječnja 1995. do 31. prosinca 2001. po stopi koje su banke u mjestu ispunjenja plaćale na štedne uloge u DEM po viđenju, plativo u kunama po srednjem tečaju HNB na dan 31. prosinca 2001., sve u roku od 8 dana. Ujedno je u toč. II. izreke prvostupanjske presude naloženo tuženiku da tužitelju naknadi parnični trošak u iznosu od 462.982,02 kune.
+
+Drugostupanjskom presudom odbijena je žalba tuženika kao neosnovana i potvrđena je presuda prvostupanjskog suda u cijelosti a ujedno je u toč. I. drugostupanjske presude odbijena žalba tuženika kao neosnovana i potvrđeno rješenje prvostupanjskog suda od 16. svibnja 2003.
+
+Protiv drugostupanjske presude reviziju je podnio tuženik zbog bitne povrede odredaba parničnog postupka i zbog pogrešne primjene materijalnog prava predlažući da revizijski sud prihvati reviziju i preinači drugostupanjsku presudu na način da odbije tužitelja s tužbenim zahtjevom.
+
+Državni odvjetnik Republike Hrvatske i tužitelj nisu dostavili odgovor na reviziju.
+
+Revizija je djelomično osnovana.
+
+Ovaj sud je na temelju odredbe čl. 386. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99 i 88/01 – dalje: ZPP) ispitao pobijanu presudu samo u onom dijelu u kojemu se ona pobija revizijom i u granicama razloga navedenih u reviziji, pazeći po službenoj dužnosti na bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 10. ZPP i na pravilnu primjenu materijalnog prava.
+
+Predmet spora između stranaka u revizijskoj fazi postupka je da li je potraživanje tužitelja temeljem ugovora o pologu i kreditu prestalo prijebojem s potraživanjem tuženika a temeljem ugovora od 1. listopada 1994.
+
+Tuženik je izjavio reviziju i u odnosu na toč. I. izreke drugostupanjske presude kojom je odbijena žalba tuženika kao neosnovana i potvrđeno rješenje prvostupanjskog suda od 16. svibnja 2003. kojim je odbačen podnesak tuženika nazvan žalba, upućen sudu preporučenom pošiljkom 9. svibnja 2003. a zaprimljen kod prvostupanjskog suda 12. svibnja 2003. Tuženik smatra da je prvostupanjski sud odbacivanjem njegove dopune žalbe počinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 6. ZPP (odnosno čl. 354. st. 2. toč. 7. ZPP koji se primjenjuje u konkretnoj pravnoj stvari).
+
+Prvostupanjski sud je pravilno primijenio odredbu čl. 113. st. 3. ZPP kada je odbacio podnesak tuženika nazvan žalba koji je upućen sudu nakon proteka roka za žalbu. Prema odredbi čl. 113. st. 3. ZPP ako je podnesak upućen telegrafski, a ne sadrži sve što je potrebno da bi se po njemu moglo postupiti, smatrat će se da je dan u roku ako uredan podnesak naknadno bude predan sudu ili bude upućen sudu preporučenom pošiljkom u roku od tri dana od dana predaje brzojava pošti. U konkretnoj pravnoj stvari tuženik je u roku za žalbu istu izjavio brzojavom koji sadrži sve potrebno da bi se po njemu moglo postupiti, te su svi ostali podnesci upućeni izvan roka za žalbu nepravodobni. Stoga se u konkretnom slučaju ne može primijeniti odredba čl. 113. st. 1. ZPP i prvostupanjski sud nije počinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 7. ZPP na koju ukazuje u reviziji tuženik. Također u tom dijelu nije počinjena ni bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 10. ZPP na koju ovaj sud pazi po službenoj dužnosti.
+
+Kod toga treba napomenuti da je drugostupanjski sud u odnosu na prvostupanjsko rješenje od 16. svibnja 2002. odlučio o žalbi presudom u toč. I. izreke te se u tom dijelu zapravo radi o rješenju drugostupanjskog suda. Stoga revizija tuženika u odnosu na toč. I. izreke drugostupanjske presude (ispravno rješenja) nije osnovana.
+
+U postupku je utvrđeno:
+
+- da tužitelj temeljem ugovora o pologu od 17. prosinca 1992. sklopljenog s prednikom tuženika ima dospjelo potraživanje prema tuženiku u iznosu od 460.829,50 DEM u kunskoj protuvrijednosti na dan isplate, a koji iznos je dospio 1. siječnja 1995.,
+
+- da tužitelj temeljem ugovora o kreditu od 31. kolovoza 1993. sklopljenog s prednikom tuženika kao i 7 aneksa navedenom ugovoru ima dospjelo potraživanje od 260.000,00 kuna koji iznos je dospio također 1. siječnja 1995., a pored toga i daljnji iznos od 312.598,06 kuna na ime dospjele kamate,
+
+- da su tužitelj i prednik tuženika „Z. š.“ d.d. sklopili ugovor o prebijanju 1. listopada 1994. prema kojem tužitelj ima potraživanje od 2.404.636,62 kune a tuženik 2.387.501,02 kune i da nakon izvršenog prebijanja preostaje dug tužitelja od 17.135,60 kuna,
+
+- da ne postoji potraživanje tuženika prema tužitelju koje bi tuženik temeljem ugovora o prebijanju pravovaljano stavio u prijeboj sa potraživanjem tužitelja u ovom postupku.
+
+Obzirom na ovako utvrđene činjenice nižestupanjski sudovi su prihvatili tužbeni zahtjev tužitelja u cijelosti jer je utvrđeno potraživanje tužitelja, dok s druge strane nije utvrđeno postojanje potraživanja tuženika, odnosno nije utvrđeno da bi upravo ovdje egzistentno potraživanje tužitelja bilo stavljeno u prijeboj s potraživanjima tuženika u ugovoru o prijeboju od 1. listopada 1994. Kod toga nižestupanjski sudovi zauzimaju pravno stajalište da za pravovaljanost prijeboja potraživanja nije dovoljno da u smislu čl. 336. i 337. Zakona o obveznim odnosima ("Narodne novine", broj 53/91 i 73/91 – dalje: ZOO) postoji pravovaljana izjava da se vrši prijeboj već da je potrebno da zaista i postoje potraživanja. Obzirom da je u postupku nesporno utvrđeno potraživanje tužitelja a nije utvrđeno da bi tuženik izvršio prebijanje svojih potraživanja upravo s potraživanjem tužitelja nižestupanjski sudovi su prihvatili tužbeni zahtjev tužitelja u cijelosti.
+
+Tuženik u reviziji ističe kao revizijski razlog bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 13. ZPP odnosno da je izreka presude nerazumljiva i proturječi sadržaju spisa. Kod toga tuženik ne navodi u čemu se konkretno sastoji navedena bitna povreda odredaba parničnog postupka, ali bi se moglo zaključiti da se ista odnosi na činjenicu da je prvostupanjski sud u dijelu tužbenog zahtjeva tužitelja postavljenog u kunskoj protuvrijednosti zatraženog iznosa u DEM izvršio konverziju iznosa u DEM u kune ne na dan isplate nego na dan prestanka postojanja DEM kao valute a uvođenja EUR. Prema pravnom shvaćanju ovog suda ne radi se o bitnoj povredi odredaba parničnog postupka iz čl. 354. st. 2. toč. 13. ZPP jer je izreka presude razumljiva i ne proturječi razlozima presude, već je u tom dijelu pogrešno primijenjeno materijalno pravo sukladno čl. 307. ZOO prema kojem se ispunjenje obveze može izvršiti samo onim što čini sadržaj te obveze, a to je u konkretnom slučaju obveza u DEM u kunskoj protuvrijednosti na dan isplate. Stoga nije osnovan revizijski razlog bitne povrede odredaba parničnog postupka na koje ukazuje tuženik u reviziji, a niti je počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 10. ZPP na koju ovaj sud pazi po službenoj dužnosti.
+
+Tuženik u reviziji ističe revizijski razlog pogrešne primjene materijalnog prava od strane nižestupanjskih sudova te smatra da je za pravovaljanost prijeboja dovoljno da su stranke potpisale ugovor o prijeboju 1. listopada 1994. te da nije potrebno dokazivati i postojanje potraživanja koja su stavljena u prijeboj. Suprotno tome ovaj sud prihvaća pravno stajalište nižestupanjskih sudova, da je za pravovaljanost ugovora o prijeboju nužno da postoje i potraživanja koja se stavljaju u prijeboj a nije dovoljno samo da je formalno sačinjena isprava odnosno ugovor temeljem kojega se određena potraživanja prebijaju.
+
+U ovom postupku su nižestupanjski sudovi na temelju provedenih dokaza i njihove savjesne ocjene u smislu čl. 8. ZPP utvrdili da ne postoji potraživanje tuženika koje bi bilo stavljeno u prijeboj s potraživanjem tužitelja u ovom postupku. Stoga nema pretpostavki za prijeboj potraživanja u smislu čl. 336. ZOO, s time da se u konkretnom slučaju ne može primijeniti odredba čl. 337. st. 1. ZOO za ocjenjivanje da li su se stekli uvjeti za prijeboj, jer prema čl. 337. st. 1. ZOO prijeboj potraživanja se utvrđuje obzirom na izjavu o prijeboju, dok je u ovoj pravnoj stvari sklopljen ugovor o prijeboju. Međutim, u konkretnom ugovoru o prijeboju ne postoji osnova ugovora, a koja bi se sastojala u postojanju potraživanja i na strani tužitelja i tuženika, slijedom čega je takav ugovor ništav obzirom na odredbu čl. 52. ZOO. Tako u samom ugovoru o prebijanju (list 38 spisa) uopće nije navedeno po kojem osnovu postoji dug tužitelja prema tuženiku u iznosu od 2.404.636,62 kune. Također u izvješću od 19. listopada 1994. (list 17 spisa) se navode potraživanja s osnove korištenja automobila, zatim potraživanja temeljem ugovora o poslovnoj suradnji od 25. siječnja 1993., a upravo u svezi tog ugovora kojeg je u spis priložio tužitelj proizlazilo bi da u ugovornom odnosu su bili tužitelj i E. z. d.o.o. iz Z. kod čega je tužitelj bio naručitelj a E. z. d.o.o. kao izvođač.
+
+Pravilno su nižestupanjski sudovi zaključili da niti uputa E. z. od 30. rujna 1994. (list 123 spisa) nije dokaz da bi postojalo potraživanje tuženika koje bi pravovaljano bilo stavljeno u prijeboj tužitelju jer iz tog dokumenta ne proizlazi da bi tužitelj bio obaviješten o navodnom ustupanju u smislu čl. 438. ZOO a niti postoje pretpostavke za ustupanje tražbine prema odredbi čl. 436. ZOO.
+
+U odnosu na prigovor zastare za tuženika temeljem čl. 117. ZOO, odnosno prekluzije za pobijanje ugovora o prebijanju, isti nije uopće odlučan jer se u konkretnoj pravnoj stvari ne radi o pobijanu ugovora o prebijanju nego se radi o ništavom ugovoru o prijeboju zbog nepostojanja osnove odnosno nepostojanja potraživanja tuženika. Međutim, osnovan je prigovor zastare tuženika u odnosnu na povišeni tužbeni zahtjev tužitelja od 11. studenog 1998. sa iznosa od 448.430,49 DEM na iznos od 460.829,50 DEM iz razloga jer je dospijeće obveze tuženika iz ugovora o pologu 1. srpnja 1995., pa je temeljem odredbe čl. 374. st. 1. ZOO zastarni rok u odnosu na taj ugovor tri godine. U konkretnom slučaju radi se o ugovoru o pologu koji je po pravnom shvaćanju ovog suda ugovor o prometu robe i usluga, pa je osnovan prigovor zastare tuženika za povišeni tužbeni zahtjev preko iznosa od 448.430,49 DEM.
+
+Stoga nije osnovan revizijski razlog pogrešne primjene materijalnog prava u odnosu na postojanje uvjeta za prijeboj potraživanja temeljem sklopljenog ugovora o prijeboju, jer je utvrđeno da potraživanje tuženika ne postoji, slijedom čega je ugovor o prebijanju ništav jer ne postoji osnova ugovora (čl. 52. ZOO).
+
+Međutim, osnovan je revizijski razlog pogrešne primjene materijalnog prava u odnosu na dio tužbenog zahtjeva tužitelja u kojem tužitelj traži isplatu 460.829,50 DEM sa zakonskom zateznom kamatom od 1. srpnja 1995. pa do isplate koju su banke plaćale u mjestu ispunjenja na štedne uloge u DEM po viđenju. Pogrešno je prvostupanjski sud primijenio materijalno pravo kada je izvršio konverziju navedenog iznosa DEM prema posljednjem važećem tečaju za DEM na dan 31. prosinca 2001. a koji je iznosio 3.768.237,00 kuna za 1 DEM (tečajna lista broj 251 od 29. prosinca 2001.). Prema odredbi čl. 307. st. 1. ZOO ispunjenje se sastoji u izvršenju onoga što čini sadržaj obveze, te niti ga dužnik može ispuniti nečim drugim, niti vjerovnik može zahtijevati nešto drugo. Stoga su pogrešno primijenili materijalno pravo nižestupanjski sudovi kada su umjesto zatraženog iznosa strane valute prihvatili konverziju u domaću valutu na zadnji dan godine kada je DEM bio u primjeni kao valuta.
+
+Naime, tužitelj potražuje iznos od 460.829,50 DEM u kunskoj protuvrijednosti sa zakonskom zateznom kamatom u DEM od dospijeća pa do isplate. Zbog osnovanog prigovora zastare osnovan je iznos potraživanja tužitelja od 448.430,49 DEM, pa je taj iznos trebalo i priznati tužitelju, ali obzirom da je od 1. ožujka 2002. uveden EUR trebalo je izvršiti konverziju iznosa DEM u EUR a po tečaju 1 EUR je 1,95583 DEM što iznosi 229.278,87 EUR i koji iznos je valjalo dosuditi tužitelju sa zakonskom zateznom kamatom tekućom od dospijeća pa do 28. veljače 2002. po stopi koje banke u mjestu ispunjenja obveze plaćaju na štedne uloge po viđenju u DEM a nakon toga do 31. prosinca 2005. po istoj stopi ali u odnosu na EUR, a nakon toga stupanjem na snagu Zakona o obveznim odnosima ("Narodne novine", broj 35/05 i 41/08 – dalje: ZOO/05) sukladno odredbi čl. 29. st. 2. ZOO/05.
+
+Stoga je zbog pogrešne primjene materijalnog prava u pogledu istaknutog prigovora zastare u odnosu na povišeni tužbeni zahtjev i u odnosu na konverziju zatraženog iznosa u DEM valjalo preinačiti nižestupanjske presude i odlučiti kao u izreci, dok je u preostalom dijelu reviziju tuženika protiv presude valjalo odbiti kao neosnovanu. Kod toga se ističe da je ovaj revizijski sud dijelom preinačio nižestupanjske presude ali to nije utjecalo na omjer uspjeha u parnici pa je pravilno određen trošak parničnog postupka od strane nižestupanjskih sudova sukladno odredbi čl. 154. st. 2. ZPP.
+
+Obzirom na navedeno valjalo je temeljem čl. 395. st. 1. ZPP djelomično prihvatiti reviziju i preinačiti nižestupanjske presude kao u toč. I. izreke, dok je temeljem čl. 393. ZPP u preostalom dijelu reviziju tuženika valjalo odbiti kao neosnovanu.
+
+U Zagrebu, 27. svibnja 2009.
+
+Predsjednik vijeća:
+
+Ivan Mikšić, v. r.
