@@ -1,0 +1,39 @@
+Broj: Rev 334/09-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca mr. sc. Jasne Brežanski, kao predsjednice vijeća, Davorke Lukanović-Ivanišević, Ivke Zlokić, Nenada Perina i Željka Glušića, kao članova vijeća, u pravnoj stvari tužitelja D. B. iz S., zastupanog po punomoćnicima N. I. R. i V. G. K., odvjetnici iz S., protiv tuženika Fonda za naknadu oduzete imovine Republike Hrvatske iz Z., zastupanog po Općinskom državnom odvjetništvu u Splitu, Građansko-upravni odjel, uz sudjelovanje umješača na strani tuženika I. H., zastupane po punomoćniku J. F., odvjetniku u S., radi donošenja presude, odlučujući o reviziji tužitelja protiv pravomoćne presude Županijskog suda u Splitu broj Gž-4575/06 od 2. ožujka 2007., kojom je potvrđena presuda Općinskog suda u Splitu broj I P-2217/01 od 6. ožujka 2006., u sjednici održanoj 9. lipnja 2009.,
+
+p r e s u d i o j e:
+
+Revizija tužitelja se odbija kao neosnovana.
+
+Obrazloženje
+
+Presudom suda prvog stupnja, koja je potvrđena presudom suda drugog stupnja odbijen je kao neosnovan tužbeni zahtjev tužitelja da tužitelj temeljem ugovora o privremenom korištenju stana i useljenjem u stan ima status nositelja stanarskog prava na stanu u vlasništvu tuženika Grada Splita i to baš stana koji je položen u potkrovlju stambene zgrade u S., a koji se sastoji od četiri sobe, kuhinje, blagovaonice, kupaonice, nužnika i hodnika, ukupne površine 84,49 m[2] , sagrađenim u zgradi na čest. broj 12340 i čest. broj zgr. 956/1 k.o. S., a odbijen je i sa zahtjevom kojim traži donošenje presude koja zamjenjuje ugovor o kupoprodaji stana na kojem postoji stanarsko pravo, te je naloženo tužitelju da isplati tuženiku parnični trošak u iznosu od 4.780,00 kn.
+
+Protiv navedene pravomoćne drugostupanjske presude tužitelj je izjavio reviziju zbog bitne povrede odredaba Zakona o parničnom postupku i zbog pogrešne primjene materijalnog prava i predlaže da revizijski sud usvoji reviziju, te ukine drugostupanjsku presudu i predmet vrati na ponovno odlučivanje.
+
+Protivna stranka nije dostavila odgovor na reviziju.
+
+Revizija nije osnovana.
+
+Odredbom čl. 392. a) Zakona o parničnom postupku („Narodne novine“, broj: 53/91, 91/92, 112/99, 88/01, 117/03 i 84/08 – dalje: ZPP) je propisano da revizijski sud ispituje pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i u granicama razloga određeno navedenih u reviziji.
+
+Revizijom se ukazuje na povredu odredaba ZPP-a iz čl. 354. st. 1. u svezi s odredbom čl. 375. ZPP-a, koja nije ostvarena, jer je prvostupanjski sud ocijenio sve žalbene navode koji su od odlučnog značenja za donošenje odluke u ovom prijeporu. Revizijom se ukazuje na pogrešno i nepotpuno utvrđeno činjenično stanje, a iz tih razloga se po odredbi čl. 385. ZPP-a revizija ne može izjaviti.
+
+Tijekom postupka je utvrđeno da je ugovorom o privremenom ustupanju stana broj 47/84 od 21. kolovoza 1984. Komisija za stambene odnose tadašnje Skupštine općine Split ustupila na privremeno korištenje RO „B.“, OOUR „R.“ S. stan u potkrovlju stambene zgrade u S., u ulici …, a radi privremenog rješavanja stambenog pitanja tužitelja. Navedenim ugovorom RO „B.“ da se obvezala da će u roku od tri godine od dana donošenja zaključka o ustupanju predmetnog stana riješiti stambeno pitanje tužitelja, te nakon isteka tog roka navedeni stan vratiti na slobodno raspolaganje spomenutoj Komisiji za stambene odnose. Rješenjem radničkog savjeta OOUR-a „R.“ S. broj … od 22. veljače 1985. stan da je dodijeljen tužitelju na privremeno korištenje na rok od tri godine, time da će se sva prava i obveze između tužitelja i davatelja stana regulirati ugovorom o korištenju. Ugovorom o privremenom korištenju stana od 7. ožujka 1985. sklopljenim između Zavoda za izgradnju S. kao organizacije udruženog rada u oblasti stanovanja na području općine Split i tužitelja utvrđeno je da je tužitelj nositelj stanarskog prava na predmetnom stanu i utvrđena visina mjesečne stanarine. Navedeni ugovor sadrži odredbu da je izmjena davatelja stana na korištenje s općine Split na RO „B.“ OOUR „R.“ izvršena na temelju naprijed spomenutog ugovora o privremenom ustupanju stana od 21. kolovoza 1984. i odredbu da se vrši izmjena nositelja stanarskog prava sa Š. M. na tužitelja sukladno rješenju RO „B.“ OOUR „R.“ od 22. veljače 1985., kao i odredbu da se stan daje na privremeno korištenje od tri godine, a navedena izmjena da važi od 1. rujna 1984.
+
+Temeljem naprijed iznijetih činjeničnih utvrđenja nižestupanjski sudovi pravilno zaključuju da tužitelj nije stekao stanarsko pravo na spornom stanu, pa su pravilno zaključili da se tužbeno traženje tužitelja pokazuje neutemeljenim. Navedeni pravni zaključak nižestupanjskih sudova se temelji na pravilnoj primjeni materijalnog prava, jer se stanarsko pravo po odredbi čl. 48. Zakona o stambenim odnosima iz 1974. („Narodne novine“, broj: 52/74 – dalje: ZSO) koji je bio na snazi u vrijeme zaključenja ugovora o privremenom korištenju stana od 7. ožujka 1985., stjecalo zaključenjem ugovora o korištenju stana, ako zakonom nije drukčije određeno. Ugovor o korištenju stana u pravilu se zaključivao na neodređeno vrijeme kako je to i propisano odredbom čl. 83. st. 1. navedenog zakona, dok se samo iznimno takav ugovor mogao zaključiti i na određeno vrijeme kad se stan daje na privremeno korištenje do dodjele stana koji se ima dati prema odredbama općeg akta davatelja stana ili prema odredbama ovoga zakona. U slučaju iz st. 2. navedenog članka stanar sukladno st. 3. istog nije bio dužan iseliti iz stana koji mu je dan na privremeno korištenje prije nego mu davatelj stana omogući useljenje u stan koji mu je dužan dati prema odredbama svog općeg akta ili navedenog zakona, osim u slučajevima kada se prema odredbama istog može dati otkaz ugovora o korištenju stana zaključenog na neodređeno vrijeme. Kako se u konkretnom slučaju ne radi o ugovoru o korištenju stana na određeno vrijeme koje propisuje odredba čl. 83. st. 2. navedenog zakona, jer ista normira situaciju kada je ugovor o korištenju stana zaključen na određeno vrijeme iz razloga što je radniku dodijeljen stan koji po svojoj veličini i opremljenosti ne odgovara potrebama njegovog obiteljskog domaćinstva (čl. 76. ZSO), a o čemu u ovom prijeporu nije riječ, jer je tužitelju predmetni stan dodijeljen na privremeno korištenje, a iz sadržaja predmetnog ugovora ne proizlazi da je volja ugovornih stranaka kod zaključenja ugovora o privremenom korištenju bila da navedeni odnos preraste u trajno korištenje, a po odredbi čl. 6. st. 1. ZSO stanarsko pravo nije se moglo steći na stanovima namijenjenim za privremeni smještaj, a o čemu se u konkretnom slučaju i radi, a davatelj stana na privremeno korištenje tužitelju i nije bio vlasnik prijepornog stana, jer je dobio samo pravo jednokratnog raspolaganja istim.
+
+Iz naprijed iznijetih razloga tj. jer tužitelj nije stekao stanarsko pravo na spornom stanu, to je pravilan zaključak nižestupanjskih sudova da on nije ni ovlašten temeljem odredbe čl. 24. Zakona o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine („Narodne novine“, broj: 92/96, 39/99, 42/99, 92/99, 43/00, 131/00, 27/01, 65/01, 118/01, 80/02 i 82/02) zahtijevati prodaju istog, odnosno po odredbi čl. 25. navedenog zakona zahtijevati donošenje presude koja zamjenjuje ugovor o prodaji stana.
+
+Budući da tužitelj po utvrđenju nižestupanjskih sudova nije stekao stanarsko pravo na navedenom stanu temeljem ugovora o privremenom korištenju stana od 7. ožujka 1985., kojeg navodi kao osnov za stjecanje stanarskog prava, a i iz naprijed iznijetih razloga, pravilno je primijenjeno materijalno pravo kad je tužbeni zahtjev tužitelja odbijen. Iz iznijetih razloga, temeljem odredbe čl. 393. ZPP-a je odlučeno kao u izreci.
+
+U Zagrebu, 9. lipnja 2009.
+
+Predsjednica vijeća:
+
+mr. sc. Jasna Brežanski, v.r.
