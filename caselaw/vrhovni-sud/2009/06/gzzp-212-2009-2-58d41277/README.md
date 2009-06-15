@@ -1,0 +1,11 @@
+# Gžzp-212/2009-2, Vrhovni sud Republike Hrvatske, 15.6.2009.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=58d41277-9c5e-4e9a-841c-0f3364445f4a
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2009-06-15
+- Publication date on source: 2009-10-23
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gžzp upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
