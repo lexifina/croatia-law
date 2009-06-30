@@ -1,0 +1,49 @@
+Broj: Uzp 51/09-6
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu, po sucu Aleksandru Peruzoviću, u pravnoj stvari predlagateljice Lj. K. iz Z., zastupane po punomoćniku V. B., odvjetniku u V. G., protiv protustranke Republike Hrvatske, koju zastupa Državno odvjetništvo Republike Hrvatske, Građansko-upravni odjel, radi zaštite prava na suđenje u razumnom roku, rješavajući o zahtjevu predlagateljice od 16. ožujka 2009., dana 30. lipnja 2009.,
+
+r i j e š i o j e:
+
+I. Upravni sud Republike Hrvatske dužan je donijeti odluku u predmetu koji se vodi pred tim sudom pod poslovnim brojem Us-3374/2005 u roku od 4 (četiri) mjeseca, računajući od dana primitka ovog rješenja.
+
+II. Predlagateljici Lj. K. iz Z., određuje se primjerena naknada u iznosu od 9.500,00 (devettisućapetsto) kuna.
+
+III. Nalaže se Republici Hrvatskoj isplatiti primjerenu naknadu iz točke II. izreke ovog rješenja u roku od 3 (tri) mjeseca od dana podnošenja zahtjeva predlagateljice Ministarstvu financija Republike Hrvatske za njezinu isplatu.
+
+Obrazloženje
+
+Predlagateljica je 16. ožujka 2009. podnijela zahtjev za zaštitu prava na suđenje u razumnom roku na osnovu odredbe članka 27. stavka 2. Zakona o sudovima ("Narodne novine", broj 150/05. i 16/07.- u daljnjem tekstu ZS) u kojem navodi da joj je pravo na suđenje u razumnom roku povrijeđeno u postupku koji se vodi pred Upravnim sudom Republike Hrvatske po tužbi od 5. travnja 2005. podnesenoj protiv rješenja Ministarstva pravosuđa Klasa: …, Ur. br. …. od 31. studenog 2004., kao i u upravnom postupku koji je prethodio navedenom sudskom postupku.
+
+Zahtjev je osnovan.
+
+Prema odredbi članka 27. stavka 1. ZS-a, stranka u sudskom postupku koja smatra da nadležni sud nije odlučio u razumnom roku o njezinom pravu ili obvezi ili o sumnji ili optužbi za kažnjivo djelo, može neposredno višem sudu uputiti zahtjev za zaštitu prava na suđenje u razumnom roku.
+
+U provedenom postupku Vrhovni sud Republike Hrvatske je, temeljem navoda predlagateljice iz zahtjeva, pregleda pribavljene preslike spisa Upravnog suda Republike Hrvatske poslovnog broja Us-3347/2005, te očitovanja Upravnog suda Republike Hrvatske od 25. svibnja 2009., utvrdio slijedeće činjenice odlučne za ocjenu osnovanosti zahtjeva predlagateljice za zaštitu prava na suđenje u razumnom roku, zajamčenog odredbom članka 29. stavka 1. Ustava Republike Hrvatske ("Narodne novine", broj 41/01 - pročišćeni tekst, 55/01- dalje: Ustav):
+
+- predlagateljica je podnijela 18. lipnja 2002. žalbu protiv djelomićnog rješenja Gradskog ureda za imovinsko-pravne poslove, Odjela za upravno-pravne poslove, Peti Odsjek, od 31. siječnja 2002. Klasa: … Ur.broj: …, kojim je određeno da predlagateljici pripada pravo na naknadu za oduzetu imovinu u obveznicama,
+
+- rješenjem Ministarstva pravosuđa, Uprave za građansko pravo Klasa: …., Ur. br. … od 31. studenog 2004. odbijena je navedena žalžba predlagateljice;
+
+- protiv navedenog drugostupanjskog rješenja predlagateljica, kao tužiteljica, je 5. travnja 2005. podnijela tužbu Upravnom sudu Republike Hrvatske kod kojeg se postupak vodi pod poslovnim brojem Us-3347/2005;
+
+- Upravni sud Republike Hrvatske je rješenjem od 8. travnja 2005. dostavio tuženom tijelu tužbu s prilozima te ga je pozvao dostaviti odgovor na tužbu sa spisom;
+
+- tuženo tijelo je podneskom od 8. lipnja 2005. podnijelo odgovor na tužbu sa spisom;
+
+Pravno relevantno razdoblje za ocjenu osnovanosti zahtjeva za zaštitu prava na suđenje u razumnom roku u konkretnom slučaju je razdoblje od dana kada je nastao „spor“ u smislu članka 6. stavka 1. Konvencije za zaštitu ljudskih prava i temeljnih sloboda („Narodne novine-Međunarodni ugovori“, broj 18/97, 6/99 - pročišćeni tekst, 8/99-ispravak, 14/02 i 1/06).
+
+Dakle, u konkretnom slučaju pravno relevantno razdoblje traje od 18. lipnja 2002., kada je predlagateljica podnijela žalbu protiv djelomićnog rješenja Gradskog ureda za imovinsko-pravne poslove, Odjela za upravno-pravne poslove, Peti Odsjek, od 31. siječnja 2002. Klasa: …. Ur.broj: …., kojim je određeno da predlagateljici pripada pravo na naknadu za oduzetu imovinu u obveznicama do dana donošenja odluke u ovom predmetu (30. lipnja 2009.), dakle radi se o razdoblju od sedam godina i 12 dana.
+
+Vrhovni sud Republike Hrvatske ocjenjuje da je uslijed trajanja upravnog i sudskog (gotovo sedam godina) u konkretnom slučaju, a osobito imajući na umu da je Upravni sud Republike Hrvatske, nakon što je zaprimio odgovor na tužbu tuženog tijela (8. lipnja 2005.), dakle već gotovo četiri godine nije donio odluku, predlagateljici povrijeđeno pravo prava na suđenje u razumnom roku zajamčeno odredbom članka 29. stavka 1. Ustava Republike Hrvatske. Tim više što se, prema ocjeni ovog suda, u konkretnom slučaju, ne radi o složenom upravnom predmetu, čijoj duljini trajanja predlagateljica, kao tužiteljica, nije doprinijela. Visinu primjerene naknade u iznosu od 9.500,00 kn Vrhovni sud Republike Hrvatske je odmjerio uzimajući u obzir sve gore navedene okolnosti, uzimajući u obzir i općepoznato složene i teške gospodarske prilike u Republici Hrvatskoj.
+
+Stoga je temeljem odredbe članka 28. stavka 1. i 2. ZS valjalo prihvatiti zahtjev predlagateljice i odlučiti kao u izreci ovog rješenja.
+
+U Zagrebu, 30. lipnja 2009.
+
+S U D A C
+
+Aleksandar Peruzović, v.r.
