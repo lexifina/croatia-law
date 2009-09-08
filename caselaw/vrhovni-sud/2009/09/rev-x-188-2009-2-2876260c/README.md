@@ -1,0 +1,12 @@
+# Rev-x-188/2009-2, Vrhovni sud Republike Hrvatske, 8.9.2009.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2876260c-22e2-4f1c-ae2a-3a77805d1c76
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2009-09-08
+- Publication date on source: 2010-08-19
+- ECLI: ECLI:HR:VSRH:2009:4245
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Rev-x upisnik (predmeti stariji od 10 godina)
+
+Text is the anonymised text as published by the official court-practice portal.
