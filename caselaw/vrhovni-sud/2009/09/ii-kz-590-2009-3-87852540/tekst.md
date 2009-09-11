@@ -1,0 +1,79 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: II Kž 590/09-3
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Vrhovnog suda Damira Kosa kao predsjednika vijeća te Ranka Marijana i Miroslava Šovanja kao članova vijeća, uz sudjelovanje sudske savjetnice Martine Slunjski kao zapisničara, u kaznenom predmetu protiv optuženog G. S. i drugih, zbog kaznenih djela iz članka 173. stavak 3. i drugih Kaznenog zakona, odlučujući o žalbama optuženih J. S., I. S., I. D., F. A., M. A.,S. B., D. M. M. i D. B. podnesenim protiv rješenja Županijskog suda u Splitu od 14. kolovoza 2009. broj Kv-Us-129/09 (K-US-40/08) o produljenju pritvora u tijeku postupka nakon podignute optužnice, u sjednici održanoj 11. rujna 2009.,
+
+r i j e š i o j e:
+
+Žalbe optuženih J. S., I. S., I. D., F. A., M. A., S. B., D. M. M. i D. B. odbijaju se kao neosnovane.
+
+Obrazloženje
+
+Prvostupanjskim rješenjem Županijskog suda u Splitu, u tijeku postupka nakon podignute optužnice protiv optuženih G. S., J. S., J. G., A. K., H. Ž., I. S., I. K., I. D., F. A., M. A., N. U., T. D., S. B., D. M. M., D. B., J. B. i T. B., zbog kaznenih djela zlouporabe opojnih droga iz članka 173. stavak 3. Kaznenog zakona („Narodne novine“ broj 110/97., 27/98., 129/00., 51/01., 105/04., 84/05., 71/06. i 110/07. – dalje u tekstu: KZ), udruživanja za počinjenje kaznenih djela iz članka 333 stavak 1. i stavak 3. KZ-a, dovođenja u opasnost života i imovine opće opasnom radnjom ili sredstvom iz članka 263. stavak 3. KZ-a te nedozvoljenog posjedovanja oružja i eksplozivnih tvari iz članka 335. stavak 1. i stavak 2. KZ-a, produljen je pritvor protiv optuženih G. S., J. S., J. G., A. K., H. Ž., I. S., I. K., I. D., F. A., M. A., N. U., T. D., S. B., D. M. M. i D. B. iz osnova propisanih člankom 102. stavak 1. točke 3. i 4. Zakona o kaznenom postupku („Narodne novine“ broj 110/97., 27/98. 58/99., 112/99., 58/02., 143/02. i 115/06. – dalje u tekstu: ZKP), a protiv optuženog H. Ž. i iz osnove propisane člankom 102. stavak 1. točka 1. ZKP-a.
+
+II Kž 590/09-3
+
+Protiv navedenog rješenja žalbu su podnijeli optuženi J. S., putem branitelja J. F., odvjetnika iz S., optuženi I. S. putem braniteljice M. B., odvjetnice iz S., optuženi I. D. putem branitelja D. M., odvjetnika iz S., optuženi F. A., putem branitelja, T. V., odvjetnika iz S., optuženi M. A. putem branitelja B. T.. M., odvjetnika iz S., optuženi S. B. putem branitelja V. L., odvjetnika iz S., optuženi D. M. M. putem branitelja E. T., odvjetnika iz S. te optuženi D. B. putem branitelja T. K., odvjetnika iz S.. Žalbama se predlaže ukidanje pritvora protiv ovih optuženika, s time da optuženi F. A., M. A. i D. M. M. predlažu da im se mjera pritvora zamjeni nekom od mjera opreza iz članka 90. ZKP-a.
+
+Žalbe nisu osnovane.
+
+Protivno navodima u žalbi, ocjena je Vrhovnog suda Republike Hrvatske, kao suda drugog stupnja, da je sud prvog stupnja pravilno utvrdio da protiv optuženih J. S., I. S., I. D., F. A., M. A., S. B., D. M. M. i D. B. i nadalje postoje razlozi za primjenu mjere pritvora iz osnova u članku 102. stavak 1. točke 3. i 4. ZKP-a.
+
+Naime, optuženi J. S., I. S., I. D., F. A., M. A., S. B., D. M. M. te D. B. osnovano su sumnjivi da su počinili kazneno djelo zlouporabe opojnih droga i to iz članka 173. stavak 3. KZ-a, dok su optuženi I. S., F. A., M. A. i D. M. M. osnovano sumnjivi da su počinili još i kaznena djela udruživanja za počinjenje kaznenih djela iz članka 333. stavak 3. KZ-a te dovođenja u opasnost života i imovine opće opasnom radnjom ili sredstvom iz članka 263. stavak 3. KZ-a, a koja osnovana sumnja proizlazi iz pravomoćne optužnice te podataka u spisu predmeta prikupljenih u tijeku istrage i njezine dopune. Time je ispunjen opći zakonski uvjet za primjenu mjere pritvora iz članka 102. stavak 1. ZKP-a.
+
+Okolnosti koje upućuju na postojanje opasnosti od ponavljanja djela kod optuženih J. S., I. S., I. D., F. A., M. A., S. B., D. M. M. i D. B., i po ocjeni Vrhovnog suda Republike Hrvatske, kao suda drugog stupnja, proizlaze iz činjenice da je navedenim optuženicima predmetnom optužnicom stavljeno na teret pod točkom 1. da ih je optuženi G. S. u razdoblju od početka travnja do 7. kolovoza 2008. povezao u zajedničko djelovanje, s nakanom da prema prethodno stvorenom planu kupuju, dovoze, spremaju i prodaju opojnu drogu heroin (koja je prema činjeničnom opisu djela iz optužnice nabavljana mjesečno u količinama najmanje tri do šest kilograma od za sada nepoznate osobe iz Države Bosne i Hercegovine) te određene količine kokaina, marihuane, amfetamina – speeda i ecstasya. Pri tome je svaki od optuženika imao određenu ulogu u terećenom ponašanju, što opravdano upućuje na zaključak da se je u konkretnoj situaciji radilo o trajnijoj djelatnosti poduzetoj prvenstveno s ciljem ostvarivanja značajnije zarade (preprodajom droge osnovano se sumnja da je ostvarena materijalna korist u iznosu najmanje 5,015.050,00 kuna). Uz to, optuženima I. S., F. A., M. A. i D. M. M. pod točkom 2. optužnice stavlja se na teret i počinjenje kaznenih djela udruživanja za počinjenje kaznenih djela iz članka 333. stavak 3. KZ-a te dovođenja u opasnost života i imovine opće opasnom radnjom ili sredstvom iz članka 263. stavak 3. KZ-a, što dodatno upućuje na zaključak o njihovoj upornosti u činjenju kaznenih djela.
+
+Osim toga, prema podacima u spisu predmeta optuženi J. S., I. D. i S. B. već su ranije uz druga djela (uglavnom protiv imovine) osuđivani i zbog istovrsnih kaznenih djela zlouporabe opojnih droga, dok su optuženi I. S., M. A. i D. M. M. osuđivani zbog kaznenih djela protiv imovine. Navedeno ukazuje da su ovi optuženici i u tijeku ranijeg života svojim ponašanjem dolazili u sukob sa zakonima te da ih dosadašnja osuđivanost nije poučila o nedopustivosti činjenja kaznenih djela, s obzirom na to da se ponovno pojavljuju kao
+
+II Kž 590/09-3
+
+osnovano sumnjivi da su nastavili s protupravnim ponašanjem, čineći kaznena djela za koje ih se tereti predmetnom optužnicom. Ovo tim više što su optuženi I. S., M. A. i S. B. osnovano sumnjivi da su predmetna kaznena djela počinili u vrijeme kušnje iz ranijih presuda kojima su prema njima primijenjene uvjetne osude. Imajući da umu uz sve do sada istaknuto da su optuženi J. S., I. S., F. A., M. A. i D. M. M. prilikom ispitivanja kod istražnog suca naveli da su nezaposleni, dakle, bez stalnih izvora prihoda te da su, osim F. A., lošeg imovinskog stanja, dok I. D., S. B. i D. B. ostvaruju prihode iz radnog odnosa, odnosno s osnova mirovine koji su višestruko manji od materijalne dobiti pribavljene ovim kaznenim djelom, tada ove okolnosti upućuju na upornost optuženika za bavljenje ovakvom kriminalnom djelatnošću, a radi ostvarenja materijalne koristi.
+
+Budući da sve navedene okolnosti u svojoj ukupnosti, unatoč činjenici što su optuženi F. A. i D. B. prema raspoloživim podacima do sada neosuđivani, i prema ocjeni ovog suda drugog stupnja, predstavljaju one osobite okolnosti koje opravdavaju bojazan da bi svi navedeni optuženici boravkom na slobodi nastavili s činjenjem novih, istovrsnih ili sličnih kaznenih djela, to i nadalje postoje razlozi za primjenu mjere pritvora protiv navedenih optuženika iz osnove članka 102. stavak 1. točka 3. ZKP-a, a u svrhu preveniranja iteracijske opasnosti.
+
+Opravdano je i zakonito produljen pritvor protiv optuženih J. S., I. S., I. D., F. A., M. A., S. B., D. M. M. i D. B. i na temelju osnove iz članka 102. stavak 1. točka 4. ZKP-a. Naime, prema činjeničnom opisu djela predmet inkriminacije je opojna droga heroin koja se mjeri u kilogramima te neutvrđene količine opojne droge kokain, marihuana, amfetamin – speed i ecstasy (pri čemu se svaki pojedini optuženik tereti za više stotina grama te pizeva, uglavnom heroina), od koje se količine može pripraviti velik broj pojedinačnih doza i na taj način ugroziti zdravlje velikog broja ljudi, poglavito mladeži. Stoga količina opojne droge za koju se optuženici terete, međunarodni karakter djela, uz organiziranost te sustavnost u inkriminiranom djelovanju s detaljno razrađenim ulogama, koje je bilo vezano za krijumčarenje, prije svega, velikih količina opojne droge heroin iz Države Bosne i ajene okolnosti pod kojima se
+
+Hercegovine u Republiku Hrvatsku, uvelike nadmašuje uobič
+
+čine ovakva djela. Time su u cijelosti ostvarene posebno teške okolnosti djela iz pritvorske osnove propisane člankom 102. stavak 1. točka 4. ZKP-a.
+
+Žalbeni navodi optuženog D. B.. u kojima se ističe da u obrazloženju pobijanog rješenja nema razloga o odlučnim činjenicama, da su ti razlozi potpuno nejasni i u znatnoj mjeri proturječni te da o odlučnim činjenicama postoji znatna proturječnost između onoga što se navodi u razlozima rješenja o sadržaju tih isprava ili zapisnika o iskazima danim u postupku i samih tih isprava ili zapisnika, nisu osnovani. Naime, Vrhovni sud Republike Hrvatske, kao drugostupanjski sud, ispitao je pobijano rješenje s osnova žalbenih navoda i po službenoj dužnosti u granicama kako to propisuje članak 398. stavak 4. ZKP-a. Utvrđeno je da je pobijano rješenje donio stvarno nadležni sud u propisno sastavljanom vijeću te da na štetu niti jednog od optuženika, pa tako ni optuženog D. B., nije povrijeđen Kazneni zakon, a niti postoji povreda iz članka 367. stavak 1. točka 11. ZKP-a na koju se upire žalbom, s obzirom da je, po ocjeni ovog suda drugog stupnja, prvostupanjski sud dostatno i ispravno obrazložio osnovanost daljnje primjene mjere pritvora protiv svih optuženika i to u odnosu na svakog od njih ponaosob. Naime, okolnost da za neke od optuženika postoji više pojedinih okolnosti koje upućuju na opasnost od ponavljanja djela, nego za druge, ne dovodi u pitanje zakonitost i pravilnost pobijanog rješenja, a time niti zaključak o utemeljenosti pritvora za sve
+
+II Kž 590/09-3
+
+optuženike. Što se tiče osnovane sumnje koju u svojim žalbama, osim optuženog D. B., kao razlog za neutemeljenost daljnje primjene mjere pritvora ističu i svi ostali žalitelji, ona prije svega proizlazi iz pravomoćne optužnice, a što je u ovom stadiju postupka dostatan stupanj osnovane sumnje da bi se protiv optuženika produljio pritvor. Naime, kao što je to navedeno i u ranijim rješenjima ovog suda u predmetnom postupku, prilikom odlučivanja o žalbi na pritvor sud drugog stupnja nema ovlaštenja preispitivati činjenično stanje u spisu, kao ni pitanje kaznene odgovornosti optuženika, dok je za pitanje postojanja posebno teških okolnosti djela kao razloga za pritvor relevantan činjenični opis kaznenog djela iz kojeg za sada te okolnosti proizlaze (a koju pritvorsku osnovu žalitelji smatraju da ne postoji zbog nepostojanja osnovane sumnje da su počinili djelo na način kako ih se tereti predmetnom optužnicom).
+
+Niti načelo razmjernosti dosadašnjim boravkom u pritvoru optuženih J. S., I. S., I. D. i D. M. M. u trajanju nešto duljem od jedne godine nije ugroženo, a kako to oni smatraju u svojim žalbama. Naime, pri ocjeni eventualne povrede ovog načela, osim vremena provedenog u pritvoru, valja imati na umu i razmjer između konkretne težine kaznenog djela za koje se optuženici tereti, kazne koja se može očekivati ako budu proglašeni krivima te potrebe određivanja i trajanja pritvora.
+
+Niti žalbeni navodi optuženih F. A., S. B. i D. B. o njihovoj dosadašnjoj neosuđivanosti, zatim optuženih I. D. i M. A. o neosuđivanosti zbog istovrsnog kaznenog djela, kao i optuženih F. A. i M. A. o tome da imaju izvore prihoda (bave se skupljanjem sekundarnih sirovina) ne dovode u sumnju utemeljenost pritvorske osnove iz članka 102. stavak 1. točka 3. ZKP-a. Ovo stoga što, osim iz ranijeg neusklađenog ponašanja optuženika s pravnim poretkom te izostanka prihoda, utemeljenost ove pritvorske osnove prije svega proizlazi iz velike kriminalne količine. Osim toga, optuženi S. B. je prema podacima iz izvatka iz kaznene evidencije (list 618 spisa) do sada višestruko osuđivan zbog raznovrsnih djela (pa i zbog istovrsnih), slijedom čega su njegovi navodi o dosadašnjoj neosuđivanosti netočni. Pri tome valja napomenuti da za postojanje opasnosti od ponavljanja djela iz članka 102. stavak 1. točka 3. ZKP-a, nije nužno da se radi o istovrsnim djelima. Što se tiče prihoda optuženih F. A. i M. A., ovi su optuženici prilikom davanja osobnih podataka kod istražnog suca sami istaknuli da su nezaposleni (listovi 436 i i501 spisa), s time da je optuženi M. A. naveo i da je lošeg imovinskog stanja pa niti ovi navodi ne dovode u pitanje pravilnost pobijanog rješenja.
+
+Neosnovano se žali optuženi D. B. i u dijelu žalbe u kojem navodi da prilikom odlučivanja o pritvoru treba cijeniti njegov doprinos i radnje počinjenja djela. Ovo stoga jer se ovaj optuženik tereti za udruživanje radi činjenja kaznenog djela iz članka 173. stavak 2. KZ- a, neovisno o tome što iz činjeničnog opisa kaznenog djela proizlazi da on nije prodavao drogu krajnjim konzumentima.
+
+Niti isticanje obiteljske situacije u žalbama optuženih F. A., M. A. i D. B. te zdravstvenog stanja optuženih M. A. i D. B. nije dovelo u pitanje pravilnost pobijane odluke.
+
+S obzirom na navode žalbe optuženog D. B. o tome da se optuženik u tijeku istrage nalazio nezakonito u pritvoru jer je rješenje o produljenju istrage doneseno nakon proteka roka šest mjeseci koliko sukladno odredbi članka 106. stavak 3. ZKP-a optuženik najdulje može biti u pritvoru u tijeku istrage, valja napomenuti da u konkretnoj situaciji nije istekao maksimalni rok trajanja pritvora, jer se radi o predmetu iz nadležnosti USKOK-a pa u
+
+II Kž 590/09-3
+
+konkretnoj situaciji sveukupni rok trajanja pritvora u prethodnom postupku, sukladno odredbi članka 28. stavak 2. ZKP-a Zakona o uredu za suzbijanje korupcije i organiziranog kriminaliteta („Narodne novine“ broj 88/01., 12/02., 33/05., 48/05. i 76/07. – dalje u tekstu: ZUSKOK), ako je istraga produljena (članak 204. stavak 1. ZKP-a), može iznositi 12 mjeseci. Naime, odreda članka 204. stavak 1. ZKP-a propisuje da je istražni sudac, ako se istraga ne završi u roku šest mjeseci, dužan izvijestiti predsjednika suda o razlozima zbog kojih istraga nije završena, dok će sukladno odredbi članka 204. stavak 2. ZKP-a, predsjednik suda prema potrebi poduzeti mjere da se istraga završi. Dakle, navedena odredba ne govori izričito o tome da će predsjednik suda donijeti rješenje o produljenju istrage, već o dužnosti istražnog suca da izvijesti predsjednika suda o razlozima zbog kojih istraga nije pravovremeno dovršena. Budući da u konkretnoj situaciji razlozi zbog kojih istraga nije dovršena u roku šest mjeseci nisu na strani istražnog suca jer je rješenjem izvanraspravnog vijeća u povodu prigovora postupak vraćen u stadij istrage, to ne postoji niti dužnost istražnog suca da izvijesti predsjednika suda o razlozima zbog kojih istraga nije završena, zbog čega se i bez njegovog izviješća predsjedniku suda smatra da se istraga produljuje. Stoga, budući da se istraga u konkretnoj situaciji smatra produljenom, sukladno odredbi članka 28. stavak 2. ZUSKOK-a, bez obzira na to što je rješenje o produljenju doneseno kasnije, rok trajanja pritvora u prethodnom postupku ukupno može iznositi 12 mjeseci, a koji rok nije premašen jer je nova optužnica nakon dopune istrage podignuta prije proteka 12 mjeseci.
+
+Što se tiče prijedloga u žalbi optuženih F. A., M. A. i D. M. M. da se mjera pritvora zamijeni nekom od mjera opreza iz članka 90. ZKP-a, po ocjeni Vrhovnog suda Republike Hrvatske, kao suda drugog stupnja, niti jednom od mjera opreza predviđenih u članku 90. ZKP-a ne bi se u konkretnoj situaciji postigla svrha koja je postignuta mjerom pritvora, imajući na umu opisanu opasnost od ponavljanja djela te teške okolnosti počinjenja djela u odnosu na navedene optuženike.
+
+Slijedom navedenog, na temelju članka 398. stavak 3. ZKP-a, odlučeno je kao u izreci ovog rješenja.
+
+U Zagrebu 11. rujna 2009.
+
+Zapisničar:
+
+Predsjednik vijeća:
+
+Martina Slunjski, v. r.
+
+Damir Kos, v. r.
