@@ -1,0 +1,12 @@
+# Gr 1-321/2009-2, Vrhovni sud Republike Hrvatske, 27.10.2009.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8117e279-ff05-4599-a02e-8ab6b7e213e0
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2009-10-27
+- Publication date on source: 2010-07-12
+- ECLI: ECLI:HR:VSRH:2009:2160
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
