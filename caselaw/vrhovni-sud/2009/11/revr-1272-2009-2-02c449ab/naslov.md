@@ -1,0 +1,1 @@
+Revr-1272/2009-2, Vrhovni sud Republike Hrvatske, 5.11.2009.
