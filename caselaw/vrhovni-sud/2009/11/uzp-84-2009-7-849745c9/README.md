@@ -1,0 +1,11 @@
+# Uzp-84/2009-7, Vrhovni sud Republike Hrvatske, 9.11.2009.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=849745c9-2d64-4934-857b-fe8256e1e98e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2009-11-09
+- Publication date on source: 2010-04-09
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Uzp upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
