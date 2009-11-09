@@ -1,0 +1,1 @@
+Gzp-1798/2008-5, Vrhovni sud Republike Hrvatske, 9.11.2009.
