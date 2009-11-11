@@ -1,0 +1,12 @@
+# I Kž-677/2009-5, Vrhovni sud Republike Hrvatske, 11.11.2009.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2e1641b1-4a6c-4b7d-97e3-37f2b66cbb35
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2009-11-11
+- Publication date on source: 2010-07-13
+- ECLI: ECLI:HR:VSRH:2009:2354
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
