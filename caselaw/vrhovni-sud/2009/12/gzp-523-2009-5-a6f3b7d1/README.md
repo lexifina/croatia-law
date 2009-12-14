@@ -1,0 +1,11 @@
+# Gzp-523/2009-5, Vrhovni sud Republike Hrvatske, 14.12.2009.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a6f3b7d1-89fd-4e73-a05d-f89c33ba589e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2009-12-14
+- Publication date on source: 2010-04-19
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
