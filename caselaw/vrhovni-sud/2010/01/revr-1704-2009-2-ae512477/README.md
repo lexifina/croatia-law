@@ -1,0 +1,12 @@
+# Revr-1704/2009-2, Vrhovni sud Republike Hrvatske, 26.1.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ae512477-25ce-4ab7-89a3-b085d935abee
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-01-26
+- Publication date on source: 2010-04-22
+- ECLI: ECLI:HR:VSRH:2010:3816
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Revr upisnik (revizija iz radnog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
