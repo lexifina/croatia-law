@@ -1,0 +1,43 @@
+Broj: Revr 1358/09-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca mr. sc. Jasne Brežanski, kao predsjednice vijeća, Davorke Lukanović-Ivanišević, Ivke Zlokić, Đure Sesse i Mirjane Magud, kao članova vijeća, u pravnoj stvari tužiteljice I. S. iz Z., zastupane po punomoćniku Ž. P., odvjetniku iz Z., protiv tuženika Fakultet elektrotehnike i računarstva iz Z., zastupanog po punomoćniku D. M., odvjetniku iz Z., radi poništenja odluke o otkazu ugovora o radu, odlučujući o reviziji tuženika protiv presude Županijskog suda u Zagrebu broj Gžr-2320/08 od 3. ožujka 2009., kojom je potvrđena presuda Općinskog građanskog suda u Zagrebu broj Pr-2491/07 od 18. rujna 2008., u sjednici održanoj 2. veljače 2010.,
+
+p r e s u d i o j e:
+
+Revizija se odbija kao neosnovana.
+
+Obrazloženje
+
+Presudom suda prvog stupnja, koja je potvrđena presudom suda drugog stupnja je suđeno da je nedopušten i nezakoniti izvanredni otkaz ugovora o radu od 22. lipnja 2007. (st. I. izreke prvostupanjske presude), te je naloženo tuženiku da tužiteljicu vrati na rad prema ugovoru o radu od 29. ožujka 1996. i anexa ugovora o radu od 30. travnja 2001. (toč. II. izreke prvostupanjske presude), te je naloženo tuženiku da tužiteljici naknadi parnični trošak u iznosu od 2.440,00 kn (toč. III. izreke prvostupanjske presude).
+
+Protiv navedene presude tuženik je podnio reviziju, pa istu pobija zbog bitne povrede odredaba Zakona o parničnom postupku i predlaže da nižestupanjske presude budu ukinute i predmet vraćen sudu prvog stupnja na ponovni postupak i odlučivanje.
+
+Na reviziju nije odgovoreno.
+
+Revizija nije osnovana.
+
+Prijeporno je i u ovom stadiju postupka je li nedopuštena i nezakonita odluka tuženika o izvanrednom otkazu ugovora o radu čl. 114. (čl. 107.) Zakona o radu („Narodne novine“, broj: 38/95, 54/95, 65/95, 17/01, 81/01 i 82/01) tužiteljici slijedom iznijetog i je li tuženik u obvezi vratiti tužiteljicu na rad.
+
+Ovaj sud kao revizijski sud ispituje pobijanu presudu u onom dijelu u kojem se ona pobija revizijom i u granicama određeno navedenih razloga pazeći po službenoj dužnosti na bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 8. Zakona o parničnom postupku („Narodne novine“, broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 96/08 i 84/08 – dalje: ZPP) sukladno odredbi čl. 392. a) ZPP-a u svezi s čl. 52. st. 4. i čl. 53. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“, broj: 84/08 – dalje: ZIDZPP/08) i to stoga što je odluka suda drugog stupnja donesena nakon stupanja na snagu ZIDZPP/08.
+
+Suprotno navodima revidenta nije počinjena bitna povreda odredaba ZPP-a iz čl. 354. st. 2. toč. 11., jer presude nemaju nedostataka zbog kojih se ne mogu ispitati, izreka presude nije nerazumljiva, ne proturječe same sebi i danim razlozima, u istima su navedeni razlozi o odlučnim činjenicama, a ti razlozi nisu nejasni niti proturječni, a o odlučnim činjenicama ne postoji proturječnost između onoga što se u razlozima presude navodi o sadržaju isprava ili zapisnika, o iskazima danim u postupku i samih tih isprava ili zapisnika. Nije ostvarena ni bitna povreda odredaba ZPP-a iz čl. 354. st. 1. u svezi s odredbom čl. 375. ZPP, jer je drugostupanjski sud ocijenio sve žalbene navode koji su od odlučnog značenja za donošenje odluke u ovom prijeporu.
+
+U reviziji se komentira ocjena provedenih dokaza po nižestupanjskim sudovima i ukazuje se na pogrešno i nepotpuno utvrđeno činjenično stanje, a iz tih razloga se po odredbi čl. 385. ZPP-a revizija ne može izjaviti.
+
+Iz navoda revizije proizlazi da se u bitnome ponavljaju isti prigovori na koje je ukazivano i u žalbi.
+
+Ovaj sud u cijelosti prihvaća razloge iznesene u presudi suda drugog stupnja, pa se stoga glede navoda revizije upućuje stranke na razloge iznesene u presudi suda drugog stupnja i to sukladno odredbi čl. 396. a) st. 1. ZPP-a.
+
+S obzirom na izloženo valjalo je reviziju tuženika kao neosnovanu odbiti temeljem odredbe čl. 393. ZPP-a u svezi s odredbom čl. 396. a) st. 1. ZPP-a, te će se na internetskim stranicama ovog suda pored ove odluke objaviti i odluka suda drugog stupnja u smislu odredbe čl. 396. a) st. 2. ZPP-a.
+
+Zbog svega iznijetog odlučeno je kao u izreci.
+
+U Zagrebu, 2. veljače 2010.
+
+Predsjednica vijeća:
+
+mr. sc. Jasna Brežanski, v.r.
