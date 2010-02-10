@@ -1,0 +1,12 @@
+# Rev-1418/2008-2, Vrhovni sud Republike Hrvatske, 10.2.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3aebca85-49c3-4c8a-aaa7-d4c8af932697
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-02-10
+- Publication date on source: 2011-05-31
+- ECLI: ECLI:HR:VSRH:2010:785
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
