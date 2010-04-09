@@ -1,0 +1,37 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gzp 1912/09-2
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu po sucu Đuri Sessi, u pravnoj stvari predlagatelja S. G. iz P., protiv protustranke Republike Hrvatske, koju zastupa Državno odvjetništvo Republike Hrvatske, Građansko-upravni odjel, radi zaštite prava na suđenje u razumnom roku, 9. travnja 2010.,
+
+r i j e š i o j e:
+
+Vrhovni sud Republike Hrvatske oglašava se stvarno nenadležnim za postupanje u ovom predmetu te se spis ustupa stvarno nadležnom Visokom trgovačkom sudu Republike Hrvatske na daljnji postupak.
+
+Obrazloženje
+
+Predlagatelj je 11. prosinca 2009. podnio ovom sudu zahtjev za zaštitu prava na suđenje u razumnom roku, temeljem odredbe iz članka 27. Zakona o sudovima ("Narodne novine" broj 150/05, 16/07, 113/08 i 153/09 dalje: ZS), zbog dugotrajnosti postupka koji se prema navodima predlagatelja u trenutku podnošenja zahtjeva vodi pred Trgovačkim sudom u Splitu pod posl. br. P-3/09.
+
+Na temelju zahtjeva predlagatelja i službenom provjerom u pisarnici Trgovačkog suda u Splitu utvrđeno je da se predmetni parnični postupak, kako u vrijeme podnošenja zahtjeva predlagatelja, tako i u vrijeme donošenja ovog rješenja, vodi pred Trgovačkim sudom u Splitu (sada pod posl. br. P-632/10).
+
+Prema odredbi iz članka 27. stavka 1. ZS-a stranka u sudskom postupku, koja smatra da nadležni sud nije odlučio u razumnom roku o njezinom pravu ili obvezi ili o sumnji ili optužbi za kažnjivo djelo, može neposredno višem sudu uputiti zahtjev za zaštitu prava na suđenje u razumnom roku.
+
+Sukladno navedenoj odredbi, za odlučivanje o predmetnom zahtjevu stvarno je nadležan Visoki trgovački sud Republike Hrvatske, kao neposredno viši sud od onog pred kojim se vodi postupak, a s obzirom da se predmet, kako u trenutku podnošenja zahtjeva, tako i u trenutku donošenja ovog rješenja, vodi pred Trgovačkim sudom u Splitu.
+
+Stoga je, temeljem odredbe iz članka 17. stavka 1. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07 i 84/08 - dalje: ZPP) u vezi s pravnim pravilom iz paragrafa 21. Zakona o sudskom izvanparničnom postupku, koji se primjenjuje temeljem odredbe iz članka 2. Zakona o načinu primjene pravnih propisa donesenih prije 6. travnja 1941. ("Narodne novine" broj 73/91), valjalo riješiti kao izreci.
+
+U Zagrebu, 9. travnja 2010.
+
+S U D A C
+
+Đuro Sessa, v.r.
+
+Pouka o pravnom lijeku:
+
+Protiv ovog rješenja žalba nije dopuštena (članak 17. stavak 3. ZPP-a).
