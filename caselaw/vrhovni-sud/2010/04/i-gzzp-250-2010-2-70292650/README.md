@@ -1,0 +1,11 @@
+# I Gžzp-250/2010-2, Vrhovni sud Republike Hrvatske, 27.4.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=70292650-874b-4ee6-a6e3-7ae27d6fb06b
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-04-27
+- Publication date on source: 2010-12-14
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Gžzp upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
