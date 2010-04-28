@@ -1,0 +1,11 @@
+# Gzp-624/2009-7, Vrhovni sud Republike Hrvatske, 28.4.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c755f698-aa9c-4206-b52e-c58978fc9780
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-04-28
+- Publication date on source: 2010-12-14
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
