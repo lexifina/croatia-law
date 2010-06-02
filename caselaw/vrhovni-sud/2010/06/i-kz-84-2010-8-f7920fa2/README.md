@@ -1,0 +1,12 @@
+# I Kž-84/2010-8, Vrhovni sud Republike Hrvatske, 2.6.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f7920fa2-1e6f-413a-a16e-9dda15d86ae2
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-06-02
+- Publication date on source: 2011-01-07
+- ECLI: ECLI:HR:VSRH:2010:2879
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
