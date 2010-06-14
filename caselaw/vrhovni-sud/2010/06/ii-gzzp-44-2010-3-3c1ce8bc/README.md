@@ -1,0 +1,11 @@
+# II Gžzp-44/2010-3, Vrhovni sud Republike Hrvatske, 14.6.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3c1ce8bc-9547-4f58-917e-10ef08df01b2
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-06-14
+- Publication date on source: 2011-06-06
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Gžzp upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
