@@ -1,0 +1,12 @@
+# Rev-1450/2009-2, Vrhovni sud Republike Hrvatske, 14.6.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e650749d-06b2-44ad-9f55-f956bc9ea6ea
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-06-14
+- Publication date on source: 2010-12-20
+- ECLI: ECLI:HR:VSRH:2010:4738
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
