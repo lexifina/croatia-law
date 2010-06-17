@@ -1,0 +1,11 @@
+# I Gžzp-294/2010-2, Vrhovni sud Republike Hrvatske, 17.6.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7f05e904-f139-4801-9061-7b136de5531f
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-06-17
+- Publication date on source: 2011-06-06
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Gžzp upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
