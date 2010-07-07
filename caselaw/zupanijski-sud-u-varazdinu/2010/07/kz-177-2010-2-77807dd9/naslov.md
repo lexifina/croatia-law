@@ -1,0 +1,1 @@
+Kž-177/2010-2, Županijski sud u Varaždinu, 7.7.2010.
