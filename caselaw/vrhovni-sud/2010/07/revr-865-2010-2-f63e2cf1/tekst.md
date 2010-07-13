@@ -1,0 +1,63 @@
+Broj: Revr 865/10-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu, u vijeću sastavljenom od sudaca mr. sc. Jasne Brežanski, predsjednice vijeća, Davorke Lukanović-Ivanišević, Đure Sesse, Mirjane Magud i Viktorije Lovrić, članova vijeća, u pravnoj stvari tužitelja M. K. iz Z., kojeg zastupa punomoćnik D. R., odvjetnik u Z., protiv tuženika H. e. d.d. Z., kojega zastupa punomoćnik V. M., odvjetnik u Odvjetničkom društvu M., P., R., R. iz Z., radi isplate, odlučujući o reviziji tužitelja protiv presude Županijskog suda u Zagrebu poslovni broj Gžr-1157/09-2 od 20. svibnja 2009., kojom je potvrđena presuda Općinskog građanskog suda u Zagrebu poslovni broj Pr-2789/07 od 16. lipnja 2008., u sjednici održanoj 13. srpnja 2010.,
+
+p r e s u d i o j e:
+
+Revizija se odbija kao neosnovana.
+
+Tuženiku se ne dosuđuje naknada troška odgovora na reviziju.
+
+Obrazloženje
+
+Presudom Županijskog suda u Zagrebu poslovni broj Gžr-1157/09-2 od 20. svibnja 2009. potvrđena je presuda Općinskog građanskog suda u Zagrebu poslovni broj Pr-2789/07 od 16. lipnja 2008., kojom je odbijen tužbeni zahtjev tužitelja za isplatu iznosa od 5.200,00 kn s pripadajućom zateznom kamatom kako je to pobliže navedeno u izreci prvostupanjske presude te je tužitelju naloženo da tuženiku naknadi troškove parničnog postupka od 1.220,00 kn.
+
+Protiv drugostupanjske presude tužitelj je izjavio reviziju pozivom na odredbu čl. 382. st. 2. toč. 1. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 117/03, 84/08 – dalje: ZPP) zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava, s prijedlogom da se nižestupanjske presude preinače te prihvati tužbeni zahtjev te da mu se priznaju troškovi revizije.
+
+Tuženik je podnio odgovor na reviziju u kojem predlaže reviziju odbiti kao neosnovanu, uz dosudu troška sastava odgovora na reviziju.
+
+Revizija nije osnovana.
+
+Prema odredbi čl. 392. a. st. 2. ZPP koja se primjenjuje na temelju odredbe čl. 52. st. 4. Zakona o izmjenama i dopunama ZPP ("Narodne novine", broj 84/08.), u povodu revizije iz čl. 382. st. 2. ZPP revizijski sud ispituje pobijanu presudu samo u dijelu u kojem se pobija revizijom i samo zbog pitanja koje je važno za osiguranje jedinstvene primjene zakona i ravnopravnosti građana zbog kojeg je podnesena.
+
+Predmet spora je tužbeni zahtjev tužitelja protiv tuženika, kao poslodavca, za isplatu iznosa od 5.200,00 kn povodom Uskrsa za 2005. i 2006. i regresa za godišnji odmor za 2004., 2005. i 2006. u visini utvrđenoj Kolektivnim ugovorom od 22. prosinca 1999. (dalje: KU/99.).
+
+Pravno pitanje zbog kojeg je podnesena revizija u smislu čl. 382. st. 2. ZPP je, primjenjuju li se kod odlučivanja o tužbenom zahtjevu tužitelja odredbe KU/99. kao produžena primjena pravnih pravila sadržanih u kolektivnom ugovoru (čl. 205. Zakona o radu) ili odredbe KU/02. koji Kolektivni ugovor nije potpisao Nezavisni sindikat HEP-a kojeg je tužitelj član?
+
+U postupku pred nižestupanjskim sudovima je utvrđeno:
+
+- da je 22. prosinca 1999. sklopljen Kolektivni ugovor između Hrvatske elektroprivrede d.d. Z. i Hrvatskog elektrogospodarskog sindikata HEP-a d.d. – HES i Nezavisnog sindikata radnika Hrvatske elektroprivrede (KU/99.),
+
+- da je 01. siječnja 2001. isteklo određeno vrijeme (jedna godina) na koje je KU/99. bio sklopljen pa su se nakon isteka tog roka u smislu čl. 195. Zakona o radu ("Narodne novine", broj 38/95., 38/05., 54/95., 65/95., 17/01., 82/01., 114/03. i 142/03. – dalje: ZR) odredbe tog ugovora primjenjivale kao pravna pravila,
+
+- da je 23. svibnja 2002. sklopljen Kolektivni ugovor između tuženika Hrvatske elektroprivrede d.d. i Hrvatskog elektrogospodarskog sindikata HEP-a d.d. – HES (dalje: KU/02.),
+
+- da je novim Kolektivnim ugovorom, tj. KU/02. utvrđen manji novčani iznos povodom Uskrsa i dodatka za godišnji odmor.
+
+Nižestupanjski sudovi temelje odluku na stajalištu da je sklapanjem KU/02. prestala produžena primjena odredaba KU/99. kao pravnih pravila sukladno odredbi čl. 195. ZR pa da se na predmetni slučaj primjenjuju odredbe KU/02. kao novog Kolektivnog ugovora.
+
+Pravno pitanje, važno za jedinstvenu primjenu zakona u smislu čl. 382. st. 2. ZPP-a zbog kojeg je podnesena revizija je:
+
+- primjenjuju li se prilikom odlučivanja o tužbenom zahtjevu tužitelja odredbe KU/99. kao pravna pravila ili odredbe KU/02. koji Kolektivni ugovor nije potpisao Nezavisni sindikat HEP-a kojeg je tužitelj član?
+
+Revident smatra da na naprijed navedeni način ne prestaje produžena primjena pravnih pravila ranijeg kolektivnog ugovora za radnike članove sindikata koji nisu potpisali novi kolektivni ugovor. Zbog toga revident smatra da je pogrešno stajalište nižestupanjskih sudova i da se na predmetni slučaj treba primijeniti KU/99.
+
+O tom pravnom pitanju Ustavni sud Republike Hrvatske je u odluci poslovni broj U- III-1458/2008 od 30. lipnja 2009. ("Narodne novine", broj 88/09.), koja je donesena u istovrsnom predmetu u kojem je razmatran odnos navedena dva Kolektivna ugovora, izrazio svoje stajalište da u konkretnom slučaju valja primijeniti KU/02. sa sljedećim obrazloženjem:
+
+- da primjena kolektivnog ugovora na (sve) radnike kod određenog poslodavca proizlazi iz izjednačenosti statusa članova sindikata koji su potpisali kolektivni ugovor sa statusom nečlana. Naime, odredbom čl. 2. ZR propisana je zabrana nejednakog postupanja prema radnicima (koji ne smiju biti stavljeni u nepovoljniji položaj od drugih osoba na temelju rase, boje kože, spola, bračnog stanja, članstva ili ne članstva u sindikatu i dr.), što znači da upravo na temelju zabrane diskriminacije iz navedenog zakonskog članka, radnik koji nije član sindikata potpisnika kolektivnog ugovora može ostvarivati prava koja je poslodavac obvezan osigurati članovi s kojima je sklopio (novi) kolektivni ugovor, pri čemu treba imati u vidu da se pravna pravila iz prethodnog kolektivnog ugovora prestaju primjenjivati na temelju odredbe čl. 195. ZR. Kako je odredbom čl. 3. st. 2. KU/99. kojeg je sklopio tužiteljev sindikat propisano, među ostalim, da se taj kolektivni ugovor primjenjuje na radnike koji nisu bili članovi sindikata potpisnika KU/99., niti su naknadno postali njihovi članovi, a ista odredba sadržana je i u čl. 3. st. 2. KU/02., to Ustavni sud imajući u vidu navedene odredbe oba kolektivna ugovora i ZR zaključuje da u konkretnom slučaju valja primijeniti KU/02., a ne KU/99.
+
+Imajući to na umu, proizlazi da je pravilno i stajalište nižestupanjskih sudova o primjeni KU/02. na konkretni slučaj, jer je to u skladu sa stajalištem Ustavnog suda Republike Hrvatske.
+
+Zbog toga je na temelju čl. 393. ZPP odlučeno kao u izreci.
+
+Tuženiku nije dosuđen trošak odgovora na reviziju, jer isti nije bio potreban (čl. 166. st. 1. u vezi sa čl. 155. st. 1. ZPP).
+
+U Zagrebu, 13. srpnja 2010.
+
+Predsjednica vijeća:
+
+Mr. sc. Jasna Brežanski, v.r.
