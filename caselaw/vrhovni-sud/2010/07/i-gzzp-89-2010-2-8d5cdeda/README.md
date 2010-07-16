@@ -1,0 +1,11 @@
+# I Gžzp-89/2010-2, Vrhovni sud Republike Hrvatske, 16.7.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8d5cdeda-7db1-4f65-8722-a817b3ef4774
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-07-16
+- Publication date on source: 2011-06-06
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Gžzp upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
