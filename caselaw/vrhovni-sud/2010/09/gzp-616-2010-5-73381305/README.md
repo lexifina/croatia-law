@@ -1,0 +1,11 @@
+# Gzp-616/2010-5, Vrhovni sud Republike Hrvatske, 20.9.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=73381305-6394-4714-87bf-d40d2d65781e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-09-20
+- Publication date on source: 2011-04-26
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
