@@ -1,0 +1,23 @@
+{
+  "issue": "NN 121/2010",
+  "number": "3143",
+  "title": "Ustavni zakon za provedbu Ustava Republike Hrvatske (2010)",
+  "kind": "ustav",
+  "subkind": "-",
+  "status": "cjeloviti akt",
+  "issuer": "Hrvatski sabor",
+  "url": "https://narodne-novine.nn.hr/eli/sluzbeni/2010/121/3143",
+  "year": 2010,
+  "issue_id": "121",
+  "path": "ustav/2010/3143",
+  "in_force": "2010-10-22",
+  "in_force_basis": "danom proglašenja (Klasa: 012-02/10-01/02, Zagreb, 22. listopada 2010.); Ovaj Ustavni zakon stupa na snagu danom proglašenja.",
+  "published": null,
+  "publication_basis": "NN 121/2010",
+  "enacted": "2010-10-22",
+  "source_sha256": "0d066677dd174d74962e37aadf63e94a3782f13cbab5251112a9112cf3f0fba8",
+  "source_html": "https://narodne-novine.nn.hr/clanci/sluzbeni/full/2010_10_121_3143.html",
+  "kind_label": "as-enacted",
+  "first_law": null,
+  "completeness": "official HTML text as enacted; later changes not consolidated"
+}
