@@ -1,0 +1,12 @@
+# Revt-208/2010-2, Vrhovni sud Republike Hrvatske, 17.11.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2a394fa7-d466-4b0b-a538-a4307258322e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-11-17
+- Publication date on source: 2011-10-17
+- ECLI: ECLI:HR:VSRH:2010:8607
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revt upisnik (revizija iz trgovačkog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
