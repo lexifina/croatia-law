@@ -1,0 +1,12 @@
+# I Kž-871/2010-3, Vrhovni sud Republike Hrvatske, 8.12.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0d30c16a-6c0c-47a8-8e4c-610ec954f19c
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-12-08
+- Publication date on source: 2013-03-21
+- ECLI: ECLI:HR:VSRH:2010:4970
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
