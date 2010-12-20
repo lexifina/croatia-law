@@ -1,0 +1,11 @@
+# Gž-3515/2009-2, Županijski sud u Puli - Pola, 20.12.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=310294b7-0f59-4a30-8402-7f6fa249122a
+- Court: Županijski sud u Puli - Pola
+- Decision date: 2010-12-20
+- Publication date on source: 2017-05-30
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
