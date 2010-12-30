@@ -1,0 +1,12 @@
+# I Kr-760/2010-4, Vrhovni sud Republike Hrvatske, 30.12.2010.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=52663c97-ffd8-4956-95bd-0c6b54d7501e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2010-12-30
+- Publication date on source: 2011-01-25
+- ECLI: ECLI:HR:VSRH:2010:8354
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kr upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
