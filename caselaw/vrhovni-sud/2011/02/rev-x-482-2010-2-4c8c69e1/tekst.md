@@ -1,0 +1,103 @@
+Broj: Rev-x 482/10-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan, predsjednice vijeća, Gordane Matasić-Špoljarić, mr. sc. Lucije Čimić, Viktorije Lovrić i Branka Medančića, članova vijeća, u pravnoj stvari I. tužitelja I. J. iz Z., i II. tužiteljice D. J. iz Z., oboje zastupanih po punomoćniku Z. P., odvjetniku iz Z., protiv I. tuženika B. T. iz R., P., zastupanog po punomoćniku Z. G., odvjetniku iz Z., i II.tuženice Republike Hrvatske zastupane po Općinskom državnom odvjetništvu u Zagrebu, Građansko- upravnom odjelu, radi naknade štete, odlučujući o reviziji tužitelja protiv presude i rješenja Županijskog suda u Zagrebu posl. br. Gžn-4126/08 od 28. travnja 2009., kojom je djelomično potvrđena a djelomično preinačena i ukinuta presuda Općinskog građanskog suda u Zagrebu posl. br. Pn-6825/07 od 17. srpnja 2008., u sjednici održanoj 9. veljače 2011.,
+
+p r e s u d i o j e :
+
+Revizija tužitelja protiv dijela drugostupanjske presude (iz stava I.) kojim je odbijena njihova žalba i potvrđena presuda Općinskog građanskog suda u Zagrebu posl. br. Pn-6825/07 od 17. srpnja 2008. u odnosu na II.tuženicu Republiku Hrvatsku (u stavu V. izreke, te dijelu stava VI. izreke, kojim je tužiteljima naloženo naknaditi II.tuženici trošak postupka od 54.920,00 kn) odbija se kao neosnovana.
+
+r i j e š i o j e :
+
+Revizija tužitelja protiv dijela drugostupanjske presude (iz stava I.) kojim je odbijena njihova žalba i potvrđena presuda Općinskog građanskog suda u Zagrebu posl. br. Pn-6825/07 od 17. srpnja 2008. u dijelu (pod stavom IV. izreke) kojim su odbijeni tužbeni zahtjevi I. tužitelja i II. tužiteljice za isplatu 74.000,00 kn svakome, te protiv dijela drugostupanjske presude (iz stava V.) kojim je uz usvajanje žalbe I. tuženika preinačena prvostupanjska presuda (pod stavom III. izreke) i odbijen tužbeni zahtjev II. tužiteljice u odnosu na I. tuženika za isplatu 1.009,26 kn i 669,68 kn, odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+Prvostupanjskom presudom I. tuženik je obvezan: (u stavu I.) I.tužitelju i II. tužiteljici isplatiti na ime nematerijalne štete po 100.000,00 kn svakome s pripadajućim i u izreci presude određenim zateznim kamatama tekućim od presuđenja do isplate, te naknaditi im parnični trošak isplatom 35.555,15 kuna; (u stavu II.) I. tužitelju isplatiti na ime materijalne štete po 994,51 kn mjesečno za razdoblje od 14. siječnja 1994. do 31. prosinca 1994. (ukupno 11.934,12 kn), po 908,37 kn mjesečno za razdoblje od 1. siječnja 1995. do 31. kolovoza 1995. (ukupno 7.266,96 kn), po 1.405,09 kn mjesečno za razdoblje od 1. rujna 1995. do 31. prosinca 1995. (ukupno 5.620,36 kn), te po 1.430,52 kn mjesečno za razdoblje od 1. siječnja 1996. do 13. lipnja 1996. (ukupno 8.583,12 kn), s time da mu dospjele iznose plati odjednom s pripadajućim i u izreci presude određenim zateznim kamatama; (u stavu III.) II. tužiteljici isplatiti na ime materijalne štete 5.046,28 kn s pripadajućim i u izreci presude određenim zateznim kamatama tekućim od 7. srpnja 1994. do isplate, te 3.348,40 kn s pripadajućim i u izreci presude određenim zateznim kamatama tekućim od 19. siječnja 1994. do isplate. Istom presudom (u stavu IV.) odbijen je „tužbeni zahtjev u iznosu od 300.000,00 kuna“ kao i (u stavu V.) tužbeni zahtjev „u odnosu na II tuženu Republiku Hrvatsku u cijelosti“, dok je (u stavu VI.) tužiteljima naloženo na ime parničnog troška isplatiti I.tuženiku 21.539,10 kn i II. tuženici 54.920,00 kn.
+
+Drugostupanjskom presudom (u stavu I.) djelomično je odbijena žalba I. tužitelja i II. tužiteljice i potvrđena prvostupanjska presuda u dijelu stava IV. izreke - kojim su odbijeni tužbeni zahtjevi I. tužitelja i II. tužiteljice „za iznos od 74.000,00 kn“ svakome, stava V. izreke i stava VI. izreke - u dijelu kojim je tužiteljima naloženo naknaditi II. tuženici parnični trošak od 54.920,00 kn, dok je (u stavu II.) djelomično prihvaćena žalba I. tužitelja i preinačena prvostupanjska presuda u stavu IV. izreke „za iznos od 76.000,00 kn“ tako što je I. tuženiku naloženo isplatiti I.tužitelju 76.000,00 kn s pripadajućim i u izreci presude određenim zateznim kamatama tekućim od 17. srpnja 2008. do isplate, te (u stavu III.) djelomično prihvaćena i žalba II. tužiteljice i preinačena prvostupanjska presuda u stavu IV. izreke „za iznos od 76.000,00 kn“ tako što je I.tuženiku naloženo isplatiti II. tužiteljici 76.000,00 kn s pripadajućim i u izreci presude određenim zateznim kamatama tekućim od 17. srpnja 2008. godine do isplate, i (u stavu IV.) djelomično odbijena žalba I. tuženika i potvrđena prvostupanjska presuda u stavu I. izreke u dijelu kojim mu je naloženo isplatiti I. tužitelju i II. tužiteljici iznose od po 100.000,00 kuna svakome s pripadajućim zakonskim zateznim kamatama, te u stavu III. izreke kojim mu je naloženo isplatiti II. tužiteljici 4.037,02 kn i 2.678,72 kn s pripadajućim zakonskim zateznim kamatama. Istom presudom djelomično je prihvaćena žalba I. tuženika i preinačena prvostupanjska presuda u stavu III. izreke u dijelu kojim je I. tuženiku naloženo isplatiti II. tužiteljici 1.009,26 kn i 669,68 kn tako što je odbijen tužbeni zahtjev za isplatu i tih iznosa. Drugostupanjskim rješenjem ukinuta je prvostupanjska presuda u stavu II. izreke, u stavu I. izreke - u dijelu kojim je I.tuženiku naloženo naknaditi tužiteljima parnični trošak od 35.555,15 kn, te u stavu VI. izreke u dijelu kojim je tužiteljima naloženo naknaditi I. tuženiku parnični trošak od 21.539,10 kn, i u tim je dijelovima predmet vraćen prvostupanjskom sudu na ponovno suđenje. Istim rješenjem odlučeno je da se „ostavlja da se o troškovima žalbenog postupka I. tužitelja i II. tužiteljice u odnosu na I. tuženika odluči u konačnoj odluci“, dok su odbijeni zahtjevi I. tužitelja i II. tužiteljice „za naknadom troškova žalbenog postupka u odnosu na II. tuženicu“.
+
+Protiv „odbijajućeg dijela“ drugostupanjske presude tužitelji su podnijeli reviziju zbog bitnih povreda odredaba parničnog postupka i pogrešne primjene materijalnog prava, s prijedlogom da se preinače obje nižestupanjske presude i u cijelosti udovolji tužbenim zahtjevima.
+
+Tuženici nisu odgovorili na reviziju.
+
+Revizija tužitelja protiv dijela drugostupanjske presude kojim je potvrđena prvostupanjska presuda u odluci o odbijanju tužbenog zahtjeva prema II. tuženici te o njihovom obvezivanju da II. tuženici naknade parnični trošak nije osnovana, a protiv dijela drugostupanjske presude kojim je potvrđena prvostupanjska presuda u odluci o odbijanju tužbenog zahtjeva prema I. tuženiku te dijela kojim je prvostupanjska presuda preinačena i odbijen tužbeni zahtjev prema I.tuženiku nije dopuštena.
+
+Revizijski sud pobijanu drugostupanjsku presudu ispitao je u smislu odredbe čl. 392. a. st. 1. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08 i 123/08 - dalje: ZPP-a), koja se ovdje primjenjuje na temelju odredbe čl. 52. st. 4. u svezi s odredbom čl. 34. st. 2. Zakona o izmjenama i dopunama ZPP-a („Narodne novine“, broj 84/08), samo u dijelu u kojem se pobija revizijom i u granicama razloga određeno navedenih u reviziji, pazeći po službenoj dužnosti na pogrešnu primjenu materijalnog prava i na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 8. ZPP-a.
+
+Prema odredbi čl. 382. st. 1. t. 1. ZPP-a stranke mogu podnijeti reviziju protiv drugostupanjske presude ako vrijednost predmeta spora pobijanog dijela presude prelazi 100.000,00 kn.
+
+Protiv dijela drugostupanjske presude kojim je odlučeno o zahtjevu tužitelja prema II. tuženici revizija je dopuštena - budući vrijednost pobijanog dijela presude u odnosu na taj zahtjev prelazi 100.000,00 kn, ali nije osnovana.
+
+U reviziji je samo uopćeno istaknut revizijski razlog bitne povrede odredaba parničnog postupka, a budući nije određeno naznačeno o kojoj se povredi radi ili čime je počinjena, o tome razlogu ovaj sud ne može razmatrati.
+
+Navod revidenata da nisu analizirani njihovi iskazi i dokazi na kojima su temeljili svoje zahtjeve - ali ni ono što je izjavio I. tuženik, odnosno da je neosnovana ocjena iz osporene presude da nisu dokazali postojanje propusta na strani državnih tijela i uzročno posljedičnu vezu tih propusta s ponašanjem I. tuženika, s time da je iz provedenih dokaza valjalo zaključiti da njihov prednik nije ničime pridonio štetnom događaju, u biti je samo prigovor činjenične naravi, a kako se drugostupanjska presuda ne može pobijati pozivom na pogrešno i nepotpuno utvrđeno činjenično stanje (argument iz odredbi čl. 385. ZPP-a), niti taj navod ne može biti predmetom prosuđivanja u revizijskom stadiju.
+
+Nije ostvaren ni revizijski razlog pogrešne primjene materijalnog prava. Pogrešna primjena materijalnog prava postoji kad sud nije primijenio odredbu materijalnog prava koju je trebao primijeniti ili kad tu odredbu nije pravilno primijenio (čl. 356. ZPP-a).
+
+Predmet spora je zahtjev na obvezivanje tuženika da tužiteljima naknade štetu koju trpe zbog smrti M. J., oca I.tužitelja i supruga II. tužiteljice, umrlog ...
+
+Kao sporno postavlja se u ovoj fazi postupka pitanje: postoji li odgovornost Republike Hrvatske za štetni događaj.
+
+U postupku koji je prethodio ovome utvrđeno je:
+
+- da je M. J. usmrćen ... hicima koje je iz pištolja ispalio I. tuženik, a sve nakon što je I. tuženika „prvo verbalno a potom i fizički napao“ te time kod njega izazvao „burnu reakciju“,
+
+- da je pravomoćnom presudom Županijskog suda u Gradu Zagrebu posl. br. K-103/94 od 28. veljače 1995., preinačenom presudom Vrhovnog suda Republike Hrvatske posl. br. Kž-266/1995-4 od 7. studenog 1996., I. tuženik proglašen krivim što je ... oko .. sati u Z., a nakon kratke prepirke i naguravanja s M. J. u caffe baru „B.“ u S. ulici kbr. … - tijekom koje prepirke je M. J. „njega vrijeđao i omalovažavao“, te nakon što je napustio lokal - a M. J. ga sustigao i koljenom zahvatio po trbuhu, repetirao pištolj i rekao „ne prilazi, ubit ću te“ - te krenuo prema K. t., a kada ga je M. J. ponovno sustigao i odgurnuo udarcem u vrat, u namjeri da M. J. liši života - i nalazeći se u stanju privremenog psihičkog poremećaja, iz blizine ispalio četiri metka u pravcu M. J. od kojih su ovoga tri pogodila, tako da je M. J. zadobio (uz ostalo) „strijelnu ozljedu glave i grudnog koša“ zbog koje je „nastupila njegova trenutna smrt“, dakle „drugog lišio života na mah, doveden, bez svoje krivnje, u jaku razdraženost njegovim napadom i zlostavljanjem“, i time počinio kazneno djelo protiv života i tijela - ubojstvo na mah - iz čl. 35. Krivičnog zakona RH“,
+
+- da je I.tuženik pištolj kojim je pucao „našao i uzeo na ratištu“, i nije imao dozvolu za njegovo posjedovanje (I. tuženik nije niti podnio zahtjev za „držanje i nošenje pištolja“ i za njega nije izdan oružani list, a pištolj nije bio evidentiran ni kao ratni plijen),
+
+- da I. tuženik od ... nije bio pripadnik Hrvatske vojske (vojna osoba).
+
+Na temelju takvih utvrđenja, o kojima se u revizijskom stadiju postupka ne može raspravljati (argument iz odredbi čl. 385. ZPP-a), drugostupanjski sud je zahtjev tužitelja ocijenio djelomično osnovanim, a sve uz zaključak da kod sudionika nesretnog slučaja postoji suodgovornost nastaloj šteti: 20% na strani pokojnog prednika tužitelja M. J. (koji je štetnom događaju pridonio svojim ponašanjem koje je događaju prethodilo) - i 80% na strani I. tuženika (koji je „reagirao na krajnje neprimjeren i okrutan način“), a da na strani II. tuženice ne postoji odštetna odgovornost i da je tužbeni zahtjev prema II. tuženici neosnovan. Pravno shvaćanje drugostupanjskog suda u dijelu koji se odnosi na odštetnu odgovornost II. tuženice je pravilno.
+
+Naime, da bi postojala odgovornost II. tuženice za utuženu štetu morale bi postojati opće pretpostavke te odgovornosti: subjekt obveznog odnosa odgovornosti za štetu; štetna radnja; protupravnost štetne radnje; te uzročna veza između štetne radnje i štete.
+
+U konkretnom slučaju ne postoji na strani II. tuženice propust ili štetna radnja koja bi bila protupravna i u uzročnoj vezi s utuženom štetom.
+
+Prema odredbi čl. 218. st. 2. Zakona o službi u oružanim snagama („Službeni list“, broj 7/85, 20/89, 40/89, 26/90), koji je u odnosu na tu odredbu preuzet Zakonom o preuzimanju saveznih zakona iz područja obrane i koji se u Republici Hrvatskoj primjenjivao u vrijeme štetnog događaja kao republički propis („Narodne novine“, broj 52/91), za štetu koju je vojna osoba u svezi obavljanja službe počinila trećoj osobi odgovara Republika Hrvatska, osim ako dokaže da je vojna osoba u danim okolnostima postupala onako kako je trebalo, a za ostale štete učinjene u vezi sa obavljanjem vojne službe odgovara Republika Hrvatska po općim propisima o naknadi štete.
+
+Budući I. tuženik u vrijeme štetnog događaja nije bio vojna osoba i utužena šteta nije učinjena u vezi s obavljanjem vojne službe, ne može biti riječ o odgovornosti II. tuženice na temelju Zakona o službi u oružanim snagama.
+
+Odgovornost II. tuženice ne proizlazi niti primjenom odredbi (čl. 154. st. 2. i čl. 173.do177.) Zakona o obveznim odnosima („Narodne novine“, broj 53/91, 73/91, 111/93 i 3/94 - dalje: ZOO-a), koje se ovdje primjenjuju na temelju odredbe čl. 1163. st. 1. Zakona o obveznim odnosima („Narodne novine“, broj 35/05), a koje se odnose na objektivnu odgovornost za štetu od opasne stvari - i prema kojima (čl. 173.) „šteta nastala u vezi s opasnom stvarju smatra se da potječe od te stvari, izuzev ako se dokaže da ona nije bila uzrok štete.“, dok (čl. 174. st. 1.) „za štetu od opasne stvari odgovara njezin imalac“, a sve obzirom da II.tuženica nije bila imalac pištolja (kao opasne stvari) kojim je usmrćen prednik tužitelja.
+
+Nadalje, ovdje valja imati na umu da za štetu odgovara, a u smislu odredbe čl. 154. st. 1. ZOO-a, osoba koja ju je uzrokovala.
+
+Uzročnost kao pretpostavka odgovornosti za štetu predstavlja vezu između štetne radnje kao uzroka i nastale štete kao posljedice. Od više mogućih uzroka koji mogu biti u bližoj ili daljnjoj vezi s nastalom štetom uzima se u obzir onaj uzrok koji je pravno relevantan jer je adekvatan i tipičan. Tipičan je onaj uzrok koji redovno dovodi do određene štete, a za koji životno iskustvo pokazuje da uzrokuje određene štetne posljedice. Pritom se u toj adekvatnoj uzročnosti isključuju događaji koji su na određeni način ušli u kompleks uzroka koji su prethodili šteti - a nisu tipični za nastanak takve štete.
+
+Sukladno iznijetom, revidenti pogrešno drže da odgovornost II. tuženice za štetu koju trpe proizlazi i iz navoda I. tuženika da je pištolj držao kao „ratni trofej iz Domovinskog rata“ i zbog „osjećaja da ga se hoće ubiti, a zbog kojeg nije mogao spavati“ - sve „kao posljedice rata“, odnosno, a sa prethodnim u svezi, iz propusta II. tuženice da vodi brigu o I. tuženiku kao ratnom vojnom invalidu Domovinskog rata - koji je bio „prepušten sam sebi u svojoj bolesti“.
+
+Prema odredbi čl. 13. Zakona o sustavu državne uprave („Narodne novine“, broj 75/93), štetu koja građaninu, pravnoj osobi ili drugoj stranci nastane nezakonitim ili nepravilnim radom tijela državne uprave, tijela jedinica lokalne samouprave i uprave, odnosno pravnih osoba koje imaju ovlasti u prenijetim im poslovima državne uprave, nadoknađuje Republika Hrvatska.
+
+U prijepornom slučaju tužitelji nisu dokazali (u smislu odredbi čl. 7. st. 1. i čl. 219. st. 1. ZPP-a, prema kojima je svaka stranka dužna iznijeti činjenice i predložiti dokaze na kojima temelji svoj zahtjev ili kojima pobija navode i dokaze protivnika) da je šteta koju trpe u istaknutoj uzročnoj vezi s takvim (nezakonitim ili nepravilnim) radom.
+
+Propisi koji uređuju pitanje nadzora određenih osoba ili brige nad njima od strane pojedinih tijela državne uprave ili pravnih osoba koje imaju ovlasti u prenijetim im poslovima državne uprave, ne vode zaključku kojeg tužitelji sugeriraju: da država odgovara za svaku štetu koju su počinile osobe za koje se u konačnom i nakon počinjene štete pokaže da ih je moguće i trebalo nadzirati i ispitati te još i utvrditi drže li neovlašteno i neprijavljeno oružje, a što bi se svelo i na odgovornost države za postupke, propuste i obveze tih osoba.
+
+Republika Hrvatska (II. tuženica) putem svojih tijela uprave i pravnih osoba koje imaju ovlasti u prenijetim im poslovima državne uprave kontrolira i nadzire postupaju li njezini građani sukladno zakonu, pa i da li neovlašteno drže oružje i primjenjuju li propise kojima se uređuje njihovo nošenje, te vodi brigu i o njihovom zdravstvenom stanju - ali se njezina odgovornost ne može postaviti u širini kojoj revidenti pretendiraju: u smislu navedene odredbe čl. 13. Zakona o sustavu državne uprave država odgovara za štete koje svojim nezakonitim ili nepravilnim radom nanesu tijela državne uprave, tijela jedinica lokalne samouprave i uprave, odnosno pravnih osoba koje imaju ovlasti u prenijetim im poslovima državne uprave - ali „stranci“, dakle osobi koja je stranka u određenom konkretnom upravnom postupku, a ne općenito svakoj osobi kojoj nastane šteta zbog toga što ovi (tijela državne uprave i drugi) nisu prije nego je šteta nastala otkrili sve osobe s određenim problemima u ponašanju, odnosno (ili) one koje se ne pridržavaju propisa i neovlašteno drže oružje („ratni trofej“) i protupravno ga (pa i zbog zdravstvenog stanja) upotrijebe.
+
+Konkretno, država ne može odgovarati za svaku štetnu radnju svojih građana samo pozivom na njezinu obvezu da je općenito dužna nadzirati i sprječavati njihove nezakonite radnje, a budući da je utužena šteta uzrokovana u adekvatnoj (tipičnoj) pa time i jedino pravno relevantnoj i najbližoj uzročno posljedičnoj vezi s ponašanjem I.tuženika i uz doprinos njezinom nastanku prednika tužitelja - a ne neprovođenjem nadzora ili brige nad I. tuženikom od strane II. tuženice (tijela državne uprave, tijela jedinica lokalne samouprave i uprave, odnosno pravnih osoba koje imaju ovlasti u prenijetim im poslovima državne uprave), drugostupanjski sud je pravilno primijenio materijalno pravo kada je tužbeni zahtjev usmjeren prema II. tuženici odbio.
+
+Kako se, dakle, nisu ostvarili revizijski razlozi na koje revidenti upućuju, valjalo je o reviziji tužitelja protiv dijela drugostupanjske presude kojim je odbijena njihova žalba i potvrđena prvostupanjska presuda u odnosu na II. tuženicu odlučiti kao u izreci ove odluke, u presudi (na temelju odredbe čl. 393. ZPP-a).
+
+Pravilna je i odluka nižestupanjskih sudova o parničnim troškovima u odnosu na II. tuženicu budući je donijeta na temelju odredbe čl. 154. st. 1. ZPP-a, te sukladno Tarifi o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“, broj 91/04, 37/05 i 59/07) i odredbi čl. 22. st. 1. Zakona o državnom odvjetništvu („Narodne novine“, broj 51/01, 58/06, 16/07, 20/07 i 146/08 ).
+
+Prema odredbama čl. 37. ZPP-a, ako jedna tužba protiv istoga tuženika obuhvaća više zahtjeva koji se temelje na istoj činjeničnoj i pravnoj osnovi, vrijednost predmeta spora se određuje prema zbroju vrijednosti svih zahtjeva (st. 1.). Ako pak zahtjevi u tužbi proizlaze iz raznih osnova, ili pojedine zahtjeve ističu različiti tužitelji ili su pojedini zahtjevi istaknuti protiv različitih tuženika, vrijednost predmeta spora se određuje prema vrijednosti svakoga pojedinog zahtjeva (st. 2. istoga članka).
+
+Drugostupanjskom presudom potvrđena je prvostupanjska presuda u dijelu kojim su odbijeni zahtjevi na obvezivanje I. tuženika da svakome tužitelju pojedinačno isplati po 74.000,00 kn, a odbijen je i zahtjev II. tužiteljice u odnosu na I. tuženika za isplatu 1.009,26 kn i 669,68 kn, pa ti iznosi predstavljaju vrijednost predmeta spora pobijanog dijela drugostupanjske presude u odnosu na zahtjeve I. tužitelja i II. tužiteljice (sukladno odredbi iz čl. 40. st. 2. ZPP-a) prema I. tuženiku.
+
+Obzirom da ti iznosi ne prelaze 100.000,00 kn - pojedinačno prema zahtjevu svakog tužitelja, to revizija tužitelja u tom dijelu po vrijednosnom kriteriju nije dopuštena.
+
+Stoga, a budući tužitelji reviziju nisu podnijeli pozivom i na odredbu čl. 382. st. 2. ZPP-a i revizijski sud je ne može razmatrati u smislu te odredbe, valjalo je o reviziji I. tužitelja i II. tužiteljice protiv drugostupanjske presude u dijelu kojim su (odbijanjem žalbe tužitelja i potvrđivanjem prvostupanjske presude) odbijeni zahtjevi na obvezivanje I. tuženika da svakome tužitelju isplati po 74.000,00 kn, te u dijelu kojim je odbijen i zahtjev II. tužiteljice u odnosu na I. tuženika za isplatu 1.009,26 kn i 669,68 kn, odlučiti kao u izreci ove odluke, u rješenju (na temelju odredbe čl. 392. st. 1. ZPP-a).
+
+U Zagrebu, 9. veljače 2011.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
