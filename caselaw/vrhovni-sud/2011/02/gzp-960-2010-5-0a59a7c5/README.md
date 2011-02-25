@@ -1,0 +1,11 @@
+# Gzp-960/2010-5, Vrhovni sud Republike Hrvatske, 25.2.2011.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0a59a7c5-2bf6-4790-8631-2e98d49fd846
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2011-02-25
+- Publication date on source: 2011-11-28
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
