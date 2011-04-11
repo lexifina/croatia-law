@@ -1,0 +1,11 @@
+# Gzp-953/2010-5, Vrhovni sud Republike Hrvatske, 11.4.2011.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c6556e5b-0465-4077-a563-081f9ce955b6
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2011-04-11
+- Publication date on source: 2012-03-12
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
