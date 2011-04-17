@@ -1,0 +1,12 @@
+# I Kž-885/2011-4, Vrhovni sud Republike Hrvatske, 17.4.2011.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ece7907f-f32c-4936-9f47-fb43511cb791
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2011-04-17
+- Publication date on source: 2013-06-14
+- ECLI: ECLI:HR:VSRH:2011:638
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
