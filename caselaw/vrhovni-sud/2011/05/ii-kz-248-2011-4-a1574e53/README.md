@@ -1,0 +1,12 @@
+# II Kž-248/2011-4, Vrhovni sud Republike Hrvatske, 25.5.2011.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a1574e53-268b-4d8b-9bec-35a8494cb9c0
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2011-05-25
+- Publication date on source: 2012-08-14
+- ECLI: ECLI:HR:VSRH:2011:1460
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
