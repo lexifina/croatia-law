@@ -1,0 +1,11 @@
+# Gzp-758/2011-3, Vrhovni sud Republike Hrvatske, 7.6.2011.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6293ad9c-c663-43fa-9a8d-7f7ea6cdb527
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2011-06-07
+- Publication date on source: 2012-05-09
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
