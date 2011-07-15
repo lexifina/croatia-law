@@ -1,0 +1,11 @@
+# Gzp-324/2010-5, Vrhovni sud Republike Hrvatske, 15.7.2011.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=92afea42-d7f1-4a3b-8422-5b41ac7dfa13
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2011-07-15
+- Publication date on source: 2011-12-15
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gzp upisnik (predmeti suđenja u razumnom roku)
+
+Text is the anonymised text as published by the official court-practice portal.
