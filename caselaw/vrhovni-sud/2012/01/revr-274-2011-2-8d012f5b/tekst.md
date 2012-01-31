@@ -1,0 +1,47 @@
+Broj: Revr 274/11-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan predsjednice vijeća, Gordane Matasić-Špoljarić članice vijeća i sutkinje izvjestiteljice, Aleksandra Peruzovića člana vijeća, Viktorije Lovrić članice vijeća i Branka Medančića člana vijeća, u pravnoj stvari tužitelja Š. M. iz S. B., kojega zastupa punomoćnik I. Ć., odvjetnik u Z., protiv tuženika M. d.d. Z., kojega zastupa punomoćnica M. T., odvjetnica u Z. odvjetničkom uredu M. T. i K. C. B. iz Z., radi utvrđenja i isplate, odlučujući o reviziji tužitelja protiv presude Županijskog suda u Zagrebu poslovni broj Gžr-370/10-2 od 10. kolovoza 2010., kojom je djelomično preinačena presuda Općinskog građanskog suda u Zagrebu poslovni broj Pr-219/05-45 od 30. rujna 2009., u sjednici održanoj 31. siječnja 2012.,
+
+p r e s u d i o j e:
+
+Odbija se revizija tužitelja kao neosnovana.
+
+Obrazloženje
+
+Presudom Općinskog građanskog suda u Zagrebu poslovni broj Pr-219/05-45 od 30. rujna 2009. utvrđeno je da radni odnos tužitelju nije prestao te da su stranke sklopile ugovor o radu broj … od … na neodređeno vrijeme (točka I. i II. izreke). U točki III. naloženo je tuženiku vratiti tužitelja na rad na poslove komisionera u roku od 8 dana te mu na ime neisplaćene plaće za razdoblje od 1. siječnja 2005. do 1. listopada 2008. isplatiti 280.443,50 kn sa zateznim kamatama pobliže označenim u izreci. U točki V. izreke naloženo je tuženiku isplatiti tužitelju na ime neisplaćene plaće za razdoblje od 1. studenog 2008. do 1. rujna 2009. 71.353,59 kn sa zateznim kamatama pobliže označenim u toj točki te je naloženo tuženiku naknaditi tužitelju trošak postupka u iznosu 76.068,75 kn sa zateznim kamatama od 30. rujna 2009. do isplate (točka VI. izreke). U točki VII. izreke odbijen je dio tužbenog zahtjeva iz točke I. na utvrđenje da odluka tuženika iz obavijesti od 22. prosinca 2004. kojom se otkazuje ugovor o radu tužitelju nije dopuštena, a u točki VIII. izreke je odbijen dio tužbenog zahtjeva iz točke 3. izreke da se naloži tuženiku vratiti tužitelja na rad sa svim pravima iz radnog odnosa.
+
+Županijski sud u Zagrebu je presudom poslovni broj Gžr-370/10-2 od 10. kolovoza 2010. djelomično preinačio prvostupanjsku presudu i to u točkama u kojima je prihvaćen tužbeni zahtjev pod stavkom I., II., III., IV., V. i VI. i u tom dijelu je odbio tužbeni zahtjev te naložio tužitelju naknaditi tuženiku trošak postupka u iznosu 4.425,00 kn. Protiv drugostupanjske presude reviziju je podnio tužitelj zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava te predlaže da Vrhovni sud Republike Hrvatske preinači drugostupanjsku presudu te traži trošak sastava revizije.
+
+Tuženik nije odgovorio na reviziju.
+
+Revizija nije osnovana.
+
+Primjenom odredbe čl. 392.a Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08 i 123/08 – dalje: ZPP), a koja se u postupanju s revizijom u ovom predmetu primjenjuje temeljem odredbe čl. 53. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", broj 57/11), ovaj sud je ispitao pobijanu presudu u dijelu kojim se pobija revizijom i u granicama razloga određeno navedenih u reviziji pazeći po službenoj dužnosti na pogrešnu primjenu materijalnog prava i na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 8. ZPP koja nije ostvarena.
+
+Ovaj sud nije ocjenjivao navod kojim revident pozivom na odredbu čl. 382. st. 2. toč. 3. ZPP obrazlaže razloge za izvanrednu reviziju (odluka drugostupanjskog suda utemeljena na shvaćanju koje nije podudarno sa shvaćanjem revizijskog suda), jer je dopuštena redovna revizija budući da je predmet spora utvrđenje postojanja radnog odnosa i isplata plaće u iznosu većem od 100.000,00 kn sve u smislu čl. 382. st. 1. toč. 2. ZPP.
+
+U drugostupanjskoj presudi navedeni su jasni i razumljivi razlozi o činjenicama koje su važne za donošenje odluke u ovom predmetu, a razlozi drugostupanjske presude nisu proturječni sadržaju isprava ili zapisnika o iskazima datim u prvostupanjskom postupku te ne postoji bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 1. ZPP. Žalbeni sud se očitovao o žalbenim navodima koji su od odlučnog značaja te ne postoji ni bitna povreda odredaba parničnog postupka iz čl. 354. st. 1. ZPP u svezi odredbe čl. 375. st. 1. ZPP niti je ostvaren revizijski razlog bitne povrede odredaba parničnog postupka.
+
+Predmet spora je zahtjev tužitelja na utvrđenje da su stranke … sklopile ugovor o radu broj … na neodređeno vrijeme, da tužitelju radni odnos nije prestao te da zato odluka u obavijesti tuženika od … kojom se otkazuje ugovor o radu tužitelju nije dopuštena te da se naloži tuženiku vratiti tužitelja na poslove komisionera sa svim pravima iz radnog odnosa te mu isplatiti neisplaćene plaće za razdoblje od 1. siječnja 2005. do 1. listopada 2008. te od 1. studenoga 2008. do 1. rujna 2009., u iznosima pobliže označenim u izreci prvostupanjske presude. U revizijskoj fazi postupka je sporno jesu li stranke sklopile ugovor o radu na neodređeno vrijeme te je li tužitelju radni odnos prestao te postoji li obveza tuženika da vrati tužitelja na poslove komisionera i isplati mu neisplaćene plaće.
+
+Prvostupanjski je sud prihvatio tužbeni zahtjev u pretežitom dijelu smatrajući da iz provedenog postupka proizlazi da je tužitelj, (djelomično putem sklopljenih ugovora o radu na određeno vrijeme, a djelomično putem ugovora preko student servisa koji je glasio na ime I. J.), u stvarnosti radio u kontinuitetu na istom radnom mjestu, u istom odjelu tuženika duže od 3 godine te zato smatra da su se stekli uvjeti propisani odredbom čl. 15. st. 5. ZR po kojima smatra da je sklopljeni ugovor o radu broj … od … sklopljen na neodređeno vrijeme. Drugostupanjski sud je povodom žalbe tuženika preinačio prvostupanjsku presudu u dijelu kojim je prihvaćen tužbeni zahtjev i u tom dijelu odbio tužbeni zahtjev smatrajući da se nisu stekli uvjeti propisani odredbom čl. 15. st. 5. ZR po kojima bi se moglo smatrati da je tužitelj sa tuženikom sklopio ugovor o radu na neodređeno vrijeme.
+
+Vrhovni sud Republike Hrvatske slaže se sa pravnim stajalištem drugostupanjskog suda da tužbeni zahtjev u pobijanom dijelu nije osnovan, jer nisu ispunjene sve pretpostavke propisane odredbom čl. 15. st. 5. ZR prema kojima bi se ugovor o radu sklopljen na određeno vrijeme mogao smatrati ugovorom o radu na neodređeno vrijeme. Tužitelj je temeljem ugovora o radu na određeno vrijeme radio kod tuženika u nekoliko navrata (od 7. prosinca 1998. do 28. veljače 1999., od 17. ožujka 2000. na rok od 3 mjeseca, od 19. svibnja 2004. do 30. lipnja 2004. te od 7. srpnja 2004. do 31. prosinca 2004.). Osim toga je tužitelj u spornom razdoblju obavljao iste poslove, no ne temeljem ugovora o radu, već putem student servisa, a temeljem ugovora koji je glasio na treću osobu, a ovaj sud se slaže sa pravnim stajalištem drugostupanjskog suda da se u tom dijelu radi o faktičnom radu bez valjano zasnovanog radnog odnosa koji nije od utjecaja na tužiteljev radnopravni status. To iz razloga što se radni odnos na određeno ili neodređeno vrijeme zasniva ugovorom o radu (čl. 13. ZR).
+
+Za primjenu odredbe čl. 15. st. 5. ZR nije od značaja činjenica da je radnik zaposlen više od tri godine u kontinuitetu na istom radnom mjestu, već su pretpostavke za primjenu te zakonske odredbe da je radnik temeljem sklopljenih ugovora o radu na određeno vrijeme radio kod poslodavca na istom radnom mjestu u kontinuitetu duže od tri godine te da je i nakon isteka posljednjeg ugovora o radu na određeno vrijeme nastavio raditi na istom radnom mjestu što se u ovom predmetnom slučaju nije dogodilo. Tužitelj je sklopio nekoliko ugovora o radu na određeno vrijeme za rad kod tuženika zbog povećanog opsega posla. Osim toga, nakon isteka roka za koji je zasnovan posljednji ugovor o radu na određeno vrijeme (broj … od …) nije nastavio raditi kod tuženika.
+
+Ugovori o radu na određeno vrijeme prestali su istekom roka na koji su sklopljeni, a što znači da istekom toga roka, ugovori o radu na određeno vrijeme prestaju po samom zakonu. Tužitelj nakon isteka posljednjeg ugovora o radu na određeno vrijeme nije nastavio raditi kod tuženika pa prema tome nije osnovan njegov tužbeni zahtjev na utvrđenje da mu radni odnos nije prestao. Kako iz utvrđenja nižestupanjskih sudova proizlazi da je tužitelj prema posljednjem sklopljenom ugovoru o radu na određeno vrijeme od … kod tuženika radio do … te da nakon isteka roka na koji je taj ugovor sklopljen nije ostao raditi kod tuženika, to se ovaj sud slaže sa pravnim stajalištem drugostupanjskog suda da nije osnovan tužbeni zahtjev da se smatra kako je tužitelj sklapajući ugovor o radu … broj … sklopio sa tuženikom ugovor o radu na neodređeno vrijeme. Zato nisu osnovani ni preostali zahtjevi da je tuženik dužan vratiti tužitelja na radne poslove komisionera, a niti zahtjev za isplatom plaće od …, jer od tog datuma na dalje tužitelj nije radio kod tuženika.
+
+Zbog navedenog se nije ostvario revizijski razlog pogrešne primjene materijalnog prava.
+
+Kako ne postoje razlozi na koje ukazuje revident, a ni oni na koje ovaj sud pazi po službenoj dužnosti, presuđeno je kao u izreci primjenom odredbe čl. 393. ZPP.
+
+U Zagrebu, 31. siječnja 2012.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v. r.
