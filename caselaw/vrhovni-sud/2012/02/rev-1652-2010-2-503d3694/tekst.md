@@ -1,0 +1,59 @@
+Rev 1652/10-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Ivana Mikšića, predsjednika vijeća, Jasne Guštek članice vijeća i sutkinje izvjestiteljice, mr. sc. Lucije Čimić članice vijeća, Jasenke Žabčić članice vijeća i Dragana Katića člana vijeća, u pravnoj stvari tužiteljice M. Č. iz P., koju zastupa punomoćnik D. P., odvjetnik u Z., protiv tuženika E. o. d.d. Z., kojeg zastupa punomoćnik I. Ć., odvjetnik u Odvjetničkom društvu G. i p. iz Z., radi naknade štete, odlučujući o reviziji tuženika protiv presude Županijskog suda u Zagrebu poslovni broj Gžn-4225/08-2 od 23. veljače 2010. kojom je djelomično potvrđena, a djelomično preinačena presuda Općinskog građanskog suda u Zagrebu poslovni broj Pn- 4409/05 od 4. srpnja 2008., u sjednici održanoj 7. veljače 2012.,
+
+p r e s u d i o j e:
+
+Odbija se tuženikova revizija kao neosnovana.
+
+Odbija se zahtjev tužiteljice za naknadu troška odgovora na reviziju.
+
+Obrazloženje
+
+Presudom suda prvog stupnja naloženo je tuženiku isplatiti tužiteljici 320.947,24 kn sa zateznom kamatom od 4. srpnja 2008. do isplate te joj plaćati rentu na ime tuđe pomoći i njege u iznosu od 512,70 kn mjesečno počevši od 1. srpnja 2007. pa ubuduće, time da dospjele obroke plati odmah, a buduće najkasnije do svakog petog u mjesecu. Ujedno je naloženo tuženiku naknaditi tužiteljici trošak parničnog postupka u iznosu 48.906,00 kn (t. I. izreke). Odbijen je ostali dio tužbenog zahtjeva u iznosu od 17.000,00 kn (t. II. izreke).
+
+Presudom suda drugog stupnja odbijena je žalba tuženika kao neosnovana i potvrđena je prvostupanjska presuda u dijelu pod t. I. izreke kojom je naloženo tuženiku platiti tužiteljici 235.947,24 kn sa pripadajućom zateznom kamatom (t. I. izreke), a odbijena je i žalba tužiteljice kao neosnovana i potvrđena je prvostupanjska presuda u dijelu pod t. II. izreke kojom je odbijen dio tužbenog zahtjeva (t. II. izreke), dok je ukinuta prvostupanjska presuda u dijelu pod t. I. izreke kojim je naloženo tuženiku platiti tužiteljici 35.000,00 kn (t. III. izreke). Drugostupanjskim rješenjem ukinuta je prvostupanjska presuda u dijelu kojim je naloženo tuženiku plaćati tužiteljici rentu na ime tuđe pomoći i njege u iznosu od 512,70 kn mjesečno od 1. srpnja 2007. pa ubuduće, kao i u odluci o trošku parničnog postupka i u tom dijelu je predmet vraćen sudu prvog stupnja na ponovno suđenje.
+
+Protiv drugostupanjske presude u dijelu pod t. I. izreke reviziju je podnio tuženik zbog bitnih povreda odredaba parničnog postupka i zbog pogrešne primjene materijalnog prava. Predlaže Vrhovnom sudu Republike Hrvatske prihvatiti reviziju i ukinuti pobijanu i prvostupanjsku presudu te predmet vratiti na ponovno odlučivanje.
+
+U odgovoru na reviziju tuženika tužiteljica poriče navode revizije i predlaže odbiti reviziju kao neosnovanu.
+
+Revizija nije osnovana.
+
+Prema odredbi čl. 392.a st. 1. Zakona o parničnom postupku (“Narodne novine”, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, dalje: ZPP), koja se u ovom predmetu primjenjuje na temelju odredbe čl. 53. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“, broj 57/11), revizijski sud ispituje pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i u granicama razloga određeno navedenih u reviziji, pazeći po službenoj dužnosti na pogrešnu primjenu materijalnog prava i na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 8. ZPP.
+
+Nije ostvarena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. t. 11. ZPP, na koju se ukazuje revizijom, jer su u presudi navedeni razlozi o odlučnim činjenicama. Ti razlozi nisu nejasni niti proturječni. O odlučnim činjenicama ne postoji proturječje između onog što se u razlozima presude navodi o sadržaju isprava i samih tih isprava i zapisnika. Presude nemaju nedostataka zbog kojih se ne mogu ispitati.
+
+Drugostupanjski sud je u žalbenom postupku postupio u skladu s odredbom čl. 375. st. 1. ZPP i u obrazloženju presude ocijenio sve žalbene navode koji su od odlučnog značenja za donošenje odluke u ovom sporu.
+
+Revident navodi da je i drugostupanjski sud počinio bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. ZPP u vezi čl. 8., 258. i 261. ZPP kada ocjenjujući žalbene navode nije sankcionirao te povrede učinjene u postupku pred prvostupanjskim sudom. Smatra da su nalazi i mišljenja liječnika vještaka međusobno proturječni u pogledu njihove ocjene stupnja smanjenja životne aktivnosti tužiteljice, da su u neskladu sa stvarnim stanjem stvari kakvo proizlazi iz medicinske dokumentacije.
+
+Neosnovani su navodi tuženika. Naime, u ovom predmetu provedeno je liječničko vještačenje po vještacima dr. T. B., neurologu i dr. J. F., kirurgu te je vještak neurolog saslušan na ročištu 19. veljače 2007., na kojem je odgovorio na iznesene prigovore na pisani nalaz i mišljenje. Kako je tuženik ostao kod svih iznesenih prigovora na nalaz i mišljenje vještaka, sud je odredio novo vještačenje po vještaku neurologu dr. A. B., koji je dao pisani nalaz i mišljenje, a s obzirom na prigovore tuženika, na ročištu 15. studenoga 2007. je dopunio pisani nalaz i mišljenje i odgovorio na sve iznesene prigovore na pisani nalaz i mišljenje. Nakon toga su na ročištu 2. srpnja 2008. zajedno saslušani vještaci dr. T. B. i dr. A. B. te su odgovorili usmeno na sva postavljena pitanja i prigovore i posebno su naglasili da su njihovi nalazi i mišljenja suglasni pa je sud prvog stupnja odbio prijedlog tuženika da se provede još jedno vještačenje, navodeći da su nalazi i mišljenje vještaka potpuni, jasni, neproturječni, izrađeni u skladu s pravilima struke te da ponovljeni prigovori tuženika nisu doveli u sumnju stručnost i objektivnost nalaza i mišljenja vještaka, a što je prihvatio i drugostupanjski sud kada je ocjenjivao žalbene navode. Zbog navedenog neosnovano tuženik u reviziji navodi da je drugostupanjski sud počinio bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. ZPP u vezi čl. 8., 258. i 261. ZPP kada ocjenjujući žalbene navode koji se odnose na nalaz i mišljenje liječnika vještaka u odnosu na smanjenje životne aktivnosti tužiteljice, nije sankcionirao te povrede učinjene u postupku pred prvostupanjskim sudom. Nadalje, u obje presude navedeni su razlozi o odlučnim činjenicama koji imaju podlogu u utvrđenom činjeničnom stanju te kako te presude ne sadrže proturječnosti zbog kojih se njihova zakonitost i pravilnost ne bi mogla ispitati nije počinjena ni bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. t. 11. ZPP, kako je to već i ranije navedeno. Revizijski razlozi koji se odnose na bitne povrede odredaba parničnog postupka, zapravo su činjenični prigovori. U reviziji tuženik iznosi svoju ocjenu izvedenih dokaza i iznosi drugačije činjenične zaključke od nižestupanjskih sudova. Osim toga, tuženik u reviziji prigovara ocjeni nalaza i mišljenja vještaka od strane suda, a i ističe prigovore na nalaz i mišljenje vještaka, što sve upućuje na prigovor pogrešno i nepotpuno utvrđenog činjeničnog stanja. Međutim, tvrdnje kojima se dovodi u pitanje utvrđeno činjenično stanje nisu mogle biti uzete u razmatranje, jer se prema odredbi čl. 385. st. 1. ZPP revizija ne može izjaviti zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja.
+
+S druge strane, sud ne čini bitnu povredu odredaba parničnog postupka iz čl. 354. st. 1. u vezi čl. 8. ZPP, ako ocjenjuje provedene dokaze drugačije nego što to smatra revident da bi trebalo i ako izvodi drugačije činjenične zaključke nego to čini revident. Naime, pravo ocjene dokaza pridržano je za sud i ona je dana u skladu sa čl. 8. ZPP pa niti tužiteljica navodima revizije tu ocjenu dokaza nije dovela u sumnju.
+
+Prema tome, u pobijanoj presudi nisu počinjene bitne povrede odredaba parničnog postupka na koje upućuje revident, a nije ostvarena ni bitna povreda parničnog postupka iz čl. 354. st. 2. t. 8. ZPP na koju ovaj sud pazi po službenoj dužnosti na temelju odredbe čl. 392. a. st. 1. ZPP.
+
+U postupku koji je prethodio reviziji utvrđeno je da je tužiteljica u prometnoj nesreći koja se je dogodila 10. kolovoza 2004., a koju je skrivio osiguranik tuženika, zadobila natučenje glave s moždanim krvarenjem, da je osam dana bila u komi, a liječenje je trajalo šest mjeseci, da je tužiteljica trpjela tjelesne bolove (jake 5 dana, srednje jake 10 dana i manje 2 mjeseca), strah (sekundarni jači 4 dana, srednji 14 dana i kasni 12 tjedana), da je kod tužiteljice došlo do naruženosti manjeg stupnja, a kod tužiteljice je smanjena životna aktivnost 60 %, da joj je potrebna tuđa pomoć i njega 1 sat dnevno.
+
+Nižestupanjski sudovi su na temelju navedenih utvrđenja dosudili tužiteljici pravičnu novčanu naknadu za pretrpljene fizičke boli u iznosu 30.000,00 kn, za strah 18.000,00 kn, za naruženost 7.000,00 kn i za duševne boli zbog smanjenja životne aktivnosti 250.000,00 kn (koji iznos je umanje za iznos od 35.000,00 kn koji iznos je s tog osnova tuženik uplatio). Dosudivši navedene iznose sudovi su pravilno primijenili odredbu čl. 200. Zakona o obveznim odnosima ("Narodne novine", broj 53/91, 91/92 i 112/99 – dalje: ZOO), koja se u ovom predmetu primjenjuje na temelju odredbe čl. 1163. Zakona o obveznim odnosima („Narodne novine", broj 35/05), vodeći prilikom dosuđenja pravične novčane naknade računa o svim odlučnim okolnostima, a posebno o jačini i trajanju fizičkih bolova, neugodnosti vezane za bolničko liječenje, vezanost za krevet, dugotrajnu rehabilitaciju, nošenje pelena, brojne pretrage, jačinu i trajanje straha, stupanj smanjenja životne aktivnosti i naruženosti, činjenicu da je tužiteljica stradala u dobi od 18 godina pa da će bolove zbog smanjenja životne aktivnosti trpjeti još dugi niz godina po redovnom tijeku stvari, kao i o značaju povrijeđenog dobra i cilju kome ta naknada služi.
+
+Pritom treba reći da Orijentacijski kriteriji i iznosi za utvrđivanje visine pravične novčane naknade nematerijalne štete prihvaćeni na sjednici Građanskog odjela Vrhovnog suda Republike Hrvatske održanoj 29. studenoga 2002., predstavljaju, kako sama riječ „orijentacijski“ ukazuje, takve kriterije koji trebaju omogućiti ujednačenu primjenu odredbe čl. 200. ZOO. Ti kriteriji ne mogu predstavljati matematičku formulu koja pukim automatizmom služi za izračunavanje pravične novčane naknade te su nužna odstupanja od iznosa navedenih u kriterijima, a što proizlazi iz odredaba čl. 200. ZOO prema kojima se novčana satisfakcija određuje prema svim okolnostima svakog konkretnog slučaja.
+
+Naime, jačina i trajanje pretrpljenih fizičkih bolova, straha, trajanje i jačina duševnih bolova, odnosno opseg i težina trajnih posljedica imaju tek značaj osobito važnih, ali ne i jedinih okolnosti koje sud mora imati u vidu pri određivanju iznosa pravične novčane naknade, a pored ostalog treba voditi računa i o životnoj dobi, zanimanju oštećenika i sl. Pravilno su sudovi primijenili materijalno pravo kada su tužiteljici dosudili naknadu materijalne štete za tuđu pomoć i njegu (čl. 195. ZOO) za razdoblje od 8. ožujka 2005. do 30. lipnja 2007. u ukupnom iznosu 13.747,24 kn imajući na umu da je tužiteljici tuđa pomoć i njega bila potrebna 1 sat dnevno i to nakon provedenog stacionarnog rehabilitacijskog postupka (u dijelu kojim je dosuđena renta za tuđu pomoć i njegu pobijanom presudom je ukinuta prvostupanjska presuda pa taj dio tuženik revizijom niti ne pobija).
+
+Prema tome, nije se ostvario niti revizijski razlog pogrešne primjene materijalnog prava (čl. 385. st. 1. t. 3. ZPP).
+
+Radi naprijed navedenog, na temelju odredbe čl. 393. ZPP odlučeno je kao u izreci.
+
+Odbijen je zahtjev tužiteljice za naknadu troška odgovora na reviziju, jer ta postupovna radnja nije bila potrebna za vođenje postupka (čl. 155. st. 1. ZPP u vezi čl. 166. st. 1. ZPP).
+
+U Zagrebu 7. veljače 2012.
+
+Predsjednik vijeća:
+
+Ivan Mikšić, v.r.
