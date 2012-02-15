@@ -1,0 +1,63 @@
+Posl. broj 10 Gžr-33/2012-2
+
+U IME REPUBLIKE HRVATSKE
+
+P R E S U D A
+
+Županijski sud u Zagrebu, Stalna služba u Zlataru, kao sud drugog stupnja, u vijeću sastavljenom od sudaca tog suda Miljenka Pospiš, kao predsjednika vijeća, te Gordane Bošković Majerović kao suca izvjestitelja i člana vijeća i Marka Maloče, kao člana vijeća, u pravnoj stvari tužitelja S. Š. iz S. T., …, zastupanog po punomoćniku E. V., odvjetniku iz Z., protiv tuženika T. d.d. Z., …, radi utvrđenja nedopuštenosti otkaza, odlučujući o žalbi tuženika protiv presude Općinskog građanskog suda u Zagrebu posl. broj Pr-5016/10-7 od 26. travnja 2011. godine, u sjednici vijeća održanoj dana 15. veljače 2012. godine,
+
+p r e s u d i o j e:
+
+Prihvaća se žalba tuženika protiv presude Općinskog građanskog suda u Zagrebu posl. broj Pr-5016/10. od 26. travnja 2011. godine, te se preinačava navedena presuda i odbija se kao neosnovan tužbeni zahtjev tužitelja koji glasi:
+
+„I/ Utvrđuje se da je otkaz ugovora o radu koji je zaključen između stranaka broj 1566/1996 od 28. 03. 1996.g. i koji je tuženik dao tužitelju odlukom od 15. 01. 2010. g. nije dopušten, te radni odnos tužitelja nije prestao.
+
+II/ Nalaže se tuženiku da tužitelja vrati na posao s danom 15. 01. 2010. g. u roku o d 8 dana.
+
+III/ Nalaže se tuženiku da tužitelju naknadi troškove postupka u iznosu od 2.460,00 kn sa zateznim kamatama od 26. 04. 2011. g. do isplate po stopi koja se određuje za svako polugodište uvećanjem eskontne stope HNB koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena, sve u roku od 8 dana.“
+
+Obrazloženje
+
+Presudom Općinskog građanskog suda u Zagrebu citiranom u izreci utvrđeno je, točkom I., da otkaz Ugovora o radu koji je zaključen između stranaka pod brojem 1566/996 dana 28. ožujka 1996., a koji je tuženik dao tužitelju Odlukom od 15. siječnja 2010 nije dopušten, te da radni odnos tužitelja nije prestao, točkom II. naloženo je tuženiku vratiti tužitelja na rad s danom 15. siječnja 2010. godine u roku od 8 dana, a točkom III. obvezan je tuženik platiti tužitelju troškove parničnog postupka u iznosu od 2.460,00 kuna sa zakonskim zateznim kamatama od 26. travnja 2011. do isplate, u roku od 8 dana.
+
+Posl. broj 10 Gžr-33/2012-2
+
+Protiv navedene presude tuženik je podnio žalbu zbog svih žalbenih razloga predviđenih odredbom čl. 353. st. 1. Zakona o parničnom postupku (NN br. 53/91, 91/92, 112/99, 117/03, 88/05, 84/08, 123/08, 57/11 – dalje: ZPP) te predlaže presudu preinačiti i odbiti tužbeni zahtjev, odnosno ukinuti i predmet vratiti prvostupanjskom sudu na ponovno suđenje.
+
+Tužitelj nije odgovorio na žalbu.
+
+Žalba je osnovana.
+
+Ispitujući pobijanu presudu u skladu s odredbom čl. 365. st. 2. ZPP, koja se u ovom postupku primjenjuje na temelju čl. 433. ZPP, ovaj sud je utvrdio, da u postupku pred prvostupanjskim sudom nisu počinjene bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8. 9., 11., 13. i 14. ZPP, na koje ovaj sud pazi po službenoj dužnosti.
+
+U postupku pred prvostupanjskim sudom utvrđeno je, da je tužitelj bio zaposlen kod tuženika od 1996. godine, s time da je imao sklopljen ugovor o radu za radno mjesto skladištara, a obavljao je poslove rukovoditelja pogona proizvodnje, s time da je kod pravnog prednika tuženika na poslovima skladištara radio još od 1979. godine.
+
+Dana 25. siječnja 2010. tuženik je, na temelju čl. 107. st. 1. al. 3. Zakona o radu (NN br. 149/09, dalje: ZR) donio odluku o otkazu navedenog ugovora o radu zbog kršenja obveza iz radnog odnosa, uz otkazni rok od jednog mjeseca i dva tjedna, tijekom kojeg radnik neće raditi a poslodavac će mu isplatiti naknadu plaće, pozivom na odredbu čl. 114. st. 4. ZR. U obrazloženju odluke navodi se, da poslove nije obavljao savjesno, odgovorno, na transparentan način i u skladu s propisima, da nije vršio kontrolu radnih naloga i brinuo se o pravilnoj upotrebi sredstava rada i materijala te organizirao kontrolu upotrebe i potrošnje istih, da je brigadirima nalagao preuzimanje materijala bez pisane dokumentacije, da proizvodnja nije uredno i dokumentirano predavana u skladište, da za utroške materijala koji su prelazili kalkulirane nije imao pisana odobrenja niti tražio analizu radnih naloga glede utroška materijala, a da je upravo on bio zadužen za kontrolu po pojedinom radnom nalogu, da je propuštao vršiti kontrolu kvalitete prilikom izrade proizvoda, pri čemu se po težini izdvaja slučaj povrata 500 vratnih krila s gradilišta u V., da je zbog propusta kontrole građe prilikom zaprimanja od dobavljača u procesu proizvodnje dolazilo i do 35% kala, da je bio dužan pratiti radne naloge za vanjske naručitelje, a među ostalim za obrt Š., čiji je on sam vlasnik, te je vlastitu robu davao na doradu, da tako zaprimljena roba nije evidentirana kao „tuđa roba na našem skladištu“ nego je samo na običnom papiru upisao vrstu i količinu robe koju daje na doradu i radove koji će biti obavljeni, radi čega postoji velika vjerojatnost da je bio u svojevrsnom sukobu interesa, da je sebi pogodovao prilikom pružanja i naplate usluge čime je zloupotrijebio povjerenje poslodavca koji se nije poslužio svojim pravom zakonske zabrane natjecanja, nego mu je prešutno dopustio obavljanje iste djelatnosti u njegovom obrtu. Nadalje se u odluci navodi, da je radnik u svojoj obrani izjavio da je znao za manjkavosti u pogledu odvijanja samog procesa rada u Radnoj jedinici Stolarija ali nije upozorio niti rukovoditeljicu niti nadležne osobe u Društvu, čime je doprinio velikim gubitcima Radne jedinice koji su okvirno procijenjeni na iznos od 10.763.388,90 kn, da je Sindikat u svom očitovanju priznao da tužitelj nije uredno obavljao poslove za koje je bio zadužen, ali je postupao po nalozima direktorice RJ Stolarija, što se ne može uvažiti jer radnik nije smio postupati po protupravnom nalogu bez obzira na organizacijsku nadređenost direktora.
+
+Posl. broj 10 Gžr-33/2012-2
+
+Tužitelj je u svojoj obrani kod poslodavca, kao i u predmetnom postupku, osporio razloge odluke o otkazu, navodeći pri tom da radni nalozi u tvrtki tuženika nisu bili praćeni tehničkom dokumentacijom, da je uvijek tražio odobrenje utroška materijala veće od predviđenog, da tehnička priprema to nije evidentirala, da on nikome nije nalagao preuzimanje materijala bez dokumentacije jer je materijal dostupan na skladištu svima koji sudjeluju u proizvodnji, da nije bilo skladišta gotovih proizvoda nego su proizvodi išli u otpremu naručitelja, te da se materijal ili rezana građa nisu mogli uzeti u rad bez odobrenog radnog naloga niti iznijeti iz Radne jedinice. U pogledu vratnih krila za objekt u V. naveo je, da materijal nije bio adekvatan na što je upozorio rukovoditelja, ali je dobio negativan odgovor, a da su vrata ugrađena u vlažan prostor. Također je porekao da bi propustio kontrolu građe i praćenje radnih naloga za vanjske naručitelje, pa i vlastiti obrt, jer to radi tehnička priprema, te da nadležne službe tuženika kroz sve vrijeme što je rukovoditelj bila M. Č., a radi se o deset godina, nisu primijetile nepravilnosti.
+
+Tuženik je tijekom postupka priznao, da organizacija rada u RJ Stolarija M. B. nije na zavidnoj razini, da je manjak iskazan krajem 2009. godine, te smatra tako veliki manjak ne može biti uzrokovan samo neurednim i aljkavim poslovanjem, već sve okolnosti ukazuju na umišljajno otuđenje sredstava u vlasništvu tuženika i korištenje materijala i sredstava rada u privatne svrhe. Navodi da postoje saznanja koja ukazuju da su se sredstva tuženika koristila za izradu gotovih proizvoda u korist obrta tužitelja, a da se prikazivalo da se radilo samo o doradi, i to u obimu koji je sam tužitelj evidentirao, a uslijed pogodovanja direktorice, računi za te usluge tužitelju su se slali na naplatu nakon neuobičajeno dugog razdoblja od izvršenja radova i naplata računa nije praćena ažurno. Posebno ističe da je tužitelj u svojoj obrani izjavio, da mu je bilo poznato da se poslovi pogrešno vode, da se netočno prikazuju stvarno utrošeni materijali, ali da isto nije prijavio nadležnim osobama u društvu tuženika. Stoga tuženik smatra da se radi o iskazanoj namjeri pomaganja i prikrivanja vršenja kaznenih djela u gospodarskom poslovanju te zlouporabu povjerenja i pronevjeri od strane rukovoditeljice te da i sam sudjeluje u tome, radi čega tuženik navodi da je podnio kaznenu prijavu.
+
+U provedenom postupku sud je proveo sve dokaze, koje su stranke predložile, te je tako osim tužitelja saslušao kao svjedoke M. Č., koja je bila rukovoditelj stolarije od 1999. godine do 2009. godine, kao i I. F., koji je radio kao skladištar, izvršio uvid u izjavu tužitelja od 16. prosinca 2009. te komentar radnog naloga koji tuženik dostavlja i uz žalbu, te na temelju tako provedenih dokaza, zaključio da otkaz nije dopušten.
+
+Takvo svoje uvjerenje sud je obrazložio činjenicom, da tuženik prije svega nije tužitelja prije otkazivanja upozorio na obveze iz radnog odnosa u smislu čl. 117. ZR i ukazao mu na mogućnost otkaza. Sud zaključuje, da nisu postojale okolnosti zbog kojih nije opravdano očekivati od poslodavca da to učini jer se radilo o lošem poslovanju cjelokupne radne jedinice, osim tužitelja otkaz su dobili i rukovoditeljica, skladištar i djelatnik iz pripreme rada. Tužitelj nije imao niti sklopljen ugovor o radu za radno mjesto rukovoditelja proizvodnje u RJ Stolarija M. B., iako je te poslove obavljao od 1997. godine, a sam tuženik priznaje da je u RJ poslovanje nesređeno i loše organizirano, pa sud zaključuje, da tuženik nije na vrijeme poduzeo odgovarajuće mjere radi poboljšanja organizacije rada u toj Radnoj jedinici. Tužitelj se bavio proizvodnjom u pogonu, a zbog nepravilne organizacije u poslovanju nije se poslovalo s odgovarajućim izdatnicama, već se sve obavljalo putem
+
+Posl. broj 10 Gžr-33/2012-2
+
+računala, što su sve potvrdili saslušani svjedoci koji su iskazivali o dugogodišnjoj lošoj organizaciji u poslovanju Radne jedinice.
+
+Osnovano tuženik u žalbi navodi, da u situaciji kada radnik tijekom dugog razdoblja sudjeluje u nezakonitim radnjama unutar tvrtke tuženika, kao što je to u konkretnom slučaju, jer je sam tužitelj naveo da mu je bilo poznato da se netočno prikazuju stvarno utrošeni materijali, te je iz analiziranih radnih naloga, a koji se odnose na rad po narudžbi obrta Š., čiji je tužitelj vlasnik, vidljivo da je tužitelj višestruko dovozio vlastiti materijal u pogon bez ovjere preuzetog materijala od strane skladištara, da radni nalozi ne sadrže kalkulaciju radova, da je vršena usluga prijevoza vozilom tuženika a da to nije iskazano u računu, te da je jedan od računa platio 3,5 godina poslije obavljene usluge, a račun za radove izvršene 10. ožujka 2009. u vrijednosti od 15.331,74 kn do dana kontrole (22. siječnja 2010.) nije plaćen, nije opravdano očekivati od poslodavca da radnika upozorava na obveze iz radnog odnosa. Iz navedenih činjenica, koje tužitelj nije osporio ali je iste pravdao načinom poslovanja kod tuženika i odobrenjima direktora, proizlazi da je tužitelj svjesno, i to kroz niz godina, sudjelovao u nezakonitom načinu rada a da na isto nije reagirao jer je ostvarivao osobnu materijalnu korist za svoj obrt. Pri tome treba reći da su zaključci tuženika, da bi se vratna krila u cijelosti radila u RJ Stolarija, a fakturirala samo dorada, samo sumnje, ali je tužitelj, time što je propustio evidentirati na valjan način robu koju je dovozio na doradu, već je na običnom papiru uz nalog upisivao vrstu i količinu robe koja se daje na doradu, onemogućio kontrolu. Osim nepravilne evidencije, tužitelj je, što je i sam priznao, koristio prijevoz tuženika za vlastitu robu bez plaćanja, te je usluge tuženika plaćao sa višegodišnjim zakašnjenjem.
+
+Takvo ponašanje tužitelja predstavlja kršenje obveza iz radnog odnosa, uslijed kojih opravdano tuženik ne može imati povjerenje u radnika i koje onemogućava nastavak radnog odnosa tog radnika kod tuženika.
+
+Stoga je pogrešno primijenjena odredba čl. 107. st. 1. al. 3. ZR, kada je sud zaključio, da otkaz nije dopušten. Činjenica, da je rad kod tuženika loše organiziran, u situaciji kada je sam tužitelj jedan od radnika koji je svojim propuštanjima u izvršavanju radnih obveza (evidencije rada i materijala) doprinio takvoj lošoj organizaciji, čega je bio svjestan, te je istu koristio za stjecanje pogodnosti za vlastiti obrt u istoj djelatnosti, ne može biti opravdanje za nepravilan rad tužitelja. Stoga nije osnovan zaključak suda, da otkaz nije dopušten, budući da su ispunjeni uvjeti iz čl. 107. st. 1. al. 3. ZR za otkaz ugovora o radu radi skrivljenog ponašanja radnika.
+
+Na temelju čl. 373. st. 1. t. 3. ZPP, odlučeno je kao u izreci.
+
+U Zlataru, 15. veljače 2012. godine
+
+Predsjednik vijeća:
+
+Miljenko Pospiš v.r.
