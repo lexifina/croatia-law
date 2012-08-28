@@ -1,0 +1,65 @@
+Broj: Rev 984/08-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Ivana Mikšića, predsjednika vijeća te Jasne Guštek članice vijeća i sutkinje izvjestiteljice, mr. sc. Lucije Čimić članice vijeća, Dragana Katića člana vijeća i Marine Paulić članice vijeća, u pravnoj stvari tužitelja Hrvatskog zavoda za zdravstveno osiguranje, Područni ured u P., protiv tuženice C. o. d.d., Z., Podružnica P., radi naknade štete, odlučujući o reviziji tuženice protiv presude Županijskog suda u Puli posl. br. Gž-372/06 od 12. svibnja 2008. kojom je potvrđena presuda Općinskog suda u Puli posl. br. P-1309/05 od 24. studenoga 2005., u sjednici održanoj 28. kolovoza 2012.,
+
+p r e s u d i o j e:
+
+Prihvaća se revizija tuženice i preinačavaju se presuda Županijskog suda u Puli posl. br. Gž-372/06 od 12. svibnja 2008. i presuda Općinskog suda u Puli posl. br. P-1309/05 od 24. studenoga 2005. kojom je prihvaćen tužbeni zahtjev i naloženo tuženiku platiti tužitelju 560.575,76 kuna sa zateznom kamatom tako da se sudi:
+
+I. Odbija se tužbeni zahtjev koji glasi:
+
+Nalaže se tuženici isplatiti tužitelju 560.575,76 kuna sa zateznom kamatom koja teče na iznos od 226.331,77 kuna od 14. prosinca 2000. do isplate, na iznos od 219.141,90 kuna od 20. travnja 2001. do isplate, na iznos od 18.125,24 kune od 20. travnja 2001. do isplate na iznos od 2.363,42 kune od 20. travnja 2001. do isplate, na iznos od 16.307,70 kuna od 3. srpnja 2000. do isplate, na iznos od 75.763,35 kuna od 19. travnja 2001. do isplate na iznos od 1.271,19 kuna od 4. listopada 2001. do isplate i na iznos od 1.271,19 kuna od 13. studenoga 2001. do isplate sve u roku od 15 dana.
+
+II. Nalaže se tužitelju Hrvatskom zavodu za zdravstveno osiguranje tuženici C. o. d.d. Z., Podružnica P., naknaditi trošak parničnog postupka u iznosu od 25.100,00 kuna u roku od 15 dana.
+
+Obrazloženje
+
+Prvostupanjskom presudom naloženo je tuženici isplatiti tužitelju 560.575,76 kuna sa pripadajućom zateznom kamatom.
+
+ena
+
+Presudom suda drugog stupnja odbijena je žalba tuženice kao neosnovana i potvrđ je presuda suda drugog stupnja.
+
+Protiv drugostupanjske presude reviziju je podnijela tuženica zbog pogrešne primjene materijalnog prava. Predlaže Vrhovnom sudu Republike Hrvatske prihvatiti reviziju, preinačiti pobijanu presudu na način da odbije tužbeni zahtjev, tužitelju naloži tuženici naknaditi troškove postupka u iznosu od 18.850,00 kuna uključujući i trošak sudskih pristojbi na reviziju.
+
+Tužitelj nije podnio odgovor na reviziju tuženice.
+
+Revizija je osnovana.
+
+Prema odredbi čl. 392.a Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03 i 88/05 – dalje: ZPP), koja se u ovom predmetu primjenjuje na temelju odredbe čl. 52. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“ broj 84/08) i čl. 53. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“ broj 57/11), revizijski sud ispituje pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i u granicama razloga određeno navedenih u reviziji.
+
+Predmet ovog spora je naknada štete u visini izdataka koja je imao tužitelj prema svojoj osiguranici zbog ozljeda koje je zadobila u prometnoj nesreći koju je skrivilo vozilo inozemne registracije.
+
+U postupku koji je prethodio reviziji utvrđeno je da se je 25. lipnja 2000. u V. na kolniku državne ceste dogodila prometna nezgoda koju je prouzročio vozač osobnog automobila registarske oznake …, da je vozač T. C. pravomoćnom presudom posl. br. K- 10/01 od 4. travnja 2002. proglašen krivim zbog kaznenog djela protiv opće sigurnosti ljudi i imovine i sigurnosti prometa, da je u trenutku prometne nezgode to vozilo imalo stranu registracijsku oznaku, da je u toj prometnoj nezgodi teško ozlijeđena osiguranica tužitelja D. L., da je tužitelj platio njezine troškove liječenja u Kliničkom bolničkom centru R. i Općoj bolnici P. u ukupnom iznosu od 560.575,76 kuna.
+
+Na temelju navedenih činjeničnih utvrđenja nižestupanjski sudovi su ocijenili da je Zakon o zdravstvenom osiguranju u konkretnom slučaju lex specialis u odnosu na Zakon o osiguranju, jer tužitelj potražuje naknadu štete u vidu troškova liječenja na koju ima pravo i obvezan je zahtijevati u slučajevima predviđenim Zakonom o zdravstvenom osiguranju (čl. 91.).
+
+U vrijeme prometne nezgode koja se dogodila dana 25. lipnja 2000. i isplate troškova liječenja bili su na snazi Zakon o zdravstvenom osiguranju („Narodne novine“ broj 1/97 – dalje: ZZO) i Zakon o osiguranju („Narodne novine“ broj 46/97 pročišćeni tekst – dalje: ZO) koji su regulirali pravo Zavoda za zdravstveno osiguranje na naknadu štete prouzročene uporabom vozila s inozemnom registracijom.
+
+Prema odredbi čl. 91. ZZO Zavod je obvezan zahtijevati nadoknadu štete prouzročene upotrebom vozila s inozemnom registracijom za koje postoji valjana međunarodna isprava ili dokaz o postojanju osiguranja od bilo koje pravne osobe za osiguranje imovine i osoba za sjedištem na području Republike Hrvatske.
+
+Člankom 97. ZO propisano je da je oštećena osoba kojoj je šteta nanesena uporabom vozila s inozemnom registracijom za koje vozilo postoji valjana međunarodna isprava ili dokaz o postojanju osiguranja od automobilske odgovornosti podnosi odštetni zahtjev Hrvatskom uredu za osiguranje.
+
+Pogrešno zaključuju nižestupanjski sudovi da je riječ o općem i posebnom zakonu te da u konkretnom slučaju treba primijeniti posebni zakon, lex specialis – ZZO.
+
+Naime, u pitanju su dva zakona koji u osnovi uređuju istu materiju, ali nije riječ o općem i posebnom zakonu, već prednost u primjeni ima novi zakon, po pravilu da kasniji zakon derogira raniji (lex posterior derogat legi priori). Držeći se toga pravila u konkretnom slučaju trebalo je primijeniti odredbe ZO-a koji je kasniji zakon u odnosu na ZZO. Naime, primjenjujući pravilo da kasniji zakon derogira raniji, Zakon o osiguranju iz 1997. derogirao je onu raniju odredbu čl. 91. ZZO-a prema kojoj odredbi je tužitelj obvezan zahtijevati nadoknadu štete prouzročene upotrebom vozila s inozemnom registracijom od bilo koje pravne osobe za osiguranje imovine i osoba sa sjedištem na području Republike Hrvatske.
+
+Zbog toga, u konkretnom slučaju treba primijeniti kasniji zakon tj. ZO koji u čl. 97. st. 1. propisuje da oštećena osoba kojoj je šteta nanesena uporabom vozila s inozemnom registracijom podnosi odštetni zahtjev Hrvatskom uredu za osiguranje.
+
+Dakle, u konkretnom slučaju za naknadu štete pasivno je legitimiran Hrvatski ured za osiguranje, a ne tuženica.
+
+S obzirom da tuženica nije pasivno legitimirana u ovom predmetu pogrešno su sudovi primijenili materijalno pravo kada su prihvatili tužbeni zahtjev u odnosu na tuženicu.
+
+Zbog toga je na temelju odredbe čl. 395. st. 1. ZPP-a valjalo preinačiti pobijanu i prvostupanjsku presudu i odbiti tužbeni zahtjev te odlučiti kao u izreci ove presude pod t. I. O troškovima postupka odlučeno je primjenom odredbe čl. 154. st. 1. i čl. 166. st. 1. ZPP-a. Kako je tužitelj izgubio parnicu dužan je tuženici naknaditi troškove postupka. đen trošak sudskih pristojbi na tužbu, odgovor na tužbu, presudu i žalbu Tuženici je dosu
+
+(ukupno 18.850,00 kn) te na reviziju (6.250,00 kn), što ukupno iznosi 25.100,00 kuna. Pri tom treba reći da činjenica da je tužitelj oslobođen plaćanja pristojbi ne oslobađa ga obveze da protivnoj stranci naknadi troškove postupka.
+
+U Zagrebu 28. kolovoza 2012
+
+Predsjednik vijeća:
+
+Ivan Mikšić, v.r.
