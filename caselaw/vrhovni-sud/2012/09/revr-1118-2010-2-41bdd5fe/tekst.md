@@ -1,0 +1,97 @@
+Broj: Revr 1118/10-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan predsjednice vijeća, Gordane Matasić-Špoljarić članice vijeća, Aleksandra Peruzovića člana vijeća, Viktorije Lovrić članice vijeća i Branka Medančića člana vijeća i suca izvjestitelja, u pravnoj stvari tužitelja I. H. iz P., zastupanog po punomoćniku M. K., odvjetniku u Zajedničkom odvjetničkom uredu M. K. i R. M.-B. iz P., protiv tuženice Republike Hrvatske, zastupane po Općinskom državnom odvjetništvu u Puli, Građansko- upravnom odjelu, radi isplate, odlučujući o reviziji tuženice protiv presude Županijskog suda u Puli-Pola posl. broj Gž-715/10-2 od 29. ožujka 2010., kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog suda u Puli-Pola posl. broj P-1053/09-9 od 4. prosinca 2009., u sjednici održanoj 25. rujna 2012.,
+
+p r e s u d i o j e :
+
+Revizija tuženice odbija se kao neosnovana.
+
+Obrazloženje
+
+Prvostupanjskom presudom naloženo je tuženici isplatiti tužitelju 17.174,97 kn s zateznim kamatama računatim na pojedinačne mjesečne iznose određene izrekom presude po stopi od 15% godišnje u razdoblju od 15. ožujka 2006. do 31. prosinca 2007., a od 1. siječnja 2008. do isplate po eskontnoj stopi Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećanoj za 5%-tnih poena, kao i ni trošak od 6.150,00 kn.
+
+naknaditi mu parnič
+
+Drugostupanjskom presudom djelomično je odbijena žalba tuženice i potvrđena prvostupanjska presuda „u njenom meritumu“, dok je djelomičnim usvajanjem žalbe tuženice preinačena prvostupanjska presuda u odluci o parničnom trošku na način da je tuženici naloženo naknaditi tužitelju parnični trošak od 4.930,00 kn. Za naknadu daljnjih 1.220,00 kn parničnog troška zahtjev tužitelja je odbijen.
+
+Protiv drugostupanjske presude tuženica je podnijela „izvanrednu reviziju sukladno čl. 382. st. 2. toč. 2. Zakona o parničnom postupku“ zbog pogrešne primjene materijalnog prava, s prijedlogom da se preinači i odbije tužbeni zahtjev.
+
+Na reviziju nije odgovoreno.
+
+Revizija nije osnovana.
+
+Prema odredbi čl. 382. st. 1. t. 1. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08 i 123/08 - dalje: ZPP-a), koja se ovdje primjenjuje na temelju odredbe čl. 52. st. 4. Zakona o izmjenama i dopunama ZPP-a („Narodne novine“, broj 84/08) i odredbe čl. 53. st. 4. u svezi s odredbom čl. 36. Zakona o izmjenama i dopunama ZPP-a („Narodne novine“, broj 57/11), stranke mogu podnijeti reviziju protiv drugostupanjske presude ako vrijednost predmeta spora pobijanog dijela presude prelazi 100.000,00 kn.
+
+Budući da vrijednost predmeta spora u ovoj parnici ne prelazi 100.000,00 kuna, to revizija tuženice nije dopuštena prema vrijednosnom kriteriju.
+
+Prema odredbi čl. 382. st. 2. ZPP-a, u slučajevima u kojima je ne mogu podnijeti prema odredbi st. 1. tog članka, a kojom je uređen institut redovite revizije, stranke mogu podnijeti reviziju protiv drugostupanjske presude (dalje: izvanrednu reviziju) ako odluka u sporu ovisi o rješenju nekog materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene zakona i ravnopravnosti građana, primjerice:
+
+1) ako o tom pitanju revizijski sud još uvijek nije zauzeo shvaćanje odlučujući u pojedinim predmetima ili na odjelskoj ili općoj sjednici, a riječ je o pitanju o kojemu postoji različita praksa drugostupanjskih sudova,
+
+2) ako o tom pitanju revizijski sud još uvijek nije zauzeo shvaćanje, a moglo bi se očekivati da bi u praksi drugostupanjski sudovi o njemu mogli imati različita shvaćanja, npr. zbog mogućnosti različitoga tumačenja određenih zakonskih odredaba,
+
+3) ako je o tom pitanju revizijski sud već zauzeo shvaćanje, ali je odluka drugostupanjskog suda utemeljena na shvaćanju koje nije podudarno s tim shvaćanjem, 4) ako je o tom pitanju revizijski sud već zauzeo shvaćanje i presuda se drugostupanjskoga suda temelji na tom shvaćanju, ali bi - osobito uvažavajući razloge iznijete tijekom prethodnoga prvostupanjskoga i žalbenog postupka, zbog promjene u pravnom sustavu uvjetovane novim zakonodavstvom ili međunarodnim sporazumima te odlukom Ustavnoga suda Republike Hrvatske ili Europskoga suda za ljudska prava - trebalo preispitati sudsku praksu.
+
+Prema odredbi st. 3. tog članka, u takvoj reviziji stranka treba određeno naznačiti pravno pitanje zbog kojeg ju je podnijela i izložiti razloge zbog kojih smatra da je ono važno za osiguranje jedinstvene primjene zakona i ravnopravnosti građana.
+
+Postupajući u smislu odredbe čl. 392. a) st. 2. ZPP-a revizijski sud ispitao je pobijanu presudu samo u dijelu u kojem se pobija revizijom i samo zbog pitanja koja su važna za osiguranje jedinstvene primjene zakona i ravnopravnosti građana, a zbog kojih je revizija i podnesena.
+
+Predmet spora je zahtjev za isplatu 17.174,97 kn s osnova posebnog dodatka od 30% na isplaćenu naknadu za prekovremeni rad tužitelju kao državnom službeniku u razdoblju od ožujka 2006. do kolovoza 2008..
+
+U postupku koji je prethodio ovome utvrđeno je:
+
+- da je u spornom razdoblju tužitelj kao državni službenik radio u Okružnom zatvoru u P.,
+
+- da je tužitelju u istome razdoblju pripadalo pravo na poseban dodatak za posebne uvjete rada i za zvanje na isplaćenu osnovnu plaću za redovan rad, pa je tuženica taj dodatak tužitelju isplatila,
+
+- da je tužitelj u razdoblju od ožujka 2006. do kolovoza 2008. ostvario i prekovremene sate rada za koje mu je tuženica isplatila naknadu bez navedenog dodatka za posebne uvjete rada i za zvanje,
+
+- da je prekovremene sate rada prikazane u izračunu tuženice tužitelj ostvario na istom radnom mjestu na kojem je ostvarivao redovni rad za koji mu je isplaćen dodatak za posebne uvjete rada i za zvanje.
+
+Polazeći od odredbe čl. 35. Kolektivnog ugovora za državne službenike i namještenike iz 2004 („Narodne novine“, broj: 92/04, 141/04 i 150/04 - dalje: KU/04) nižestupanjski sudovi su tužbeni zahtjev ocijenili osnovanim i prihvatili uz shvaćanje da državni službenici imaju pravo na dodatak na plaću za uspješnost u radu i posebne uvjete rada - s time da im taj dodatak pripada na ukupnu naknadu za rad: bez obzira radi li se o radu u redovnom radnom vremenu ili prekovremenom radu. Drže da službeniku za prekovremeni rad pripada i dodatak iz čl. 39. KU/04. neovisno o ostalim dodacima na plaću, pa da je slijedom toga, a obzirom da tuženica nije isplatila tužitelju dodatak od 30% na plaću za prekovremeni rad - premda je doneseno rješenje o pravu tužitelja na dodatak za plaću, kao i obzirom na to da nije sporan izračun prekovremenih sati i plaće za prekovremeni rad, tuženica u obvezi isplatiti tužitelju utuženi iznos na ime dodatka na plaću za prekovremeni rad.
+
+Tuženica smatra da su u donošenju pobijane presude pogrešno primijenjene odredbe KU/04, Zakona o državnim službenicima („Narodne novine“, broj: 92/05, 142/06, 77/07, 107/07 i 27/08 - dalje: ZDS-a), Zakona o izvršavanju kazne zatvora („Narodne novine“, broj 109/03), te Uredbe o poslovima i posebnim uvjetima rada u državnoj službi („Narodne novine“, broj 72/04 i 58/08). Pritom u podnesenoj izvanrednoj reviziji naznačuje dva pravna pitanja:
+
+1. Ima li tužitelj kao državni službenik pravo na isplatu dodatka za posebne uvjete rada i za zvanje na iznos naknade za prekovremene sate rada u vrijeme kada je odredbama čl. 35. i 39. KU/04 bilo propisano da se državnim službenicima i namještenicima koji rade na posebnim uvjetima rada uvećava osnovna plaća?
+
+2. Imaju li državni službenici i namještenici pravo na isplatu posebnih dodataka na plaću ako takvi dodaci nisu izričito propisani Kolektivnim ugovorom mjerodavnim za određeno razdoblje, te može li se nepostojanje odgovarajućih odredaba KU nadomjestiti priznanjem prava na posebne dodatke državnim službenicima ekstenzivnim tumačenjem postojećih odredbi KU?
+
+Revidentica smatra da su navedena pitanja važna za jedinstvenu primjenu zakona budući revizijski sud o njima još nije zauzeo shvaćanje, a moglo bi se očekivati da bi u praksi drugostupanjski sudovi o njima mogli imati različita pravna shvaćanja, a zbog različitog tumačenja određenih zakonskih odredbi.
+
+Vrhovni sud Republike Hrvatske ocjenjuje da su po revidentici naznačena pravna pitanja važna za osiguranje jedinstvene primjene zakona i ravnopravnosti građana obzirom da o njima još nije zauzeo pravno shvaćanje, a riječ je o pitanjima o kojima se može očekivati različita praksa drugostupanjskih sudova. Stoga je u ovome predmetu podnesena izvanredna revizija dopuštena.
+
+Odgovarajući na postavljena pitanja treba poći od općeg pravila iz čl. 12. Zakona o radu („Narodne novine“, broj 38/95, 54/95, 65/95, 102/98, 17/01, 82/01, 114/03, 123/03, 142/03, 30/04, 137/04 - pročišćeni tekst i 68/05 - dalje: ZR-a) o primjeni za radnika najpovoljnijeg prava: „Ako je neko pravo iz radnog odnosa različito uređeno ugovorom o radu, pravilnikom o radu, sporazumom sklopljenim između radničkog vijeća i poslodavca, kolektivnim ugovorom ili zakonom, primjenjuje se za radnika najpovoljnije pravo, ako ovim ili drugim zakonom nije drukčije određeno“. Ovo pravilo primjenjuje se u smislu odredbe čl. 4. st. 2. ZDS-a i na prava i obveze državnih službenika i namještenika.
+
+U spornom razdoblju radnopravni odnos između državnih službenika i države kao poslodavca uređuje ZDS, prema čijim su prijelaznim i završnim odredbama (čl. 144. st. 1. i 2.) i nakon stupanja na snagu ZDS-a ostale na snazi odredbe čl. 108. do 112. Zakona o državnim službenicima i namještenicima („Narodne novine“, broj: 27/01), i to sve do donošenja posebnog zakona kojim će se urediti plaće i druga materijalna prava državnih službenika i do donošenja uredbi kojima će se urediti klasifikacija radnih mjesta i plaća namještenika. Pored navedenih zakonskih odredbi ostali su na snazi i provedbeni propisi doneseni na temelju tih odredbi, pa i Uredba o poslovima i posebnim uvjetima rada u državnoj službi („Narodne novine“, broj 74/02, 81/06 i 58/08 - dalje: Uredba). Odredbom čl. 4. Uredbe poslovima na posebnim uvjetima rada smatraju se i „poslovi ovlaštenih službenih osoba u Ministarstvu pravosuđa, uprave i lokalne samouprave, u Upravi za zatvorski sustav“.
+
+Tužitelj izvjesno spada u navedenu kategoriju državnih službenika.
+
+Odredbama KU/04, a koji je bio na snazi u spornom razdoblju, uređeno je pitanje plaća službenika i namještenika - sporno u ovoj parnici.
+
+Prema odredbi čl. 35. KU/04 plaću službenika i namještenika čini osnovna plaća i dodaci na osnovnu plaću. Osnovna plaća je umnožak koeficijenta složenosti poslova radnog mjesta na koje je raspoređen službenik ili namještenik i osnovice za izračun plaće, uvećane za 0,5% za svaku navršenu godinu radnog staža. Dodaci pak na osnovnu plaću su dodaci za uspješnost na radu, dodaci za poslove s posebnim uvjetima rada, druga uvećanja plaće.
+
+Odredbom čl. 39. KU/04 propisano je da će se osnovna plaća službenika i namještenika uvećati „… za prekovremeni rad 50% ….“. Izričito je određeno da se dodaci iz čl. 39. st. 1. KU/04 međusobno ne isključuju.
+
+Kolektivnim ugovorom nije bilo izričito određeno na koji način će se pri izračunu plaće primijeniti odredbe Uredbe o poslovima i posebnim uvjetima rada u državnoj službi. Takva odredba unesena je tek u Kolektivni ugovor za državne službenike i namještenike („Narodne novine“, broj 93/08 - dalje: KU/08) čijom odredbom čl. 44. st. 3. je propisano da se državnim službenicima i namještenicima koji rade na poslovima s posebnim uvjetima rada uvećanje plaće za prekovremeni rad i druga uvećanja plaće iz tog članka obračunavaju za svaki sat rada na osnovnu plaću uvećanu za dodatak za posebne uvjete rada i za zvanje.
+
+Iz sadržaja citiranih odredbi Zakona i KU/04 proizlazi da su državnim službenicima i namještenicima priznata određena prava na dodatke na plaću koji jedne druge ne isključuju osim u slučaju dodatka za rad u turnusu u drugoj smjeni (čl. 39. KU/04). Dakle, ako tužitelj po KU/04 ima pravo na određene dodatke na plaću, a prema izdanom mu rješenju ima pravo i na druge dodatke, ta se prava kumuliraju, a dodaci na plaću odnose se kako na plaću za redovno radno vrijeme tako i na plaću za prekovremeni rad.
+
+Prema shvaćanju revizijskog suda takav način obračuna proizlazio je i iz propisa koji su vrijedili do stupanja na snagu KU/08, a (samo) nastala dilema oko takvog načina obračuna konačno je razriješena donošenjem novog KU/08: njime je samo izričito određen takav (već postojeći) način obračuna dodatka na plaću.
+
+Sukladno izloženom, odgovor na postavljena pitanja može se svesti na slijedeće: tužitelj je kao državni službenik imao pravo na isplatu posebnog dodatka za posebne uvjete rada i za zvanje na iznos naknade za prekovremene sate rada i u vrijeme kada je odredbom čl. 35. i 39. KU/04 bilo propisano da se državnim službenicima i namještenicima koji rade na posebnim uvjetima rada uvećava osnovna plaća.
+
+Državni službenici i namještenici imaju pravo na isplatu svih posebnih dodataka na plaću ako takvo pravo proizlazi iz pojedinačnog rješenja o rasporedu na radno mjesto službenika, pravilnika o radu, sporazuma sklopljenog između radničkog vijeća i poslodavca, kolektivnog ugovora ili zakona.
+
+Stoga, a kod nesporne činjenice da tuženica nije na opisani način vršila obračun plaće tužitelju - i obzirom da visina neisplaćene plaće nije sporna, prihvaćanjem tužbenog zahtjeva nižestupanjski sudovi su pravilno primijenili materijalno pravo.
+
+Slijedom izloženog o reviziji tuženice odlučeno je kao u izreci ove odluke (na temelju odredbe čl. 393. ZPP-a).
+
+U Zagrebu, 25. rujna 2012.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
