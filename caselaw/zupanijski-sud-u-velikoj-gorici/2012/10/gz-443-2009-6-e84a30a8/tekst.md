@@ -1,0 +1,79 @@
+Posl. br. 15 Gž-443/09-6
+
+P R E S U D A
+
+U ime Republike Hrvatske, Županijski sud u Velikoj Gorici, kao sud drugoga stupnja, u vijeću sastavljenom od sudaca toga suda Jasminke Pavković, predsjednice vijeća, Vesne Gašparuš-Horvat, suca izvjestitelja i Branke Križanić, člana vijeća, u pravnoj stvari tužitelja Z. P. iz J., … i K. P. iz J., …., zastupanih po punomoćniku B. U., odvjetniku u J., …, protiv tuženika Z.-t. d.d. V., …, zastupanoga po punomoćniku D. C., odvjetniku u V., … i L. H. d.o.o.k.d. Z., B., …, zastupanoga po punomoćniku I. S., odvjetniku u Z., …, radi naknade štete, odlučujući o žalbi tuženika protiv presude Općinskog suda u Jastrebarskom, posl. br. P- 605/07-36 od 12. studenoga 2008., na sjednici vijeća održanoj dana 10. listopada 2012.,
+
+p r e s u d i o j e
+
+I. Odbijaju se žalbe tuženika Z.-t. d.d. V. i L. H. d.o.o.k.d. Z. kao djelomično neosnovane i potvrđuje presuda Općinskog suda u Jastrebarskom, posl. br. P-605/07-36 od 12. studenoga 2008. u točki I. izreke, u dijelu kojim je naloženo tuženicima da tužiteljima plate iznos od 373.979,34 kn (slovima: tri stotine sedamdeset tri tisuće devet stotina sedamdeset devet kuna trideset četiri lipe), s pripadajućim zateznim kamatama.
+
+II. Preinačava se navedena presuda u točki I. izreke, u dijelu kojim je naloženo tuženicima da tužiteljima plate iznos od 52.800,00 kn (slovima: pedeset dvije tisuće osam stotina kuna) s pripadajućim zateznim kamatama, te u točki II. izreke, u dijelu kojim je prihvaćen zahtjev tužitelja za naknadom parničnog troška preko iznosa od 58.657,60 kn do iznosa od 71.065,00 kn (za iznos od 12.407,40 kn) i za navedeno sudi:
+
+Odbija se tužbeni zahtjev tužitelja u iznosu od 52.800,00 kn (slovima: pedeset dvije tisuće osam stotina kuna) s pripadajućim zateznim kamatama te zahtjev za naknadom parničnog troška u iznosu od 12.407,40 kn (slovima: dvanaest tisuća četiri stotine sedam kuna četrdeset lipa).
+
+III. Nalaže se tužiteljima Z. P. i K. P. da tuženiku Z.-t. d.d. V. naknadi trošak žalbenog postupka u iznosu od 1.515,00 kn, u roku od 15 dana.
+
+Obrazloženje
+
+Pobijanom prvostupanjskom presudom naloženo je tuženicima da tužiteljima solidarno plate ukupan iznos od 426.779,34 kn s pripadajućim zateznim kamatama, tekućim od 12. studenoga 2008. do isplate (točka I. izreke) te im je naloženo da tužiteljima solidarno nadoknade parnični trošak u iznosu od 71.065,00 kn, zajedno sa zateznim kamatama (točka II. izreke).
+
+Protiv te presude žale se tuženici iz svih zakonom predviđenih žalbenih razloga. Tuženik Z.-t. d.d. V. zahtijeva i naknadu troškova žalbenog postupka.
+
+Žalbe su djelomično osnovane.
+
+Ispitujući prvostupanjsku presudu po službenoj dužnosti, u smislu odredbe čl. 365. st. 2. Zakona o parničnom postupku ("Narodne novine" br. 148/11.– pročišćeni tekst, dalje: ZPP), kao i u okviru istaknutih žalbenih razloga bitne povrede odredaba parničnog postupka, utvrđeno je da istom nisu počinjene bitne povrede iz čl. 354. st. 2. t. 2., 4., 8., 9., 11., 13. i 14. ZPP. Time što prvostupanjski sud nije prihvatio sve dokazne prijedloge tuženika iznesene tijekom postupka, nije počinjena bitna povreda postupka iz čl. 354. st. 2. t. 6. ZPP, koju sadržajno žalbom ističe drugotuženik L. H. d.o.o.k.d. Z.. Naime, kada je sud o dokaznim prijedlozima tuženika odlučio temeljem odredbe čl. 220. st. 2. ZPP, na način da je odbio provesti vještačenje simulacijom dinamičkih uvjeta vibrovaljkom i saslušanje svjedoka M. M., nije time počinio navedenu bitnu povredu postupka i nije onemogućio tuženika u raspravljanju pred sudom.
+
+Predmet spora je zahtjev tužitelja da im tuženici, kao naručitelj i izvođač radova, solidarno plate utuženi iznos naknade štete, koju su pretrpjeli oštećenjem svojih kuća (pucanjem zidova, stropova i dr.) nastalim uslijed vibracija prouzročenih izvođenjem radova na objektima trgovine i parkirališta drugotuženika.
+
+U postupku je utvrđeno:
+
+- da je drugotuženik L. H. d.o.o.k.d. B. naručitelj radova na svojoj nekretnini,
+
+- da je prvotuženik Z. t. d.d. V. izvođač predmetnih radova
+
+- da je prilikom izvođenja građevinskih radova na nekretnini drugotuženika, došlo do oštećenja objekata na nekretninama tužitelja,
+
+- da bi radovi sanacije na objektima tužitelja iznosili 426.779,34 kn i to radovi sanacije na automehaničarskoj radionici, garaži i kemijskoj čistionici 236.224,63 kn, na novijem stambenom objektu (kbr. ..) 199.686,09 kn, a na starijem stambenom objektu (kbr. ..) 264.000,00 kn,
+
+- da su oštećenja na automehaničarskoj radionici, garaži i kemijskoj čistionici te na novijem stambenom objektu (kbr. ..) nastala isključivo uslijed jakih vibracija koje su se događale za vrijeme gradnje parkirališta centra L. d.o.o.k.d. Z.,
+
+- da je dio oštećenja starijeg objekta na kbr. .. u Ulici … prouzročen starošću objekta i blizinom prometnice i to u omjeru od 80%, tako da razmjerni trošak sanacije tog objekta iznosi 52.800,00 kn.
+
+Prvostupanjski sud je također pravilno utvrdio da su tuženici odgovorni za naknadu predmetne štete tužiteljima, nastale na objektima i to:
+
+- (novijoj) kući u Ulici …,
+
+- kemijskoj čistionici, garaži i automehaničarskoj radionici te
+
+- djelomično (u omjeru od 20%) za naknadu štete na kući u Ulici …
+
+Žalbeni navodi kojima žalitelji ističu da su predmetna oštećenja na stambenom objektu (novijem) u Ulici …, kemijskoj čistionici, garaži i automehaničarskoj radionici u vezi sa seizmičkim djelovanjem, ne mogu se prihvatiti, jer je upravo suprotno utvrđeno provedenim vještačenjima. Naime, utvrđeno je da su oštećenja na objektima tužitelja takvih karakteristika da se, s obzirom na njihov položaj i širinu, sa sigurnošću može zaključiti da seizmičko djelovanje nije uzrok nastalih oštećenja, već vibracije uzrokovane dinamičkim djelovanjem.
+
+U odnosu na žalbene navode tuženika kojima ističu da je za siguran zaključak o tome da su predmetna oštećenja posljedica izvođenja radova vibrovaljkom bilo potrebno provesti specijalističko vještačenje sa simulacijom uvjeta na gradilištu, treba reći da je i prema ocjeni ovoga suda, na temelju dokaza izvedenih tijekom prvostupanjskoga postupka, s dovoljnom sigurnošću utvrđeno da su predmetna oštećenja nastala upravo uslijed vibracija izazvanih upotrebom vibrovaljka prilikom izgradnje parkirališta te je prvostupanjski sud pravilno postupio kada je odbio izvođenje dokaza predloženim specijalističkim vještačenjem, kao i saslušanje navedenog svjedoka, pravilno smatrajući da su u dosadašnjem postupku dovoljno utvrđene sve činjenice relevantne za ishod spornog odnosa među strankama. Naime, činjenicu da su oštećenja na navedenim objektima nastala isključivo uslijed jakih vibracija koje su se događale za vrijeme građenja parkirališta drugotuženika, prvostupanjski je sud utvrdio na temelju nalaza i mišljenja navedenih vještaka, pravilno pritom uzimajući u obzir da su prigodom izrade nalaza i mišljenja vještaci imali u vidu blizinu prometnice, kvalitetu građenja i starost svakog pojedinog objekata. Isto tako je, utvrđujući navedenu činjenicu, prvostupanjski sud pravilno cijenio i okolnost da je upravo u vrijeme obavljanja predmetnih radova došlo do oštećenja i drugih, susjednih objekata (u vlasništvu A. R., A. Š., B. M., B. R. te D. i P. M.) kao i iskaze saslušanih svjedoka. Prvotuženik u žalbi ističe da nitko od saslušanih svjedoka nije vidio nastanak oštećenja na objektima tužitelja u vrijeme izvođenja građevinskih radova. Međutim, ta okolnost sama po sebi nije odlučna za ishod spornog odnosa među strankama, jer je nastanak oštećenja utvrđen na temelju ostalih izvedenih dokaza. Kada se k tome uzme u obzir (nesporna) činjenica utvrđena provedenim vještačenjem, da nakon dovršetka radova na nekretnini drugotuženika, više ne dolazi do novih oštećenja tužiteljevih objekata, sve navedene činjenice, u svojoj ukupnosti, nedvojbeno ukazuju na pravilnost zaključka prvostupanjskoga suda da blizina prometnice nije u uzročno- posljedičnoj vezi s nastalim oštećenjima na tim objektima, već da su ista posljedica vibracija nastalih tijekom gradnje parkirališta na nekretnini drugotuženika. Stoga niti okolnosti koje prvotuženik Z.-t. d.d. V. ističe u žalbi – da je, prema mišljenju vještaka D. B., za precizan zaključak o uzročno posljedičnoj vezi između nastalih oštećenja na objektima tužitelja i vibracija koje je stvarao vibrovaljak, bilo potrebno provesti stručna mjerenja i simulaciju dinamičkih uvjeta te da je pukotina iznad balkona obiteljske kuće tužitelja mogla nastati uslijed vibracija izazvanih prometom na obližnjoj cesti, same po sebi ne umanjuju vjerodostojnost nalaza i mišljenja navedenih vještaka, kao niti ostalih izvedenih dokaza. U vezi s tim prigovorom nadalje valja ukazati da se kao pravno relevantni uzrok štete uzima samo onaj događaj čijem redovnom učinku odgovara konkretna šteta. Drugim riječima, uzročna veza je adekvatna ako je štetna radnja uopće bila podobna da izazove štetnu posljedicu, a što je u konkretnom slučaju s dovoljnom sigurnošću utvrđeno. Pritom pitanje je li uzročna veza pravno relevantna odnosno adekvatna, nije isključivo u domeni sudskih vještaka, već, kao pravno pitanje, ta ocjena spada u zadatak suda. Za zaključivanje o tome da su predmetna oštećenja prouzročena vibracijama prigodom izgradnje parkirališta, potrebna je vjerojatnost koja graniči sa sigurnošću, a za takvo zaključivanje, prema ocjeni ovoga suda, nije potrebna matematička sigurnost, već je dovoljan u praktičnom životu prihvatljiv stupanj izvjesnosti, koji smanjuje sumnju u činjenične tvrdnje, a da ih pritom potpuno ne isključuje.
+
+Pravilno je prvostupanjski sud utvrdio i visinu štete nastale na predmetnim objektima tužitelja, a žalbenim navodima tuženici nisu doveli u sumnju pravilnost i potpunost utvrđenja činjeničnog stanja u tom dijelu.
+
+Stoga nije osnovan žalbeni razlog pogrešno i nepotpuno utvrđenog činjeničnog stanja (čl. 355. ZPP).
+
+Na pravilno utvrđeno činjenično stanje prvostupanjski je sud pravilno primijenio materijalno pravo propisano odredbama Zakona o obveznim odnosima ("Narodne novine" br. 35/05. – dalje: ZOO), kada je, sukladno s odredbom čl. 1108. ZOO, tužiteljima dosudio naknadu u iznosu od 373.979,34 kn, koja je potrebna za popravak njihovih stvari i to stambenog objekta (novijeg) u Ulici …, kemijske čistionice, garaže i automehaničarske radionice, tako da se oštećenikova materijalna situacija dovede u ono stanje u kojem bi se nalazila da nije bilo štetne radnje (čl. 1089. i 1090. ZOO).
+
+Drugotuženik L. H. d.o.o.k.d. Z. neosnovano ističe prigovor pogrešne primjene materijalnog prava, navodeći da su se predmetni radovi odvijali 2005., kada još uvijek nije bio na snazi novi ZOO, na kojem je prvostupanjski sud utemeljio svoju odluku. Naime, primjena zakona u ovom slučaju ovisi o trenutku kada je završena izgradnja parkirališta, jer su tek tada tuženici mogli saznati za opseg štete, a kako činjenica da su radovi na parkiralištu završeni u siječnju 2006. među strankama nije bila sporna, pravilno je prvostupanjski sud o pravima stranaka u ovom sporu odlučio primjenom odredbi toga zakona (čl. 1165. ZOO).
+
+Međutim, dosuđujući tužiteljima naknadu za oštećenja nastala na starijem objektu u Ulici …, izgrađenom na č.k.br. 971 k.o. J., odlučujući o prigovoru nedostatka aktivne legitimacije u odnosu na navedenu nekretninu, kupljenu 14. ožujka 2007., dakle, nakon nastanka štete, prvostupanjski sud je pogrešno primijenio materijalno pravo. Naime, nije prihvatljiv zaključak prvostupanjskoga suda da se u ovom slučaju ne radi o zahtjevu strogo osobne naravi te da je stoga novi vlasnik oštećene stvari stupio u sva prava i obveze prodavatelja u odnosu na predmetnu nekretninu. Ovo iz razloga što bi tužitelji bili aktivno legitimirani zahtijevati naknadu štete nastale na predmetnoj nekretnini tek ukoliko bi dokazali da je raniji vlasnik, kao prodavatelj, raspolagao navedenim spornim potraživanjem prema tuženicima u korist tužitelja, kupca. U konkretnom slučaju riječ je o naknadi imovinske štete, koja temeljem čl. 1086. ZOO, dospijeva trenutkom nastanka, a u tom trenutku imovina tužitelja (kuća kbr. ..) predmetnim oštećenjem nije bila umanjena, jer ista tada nije bila njihovo vlasništvo. Kako tijekom postupka tužitelji niti tvrde niti dokazuju da je na njih valjanim ugovorom preneseno navedeno potraživanje ranijeg vlasnika prema tuženicima (čl. 80. st. 1. ZOO), to je pravilnom primjenom materijalnog prava, taj dio tužbenog zahtjeva valjalo odbiti kao neosnovan.
+
+Iz navedenih razloga, na temelju odredbe čl. 368. st. 1. ZPP, žalbu tuženika valjalo je odbiti kao djelomično neosnovanu i potvrditi prvostupanjsku presudu u pobijanom dijelu pod točkom I., kojom je naloženo tuženicima da tužiteljima plate iznos 373.979,34 kn, s pripadajućim zateznim kamatama, dok je na temelju odredbe čl. 373. t. 3. ZPP, prvostupanjsku presudu valjalo preinačiti u dijelu kojim je naloženo tuženicima da tužiteljima plate iznos od 52.800,00 kn s pripadajućim zateznim kamatama i u tom dijelu odbiti tužbeni zahtjev.
+
+Kako je djelomično preinačena odluka prvostupanjskoga suda, promijenio se i uspjeh stranaka u postupku. Prvostupanjski sud je pravilno utvrdio da su tužitelji tijekom prvostupanjskog postupka imali trošak parničnog postupka u iznosu od 54.595,00 kn, što sada, prema uspjehu tužitelja u postupku od 88%, iznosi 48.043,60 kn, čemu treba pribrojiti i trošak vještačenja u iznosu od 16.470,00 kn, koji je bio neophodan za provođenje postupka i donošenje odluke, tako da tužitelju pripada trošak parničnog postupka u iznosu od 64.513,60 kn (čl. 154. st. 2. i čl. 155. ZPP).
+
+Prvotuženiku Z. t. d.d. V. dosuđeni su troškovi sastavljanja podnesaka od 19. prosinca 2007., 18. i 31. ožujka te 2. lipnja 2008 u iznosu od 5.000,00 kn (tbr. 8/1 Tarife), kao i trošak zastupanja na raspravama dana 7. veljače, 9. rujna i 29. listopada 2008. (tbr. 9/1 Tarife) te na očevidu 3. ožujka 2008. (tbr. 9/6 Tarife) ili ukupno 40.000,00 kn, odnosno 48.800,00 kn, nakon uvećanja za 22% PDV-a (tbr. 42. Tarife). Nakon umanjenja navedenih troškova razmjerno uspjehu drugotuženika u ovoj parnici od 12%, ukupan parnični trošak koji je kao opravdan dosuđen prvotuženiku iznosi 5.856,00 kn.
+
+Prvotuženiku Z. t. d.d. V. nisu dosuđeni troškovi sastavljanja podnesaka od 9. rujna i 29. listopada 2008. u iznosima od po 5.000,00 kn, kao niti troškovi vještačenja u iznosu od 12.000,00 kn. Naime, dana 9. rujna i 29. listopada 2008. punomoćnik prvotužitelja bio je prisutan na glavnoj raspravi pa je sve navode iz tog podnesaka mogao dati i usmeno, na zapisnik (čl. 106. st. 5. ZPP), dok su troškovi (novog) vještačenja prouzročeni neosnovanim prigovorom tuženika. Stoga navedeni troškovi nisu bili potrebni radi vođenje parnice (čl. 155. st. 1. ZPP).
+
+Drugotuženiku L. H. d.o.o.k.d. Z. nije dosuđen trošak parničnog postupka, jer do završetka raspravljanja nije postavio određeni zahtjev za naknadom troškova (čl. 164. st. 1. do 3. ZPP), već je isti zatražio tek podneskom od 3. studenoga 2008.
+
+Nakon umanjenja troškova tužitelja za trošak koji je kao opravdan dosuđen prvotuženiku, preostala je obveza tuženika da tužiteljima naknade parnični trošak u iznosu od 58.657,60 kn. Kako je tužiteljima u prvostupanjskom postupku dosuđen trošak u ukupnom iznosu od 71.065,00 kn, valjalo je preinačiti prvostupanjsku presudu i u dijelu izreke pod točkom II. te odbiti zahtjev tužitelja za naknadom parničnog troška u iznosu od 12.407,40 kn. Prvotuženik Z. t. d.d. V. je u žalbenom postupku uspio u omjeru od 12% pa mu je, razmjerno tom omjeru, na temelju odredbe čl. 155., u vezi s čl. 154. st. 2. i čl. 166. st. 2. ZPP, dosuđen trošak u iznosu od 1.515,00 kn, koji se sastoji od troška sastavljanja žalbe u iznosu od 6.250,00 kn (tbr. 10/1 Tarife), odnosno 7.625,00 kn nakon uvećanja za 22% PDV-a (tbr. 42. Tarife) te troškova plaćene sudske pristojbe za žalbu u iznosu od 5.000,00 kn. U Velikoj Gorici, 10. listopada 2012.
+
+Predsjednica vijeća:
+
+Jasminka Pavković, v.r.
