@@ -1,0 +1,23 @@
+Broj: Rev 381/12-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan predsjednice vijeća, Gordane Matasić-Špoljarić članice vijeća, Aleksandra Peruzovića člana vijeća, Viktorije Lovrić članice vijeća i Branka Medančića člana vijeća i suca izvjestitelja, u pravnoj stvari tužitelja 3. M. S. d.o.o. iz R., kao upravitelja stambene zgrade u R., protiv tuženika J. S. iz R., zastupanog po punomoćniku V. M., odvjetniku iz R., radi isplate, odlučujući o reviziji tuženika protiv presude Županijskog suda u Rijeci posl. br. Gž- 626/09-2 od 8. lipnja 2011., kojom je potvrđena presuda Općinskog suda u Rijeci posl. br. P- 4080/07-15 od 29. travnja 2008., u sjednici od 13. studenoga 2012.,
+
+r i j e š i o j e :
+
+Revizija tuženika odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+U ovome predmetu revident je podnio reviziju na temelju odredbe čl. 382. st. 2. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08 i 57/11 - dalje: ZPP-a).
+
+Međutim, obzirom da podnesena revizija nije sastavljena u smislu odredbe čl. 382. st. 3. ZPP-a i ne ispunjava pretpostavke za njezinu dopuštenost, valjalo je na temelju odredbe čl. 392. b. st. 2. ZPP-a odlučiti kao u izreci.
+
+U Zagrebu, 13. studenoga 2012.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
