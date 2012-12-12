@@ -1,0 +1,77 @@
+Broj: Rev 842/11-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Davorke Lukanovnić-Ivanišević predsjednice vijeća, dr. sc. Jadranka Juga člana vijeća, Đure Sesse člana vijeća i suca izvjestitelja, Mirjane Magud članice vijeća i Damira Kontreca člana vijeća, u pravnoj stvari tužiteljica Republike Hrvatske zastupane po Općinskom državnom odvjetnišvu u Pakracu, Građansko-upravni odjel, protiv tuženika S. d.d. P., zastupana po punomoćniku E. P., odvjetniku iz D., radi uspostave prijašnjeg zemljišnoknjižnog stanja, odlučujući o reviziji tužene protiv presude Županijskog suda u Slavonskom Brodu, Stalna služba u Požegi poslovni broj Gž.135/2011-3 od 11. siječnja 2011., kojom je preinačena presuda Općinskog suda u Pakracu poslovni broj P-206/06-101 od 13. prosinca 2007., u sjednici održanoj 12. prosinca 2012.,
+
+p r e s u d i o j e:
+
+Revizija tužiteljice Republike Hrvatske odbija se.
+
+Obrazloženje
+
+Presudom suda drugog stupnja presuđeno je:
+
+"Žalba tuženika se uvažava te se preinačuje presuda Općinskog suda u Pakracu broj P- 206/06-101 od 13. prosinca 2007. godine, tako da sada glasi:
+
+"Odbija se tužiteljica s tužbom i tužbenim zahtjevom koji glasi:
+
+Utvrđuje se da
+
+- čkbr. 553/10 šuma palež od 12 jutara i 628 čhv, upisane u zk.ul. br. 174 k.o. Š., čk.br. 602/2 oranica s 1410 čhv, upisane u z.k.ul. br. 488 k.o. Š., čkbr. 602/4 put od 90 čhv, upisane u z.k.ul. br. 488 k.o. Š., čkbr. 561/2 oranica B. od 891 čhv, upisane u z.k.ul. br. 430 k.o. Š., čkbr. 562/2 oranica G. sa 1360 čhv upisane u z.k.ul. br. 430 k.o. Š., čkbr. 564/3 oranica K. sa 605 čhv, upisane u z.k.ul. br. 430 k.o. Š. čkbr. 563/1 oranica K. sa 893 čhv, upisane u z.k.ul. br. 430 k.o. Š., čkbr. 447/4 šuma od 6 jutara i 988 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/2 pašnjak od 473 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/3 pašnjak od 110 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/5 cesta i pašnjak od 627 čhv, upisane u z.k.ul.br. 194 k.o. Š., čkbr. 619/8 pašnjak od 462 čhv, upisane u z.k.ul. br. 194. k.o. Š., čkbr. 619/9 oranica od 105 čhv, upisane u z.k.ul.br. 194 k.o. Š., čkbr. 557/7 šuma O. od 10 j i 1238 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 557/8 šuma od 425 čhv, upisane u z.k.ul. br. 194. k.o. Š., čkbr. 557/1 šuma od 24 jutra i 335 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 351/12 šikara i kamenolom od 1 jutra i 975 čhv, upisane u z.k.ul. br. 240 k.o. Š. čkbr. 352/2 šikara i kamenolom od 4 jutra i 1265 čhv, upisane u z.k.ul.br. 240 k.o. Š., čkbr. 373/2 oranica od 1 jutra i 318 čhv, upisane u z.k.ul. br. 240 k.o. Š., čkbr. 375/01 oranica od 140 čhv, upisane u z.k.ul. br. 240 k.o. Š., čkbr. 373/1 oranica od 795 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 374/1 oranica od 100 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 376/1 oranica od 276 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 376/5 oranica od 133 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 375/2 oranica od 154 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 373/3 oranica od 745 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 374/2 oranica od 200 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr 377/1 oranica od 191 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 378/1 oranica od 459 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 377/3 oranica od 130 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 378/3 oranica sa 172 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 370 oranica od 230 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 376/1 oranica od 842 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 376/4 oranica od 438 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 294/3 oranica od 278 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 372 pašnjak od 1396 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 371 oranica od 230 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 304/1 oranica od 1 jutro i 796 čhv, upisana u z.k.ul. br. 208 k.o. Š., povrijeđena stečena prava Republike Hrvatske.
+
+Određuje se brisanje, uknjižba i uspostava prijašnjeg z.k. stanja na
+
+- čkbr. 553/10 šuma palež od 12 jutara i 628 čhv, upisane u zk.ul. br. 174 k.o. Š., čk.br. 602/2 oranica s 1410 čhv, upisane u z.k.ul. br. 488 k.o. Š., čkbr. 602/4 put od 90 čhv, upisane u z.k.ul. br. 488 k.o. Š., čkbr. 561/2 oranica B. od 891 čhv, upisane u z.k.ul. br. 430 k.o. Š., čkbr. 562/2 oranica G. sa 1360 čhv upisane u z.k.ul. br. 430 k.o. Š., čkbr. 564/3 oranica K. sa 605 čhv, upisane u z.k.ul. br. 430 k.o. Š., čkbr. 563/1 oranica K. sa 893 čhv, upisane u z.k.ul. br. 430 k.o. Š., čkbr. 447/4 šuma od 6 jutara i 988 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/2 pašnjak od 473 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/3 pašnjak od 110 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/5 cesta i pašnjak od 627 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/8 pašnjak od 462 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 619/9 oranica od 105 čhv, upisane u z.k.ul.br. 194 k.o. Š., čkbr. 557/7 šuma O. od 10 j i 1238 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 557/8 šuma od 425 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 557/1 šuma od 24 jutra i 335 čhv, upisane u z.k.ul. br. 194 k.o. Š., čkbr. 351/2 šikara i kamenolom od 1 jutra i 975 čhv, upisane u z.k.ul. br. 240 k.o. Š., čkbr. 352/2 šikara i kamenolom od 4 jutra i 1265 čhv, upisane u z.k.ul.br. 240 k.o. Š., čkbr. 373/2 oranica od 1 jutra i 318 čhv, upisane u z.k.ul. br. 240 k.o. Š., čkbr. 375/01 oranica od 140 čhv, upisane u z.k.ul. br. 240 k.o. Š., čkbr. 373/1 oranica od 795 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 374/1 oranica od 100 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 376/2 oranica od 276 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 376/5 oranica od 133 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 375/2 oranica od 154 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 373/3 oranica od 745 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 374/2 oranica od 200 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr 377/1 oranica od 191 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 378/1 oranica od 459 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 377/3 oranica od 130 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 378/3 oranica sa 172 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 370 oranica od 230 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 376/4 oranica od 438 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 294/3 oranica od 278 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 372 pašnjak od 1396 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 371 čkbr. 371 oranica od 230 čhv, upisana u z.k.ul. br. 240 k.o. Š., čkbr. 304/1 oranica od 1 jutro i 796 čhv, upisana u z.k.ul. br. 208 k.o. Š., postojećeg prije upisa prava vlasništva u korist tuženika."
+
+Nalaže se tužiteljici da tuženiku naknadi trošak parničnog postupka u iznosu od 43.526,40 kuna."
+
+Protiv presude suda drugog stupnja reviziju izjavljuje tužiteljica zbog bitne povrede odredaba parničnog postupka i zbog pogrešne primjene materijalnog prava.
+
+Na reviziju nije odgovoreno.
+
+Revizija nije osnovana.
+
+Ovaj sud kao revizijski sud ispituje pobijanu presudu u onom dijelu u kojem se ona pobija revizijom u granicama određeno navedenih razloga pazeći po službenoj dužnosti na pogrešnu primjenu materijalnog prava i na bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 8. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 96/08 i 84/08 - dalje: ZPP) sukladno odredbi čl. 392.a ZPP-a u svezi s čl. 52. st. 4. i čl. 53. Zakona o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", broj 84/08 - dalje: ZID ZPP/08) i to stoga što je odluka suda drugog stupnja donesena nakon stupanja na snagu ZID ZPP-a.
+
+Iako se u reviziji tužiteljica poziva na postojanje bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. na navodi u čemu bi se ta povreda sastojala niti kako bi ona utjecala na zakonitost odluke suda pa time taj revizijski razlog nije od značaja u ovoj fazi postupka.
+
+U postupku pred sudovima nižeg stupnja odlučne činjenice nisu sporne.
+
+Naime, nije sporno, a utvrđeno je uvidom u zk. izvadak za nekretnine koje su predmet ovog tužbenog zahtjeva da su iste prvotno uknjižene kao društveno vlasništvo - nositelj prava korištenja H. Z., O. j. P., da je od ... uknjiženo pravo korištenja u korist S. ..., pravnik prednika tuženika, da je ... na temelju prijedloga državnog pravobranitelja Županije bjelovarsko-bilogorske od ... uknjižena kao vlasnik Republika Hrvatska. Nadalje je utvrđeno da se na osnovu prijedloga Općinskog državnog odvjetništva u Požegi od 27.11.2001. i rješenja Hrvatskog fonda za privatizaciju uknjižuju navedene nekretnine kao društveno vlasništvo s pravom korištenja S. - ..., te da je na osnovu rješenja Hrvatskog fonda za privatizaciju od ..., te druge dokumentacije (zaključak istog ureda, potvrde istog ureda odluke o pretvorbi, rješenje Trgovačkog suda u Slavonskom Brodu) uknjiženo pravo vlasništva na nekretninama u korist S. d.o.o za proizvodnju i promet P..
+
+Nije sporna niti činjenica da u naravi navedene nekretnine predstavljaju kamenolom iz kojeg je tuženik tijekom proteklog razdoblja, a i sada vrši eksploataciju tehničkog građevnog kamena. Ovu činjenicu tijekom cijelog postupka ističe i sam tuženik navodeći da se ne radi o šumama i poljoprivrednom zemljištu već od dva kamenoloma iz kojih tuženik i njegovi pravni prednici kako sada tako i unazad 40 godina obavljaju gospodarsku djelatnost, eksploataciju minerala. Tuženik kao dokaz prilaže Ugovor o koncesiji za eksploataciju tehničkog građevnog kamena koji tuženik crpi upravo sa spornih nekretnina.
+
+Navedeno u bitnom potvrđuje i nalaz i mišljenje mjerničkog vještaka u kojem je izvršena identifikacija spornih nekretnina.
+
+Iz nalaza i mišljenja mjerničkog vještaka utvrđeno je da čk.br. 378/3, 376/4, 374/2, 374/1, 375/1 i 375/2 čine jednu cjelinu i u naravi predstavljaju većim dijelom brdo, to jest otpad nastao obradom kamena, a jednim dijelom samoniklu šikaru. Čk. br. 378/1, 377/1, 376/2, 376/1, 377/3 i 373/1 u naravi čine jednu cjelinu, a predstavljaju samoniklu šikaru to jest zapuštenu oranicu. Čk. br. 373/2 i 370 u naravi predstavljaju industrijsko dvorište s izgrađenom poslovnom zgradom. Neposredno uz istu nalaze se i čk.br. 371 na kojoj se nalazi izgrađena industrijska postrojenja s pripadajućim zemljištem. A sastavni dio te parcele bila je i parcela 372 koja je geodetskim elaboratom poništena i spojena u parcelu 371. Čk.br. 352/2 i 351/2 u naravi predstavljaju šumu. Sve navedene nekretnine upisane su u zk.ul. broj 240 k.o. Š.. Čk. br. 304/1 i čk. br. 294/3 u naravi predstavljaju brdo nastalo kao otpad od obrade kamena, a djelomično se na istima nalazi i samonikla šikara. Ove nekretnine upisane su u zkul. 208 i 240 k.o. Š.. Čk. br. 553/10 u naravi predstavlja stjenovito brdo koje se trenutno koristi radi eksploatiranja kamena, a koje je djelomično zaraslo šikarom, te se nalazi u susjednoj katastarskoj općini k.o. Š., a neposredno graniči s prethodno navedenim nekretninama.
+
+U ovom postupku tužena traži zaštitu podnoseći brisovnu tužbu u smislu čl. 129. st.1.Zakona o zemljišnim knjigama ("Narodne novine", broj 91/96, 68/98, 137/99, 114/01, 100/04, 107/07, 152/08 - dalje: ZZK) kojom odredbom je propisano:
+
+"Nositelj knjižnoga prava koje je povrijeđeno uknjižbom u korist neke osobe ovlašten je radi zaštite toga svoga prava zahtijevati brisanje svake uknjižbe koja ga vrijeđa i uspostavu prijašnjega zemljišnoknjižnog stanja (brisovna tužba) sve dok ne nastupe činjenice na temelju kojih bi mu povrijeđeno knjižno pravo i tako trebalo prestati, ako zakonom nije drukčije određeno.
+
+Brisovnoj tužbi ne može se udovoljiti protiv osobe koja je postupajući s povjerenjem u istinitost zemljišnih knjiga, a u dobroj vjeri, uknjižila svoje pravo izvodeći ga iz uknjiženoga, ali neistinitoga (nevaljanoga) prava prednika, osim:
+
+- ako je nositelj knjižnoga prava iz stavka 1. ovoga članka kojemu je bilo dostavljeno rješenje o uknjižbi u korist prednika te osobe u roku za žalbu na taj upis zatražio zabilježbu da je sporan te podnio brisovnu tužbu u roku od šezdeset dana od isteka roka za tu žalbu, odnosno
+
+- ako je nositelj knjižnoga prava iz stavka 1. ovoga članka kojemu nije bilo dostavljeno rješenje o uknjižbi u korist prednika te osobe podnio brisovnu tužbu u roku od tri godine od kad je ta uknjižba bila zatražena.
+
+Na zabilježbu brisovne tužbe primjenjuju se pravila o zabilježbi spora, s time da tko ishodi zabilježbu brisovne tužbe, a bez opravdanoga razloga propusti podnijeti tu tužbu, odgovara za štetu koju je zbog toga pretrpjela osoba u čiju je korist provedena uknjižba."
+
+Sud drugog stupnja iznosi u osnovi pravilan stav da nema mjesta udovoljavanju zahtjevu iz brisovne tužbe u smislu st. 1. čl. 129. ZZK kada zahtjev nije upravljen protiv uknjiženog neistinitog upisanog nositelja stvarnog prava koji je slijednik osoba koja traži pravnu zaštitu, pri tome zaključujući da tužiteljica nije prednik tužene glede spornih nekretnina smatrajući da je prije tužene bila upisana S. društveno poduzeće za proizvodnju promet p.o. P. pa ta time tužiteljica nije niti nositelj knjižnih prava zbog čega nema niti pravo na pružanje zatražene pravne zaštite putem tužbe iz članka 129. st. 1. ZZK (brisovna tužba).
+
+Iz stanja spisa i utvrđenih činjenica slijedi da ovaj pravni stav suda drugog stupnja nije pravilan. Naime tužena je u zemljišnim knjigama upisana kao vlasnik na nekretninama koje su predmet ovog postupka nakon što je u postupku pretvorbe društvenog vlasništva pretvorena u društvo koje je postalo titular prava vlasništva i to kao pravni slijednik bivšeg društvenog poduzeća S. društveno poduzeće.
+
+Stoga kako je tužena univerzalni pravni slijednik ranije upisanog društvenog poduzeća i tuženik kao društvo koje je nastalo nakon provedenog postupka pretvorbe društvenog vlasništva jest pasivno legitimirano u ovoj parnici u kojoj tužiteljica traži zaštitu u smislu čl. 129. st. 1. ZZK slijedom čega se ranije upisano u zemljišnim knjigama društveno poduzeće i kasnije upisano društvo kao titular prava vlasništva ne mogu smatrati kao različite osobe zbog čega se tužiteljica kao upisani nositelj prava vlasništva upisana prije upisanog društvenog poduzeća koje je kasnije pretvoreno u postupku pretvorbe i privatizacije ne bi smatrala knjižnim prednikom a time i aktivno legitimiranim u ovoj parnici.
+
+No iz stanja spisa i nesporno utvrđenih činjenica slijedi da je tužiteljica bila upisana kao vlasnik na spornim nekretninama te je na temelju prijedloga same tužiteljice od ..., izvršen upis prava vlasništva na pravnog prednika tuženika društveno poduzeće S. tome kada je sam nositelj knjižnog prava svojom voljom i slobodno raspolagao svojim pravom vlasništva na način da je tražio brisanje svog ranije upisanog prava vlasništva i upis novog vlasnika, prema ocjeni ovog suda ne može se raditi o povredi knjižnog prava nositelja takvog prava u korist neke osobe jer je takav upis tražila sama tužiteljica kao raniji nositelj knjižnog prava pa stoga nema niti mjesta zbog takvog upisa usvojiti zahtjev kojim se traži zaštita putem brisovne tužbe u smislu čl. 129. st. 1. ZZK.
+
+Stoga je iz ovih razloga odluka suda drugog stupnja kojom je preinačena presuda suda prvog stupnja i odbijena tužiteljica s tužbenim zahtjevom pravilna zbog čega je reviziju tužiteljice valjalo odbiti i odlučiti kao u izreci u smislu čl. 393. ZPP-a.
+
+U Zagrebu, 12. prosinca 2012.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v.r.
