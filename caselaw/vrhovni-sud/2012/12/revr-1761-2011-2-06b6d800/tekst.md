@@ -1,0 +1,21 @@
+Broj: Revr 1761/11-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca toga suda Katarine Buljan predsjednice vijeća, Gordane Matasić-Špoljarić članice vijeća, Aleksandra Peruzovića člana vijeća, Viktorije Lovrić članice vijeća i sutkinje izvjestiteljice i Branka Medančića člana vijeća, u pravnoj stvari tužitelja R. S. iz V., zastupanog po punomoćniku P. P. M., odvjetniku u V., protiv tuženika B. d.d., V., zastupanog po punomoćniku E. M., dipl. iur., radi utvrđenja i isplate, odlučujući o reviziji tužitelja protiv rješenja Županijskog suda u Vukovaru broj Gž-1349/11 od 29. rujna 2011., kojom je potvrđeno rješenje Općinskog suda u Vukovaru broj P-1366/09-6 od 21. travnja 2011., u sjednici održanoj 18. prosinca 2012.,
+
+r i j e š i o j e:
+
+Revizija tužitelja odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+Na temelju odredbe čl. 392.b st. 2. i 4. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08 i 57/11) revizija tužitelja odbačena je kao nedopuštena.
+
+U Zagrebu, 18. prosinca 2012.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
