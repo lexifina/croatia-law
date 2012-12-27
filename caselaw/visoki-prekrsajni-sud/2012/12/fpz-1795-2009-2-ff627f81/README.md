@@ -1,0 +1,12 @@
+# FPž-1795/2009-2, Visoki prekršajni sud Republike Hrvatske, 27.12.2012.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ff627f81-51cc-4f7e-9477-b3592c742d90
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2012-12-27
+- Publication date on source: 2013-02-11
+- ECLI: ECLI:HR:VPS:2012:9
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: FPž - Upisnik za drugostupanjske predmete iz područja poreznih, carinskih i deviznih prekršaja
+
+Text is the anonymised text as published by the official court-practice portal.
