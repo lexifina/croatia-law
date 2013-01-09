@@ -1,0 +1,65 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: IV Kž 59/12-3
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Vrhovnoga suda Senke Klarić-Baranović kao predsjednice vijeća te mr. sc. Marijana Svedrovića i mr. sc. Branka Brkića kao članova vijeća, uz sudjelovanje sudske savjetnice Martine Slunjski kao zapisničara, u kaznenom predmetu protiv osumnjičenog J. C., zbog kaznenog djela iz članka 294. stavak 2. i drugih Kaznenog zakona, odlučujući o žalbi oštećenika kao tužitelja D. R., T. Č. i A. K., podnesenoj protiv rješenja Županijskog suda u Puli-Pola od 13. travnja 2012. broj Kv-112/12 (Kio-59/11), u sjednici održanoj dana 9. siječnja 2013.,
+
+r i j e š i o j e :
+
+Odbija se žalba oštećenika kao tužitelja D. R., T. Č. i A. K. kao neosnovana.
+
+Obrazloženje
+
+Pobijanim rješenjem izvanraspravnog vijeća Županijskog suda u Puli-Pola, na temelju članka 190. Zakona o kaznenom postupku („Narodne novine“ broj 110/97., 27/98., 58/99., 112/99., 58/02., 143/02. i 115/06. – dalje u tekstu: ZKP/97), prihvaćeno je neslaganje istražnog suca s istražnim zahtjevom oštećenika kao tužitelja A. K., T. Č. i D. R., u kaznenom predmetu protiv osumnjičenog J. C., zbog kaznenih djela iz članka 294. stavak 1. i 2. Kaznenog zakona („Narodne novine“ broj 110/97., 27/98., 129/00., 51/01., 105/04., 84/05., 71/06. i 110/07. – dalje u tekstu: KZ) i članka 337. stavak 1., 3 i 4. KZ-a u svezi s člankom 37. stavak 1. KZ-a te je istražni zahtjev oštećenika kao tužitelja odbijen kao neosnovan. Protiv tog rješenja žalbu su podnijeli oštećenici kao tužitelji D. R., T. Č. i A. K., putem punomoćnice M. B., odvjetnice iz P., navodeći da istu podnose zbog bitne povrede odredaba kaznenog postupka iz članka 367. stavak 1. točka 11. ZKP/97 te pogrešno i nepotpuno utvrđenog činjeničnog stanja. No, iz obrazloženja žalbe proizlazi da oštećenici kao tužitelji osporavaju pravilnost i potpunost činjeničnih utvrđenja prvostupanjskog suda, s prijedlogom da se njihova žalba prihvati i „rješenje preinači tako da se prihvati istražni zahtjev oštećenih kao tužitelja od 08. travnja 2011. i odredi provođenje istrage protiv okr. J. C. zbog kaznenog djela poticanja sklapanja štetnog ugovora iz čl. 294. st. 1. i 2. u vezi s čl. 37 Kaznenog zakona te djela poticanja zlouporabe položaja i ovlasti iz čl. 337. st. 1., 3. i 4.u vezi
+
+IV Kž 59/12-3
+
+s čl. 37. Kaznenog zakona te da se ovaj kazneni postupak spoji s kaznenim postupcima u istražnom predmetu Županijskog suda u Puli-Pola br. Kio-20/11 protiv okr. B. J. zbog kaznenog djela iz čl. 294. st. 1. i 2. Kaznenog zakona i kaznenog djela iz čl. 337. st. 1., 3. i 4. Kaznenog zakona te istražnom predmetu Županijskog suda u Puli-Pola br. Kio-65/11 protiv okr. B. J. i okr. J. C. zbog kaznenih djela iz čl. 337. st. 1., 3. i 4. i dr. Kaznenog zakona, koji su svi pokrenuti istražnim zahtjevima istih oštećenih kao tužitelja“.
+
+Žalba nije osnovana.
+
+Prije svega treba istaknuti da žalitelji u odnosu na kazneno djelo sklapanja štetnog ugovora iz članka 294. stavak 2. KZ-a nemaju svojstvo oštećenika. Naime, Općinsko državno odvjetništvo u Pazinu je rješenjem od 31. ožujka 2011. broj KDO-144/11 odbacilo kaznenu prijavu A. K., D. R. i T. Č. protiv J. C., zbog kaznenog djela poticanja na sklapanje štetnog ugovora iz članka 294. stavak 1. i 2. KZ-a s uputom oštećeniku da može preuzeti kazneni progon protiv osumnjičenika predlaganjem provođenja istrage. To je rješenje dostavljeno podnositeljima kaznene prijave A. K., D. R. i T. Č. putem punomoćnice, odvjetnice M. B. te oštećenom trgovačkom društvu Veterinarskoj ambulanti P. d.o.o. nakon čega su istražni zahtjev protiv osumnjičenika podnijeli A. K., T. Č. i D. R..
+
+Kazneni postupak nakon odbačaja kaznene prijave može u svojstvu tužitelja preuzeti osoba oštećenika, no, taj pojam nije jednak pojmu podnositelja kaznene prijave. Naime, u smislu članka 170. stavak 1. točka 5. ZKP/97, procesno ovlaštenje pokrenuti kazneni postupak protiv osumnjičenika ima osoba čije je kakvo osobno ili imovinsko pravo povrijeđeno ili ugroženo kaznenim djelom.
+
+Iz sadržaja zakonskog opisa kaznenog djela sklapanja štetnog ugovora iz članka 294. KZ-a proizlazi da tim kaznenim djelom može biti oštećena samo pravna osoba. Osumnjičenom J. C. istražnim se zahtjevom stavlja se na teret da je, prethodno to dogovorivši s B. J., znajući stvarnu vrijednost udjela trgovačkog društva Veterinarska ambulanta P. d.o.o., P., u cilju da mu ovaj pribavi znatnu nepripadnu imovinsku korist, nagovorio B. J. da kao direktor trgovačkog društva Veterinarska ambulanta P. d.o.o., bez znanja i suglasnosti skupštine društva te članova uprave društva, s njim sklopi ugovor o kupoprodaji poslovnog udjela trgovačkog društva Veterinarska ambulanta P. d.o.o., kojim je to društvo prodalo, a osumnjičeni J. C. kupio 37,5 % ukupnog poslovnog udjela za iznos od 100.000,00 eura u kunskoj protuvrijednosti prema srednjem tečaju HNB na dan isplate, iako je vrijednost tog udjela iznosila najmanje 400.000,00 eura, čime je sebi pribavio, a trgovačko društvo Veterinarska ambulanta P. d.o.o.,. oštetio za iznos od najmanje 300.000,00 eura u kunskoj protuvrijednosti. Prema tome, ovlašteni tužitelj u svojstvu oštećenika kao tužitelja moglo bi biti samo trgovačko društvo Veterinarska ambulanta P. d.o.o., koje nije preuzelo kazneni progon, no, ne i žalitelji osobno, koji se u opisu tih radnji niti ne spominju, već se pojavljuju samo kao podnositelji kaznene prijave. Međutim, ta okolnost ne daje im i status oštećenika, zbog čega oni nisu bili ovlašteni pokrenuti ovaj kazneni postupak podnošenjem istražnog zahtjeva.
+
+U odnosu na kazneno djelo poticanja na zlouporabu položaja i ovlasti iz članka 337. stavak 1., 3. i 4. KZ-a u svezi s člankom 37. stavak 1. KZ-a, i prema ocjeni ovog drugostupanjskog suda, iz podataka u spisu ne proizlazi dostatan stupanj osnovane sumnje da bi, postupajući na način opisan u istražnom zahtjevu, osumnjičeni J. C. s namjerom potaknuo
+
+IV Kž 59/12-3
+
+drugoga (B. J.) da kao odgovorna osoba iskoristi svoj položaj i prekorači granice svoje ovlasti s ciljem da drugoj fizičkoj osobi (osumnjičenom J. C.) pribavi znatnu imovinsku korist te da je drugoj fizičkoj osobi i pribavljena znatna imovinska korist, što predstavlja bitne elemente tog kaznenog djela.
+
+Nastojeći osporiti pravilnost zaključka prvostupanjskog suda da prodajom osumnjičenom J. C. od strane B. J. (na nagovor osumnjičenog J. C.) vlastitog poslovnog udjela trgovačkog društva Veterinarska ambulanta P. d.o.o. od 37,5 % za iznos 100.000,00 eura, tom trgovačkom društvu, ne samo da nije prouzročena štetu, nego je pribavljena i dobit u iznosu od 10.000,00 eura, žalitelji ističu da su S. M., A. B. i Đ. R. (od kojih je trgovačko društvo Veterinarska ambulanta P. d.o.o. prethodno kupilo njihove poslovne udjele, od svakog 12,5 %, odnosno sveukupno 37,5 %, za iznose 30.000,00 eura od svakog, odnosno ukupno 90.000,00 eura), obavijesno naveli da smatraju da je vrijednost tih udjela veća od iznosa za koje su ih prodali tom društvu te, nadalje, da je trgovačko društvo Veterinarska ambulanta P. d.o.o. u cilju kupovine tih triju poslovnih udjela uzelo kredit u iznosu 1,000.000,00 eura, za koji iznos je na nekretninama u vlasništvu društva upisano založno pravo u korist E. & S. B. d.d., pri čemu treba uzeti u obzir i kamate iz tog kredita u iznosu najmanje 45.000,00 eura. Osim toga, da je vrijednost zgrade i zemljišta trgovačkog društva Veterinarska ambulanta P. d.o.o. procijenjena na iznos od 1,105.800,00 eura.
+
+Iako je točno da su S. M., A. B. i Đ. R. u obavijesnim razgovorima (predmet Županijskog suda u Puli-Pola broj Kio-20/11) naveli da smatraju da je vrijednost njihovih poslovnih udjela koje su prodali trgovačkom društvu Veterinarska ambulanta P. d.o.o. nakon likvidacije trgovačkog društva Veterinarska stanica P. d.d. realno veća od iznosa koje su dobili njihovom prodajom, činjenica je da je svaki od njih svoj poslovni udio od 12,5 % prodao tom društvu za 30.000,00 eura. Da je upravo taj iznos rezultat dogovora, odnosno pogodbe ugovornih stranaka, proizlazi i iz u obliku javnobilježničkog akta sklopljenih ugovora o prijenosu poslovnih udjela trgovačkog društva Veterinarska ambulanta P. d.o.o. od 6. srpnja 2007. između trgovačkog društva Veterinarska ambulanta P. d.o.o. s jedne strane i svakog pojedinog od ovo troje s druge strane. Jednako tako, i iznos od 100.000,00 eura, za koji je nešto više od jedne godine i četiri mjeseca nakon sklapanja ovih ugovora, odnosno 28. studenog 2008., trgovačko društvo Veterinarska ambulanta P. d.o.o. zastupano po B. J. prodalo svoj poslovni udio od 37,5 % (koji je nastao kupnjom onih triju poslovnih udjela) osumnjičenom J. C., stvar je stranačkog dogovora.
+
+Točno je i to da je tržišna vrijednost nekretnina u vlasništvu trgovačkog društva Veterinarska ambulanta P. d.o.o. na dan 18. svibnja 2007., dakle, jednu godinu i šest mjeseci prije sklapanja spornog kupoprodajnog ugovora, procijenjena na iznos od 1,105.800,00 eura (procjena primjenom faktora utrživosti), dok je poštena tržišna vrijednost procijenjena na iznos od 1,024.000,00 eura. Međutim, kada se uzme u obzir da je, prema izvatku iz zemljišnih knjiga, na tim nekretninama upisano pravo zaloga u korist E. & S. B. d.d. u iznosu od 1,024.000,00 eura (dakle, iznosu koji je jednak procijenjenoj poštenoj tržišnoj vrijednosti tih nekretnina) te, nadalje, da iz računa dobiti i gubitka za razdoblje od 1. siječnja do 31. prosinca 2008. proizlazi da je trgovačko društvo Veterinarska ambulanta P. d.o.o. u 2007. godini ostvarilo gubitak u iznosu od 1.356.804,00 kuna, a da je u 2008. godini ostvarena dobit u iznosu od 347.538,00 kuna, time da je u taj iznos uračunat i prihod ostvaren spornom prodajom (725.750,04 kuna), ne može se prihvatiti stanovište žalitelja da je B. J. prodajom
+
+IV Kž 59/12-3
+
+poslovnog udjela trgovačko društvo Veterinarska ambulanta P. d.o.o. od 37,5 % osumnjičenom J. C. za iznos od 100.000,00 eura tom trgovačkom društvu prouzročio štetu.
+
+U žalbi se, nadalje, ističe da je prvostupanjski sud pogrešno zaključio da B. J. nije bio dužan obavijestiti žalitelje i skupštinu društva o svojoj namjeri da osumnjičenom J. C. proda vlastiti poslovni udio društva od 37,5 %. Ovo stoga što je prodaja vlastitih poslovnih udjela društva posao koji prelazi okvire redovnog poslovanja, zbog čega je B. J., ako nije postupao protivno interesima društva, o tome bio dužan obavijestiti članove društva i skupštinu prije zaključenja spornog ugovora. Pri tome se žalitelji pozivaju na odredbe članka 430. Zakona o trgovačkim društvima (Narodne novine broj 111/93, 34/99, 118/03 i 107/07; dalje u tekstu: ZTD), članka 252. ZTD, članka 273. ZTD i članka 273.a ZTD. No, s obzirom na to da ovi žalbeni navodi u suštini predstavljaju ponavljanje navoda iz istražnog zahtjeva, o čemu se iscrpno očitovao prvostupanjski sud u pobijanom rješenju, žalitelji se zbog izbjegavanja nepotrebnog ponavljanja upućuju na razloge navedene u pobijanom rješenju, a koje u cijelosti prihvaća i ovaj drugostupanjski sud.
+
+Nadalje, u odnosu na pozivanje žalitelja na spomenute odredbe ZTD-a, točno je da je B. J. kao član uprave trgovačkog društva Veterinarska ambulanta P. d.o.o. u inkriminirano vrijeme bio dužan postupati sukladno članku 252. ZTD-a (dužna pozornost i odgovornost članova uprave dioničkog društva) i članku 273. ZTD-a (odgovornost za štetu), na čiju odgovarajuću primjenu upućuje članak 430. ZTD (dužna pozornost i odgovornost članova uprave društva s ograničenom odgovornošću). Međutim, posljedica postupanja protivno dužnostima koje su sadržane u ovim zakonskim odredbama je odgovornost članova uprave društva za štetu nanesenu društvu. Prema tome, postupanje B. J. kao člana uprave društva s ograničenom odgovornošću protivno njegovim dužnostima sadržanim u navedenim odredbama ZTD-a eventualno bi se moglo podvesti pod odgovornost građanskopravne prirode, no, ne i pod kaznenopravnu odgovornost.
+
+Prema tome, pravilno je prvostupanjski sud u konkretnoj situaciji zaključio da ne postoje zakonske pretpostavke za provođenje istrage iz članka 187. stavak 1. ZKP/97 zbog kaznenih djela za koje oštećenici kao tužitelji terete osumnjičenog J. C.. Naime, osnovana sumnja da je netko počinio kazneno djelo koje mu se stavlja na teret mora proizlaziti iz dokumenata i podataka u tim dokumentima koji su priloženi uz istražni zahtjev, a što, s obzirom na navedeno, u konkretnom predmetu nije slučaj.
+
+Slijedom navedenog, budući da ni ostalim žalbenim navodima oštećenika kao tužitelja, a kojima se predlaže spajanje ovog postupka s još dva postupka koja se vode pred Županijskim sudom u Puli-Pola te ističe prijateljski odnos između osumnjičenog J. C. i B. J., nije dovedena u sumnju osnovanost pobijanog rješenja niti su pobijanim rješenjem ostvarene povrede na koje sud drugog stupnja, sukladno članku 398. stavak 4. ZKP/97, pazi po službenoj dužnosti, na temelju članka 398. stavak 3. ZKP/97 odlučeno je kao u izreci ovog rješenja.
+
+U Zagrebu 9. siječnja 2013.
+
+Zapisničar:
+
+Predsjednica vijeća:
+
+Martina Slunjski, v.r.
+
+Senka Klarić-Baranović, v.r.
