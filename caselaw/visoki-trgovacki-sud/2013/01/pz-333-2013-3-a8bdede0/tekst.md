@@ -1,0 +1,49 @@
+66. Pž-333/13-3
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, u ime Republike Hrvatske, u vijeću sastavljenom od sudaca Vesne Buljan, predsjednice vijeća, Tatjane Kujundžić Novak, suca izvjestitelja i Ivice Omazića, člana vijeća, u parničnom postupku tužitelja E. P. d.o.o., I. G., protiv tuženika C. S. d.o.o., S., kojeg zastupa punomoćnik V. A., odvjetnik u O. društvu B. – P. – S. iz Z., radi utvrđenja ništetnim odluka skupštine, odlučujući o tužiteljevoj žalbi protiv presude Trgovačkog suda u Zagrebu, Stalne službe u Sisku poslovni broj P-7644/11 od 30. listopada 2012., u sjednici vijeća održanoj 23. siječnja 2013.
+
+p r e s u d i o j e
+
+Odbija se tužiteljeva žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Zagrebu, Stalne službe u Sisku poslovni broj P-7644/11 od 30. listopada 2012.
+
+Obrazloženje
+
+Pobijanom presudom poslovni broj P-7644/11 od 30. listopada 2012., u točki I. izreke odbijen je tužiteljev zahtjev za utvrđenje ništetnim odluka Skupštine C. S. d.o.o., održane 9. prosinca 2011. U točki II. izreke tužitelju je naloženo naknaditi tuženiku parnične troškove u iznosu od 15.000,00 kn.
+
+Iz obrazloženja proizlazi da skupštinska odluka nije ništetna na temelju odredbe čl. 355. t. 1. Zakona o trgovačkim društvima („Narodne novine“ broj 111/93, 34/99, 121/99, 52/00, 117/03, 107/07, 164/08, 137/09 i 152/11-pročišćeni tekst; dalje: ZTD), jer je donesena na skupštini koja je sazvana na način propisan u čl. 277. st. 2. i 3. tog Zakona.
+
+Protiv presude žalbu je podnio tužitelj zbog bitnih povreda odredaba parničnog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava. Navodi kako pobijana presuda ne sadrži razloge koji bi opravdavali njenu valjanost, te da je obrazloženje pobijane presude nelogično, nejasno i kontradiktorno pa pobijana presuda ima nedostataka zbog kojih se ne može ispitati. U obrazloženju pobijane presude navodi se da je u tijeku postupka sud izvršio uvid u dokumentaciju koja prileži spisu, a kako stranke nisu stavljale druge dokazne prijedloge do zaključenje prethodnog postupka i u skladu s ekonomičnosti postupka, sud je odlučio zaključiti glavnu raspravu i donijeti odluku na temelju stanja spisa, a u skladu s čl. 456. Zakona o parničnom postupku, pa nije jasno u kojem je odnosu citirani članak s predmetnim sudskim postupkom, a pogotovo ako bi prvostupanjska presuda bila donesena u skladu s citiranim člankom. Nadalje navodi da je u ovoj pravnoj stvari riječ o sazivanju skupštine društva s ograničenom odgovornošću, no prvostupanjski sud nalazi da se na sazivanje skupštine društva s ograničenom odgovornošću primjenjuju odredbe čl. 442. ZTD-a, a pri tom zanemaruje da se na način i rok za sazivanje skupštine društva ograničene odgovornosti primjenjuje i čl. 443. ZTD-a. Smatra ako je skupština sazvana u skladu s čl. 18. Društvenog ugovora tuženika kako to navodi sud, a čl. 18. Društvenog ugovora između ostalog navodi da poziv za skupštinu sadrži naznaku mjesta i vremena održavanja skupštine i dnevnog reda, a dostavlja se najkasnije osam dana prije održavanja Skupštine, ostaje nejasno kako je prvostupanjski sud zaključio da je Skupština tuženika sazvana u skladu s čl. 18. Društvenog ugovora. Prema čl. 443. st. 2. ZTD-a, u pozivu se mora što je to preciznije moguće odrediti dnevni red skupštine. Ako postoji nakana da se mijenja društveni ugovor, treba navesti i glavne izmjene koje se predlažu. Jasno je da prilog poziva za Skupštinu ne sadrži izmjene Društvenog ugovora iako iz dnevnog reda Skupštine proizlazi da se mijenja i Društveni Ugovor tuženika. Odluka glavne skupštine je ništava i u slučaju ako je donesena na glavnoj skupštini koja nije sazvana na način propisan u čl. 277. st. 2. i 3. ZTD-a osim ako na njoj sudjeluju svi dioničari (čl. 355. t. 1. ZTD-a). U konkretnom slučaju Skupština nije sazvana onako kako je propisano u čl. 277. st. 3. ZTD-a, a iz zapisnika je vidljivo da na Skupštini nisu sudjelovali svi dioničari. Prema tome odluke donesene na toj Skupštini ništave su, a obveza je suda na ništavost paziti i prema službenoj dužnosti. Nadalje, prema odredbi čl. 261. st. 1. ZTD-a član Nadzornog odbora ne može biti istovremeno i član uprave, trajni zamjenik člana uprave, prokurist ni punomoćnik društva, kako je punomoćnik tuženika u ovoj pravnoj stvari odvjetnik V. A. i član nadzornog odbora tuženika, jasno je da je prvostupanjski sud počinio bitnu povredu odredaba parničnog postupka. Predlaže pobijanu presudu ukinuti i predmet vratiti na ponovan postupak.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba nije osnovana.
+
+Ispitavši pobijanu presudu sukladno čl. 365. st. 2. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11 i 148/11 – pročišćeni tekst; dalje: ZPP), pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8., 9., 11., 13. i 14. tog Zakona i na pravilnu primjenu materijalnog prava, ovaj je sud utvrdio da je pobijana presuda pravilna i zakonita.
+
+U postupanju prvostupanjskog suda koje je prethodilo donošenju pobijane odluke, niti u pobijanoj odluci, nema bitnih povreda odredaba parničnog postupka na koje ovaj sud pazi po službenoj dužnosti, pa ni onih na koje ukazuje žalitelj. Razlozi iz obrazloženja presude jasni su i razumljivi, te ne postoji proturječnost između onog što se u razlozima presude navodi o sadržaju isprava i samih tih isprava. Činjenica da se sud kod zaključenja glavne rasprave pogrešno pozvao na odredbu čl. 456. ZPP-a, umjesto na odredbu čl. 335. ZPP-a ne znači da je počinjena bitna povreda odredaba parničnog postupka, jer se očigledno radi o grešci u pisanju što proizlazi iz samog spisa (list 121. spisa).
+
+Zahtjev za utvrđenje ništetnosti odluka skupštine tuženika tužitelj je utemeljio na tvrdnji da je da je poziv za navedenu skupštinu članovima društva upućen na temelju zaprimljenog zahtjeva za sazivanjem redovne skupštine od 23. studenoga 2011., a ne na temelju odluke Uprave o sazivanju glavne skupštine, te da u pozivu za skupštinu nije naveden sadržaj Odluke o sazivanju glavne skupštine, kao i da godišnja financijska izvješća o stanju društva nisu bila izložena za razgledavanje u prostorijama društva.
+
+Prema odredbi čl. 448. ZTD-a na ništetnost odluka skupštine društva s ograničenom odgovornošću na odgovarajući se način primjenjuju odredbe članka 355. do 359. tog Zakona kojima je uređeno pitanje ništetnosti skupštine dioničkog društva. Odredbom čl. 355. t. 1. ZTD-a propisano je da je odluka skupštine ništetna ako je donesena na glavnoj skupštini koja nije sazvana na način propisan u čl. 277. st. 2. i 3. tog Zakona, osim ako su na njoj sudjelovali svi dioničari. Odredbom čl. 277. st. 2. i 3. ZTD-a propisano je tko može sazvati glavnu skupštinu dioničkog društva te način objave sazivanja i sadržaj odluke o sazivanju. Sazivanje skupštine društva s ograničenom odgovornošću propisano je odredbama čl. 442. i čl. 443. ZTD-a. Prema odredbi čl. 442. st. 1. ZTD-a skupštinu društva saziva uprava, ako zakonom ili društvenim ugovorom to pravo nije dano i nekom drugom. Odredbom čl. 443. st. 1. ZTD-a propisano je da se skupštinu mora sazvati na način kako je to određeno društvenim ugovorom, a ako u njemu o tome nema odredaba, preporučenim pismom upućenim svim članovima društva s tim da od dana kada je posljednji puta oglašeno sazivanje skupštine ili od kada je poziv predan pošti i dana održavanja skupštine mora proći najmanje sedam dana.
+
+Točno je da povreda pravila o sazivanju skupštine dovodi do ništetnosti odluka donesenih na skupštini po samom zakonu, no prema shvaćanju ovog suda, utvrđenju činjenice o tome tko je sazivatelj predmetne skupštine prvostupanjski je sud pravilno utvrdio, jer iz isprava koje prileže spisu (list 4. – 6. spisa) proizlazi da je skupštinu društva C. S. d.o.o., za dan 9. prosinca 2012., sazvala Uprava društva na čelu s predsjednikom uprave D. Č., na način kako je to određeno društvenim ugovorom, odnosno čl. 18. Društvenog ugovora (list 54. spisa). Dakle skupština suprotno žalbenim navodima nije sazvana od neovlaštene osobe, pri tom je nebitno da je prijedlog za sazivanjem skupštine podnio jedan od članova društva I. T. d.o.o.
+
+Osim toga tužitelj ne osporava da je dobio poziv za skupštinu, a njegovi žalbeni navodi da u pozivu za skupštinu nije naveden sadržaj Odluke o sazivanju glavne skupštine, i da prilog poziva za Skupštinu ne sadrži izmjene Društvenog ugovora neosnovani su i u suprotnosti s ispravama u spisu. Naime, iz poziva za skupštinu društva C. S. d.o.o., za dan 9. prosinca 2012., (list 4. spisa) proizlazi da se uz poziv dostavlja prijedlog dnevnog reda Skupštine te prijedlog konačnog (pročišćenog teksta) novog Društvenog ugovora.
+
+Ostale nepravilnosti pri sazivanju glavne skupštine na koje se poziva tužitelj nemaju za posljedicu ništetnost donesenih odluka, nego mogu biti samo razlog za njihovu pobojnost. Prema tome, nepravodobno stavljanje na raspolaganje materijala za glavnu skupštinu (financijskih izvješća) jest razlog za pobojnost odluka donesenih na glavnoj skupštini.
+
+Dakle, iz pobijane presude i spisa proizlazi da je glavna skupština tuženika sazvana od ovlaštenih osoba uprave društva na način kako je to određeno društvenim ugovorom, stoga je pravilno prvostupanjski sud utvrdio da nije ostvaren razlog ništavosti iz odredbe čl. 355. t. 1. ZTD-a, uslijed čega odluke skupštine društva ovdje tuženika nisu ništetne niti su donesena protivno odredbama čl. 277. st.
+
+2. i 3. ZTD-a.
+
+Zakonita je i odluka o troškovima postupka kako po osnovi na temelju čl. 363.a ZTD-a u vezi s čl. 154. st. 1. ZPP-a, tako i po visini odmjerenih troškova na temelju čl. 155. ZPP-a.
+
+S toga je sukladno odredbi čl. 368. st. 1. ZPP-a, trebalo odbiti tužiteljevu žalbu kao neosnovanu i potvrditi prvostupanjsku presudu.
+
+U Zagrebu 23. siječnja 2013.
+
+PREDSJEDNICA VIJEĆA
+
+VESNA BULJAN, v.r.
