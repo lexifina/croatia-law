@@ -1,0 +1,12 @@
+# Gr 1-38/2013-2, Vrhovni sud Republike Hrvatske, 25.1.2013.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=bbec7e7a-19ef-4f28-a5ff-19f7b1a4f4d2
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2013-01-25
+- Publication date on source: 2014-02-03
+- ECLI: ECLI:HR:VSRH:2013:344
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
