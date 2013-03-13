@@ -1,0 +1,49 @@
+91. Pž-6577/10-3
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, u ime Republike Hrvatske, u vijeću sastavljenom od sudaca Jagode Crnokrak, predsjednice vijeća, te Marine Veljak, suca izvjestitelja i Mirne Maržić, člana vijeća, u pravnoj stvari tužitelja Ž. d.o.o., R., kojeg zastupaju odvjetnici iz odvjetničkog ureda N. S. I. i I. M. P. u Z., protiv tuženika S. T. d.o.o., P. B., radi isplate iznosa od 61.841,51 kn, odlučujući o tuženikovoj žalbi protiv presude Trgovačkog suda u Zagrebu poslovni broj P-3958/09 od 17. veljače 2010., u sjednici vijeća održanoj 13. ožujka 2013.
+
+p r e s u d i o j e
+
+Odbija se tuženikova žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Zagrebu poslovni broj P-3958/09 od 17. veljače 2010.
+
+Obrazloženje
+
+Pobijanom presudom prvostupanjski sud je prihvatio tužbeni zahtjev te je održao na snazi u cijelosti platni nalog iz rješenja o ovrsi javnog bilježnika V. M. iz Z., poslovni broj Ovrv-939/09 od 7. travnja 2009. kojim je naloženo tuženiku platiti tužitelju iznos od 61.841,51 kn sa zakonskim zateznim kamatama tekućim od dospijeća svakog pojedinačnog iznosa do isplate po stopi od 14% godišnje, a u slučaju promjene stope zatezne kamate prema eskontnoj stopi Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećanoj za osam postotnih poena te mu naknaditi trošak ovršnog postupka u iznosu od 2.474,67 kn (točka 1. izreke). U točki 2. izreke prvostupanjski sud je naložio tuženiku u roku od osam dana naknaditi tužitelju troškove parničnog postupka u iznosu od 3.340,00 kn.
+
+Ovako je presudio prvostupanjski sud jer je nakon provedenog dokaznog postupka utvrdio da su stranke bile u poslovnom odnosu na temelju ugovora o kupoprodaji (čl. 376. st. 1. Zakona o obveznim odnosima, „Narodne novine“ broj 35/05 i 41/08; u daljnjem tekstu - ZOO); da je tuženik narudžbenicom broj 56/08 od 10. ožujka 2008. naručio robu te je istu i preuzeo na temelju dostavnica broj DOS- 1/2008-001229 od 11. ožujka 2008. i broj DOS-1/2008-001214 OD 10. ožujka 2008. Budući da je sudionik u obvezno-pravnom odnosu, u skladu s odredbom čl. 9. ZOO- a, dužan ispuniti svoju obvezu i odgovoran je za njezino ispunjenje, valjalo je tuženika obvezati na platež utuženog iznosa. Odredbom čl. 183. st. 1. ZOO-a propisano je da dužnik dolazi u zakašnjenje kada ne ispuni obvezu u roku određenom za ispunjenje, pa je tuženik dužan, u skladu s odredbom čl. 29. ZOO-a, platiti i zateznu kamatu od dospijeća do plateža. Stoga je prvostupanjski sud ocijenio da je tuženik dužan tužitelju isplatiti utuženi iznos od 61.841,51 kn sa zakonskim zateznim kamatama tekućim od dospijeća svakog pojedinačnog računa do isplate.
+
+Protiv presude žalbu je pravovremeno podnio tuženik zbog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 11. Zakona o parničnom postupku i nepotpuno utvrđenog činjeničnog stanja. U žalbi u bitnome navodi da tužitelj nije dostavio vjerodostojne dokumente na temelju kojih bi sud mogao zaključiti je li roba naručena i preuzeta od strane tuženika. Nadalje navodi da su računi-otpremnice potpisani i ovjereni samo od strane tužitelja, dok nigdje nema ovjere niti potpisa primatelja robe. Na dostavnici broj DOS-1/2008-001214 od 10. ožujka 2008. navedeno je ime T. L., …, i ispod toga se vide neki išarani obrisi kao da je potpis, dok na dostavnici broj DOS-1/22008-001229 nema nikakvog imena već samo nekakve tri crte tako da ne može utvrditi tko je preuzeo robu u slučaju da je ista preuzeta. Ističe da je T. L. u više navrata bio zaposlen kod tuženika pa je sud trebao pozvati istog radi saslušanja kako bi se utvrdilo je li u to vrijeme bio zaposlen kod tuženika. Nadalje navodi da je u spisu priložena samo jedna narudžbenica (broj 56/08 od 10. ožujka 2008.), dok se u spisu nalaze dva računa-otpremnice i dvije dostavnice te da artikli navedeni u toj narudžbenici ne odgovaraju artiklima navedenim u računima- otpremnicama, kako po vrsti tako i po količini, a navedena narudžbenica je ispravljana i dopisivana pa kao takva ne može biti valjani dokaz. Također navodi da je sud utvrdio da se poslovanje tužitelja i tuženika zasnivalo na temelju ugovora o kupoprodaji, a da se na taj dokument ne poziva niti tužitelj niti tuženik, odnosno da takav dokument ne postoji. Stoga predlaže da ovaj sud ukine prvostupanjsku presudu i predmet vrati na ponovan postupak.
+
+Tužitelj nije podnio odgovor na žalbu.
+
+Žalba nije osnovana.
+
+Ispitujući pobijanu presudu u skladu s odredbom čl. 365. st. 1. i 2. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08 i 57/11; u daljnjem tekstu: ZPP), u granicama razloga navedenih u žalbi i pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8., 9. i 11. ZPP-a te na pravilnu primjenu materijalnog prava, ovaj sud je utvrdio da je prvostupanjska presuda pravilna i zakonita.
+
+Prvostupanjski sud nije počinio bitne povrede odredaba parničnog postupka na koje ovaj sud pazi po službenoj dužnosti, posebno bitnu povredu odredaba parničnog postupka propisanu odredbom čl. 354. st. 2. t. 11. ZPP-a na koju tuženik posebno ukazuje u žalbi. Prvostupanjski sud je naveo razloge o odlučnim činjenicama, a ti razlozi nisu nejasni, niti proturječni, niti postoji proturječnost između onoga što je prvostupanjski sud naveo o sadržaju isprava u spisu i sadržaja samih isprava (list 14.-19. spisa).
+
+Prvostupanjski sud je na temelju savjesne i brižljive ocjene svakog dokaza zasebno i svih dokaza zajedno pravilno i potpuno utvrdio činjenično stanje. Pravilno je ocijenio da je tužitelj materijalnim dokazima u spisu (list 14.-19. spisa) dokazao da je tuženiku predao predmetnu robu. Tuženik u tijeku postupka nije niti osporio da je s tužiteljem bio u poslovnom odnosu na temelju ugovora o kupoprodaji. Ugovorom o kupoprodaji prodavatelj se obvezuje predati kupcu stvar u vlasništvo, a kupac se obvezuje platiti mu cijenu. Pisani oblik sklapanja ugovora o kupoprodaji propisan je samo za ugovor o kupoprodaji nekretnina (čl. 377. ZOO-a), dok se ugovor o kupoprodaji pokretnina može sklopiti bilo pisanim bilo usmenim putem. Uvidom u narudžbenicu broj 56/08 od 10. ožujka 2008. razvidno je da se odnosi na narudžbu robe navedene u računu - otpremnici broj ROT-1/2008-001899. Uvidom u dostavnicu broj DOS-1/2008-001214 utvrđeno je da je tužitelj tu robu i isporučio. Za robu navedenu u računu-otpremnici broj ROT-1/2008-001845 tužitelj nije priložio narudžbenicu, međutim, uvidom u dostavnicu broj DOS-1/2008-001229 utvrđeno je da je tužitelj isporučio tu robu. Tuženik je uredno primio podnesak tužitelja od 26. studenog 2009. uz dokumentaciju (narudžbenicu, račune-otpremnice i dostavnice) 9. prosinca 2009. (list 13. spisa) te istu nije osporio, odnosno iznio činjenice i predložio dokaze kojim pobija navode i dokaze tužitelja u smislu odredbe čl. 219. st. 1. ZPP-a.
+
+Odredbom čl. 219. st. 1. ZPP-a propisano je da je svaka stranka dužna iznijeti činjenice i predložiti dokaze na kojima temelji svoj zahtjev ili kojim pobija navode i dokaze protivnika, dok je odredbom čl. 221.a ZPP-a propisano da ako sud na temelju izvedenih dokaza ne može sa sigurnošću utvrditi neku činjenicu, o postojanju činjenice zaključit će primjenom pravila o teretu dokazivanja. Budući da tuženik nije osporio dokumentaciju tužitelja, odnosno da je naručio i primio predmetnu robu, sud je uvidom u navedenu dokumentaciju, pravilno odlučio o osnovanosti tužiteljevog potraživanja.
+
+Na tako utvrđeno činjenično stanje prvostupanjski sud je pravilno primijenio odredbu čl. 376. st. 1. i čl. 9. ZOO-a i održao platni nalog na snazi za iznos glavnice sa zakonskim zateznim kamatama i u odnosu na ovršni trošak.
+
+Žalbenim navodima da se iz priloženih dostavnica ne može utvrditi tko je potpisao primitak predmetne robe; da je sud trebao saslušati kao svjedoka T. L.; da u spisu prileži samo jedna narudžbenica, a da se artikli navedeni u istoj ne slažu s artiklima u računima-otpremnicama po vrsti i količini, kao i da je narudžbenica ispravljana i dopisivana, tuženik nije doveo u pitanje zakonitost i pravilnost pobijane presude, odnosno zaključak prvostupanjskog suda. Naime, tuženik te navode nije iznio u tijeku prvostupanjskog postupka, niti je u tijeku istog predložio provođenje dokaza saslušavanjem svjedoka, već ih je prvi puta iznio u žalbi što predstavlja novu činjenicu i novi dokaz koje tuženik nije ovlašten iznositi u žalbi (čl. 352. st. 1. ZPP-a), budući da se isti ne odnose na bitne povrede odredaba parničnog postupka zbog kojih se žalba može izjaviti.
+
+Pravilna je odluka prvostupanjskog suda o parničnom trošku u smislu čl. 154. st. 1. i čl. 155. ZPP-a, odredbe Tbr. 9/1 u vezi s Tbr. 42. Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ broj 91/04, 37/05, 59/07; u daljnjem tekstu - Tarifa) i Tarife sudskih pristojbi sadržane u Zakonu o sudskim pristojbama („Narodne novine“ broj 26/03), na koju odluku tuženik nije isticao posebne žalbene razloge. Međutim, prvostupanjski sud je prilikom odmjeravanja troškova parničnog postupka djelomično pogrešno primijenio materijalno pravo. Naime, za odmjeravanje troška zastupanja na ročištu 2. veljače 2010. trebao je primijeniti Tarifu o nagradama i naknadi troškova za rad odvjetnika ("Narodne novine" br. 148/09; u daljnjem tekstu – Tarifa/09) budući je ista stupila na snagu 11. prosinca 2009., a ne Tarifu koja u vrijeme poduzimanja tih radnji više nije bila na snazi. Međutim, navedeno ne dovodi u pitanje zakonitost i pravilnost odluke o troškovima parničnog postupka budući je pravilnom primjenom materijalnog stanja trebalo jednako odlučiti o troškovima parničnog postupka.
+
+Slijedom navedenog, ovaj sud je na temelju odredbe čl. 368. st. 1. ZPP-a odlučio kao u izreci ove presude.
+
+U Zagrebu 13. ožujka 2013.
+
+PREDSJEDNIK VIJEĆA
+
+JAGODA CRNOKRAK, v.r.
+
+Za točnost otpravka
+
+ovlašteni službenik
+
+BRANKICA CURMAN
