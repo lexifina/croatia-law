@@ -1,0 +1,12 @@
+# I Kž-41/2013-6, Vrhovni sud Republike Hrvatske, 8.5.2013.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=95b95c16-e854-4812-a906-7717d095b787
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2013-05-08
+- Publication date on source: 2013-08-23
+- ECLI: ECLI:HR:VSRH:2013:4954
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
