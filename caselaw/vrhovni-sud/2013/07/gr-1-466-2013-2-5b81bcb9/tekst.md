@@ -1,0 +1,43 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gr1 466/13-2
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu po sutkinji Jasenki Žabčić, u pravnoj stvari tužitelja S. T. iz Z., kojeg zastupa punomoćnik N. B., odvjetnik u Zajedničkom odvjetničkom uredu B. & B. u Z., protiv prvotuženika P. d.o.o. u stečaju, Z., kojeg zastupa stečajni upravitelj M. V. T. iz Z., i drugotuženika T. d.d., Z., kojeg zastupa punomoćnik J. R., odvjetnik u Odvjetničkom društvu M., P., R., R. u Z., radi isplate, odlučujući o sukobu nadležnosti između Općinskog građanskog suda u Zagrebu, koji se oglasio stvarno nenadležnim rješenjem poslovni broj P-11904/08 od 8. ožujka 2013. i Trgovačkog suda u Zagrebu, koji je taj sukob izazvao dopisom poslovni broj P-1828/13 od 27. lipnja 2013., 18. srpnja 2013.,
+
+r i j e š i o j e:
+
+Za postupanje u ovom predmetu nadležan je Općinski građanski sud u Zagrebu.
+
+Obrazloženje
+
+Općinski građanski sud u Zagrebu, rješenjem poslovni broj P-11904/08 od 8. ožujka 2013. utvrdio je prekid postupka, jer su nad prvotuženikom P. d.o.o., nastupile pravne posljedice otvaranja stečajnog postupka, oglasio se stvarno nenadležnim i odlučio da će po pravomoćnosti tog rješenja predmet ustupiti stvarno nadležnom Trgovačkom sudu u Zagrebu.
+
+Trgovački sud u Zagrebu izazvao je sukob nadležnosti, navodeći da se u ovom slučaju postupak vodio pred Općinskim građanskim sudom u Zagrebu i prije nastupanja pravnih posljedica stečajnog postupka nad tuženikom te da je u skladu s odredbom čl. 2. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“ broj 57/11-dalje: ZID ZPP) za postupanje i dalje nadležan Općinski građanski sud u Zagrebu pred kojim je postupak pokrenut.
+
+Za postupanje u ovom predmetu nadležan je Općinski građanski sud u Zagrebu.
+
+Tužbu u ovoj pravnoj stvari, radi isplate, tužitelj je podnio Općinskom građanskom sudu u Zagrebu 9. prosinca 2008.
+
+Općinski građanski sud u Zagrebu, rješenjem poslovni broj P-11904/08 od 8. ožujka 2013. utvrdio je prekid postupka radi nastupanja pravnih posljedica stečajnog postupka, jer je rješenjem Trgovačkog suda u Zagrebu, poslovni broj St-261/12 od 24. listopada 2012. nad prvotuženikom otvoren stečajni postupak.
+
+Člankom 2. ZID ZPP izmijenjena je odredba čl. 34. b. t. 5. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08) na način da je propisano da trgovački sudovi u parničnom postupku u prvom stupnju sude sporove u kojima je stranka osoba nad kojom je otvoren stečajni postupak, bez obzira na svojstvo druge stranke te sve sporove u povodu stečaja, osim ako nije riječ o sporovima u kojima prema tom Zakonu uvijek sudi općinski sud (članak 34. stavak 1. ZPP) odnosno ako nije riječ o sporovima za koje je zakonom utvrđena nadležnost nekog drugog suda. Sporovi koji su pokrenuti prije nastupanja pravnih posljedica otvaranja stečaja dovršit će se pred sudovima pred kojima su pokrenuti.
+
+Citirana odredba u skladu s čl. 53. st.1. ZID ZPP primjenjuje na sve sporove koji su u tijeku, od stupanja na snagu 2. lipnja 2011.
+
+Kako je u konkretnom slučaju riječ o sporu radi isplate u kojem je tužba podnesena prije nastupanja pravnih posljedica otvaranja stečajnog postupka nad prvotuženikom, za postupanje u ovom parničnom predmetu u smislu citirane odredbe i čl. 34.st.2. ZPP nadležan je općinski sud, jer nije riječ sporu za kojeg je zakonom utvrđena nadležnost nekog drugog suda.
+
+Zbog izloženog je za postupanje u ovoj pravnoj stvari nadležan Općinski građanski sud u Zagrebu.
+
+Iz navedenih razloga, na temelju čl. 23. st. 2. i 3. ZPP, odlučeno je kao u izreci ovog rješenja.
+
+U Zagrebu, 18. srpnja 2013. godine
+
+SUTKINJA:
+
+Jasenka Žabčić, v.r.
