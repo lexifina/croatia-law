@@ -1,0 +1,55 @@
+Broj: Rev 1373/11-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, Renate Šantek članice vijeća i sutkinje izvjestiteljice, Gordane Jalšovečki članice vijeća, Damira Kontreca člana vijeća i dr. sc. Ante Perkušića člana vijeća, u pravnoj stvari tužitelja Z. B. iz Đ., vlasnika Zidarskog obrta G., kojeg zastupa punomoćnik M. B., odvjetnik u Đ., protiv tuženika M. K. iz B. G., kojeg zastupaju punomoćnici A. B. i drugi odvjetnici u Odvjetničkom društvu B. & Ć. u V., radi isplate, odlučujući o reviziji tuženika protiv presude Županijskog suda u Vukovaru broj Gž-1051/06-3 od 24. listopada 2007., kojom je potvrđena presuda Općinskog suda u Županji broj P-884/03-34 od 14. prosinca 2005. ispravljena rješenjem broj P-884/03 od 11. travnja 2011., u sjednici održanoj 4. rujna 2013.,
+
+p r e s u d i o j e:
+
+Revizija tuženika odbija se kao neosnovana.
+
+Obrazloženje
+
+Drugostupanjskom presudom odbijena je žalba tuženika kao neosnovana i potvrđena je prvostupanjska presuda, ispravljena rješenjem od 11. travnja 2011., kojom je tuženiku M. K. naloženo da tužitelju Z. B., vlasniku Zidarskog obrta G. po osnovu obavljenih građevinskih radova isplati iznos od 105.723,34 kune sa zateznom kamatom tekućom na iznos od 50.000,00 kuna od 31. srpnja 2003. do isplate, te na iznos od 55.723,34 kune od 30. rujna 2003. do isplate te da mu naknadi parnični trošak u iznosu od 11.416,61 kunu.
+
+Protiv drugostupanjske presude reviziju je podnio tuženik zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava s prijedlogom da Vrhovni sud Republike Hrvatske reviziju prihvati, preinači drugostupanjsku i prvostupanjsku presudu i odbaci tužbu, a tužitelju naloži da tuženiku naknadi parnični trošak i trošak sastava revizije. Podredno je tuženik predložio reviziju prihvatiti, ukinuti nižestupanjske presude i predmet vratiti prvostupanjskom sudu na ponovno suđenje.
+
+Odgovor na reviziju nije podnesen.
+
+Revizija nije osnovana.
+
+Pobijana presuda je, na temelju odredbe čl. 392.a Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05 i 2/07 – dalje: ZPP), koji se u ovom postupku primjenjuje na temelju odredbe čl. 52. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“, broj 84/08 i 123/08), s obzirom da je pobijana drugostupanjska presuda donesena prije 1. listopada 2008., ispitana samo u onom dijelu u kojem je pobijana revizijom i u granicama razloga određeno navedenih u reviziji.
+
+Tuženik u okviru revizijskog razloga bitne povrede odredaba parničnog postupka iznosi da je tijekom postupka pred prvostupanjskim sudom počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 1. ZPP u vezi s čl. 8. ZPP jer prvostupanjski sud prema navodima tuženika nije ocjenu dokaza izveo u skladu s odredbom čl. 8. ZPP. Revident u reviziji također iznosi da pobijana prvostupanjska i drugostupanjska presuda ne sadrže valjano obrazložene razloge o odlučnim činjenicama, da su izreke tih presuda u suprotnosti s dokazima izvedenim tijekom postupka, čime tuženik ističe revizijski razlog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. točka 11. ZPP. Nadalje, tuženik u reviziji ističe da su sudovi počinili bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. točka 8. ZPP jer je u uvodu prvostupanjske presude kao tužitelj naveden Zidarski obrt G., vlasnik Z. B. iz Đ., …, a prema odredbi čl. 77. ZPP obrt ne može biti stranka u postupku. Tuženik u reviziji također navodi da drugostupanjski sud nije odgovorio na sve žalbene navode, čime zapravo opisno ističe bitnu povredu odredaba parničnog postupka iz čl. 354. st. 1. ZPP u vezi s čl. 375. st. 1. ZPP.
+
+Neosnovano revident u reviziji ističe da su sudovi počinili bitnu povredu odredaba parničnog postupka iz čl. 354. st. 1. ZPP u vezi s čl.8. ZPP. Prihvaćenjem ocjene dokaza, koju je izveo prvostupanjski sud, u postupku pred drugostupanjskim sudom nije učinjena relativno bitna povreda odredaba parničnog postupka iz čl. 354. st. 1. u vezi s čl. 8. ZPP, jer se ocjena dokaza temelji na savjesnoj i brižljivoj ocjeni svakog dokaza zasebno i svih dokaza zajedno i na temelju rezultata cjelokupnog postupka.
+
+U odnosu na drugi prigovor revidenta koji je iznesen u okviru revizijskog razloga bitne povrede odredaba parničnog postupka treba reći da su sudovi u obrazloženjima prvostupanjske i drugostupanjske presude naveli razloge o odlučnim činjenicama koji imaju podlogu u utvrđenom činjeničnom stanju. Budući da nižestupanjske presude ne sadrže proturječnosti zbog kojih se njihova pravilnost i zakonitost ne bi mogla ispitati to prema ocjeni ovoga suda tijekom postupka pred nižestupanjskim sudovima nije počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. točka 11. ZPP.
+
+Nije osnovan niti revizijski razlog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. točka 8. ZPP. Bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. točka 8. ZPP postoji kad je u postupku kao tužitelj ili tuženik sudjelovala osoba koja ne može biti stranka u postupku. Iz spisa proizlazi da je kao tužitelj u tužbi bio naveden Zidarski obrt G., vl. Z. B. iz Đ., …
+
+U smislu odredbe čl. 1. st. 1. i 3. Zakona o obrtu („Narodne novine“, broj 49/03 – pročišćeni tekst) obrt je samostalno i trajno obavljanje dopuštenih gospodarskih djelatnosti od strane fizičkih osoba sa svrhom postizanja dobiti, koja se ostvaruje proizvodnjom, prometom ili pružanjem usluga na tržištu, a obrtnik je fizička osoba koja obavlja jednu ili više tih djelatnosti u svoje ime i za svoj račun. Obrt nije ni pravna ni fizička osoba, već predstavlja «samostalno i trajno obavljanje dopuštenih gospodarskih djelatnosti», stoga obrt ne može sudjelovati u pravnom prometu niti biti stranka u postupku, nego to može biti samo obrtnik, kao fizička osoba koja obavlja obrt.
+
+Iz spisa također proizlazi da je punomoćnik tužitelja na ročištu održanom 8. travnja 2004. (list 28 spisa) ispravio tužbu, otklonivši nedostatak iz tužbe i kao tužitelja pravilno označio Z. B. iz Đ., vlasnika Zidarskog obrta G.. Dakle, se u ovom slučaju ne radi se o subjektivnom preinačenju tužbe u smislu čl. 192. st. 1. ZPP, kao to pogrešno smatra i u reviziji iznosi tuženik, već o ispravku tužbe jer učinjenim ispravkom tužbe nije kao tužitelj označena druga osoba.
+
+U odnosu na revizijski navod tuženika da drugostupanjski sud nije odgovorio na sve žalbene navode tuženika treba reći da drugostupanjski sud nije dužan odgovoriti na sve žalbene navode koje stranka iznese u žalbi. Prema odredbi čl. 375. st. 1. ZPP drugostupanjski sud u obrazloženju presude treba ocijeniti samo one žalbene navode koji su od odlučnog značenja. S obzirom da je u obrazloženju pobijane drugostupanjske presude sud ocijenio sve žalbene navode koji su bili od odlučnog značenja za odlučivanje u ovoj pravnoj stvari prema ocjeni ovoga suda tijekom postupka pred drugostupanjskim sudom nije počinjena niti bitna povreda odredaba parničnog postupka iz čl. 354. st. 1. ZPP u vezi s čl. 375. st. 1. ZPP.
+
+Što se tiče ostalih, opširnih navoda revizije kojima revident u okviru revizijskog razloga bitne povrede odredaba parničnog postupka iznosi činjenične navode, preocjenjuje provedene dokaze i iznosi drukčije činjenične zaključke od nižestupanjskih sudova treba reći da takvi navodi prema ocjeni ovoga suda predstavljaju činjenične prigovore koji nisu od značaja u ovom postupku. To stoga što prema odredbi čl. 385. st. 1. ZPP reviziju nije dopušteno podnijeti zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja. Zbog navedenog nije ostvaren revizijski razlog bitne povrede odredaba parničnog postupka.
+
+Na temelju činjeničnih utvrđenja da su 15. svibnja 2003. tužitelj, kao izvođač i tuženik, kao naručitelj, zaključili ugovor o izvođenju građevinskih radova, kojim je tuženik tužitelju povjerio izvođenje građevinskih radova čija vrijednost iznosi 147.000,00 kuna plus PDV, što ukupno iznosi 179.340,00 kuna, s početkom radova 20. svibnja 2003., da su stranke ugovorile plaćanje cijene u tri etape (koncem svibnja 2003. iznos od 45.000,00 kuna, pri završetku radova 50.000,00 kuna i koncem rujna 2003. iznos od 47.000,00 kuna plus PDV, da je prilikom sklapanja ugovora tuženik tužitelju isplatio 5.000,00 kuna (avans) i potom 29. svibnja 2003. iznos od 45.000,00 kuna kako to proizlazi iz priznanice, da tuženik tužitelju pored uplaćenih 50.000,00 kuna nije izvršio daljnje isplate pa mu je ostao dužan isplatiti iznos od 97.000,00 kuna uvećan za iznos PDV u iznosu od 32.340,00 kuna, što ukupno iznosi 129.340,00 kuna, da je tužitelj uglavnom izveo radove prema ugovoru, ali da tužitelj prema nalazu i mišljenju vještaka nije izveo radove na ogradama balkona odnosno terasa, jer nisu izvedene betonske ograde na terasama i krovovi iznad terasa, da je potrebno izvršiti dobetoniranje stepenica i zazidavanje pregrada u potkrovlju, koji radovi sa PDV-om iznose 15.070,66 kuna, da su radovi na krovištu polovično izvedeni jer je tužitelj, kao izvođač radova, počeo sa limarskim radovima ali ih nije dovršio pa ti neizvedeni radovi iznose 8.540,00 kuna, iz čega proizlazi da ukupna vrijednost neizvedenih radova iznosi 23.616,66 kuna sudovi su prihvatili tužbeni zahtjev tužitelja i na temelju odredbe čl. 630. Zakona o obveznim odnosima („Narodne novine“, broj 52/91, 73/91, 111/93, 3/94, 7/96, 91/96, 112/99 i 88/01 – dalje: ZOO), prihvaćajući tuženikov prigovor sniženja cijene u smislu čl. 616. st. 2. ZOO tuženiku naložili da tužitelju isplati iznos od 105.723,34 kune sa pripadajućom zateznom kamatom tekućom od dospijeća pojedinih iznosa. Pritom su sudovi dug tuženika prema ugovoru o građenju u iznosu od 129.340,00 kuna umanjili za vrijednost neizvedenih radova u iznosu od 23.616,66 kuna prihvativši tuženikov prigovor sniženja cijene zbog neizvedenih radova.
+
+Tuženik u okviru revizijskog razloga pogrešne primjene materijalnog prava nije naveo niti jedan konkretan navod koji bi utjecao na pravilnost i zakonitost pobijane presude. Naime, tuženik u reviziji svojim navodima zapravo samo iznosi da je prvostupanjski sud na pogrešno utvrđeno činjenično stanje pogrešno primijenio materijalno pravo.
+
+Međutim, kako reviziju nije dopušteno podnijeti zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja (čl. 385. st. 1. ZPP) to tuženikove činjenične navode ovaj sud uopće nije mogao uzeti u razmatranje.
+
+S obzirom da tuženik u okviru revizijskog razloga pogrešne primjene materijalnog prava u reviziji nije određeno naveo u čemu bi se ogledala pogrešna primjena materijalnog prava ovaj sud se nije mogao upustiti u ispitivanje takvog, neodređenog revizijskog razloga. Prema odredbi čl. 392.a ZPP revizijski sud po službenoj dužnosti ne pazi niti na jedan revizijski razlog, već ispituje pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i u granicama razloga određeno navedenih u reviziji.
+
+Zbog navedenog je revizija tuženika na temelju odredbe čl. 393. ZPP odbijena kao neosnovana.
+
+U Zagrebu, 4. rujna 2013.
+
+Predsjednik vijeća:
+
+Željko Glušić, v.r.
