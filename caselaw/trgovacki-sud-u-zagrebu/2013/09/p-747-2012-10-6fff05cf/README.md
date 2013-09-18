@@ -1,0 +1,11 @@
+# P-747/2012-10, Trgovački sud u Zagrebu, 18.9.2013.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6fff05cf-102b-4817-acef-fb2bed5fbe50
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2013-09-18
+- Publication date on source: 2017-11-30
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
