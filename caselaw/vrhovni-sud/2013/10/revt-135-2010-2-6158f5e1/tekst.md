@@ -1,0 +1,93 @@
+Broj: Revt 135/10-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, Renate Šantek članice vijeća i sutkinje izvjestiteljice, Gordane Jalšovečki članice vijeća, Damira Kontreca člana vijeća i dr. sc. Ante Perkušića člana vijeća, u pravnoj stvari prvotužitelja I. d.o.o. Z., kojeg zastupa punomoćnica D. K., odvjetnica u Z., drugotužitelja I. n. d.o.o. Z., trećetužitelja I. B. iz S., četvrtotužitelja N. d.o.o. Z., petotužiteljice K. P. iz S., šestotužitelja V. P. iz S., sedmotužitelja A. G. iz S., koje zastupa punomoćnik N. C., odvjetnik u Z., protiv tuženika E. d.d. Z., kojeg zastupa punomoćnik D. B., odvjetnik u Z., radi pobijanja odluke glavne skupštine, odlučujući o reviziji tuženika protiv presude Visokog trgovačkog suda Republike Hrvatske broj Pž-4788/09-5 od 6. listopada 2009., kojom je djelomično potvrđena i djelomično preinačena presuda Trgovačkog suda u Zagrebu broj P-3831/08 od 1. prosinca 2008., u sjednici održanoj 2. listopada 2013.,
+
+p r e s u d i o j e:
+
+Revizija tuženika odbija se kao neosnovana.
+
+Odbija se zahtjev prvotužitelja za naknadu troška odgovora na reviziju kao neosnovan.
+
+Obrazloženje
+
+Presudom suda prvog stupnja utvrđeno je daje ništava i bez pravnog učinka odluka donesena 27. kolovoza 2008. na izvanrednoj glavnoj skupštini tuženika održanoj u 14,00 sati kojom su za članove Nadzornog odbora izabrani članovi M. M. F., D. K. i P. M. na mandate do 27. srpnja 2011.. (točka I.1. izreke), tuženiku je naloženo da tužiteljima naknadi parnični trošak u iznosu od 156.000,00 kuna (točka I.2. izreke), a odbijen je dio zahtjeva za naknadu parničnog troška u iznosu od 225.610,00 kuna kao neosnovan (točka I.3. izreke).
+
+Drugostupanjskom presudom odbijena je žalba tuženika kao neosnovana i potvrđena je prvostupanjska presuda u dijelu pod točkom I.1. izreke (točka I. izreke). Istom odlukom odbijena je žalba tuženika kao neosnovana i potvrđena je prvostupanjska odluka o troškovima postupka u dijelu pod točkom I.2. izreke kojom je tuženiku naloženo da tužiteljima naknadi parnični trošak u iznosu od 143.800,00 kuna (točka II. izreke), a djelomično je prihvaćena žalba tuženika, preinačena je odluka o troškovima postupka sadržana u točki I.2. izreke prvostupanjske odluke pa je odbijen kao neosnovan zahtjev tužitelja da im tuženik naknadi parnični trošak u iznosu od 12.200,00 kuna (točka III. izreke). Nadalje, djelomično je odbijena žalba tužitelja kao neosnovana i potvrđena je prvostupanjska odluka o troškovima postupka sadržana u točki I.3.
+
+Protiv drugostupanjske presude reviziju je podnio tuženik zbog pogrešne primjene materijalnog prava i predložio reviziju prihvatiti, preinačiti pobijanu presudu i odbiti tužbeni zahtjev ili reviziju prihvatiti, ukinuti pobijanu drugostupanjsku presudu i prvostupanjsku presudu i predmet vratiti prvostupanjskom sudu na ponovno suđenje.
+
+U odgovoru na reviziju prvotužitelj je osporio navode tuženika iznesene u reviziji i predložio reviziju odbiti kao neosnovanu. Zatražio je naknadu troška odgovora na reviziju.
+
+Revizija nije osnovana.
+
+Drugostupanjska presuda je, na temelju odredbe čl. 392.a Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08 i 123/08 – dalje: ZPP), koja se u ovom postupku primjenjuje na temelju odredbe čl. 53. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“, broj 57/11), ispitana samo u onom dijelu u kojem se pobija revizijom i u granicama razloga određeno navedenih u reviziji. Pritom je ovaj sud po službenoj dužnosti pazio na pogrešnu primjenu materijalnog prava i na bitnu povredu odredaba parničnog postupka iz članka 354. stavka 2. točke 8. ZPP.
+
+Iz spisa proizlazi da tijekom postupka pred nižestupanjskim sudovima nije počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. točka 8. ZPP, na koju ovaj sud pazi po službenoj dužnosti u smislu odredbe čl. 392.a ZPP.
+
+Predmet spora u ovom postupku jest zahtjev tužitelja za utvrđenje ništavosti odluke o izboru članova nadzornog odbora M. M. F., D. K. i P. M. na mandate do 27. srpnja 2011. na Izvanrednoj Glavnoj skupštini tuženika održanoj 27. kolovoza 2008..
+
+Na temelju činjeničnih utvrđenja:
+
+- da je na zahtjev dioničara tuženika koji zajedno imaju udjele u visini od dvadesetoga dijela temeljnoga kapitala društva uprava tuženika pozivom od 14. srpnja 2008. sazvala Izvanrednu Glavnu skupštinu tuženika za 27. kolovoza 2008.;
+
+- da je u pozivu Uprave tuženika za Izvanrednu Glavnu skupštinu od 27. kolovoza 2008. bio naveden slijedeći dnevni red:
+
+1. Otvaranje Glavne skupštine i utvrđivanje popisa sudionika.
+
+2. Izbor članova nadzornog odbora;
+
+- da je 27. kolovoza 2008. održana Izvanredna glavna skupština na kojoj je na prijedlog dioničara N. G. donijeta odluka o izboru M. M. F., D. K. i P. M. za članove nadzornog odbora tuženika na mandat do 27. srpnja 2011.,
+
+prvostupanjski sud je ocijenio da prijedlozi odluka u objavi dnevnog reda za predmetnu Izvanrednu Glavnu skupštinu ne sadrže sve podatke iz čl. 280. st. 3. Zakona o trgovačkim društvima ("Narodne novine", broj 111/93, 34/99, 121/99, 52/00, 118/03 i 107/07
+
+– dalje: ZTD) jer ne sadrže imena i prezimena, zanimanje i prebivalište članova nadzornog odbora. S obzirom da je prvostupanjski sud ocijenio da je prijedlog odluke za izbor nadzornog odbora tuženika sačinjen suprotno odredbi čl. 280. st. 3. ZTD prvostupanjski sud je pozivom na odredbu čl. 358. točka 2. ZTD prihvatio tužbeni zahtjev i utvrdio ništavom odluku kojom su u nadzorni odbor tuženika izabrane osobe koje nisu bile predložene u skladu sa odredbama ZTD.
+
+Odlučujući o žalbi tuženika protiv prvostupanjske presude drugostupanjski sud je tuženikovu žalbu ocijenio neosnovanom. Pritom je drugostupanjski sud zauzeo pravno shvaćanje da dioničar tuženika N. G., koji je na Izvanrednoj glavnoj skupštini tuženika održanoj 27. kolovoza 2008. predložio izbor članova nadzornog odbora tuženika nije postupio prema odredbi čl. 283. ZTD u vezi s čl. 282. st. 1. ZTD, odnosno nije prijedlog (dioničara) o izboru članova nadzornog odbora najkasnije dva tjedna prije održavanja glavne skupštine dostavio društvu na adresu za to navedenu u pozivu. S obzirom da dioničar N. G. nije postupio u skladu s odredbom čl. 283. ZTD, da prijedlog odluke o izboru (novih) članova nadzornog odbora nije podnio postojeći nadzorni odbor u skladu s odredbom čl. 280. st. 3. ZTD, prema ocjeni drugostupanjskog suda glavna skupština tuženika je u nadzorni odbor imenovala osobe koje nisu bile predložene u skladu sa zakonom ili statutom zbog čega smatra da je odluka glavne skupštine tuženika od 27. kolovoza 2008. s početkom u 14,00 sati o izboru M. M. F., D. K. i P. M. za članove nadzornog odbora tuženika na mandat do 27. srpnja 2011. ništava sukladno odredbi čl. 380. točka 2. ZTD.
+
+Tuženik u reviziji ističe revizijski razlog pogrešne primjene materijalnog prava. Smatra da u konkretnom slučaju, u kojem je predmetna izvanredna glavna skupština sazvana na zahtjev manjinskih dioničara, koji su uz zahtjev za sazivanje glavne skupštine za dnevni red predložili imenovanje novih članova nadzornog odbora, a prijedlog za imenovanje budućih članova nadzornog odbora glavnoj skupštini nije podnio postojeći nadzorni odbor sukladno čl. 280. st. 3. ZTD, sudovi pogrešno primijenili materijalno pravo, odnosno odredbu čl. 280. st. 3. ZTD kada su ocijenili da su u pozivu za glavnu skupštinu sazvanu na zahtjev manjinskih dioničara, uprava i nadzorni odbor tuženika bili dužni pored dnevnog reda objaviti i prijedlog odluke za pojedine točke dnevnog reda. Tuženik smatra da je odredbom čl. 280. st. 3. ZTD propisana iznimka od pravila o objavljivanju poziva i dnevnog reda za glavnu skupštinu iz čl. 277. st. 3. ZTD i čl. 280. st. 1. i 3. ZTD. Nadalje, revident smatra da je drugostupanjski sud pogrešno primijenio materijalno pravo iz odredbe čl. 282. ZTD i čl. 283. ZTD kada je ocijenio da je dioničar N. G. na temelju tih zakonskih odredbi morao društvu, odnosno tuženiku, dostaviti prijedlog o imenovanju članova nadzornog odbora najkasnije dva tjedna prije održavanja glavne skupštine društva.
+
+Odredbom čl. 278. ZTD propisano je:
+
+" (1) Glavnu skupštinu mora se sazvati ako to u pisanom obliku zatraže dioničari koji zajedno imaju udjele u visini od dvadesetoga dijela temeljnoga kapitala društva i navedu svrhu i razlog sazivanja te skupštine. Zahtjev treba uputiti upravi. Statutom se može odrediti da to pravo imaju i dioničari koji zajedno imaju udjele koji su manji od onih propisanih u ovome stavku.
+
+(2) Dioničari iz stavka 1. ovoga članka mogu na isti način zahtijevati i da se objavi predmet odlučivanja na glavnoj skupštini.
+
+(3) Ne udovolji li se njihovu zahtjevu, sud može ovlastiti dioničare koji su postavili zahtjev da sami sazovu glavnu skupštinu, odnosno da objave predmet odlučivanja na toj skupštini. Sud može istovremeno imenovati predsjednika glavne skupštine. U pozivu se mora naznačiti da se glavna skupština saziva po ovlasti suda uz navođenje odluke kojom se ovlast daje.
+
+(4) Troškove sazivanja i održavanja glavne skupštine snosi društvo kao i sudske troškove ako sud udovolji zahtjevu dioničara sa sazivanje glavne skupštine.
+
+Iz sadržaja citirane odredbe čl. 278. ZTD proizlazi da je tim člankom uređena zaštita manjine, odnosno kvalificiranih manjinskih dioničara (dioničari koji zajedno imaju udjele u visini 1/20 dijela temeljnog kapitala društva) u dioničkom društvu i sam postupak, odnosno način na koji manjinski dioničari mogu zahtijevati održavanje glavne skupštine društva u slučaju kada dođe do potrebe za održavanjem glavne skupštine.
+
+Kad manjinski dioničari podnesu zahtjev za sazivanje glavne skupštine upravi društva uprava može prihvatiti njihov zahtjev i sazvati glavnu skupštinu, odbiti sazivanje glavne skupštine i o tome obavijestiti podnositelje zahtjeva ili se naprosto oglušiti na njihov zahtjev. U slučaju kad uprava društva odbije sazivanje glavne skupštine na zahtjev manjinskih dioničara ili se ogluši o njihov zahtjev, manjinski dioničari mogu se obratiti mjesno nadležnom trgovačkom sudu i pokrenuti izvanparnični postupak u kojem sud donosi odluku kojom manjinske dioničare ovlašćuje da sazovu glavnu skupštinu ili njihov zahtjev odbija kao neosnovan. Kad sud odlukom donesenom u izvanparničnom postupku manjinske dioničare ovlasti da sazovu glavnu skupštinu dioničari na temelju te odluke mogu sazvati glavnu skupštinu samo s onim dnevnim redom za koji su tom odlukom dobili ovlast za sazivanje.
+
+Iz sadržaja citirane odredbe čl. 278. st. 1. ZTD proizlazi da kvalificirani manjinski dioničari u zahtjevu za održavanje glavne skupštine kojeg upućuju upravi društva moraju navesti svrhu i razlog sazivanja te glavne skupštine. Dakle, manjinski dioničari moraju upravi društva uputiti zahtjev za održavanje glavne skupštine koji mora biti određen. Prema pravnom shvaćanju ovoga suda da bi zahtjev kvalificiranih manjinskih dioničara za održavanje glavne skupštine društva bio određen, odnosno ispunjavao pretpostavku iz čl. 278. st. 1. ZTD (da je u tom zahtjevu navedena svrha i razlog sazivanja glavne skupštine) zahtjev manjinskih dioničara kojim se predlaže održavanje glavne skupštine s dnevnim redom izbora članova nadzornog odbora mora sadržavati imena i prezimena, zanimanje i prebivalište članova nadzornog odbora čiji izbor se predlaže na glavnoj skupštini. U protivnom je takav zahtjev neodređen i nevaljan, a time i nepodoban za postupanje pa uprava društva bez valjanog zahtjeva kvalificiranih manjinskih dioničara nije dužna sazvati glavnu skupštinu.
+
+Osim toga, i u slučaju kad kvalificirani manjinski dioničari u izvanparničnom postupku pred nadležnim trgovačkim sudom zahtijevaju sazivanje glavne skupštine društva takvi manjinski dioničari moraju u prijedlogu kojim pokreću taj postupak određeno navesti svrhu i razlog sazivanja glavne skupštine, odnosno dnevni red te glavne skupštine.
+
+Iz spisa proizlazi da su u ovoj pravnoj stvari kvalificirani manjinski dioničari tuženika upravi društva tuženika 1. srpnja 2008. podnijeli zahtjev za sazivanje izvanredne glavne skupštine tuženika s prijedlogom dnevnog reda izbor članova nadzornog odbora. Međutim, prema ocjeni ovoga suda predmetni zahtjev kvalificiranih manjinskih dioničara tuženika za sazivanje izvanredne glavne skupštine radi izbora članova nadzornog odbora nije sadržavao poimence određen prijedlog u smislu odredbe čl. 280. st. 3. ZTD. To stoga što u prijedlogu za izbor članova nadzornog odbora sadržanom zahtjevu za sazivanje izvanredne glavne skupštine tuženika nisu bila navedena imena i prezimena osoba, zanimanje niti prebivalište osoba čiji izbor u nadzorni odbor tuženika predlažu manjinski dioničari.
+
+Iz spisa proizlazi da je uprava tuženika prihvatila takav zahtjev manjinskih dioničara i pozivom od 11. srpnja 2008. donijela odluku o sazivanju izvanredne glavne skupštine društva tuženika 27. kolovoza 2008. sa dnevnim redom:" 1. Otvaranje glavne skupštine i utvrđivanje popisa sudionika. 2. Izbor članova Nadzornog odbora.".
+
+Odredbom čl. 280. st. 3. ZTD propisano je da za svaku točku dnevnoga reda o kojoj treba da odlučuje glavna skupština uprava i nadzorni, odnosno upravni odbor moraju, a ako se radi o izboru članova nadzornog, odnosno upravnog odbora i revizora, samo nadzorni odnosno upravni odbor, navesti u objavi dnevnoga reda i prijedloge odluka što ih treba donijeti. To ne vrijedi ako je predmet odlučivanja uvršten u dnevni red na zahtjev manjinskih dioničara. Prijedlog za izbor članova nadzornog, odnosno upravnog odbora i imenovanje revizora mora sadržavati njihova imena i prezimena, zanimanje i prebivalište, a kada je riječ o revizoru pravnoj osobi njenu tvrtku i sjedište. Kada se u nadzornom, odnosno upravnom odboru nalazi i predstavnik radnika, za donošenje odluke tog odbora o stavljanju prijedloga za izbor članova nadzornog, odnosno upravnog odbora potrebna je većina glasova članova koje su u nadzorni, odnosno upravni odbor izabrali ili imenovali dioničari.
+
+U ovoj pravnoj stvari kvalificirani manjinski dioničari su na temelju zakonskog ovlaštenja propisanog odredbom čl. 278. ZTD upravi tuženika podnijeli zahtjev za sazivanje izvanredne glavne skupštine radi izbora članova nadzornog odbora koji nije sadržavao određen prijedlog osoba čiji izbor se predlaže u nadzorni odbor. Naime, predloženi dnevni red sadržavao je samo točku izbor članova nadzornog odbora bez navođenja imena i prezimena, zanimanja i prebivališta osoba čiji izbor u nadzorni odbor tuženika predlažu manjinski dioničari.
+
+Uprava tuženika prihvatila je takav (neodređeni, odnosno nevaljan) zahtjev manjinskih dioničara i sazvala izvanrednu glavnu skupštinu, ali u objavi dnevnog reda te glavne skupštine nije navela niti imena i prezimena, zanimanja i prebivališta osoba čiji izbor u nadzorni odbor tuženika predlažu manjinski dioničari niti prijedloge odluka koje glavna skupština mora donijeti. Dakle, u objavi dnevnog reda predmetne izvanredne glavne skupštine nije bio određeno naveden dnevni red te skupštine, jer u njemu nije bilo navedeno koje osobe manjinski dioničari predlažu za izbor u nadzorni odbor (njihova imena i prezimena, zanimanje niti prebivalište).
+
+Prema pravnom shvaćanju ovoga suda tuženik u reviziji osnovano ističe da u konkretnom slučaju, u kojem je uprava društva tuženika na zahtjev manjinskih dioničara sazvala izvanrednu glavnu skupštinu sa dnevnim redom izbora članova nadzornog odbora, uprava tuženika nije bila dužna predložiti prijedloge odluka na toj glavnoj skupštini, jer se radi o iznimci propisanoj odredbom čl. 280. st. 3. ZTD. To tim više što u trenutku sazivanja predmetne izvanredne glavne skupštine upravi društva tuženika uopće nisu bili poznati podaci o tome koje osobe (jer u predloženom dnevnom redu nisu bila navedena imena i prezimena, zanimanje niti prebivalište kandidata za izbor članova nadzornog odbora) kvalificirani manjinski dioničari predlažu u nadzorni odbor.
+
+Na pravilnost pobijane drugostupanjske presude ne utječe niti (osnovan) revidentov revizijski navod da je drugostupanjski sud pogrešno primijenio materijalno pravo iz odredbe čl. 282. ZTD i čl. 283. ZTD kada je ocijenio da je dioničar N. G. na temelju odredbi čl. 282. ZTD i čl. 283. ZTD morao društvu, odnosno tuženiku, dostaviti prijedlog o imenovanju članova nadzornog odbora najkasnije dva tjedna prije održavanja glavne skupštine društva. U pravu je tuženik kada u reviji navodi da se odredbe čl. 282. ZTD i čl. 283. ZTD ne mogu primijeniti u ovoj pravnoj stvari. To stoga što je odredbom čl. 283. ZTD uređena mogućnost dioničarima da stave svoj protuprijedlog o određenoj točki dnevnog reda i prije održavanja glavne skupštine, kao i obveza upravi da takav protuprijedlog priopći osobama navedenim u čl. 281. st. 1. do st. 3. ZTD. S obzirom da je predmetnu izvanrednu glavnu skupštinu tuženika sazvala uprava tuženika na temelju zahtjeva kvalificiranih manjinskih dioničara nisu ispunjene zakonske pretpostavke iz čl. 283. ZTD za primjenu te odredbe pa drugostupanjski sud doista pogrešno smatra da je dioničar N. G. prijedlog imena osoba predloženih za izbor u nadzorni odbor morao dostaviti tuženiku dva tjedna prije održavanja predmetne izvanredne glavne skupštine.
+
+Međutim, sudovi su pravilno primijenili materijalno pravo iz odredbe čl. 358. točka 2. ZTD kada su ocijenili da je ništav izbor članova nadzornog odbora tuženika na izvanrednoj glavnoj skupštini održanoj 27. kolovoza 2008.. To stoga što su na toj izvanrednoj glavnoj skupštini u nadzorni odbor izabrane osobe koje nisu bile predložene u skladu sa odredbama ZTD jer je u konkretnom slučaju uprava tuženika prihvatila pravno nevaljan, odnosno neodređeni prijedlog manjinskih dioničara za izbor članova nadzornog odbora koji nije sadržavao imena i prezimena, zanimanje i prebivalište osoba čiji izbor u nadzorni odbor predlažu manjinski dioničari (neodređeni i nevaljani zahtjev manjinskih dioničara) i sazvala izvanrednu glavnu skupštinu, iako ju nije bila dužna sazvati. Naime, prema ocjeni ovoga suda zahtjev manjinskih dioničara za sazivanje izvanredne glavne skupštine sa dnevnim redom "izbor članova nadzornog odbora", bez navođenja imena i prezimena, zanimanja i prebivališta osoba čiji izbor se predlaže u nadzorni odbor nije valjan niti podesan za postupanje. Zbog navedenog je na temelju čl. 393. ZPP revizija tuženika odbijena kao neosnovana.
+
+Prvotužitelju nije dosuđen trošak odgovora na reviziju jer isti nije bio potreban u smislu odredbe čl. 155. st. 1. ZPP.
+
+U Zagrebu, 2. listopada 2013.
+
+Predsjednik vijeća:
+
+Željko Glušić, v.r.
