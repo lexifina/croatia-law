@@ -1,0 +1,89 @@
+Broj: Rev-x 251/08-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Davorke Lukanović-Ivanišević predsjednice vijeća, dr. sc. Jadranka Juga člana vijeća i suca izvjestitelja, Mirjane Magud članice vijeća, Željka Šarića člana vijeća i Ljiljane Hrastinski Jurčec članice vijeća, u pravnoj stvari tužitelja I. D. iz S., Njemačka, B. D. iz Z., i M. D. iz Z., a svi tužitelji zastupani po punomoćniku L. M., odvjetniku iz Z., protiv tuženih V. S. iz V., Lj. S. iz V., M. E. iz Z., zastupanih po punomoćnicima F. B. i B. B., odvjetnicima u Zajedničkom odvjetničkom uredu B. iz Š., Grada Šibenika, zastupanog po punomoćniku R. Š. i Republike Hrvatske, zastupane po Općinskom državnom odvjetništvu iz Zadra, Građansko-upravni odjel, radi naknade štete, odlučujući o revizijama prvo i trećetužitelja, te prvo i trećetuženika, protiv dijela presude Županijskog suda u Zadru broj Gž-1410/08 od 16. rujna 2008., kojom je djelomično preinačena presuda Općinskog suda u Biogradu na Moru broj P-55/92 od 25. travnja 2008., u sjednici vijeća održanoj 10. listopada 2013.,
+
+p r e s u d i o j e:
+
+Revizija prvo i trećetužitelja odbija se kao neosnovana.
+
+r i j e š i o j e:
+
+Revizija prvo i trećetuženika odbacuje se kao nedopuštena.
+
+Odbija se zahtjev prvo i trećetužitelja za naknadu troškova odgovora na reviziju.
+
+Obrazloženje
+
+Prvostupanjskom presudom u toč. I. izreke djelomično je prihvaćen tužbeni zahtjev tužitelja te je prvo do trećetuženima naloženo da tužiteljima plate iznos od 80,00 kn sa zakonskom zateznom kamatom u visini od 15% tekućom od 27. ožujka 2007. pa do isplate, dok je u toč. II. izreke prvostupanjske presude u preostalom dijelu tužbeni zahtjev tužitelja u odnosu na prvo do trećetužene odbijen a u iznosu od 667.230,16 kn. U toč. III. izreke prvostupanjske presude odbijen je tužbeni zahtjev tužitelja u cijelosti u odnosu na četvrto i petotužene Grad Šibenik i Republiku Hrvatsku, a u toč. IV. izreke prvostupanjske presude naloženo je tužiteljima da prvo do trećetuženima naknade trošak parničnog postupka u iznosu od 40.870,00 kn, a u toč. V. izreke prvostupanjske presude naloženo je tužiteljima da petotuženoj Republici Hrvatskoj naknade parnični trošak u iznosu od 33.500,00 kn. Drugostupanjskom presudom u toč. I. izreke odbijena je djelomično žalba prvo i trećetuženika kao neosnovana te je potvrđena prvostupanjska presuda u dijelu pod toč. I. izreke kojom je prvo do trećetuženima naloženo isplatiti tužiteljima iznos od 80,00 kn s pripadajućom zakonskom zateznom kamatom pobliže navedenom pod toč. I. izreke prvostupanjske presude. U toč. II. izreke drugostupanjske presude preinačena je djelomično prvostupanjska presuda pod toč. I. izreke tako da je tužiteljima na dosuđeni iznos od 80,00 kn dosuđena zakonska zatezna kamata u visini od 15% godišnje koja teče od 25. travnja 2008. kao dana donošenja prvostupanjske presude pa do isplate.
+
+U toč. III. izreke drugostupanjske presude djelomično su odbijene žalbe tužitelja kao neosnovane i potvrđena je prvostupanjska presuda u dijelu pod toč. II. izreke kojom je odbijen tužbeni zahtjev tužitelja preko iznosa od 207.672,19 kn, kao i u dijelu pod toč. III. izreke u cijelosti, u dijelu pod toč. IV. izreke prvostupanjske presude kojim je drugotužitelju naloženo na ime parničnog troška isplatiti prvo do trećetuženima iznos od 10.098,03 kn, a prvo i trećetužiteljima iznos od 5.774,29 kn, te u dijelu pod toč. V. izreke prvostupanjske presude do iznosa od 23.450,00 kn. U toč. IV. izreke drugostupanjske presude preinačena je djelomično prvostupanjska presuda u dijelu pod toč. II. izreke tako da se prvo do trećetuženima nalaže da pored dosuđenog iznosa od 80,00 kn solidarno isplate tužiteljima daljnji iznos od 207.592,19 kn, odnosno sveukupno 207.672,19 kn sa zakonskim zateznim kamatama koje na taj iznos teku od 25. travnja 2008. kao dana presuđenja pa do isplate, u roku od 15 dana, kao i u dijelu pod toč. IV. izreke na način da se odbija zahtjev prvo i trećetuženika za naknadu parničnog troška preko dosuđenog iznosa od 10.098,03 kn u odnosu na drugotužitelja i preko dosuđenog iznosa od 5.774,29 kn u odnosu na prvo i trećetužitelje pa do zatraženog iznosa, kao i u dijelu pod toč. V. izreke na način da se odbija zahtjev petotužene Republike Hrvatske za naknadu parničnog troška preko dosuđenog iznosa od 23.450,00 kn pa do zatraženog iznosa naknade troškova parničnog postupka. Pod toč. V. izreke drugostupanjske presude odbačena je žalba prvo i trećetuženih izjavljena protiv toč. III. izreke prvostupanjske presude kao nedopuštena.
+
+Protiv drugostupanjske presude u dijelu u kojem je odbijena žalba prvo i trećetužitelja, odnosno prihvaćena žalba tuženika, reviziju su izjavili prvo i trećetužitelji zbog bitne povrede odredaba parničnog postupka i zbog pogrešne primjene materijalnog prava, predlažući da revizijski sud prihvati reviziju i preinači nižestupanjske presude u dijelu u kojem je odbijen tužbeni zahtjev tih tužitelja, a podredno u dijelu u kojem eventualno nema uvjeta za preinačenje da ukine nižestupanjske presude u pobijanom dijelu i predmet vrati prvostupanjskom sudu na ponovno odlučivanje.
+
+Protiv drugostupanjske presude u dijelu u kojem je prihvaćen tužbeni zahtjev tužitelja reviziju su izjavili prvo i trećetuženi zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava, predlažući da ovaj sud prihvati reviziju i ukine pobijanu odluku u pobijanom dijelu i predmet vrati drugostupanjskom sudu na ponovno odlučivanje.
+
+Prvo i trećetužitelji dostavili su odgovor na reviziju prvo i trećetuženika u kojoj predlažu da se revizija odbije kao neosnovana. Prvo i trećetuženi nisu dostavili odgovor na reviziju prvo i trećetužitelja.
+
+Revizija prvo i trećetužitelja nije osnovana, a revizija prvo i trećetuženika nije dopuštena.
+
+Sukladno odredbi čl. 382. st. 1. toč. 1. Zakona o parničnom postupku („Narodne novine“, broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05 i 2/07 – dalje: ZPP) revizija je dopuštena protiv drugostupanjske presude ako vrijednost predmeta spora pobijanog dijela presude prelazi 100.000,00 kn, a u smislu odredbe čl. 382. st. 1. toč. 2. ZPP revizija je dopuštena ako je presuda donesena u sporu koji je pokrenuo radnik protiv odluke o prestanku ugovora o radu.
+
+U smislu odredbe čl. 382. st. 2. ZPP u slučajevima u kojima je ne mogu podnijeti prema odredbi čl. 382. st. 1. ZPP stranke mogu podnijeti reviziju protiv drugostupanjske presude ako odluka u sporu ovisi o rješenju nekog materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene zakona i ravnopravnosti građana i ako je drugostupanjski sud u izreci te presude odredio da je protiv nje revizija dopuštena.
+
+U konkretnoj pravnoj stvari vidljivo je da revizija nije izjavljena temeljem čl. 382. st. 2. ZPP niti postoje pretpostavke da bi se revizija mogla izjaviti po toj osnovi. U ovoj pravnoj stvari predmet spora je zahtjev tužitelja za isplatu naknade štete, slijedom čega se ne radi niti o sporu koji je pokrenuo radnik protiv odluke o prestanku ugovora o radu, slijedom čega revizija nije dopuštena niti temeljem odredbe čl. 382. st. 1. toč. 2. ZPP.
+
+Prvo do trećetuženi pobijaju drugostupanjsku presudu u dijelu u kojem je ukupno naloženo prvo do trećetuženima da tužiteljima solidarno plate iznos od 207.672,19 kn, slijedom čega, obzirom da je solidaritet na strani prvo do trećetuženih, se taj iznos dijeli na tri tužitelja pa proizlazi da prvo do trećetuženi pobijaju svaki drugostupanjsku presudu za iznos koji ne prelazi 100.000,00 kn, pa je reviziju prvo i trećetuženika valjalo odbaciti temeljem odredbe čl. 392. st. 1. ZPP i odlučiti kao u izreci rješenja.
+
+Pobijana drugostupanjska presuda temeljem odredbe čl. 392. a) ZPP u odnosu na reviziju prvo i trećetužitelja ispitana je samo u onom dijelu u kojem se pobija revizijom i u granicama razloga određeno navedenih u reviziji.
+
+Predmet spora je zahtjev tužitelja da im prvo do trećetuženi vrate dio kupoprodajne cijene koju su platili njihovi prednici temeljem zaključenog Ugovora o kupoprodaji od 24. kolovoza 1980., kao da im i naknade štetu koju su pretrpjeli neispunjenjem ugovora, odnosno zbog dvostruke prodaje dvije etaže predmetne zgrade trećim osobama. U odnosu na četvrto i petotužene predmet spora je zahtjev tužitelja za naknadu štete zbog nezakonitog i nepravilnog rada suda zbog propuštanja donošenja predložene privremene mjere od strane prednika tužitelja za zabranu otuđenja čkbr. zgr. 320 k.o. V., a koja privremena mjera je postavljena u predmetu Općinskog suda u Šibeniku broj P-412/83, a zbog čijeg nedonošenja da je došlo do prodaje druge i treće etaže trećim osobama, nakon što je cijela zgrada već ranije prodana predniku tužitelja koji je za nju isplatio ugovorenu kupoprodajnu cijenu.
+
+U postupku je utvrđeno:
+
+- da je prednik tužitelja kao kupac od prednika prvo do trećetuženih temeljem Ugovora od 24. kolovoza 1980. kupio nekretninu koja se sastoji od zemljišta i zgrade s tri etaže označene kao kčbr. zgr. 320 iz k.o. V.,
+
+- da je kupoprodajna cijena u navedenom ugovoru iznosila 1.273.000,00 tadašnjih dinara te da prema nalazu i mišljenju vještaka financijske struke navedeni iznos cijene s obračunatom kamatom od dana isplate do 27. ožujka 2007. iznosi 120,08 kn odnosno 2/3 da iznosi 80,00 kn,
+
+- da je prednica prvo i trećetuženih nakon što je spornu nekretninu prodala predniku tužitelja ponovno prodala drugu i treću etažu iste zgrade S. H. i K. B.,
+
+- da je pravomoćnom presudom Općinskog suda u Šibeniku broj P-412/83 utvrđeno da je prednik tužitelja u cijelosti od prednika prvo do trećetuženih stekao spornu nekretninu temeljem kupoprodajnog ugovora,
+
+- da prednik tužitelja nije uspio u parnici kod Općinskog suda u Šibeniku pod brojem P-884/86 protiv H. S. i K. B. čiji je predmet bila predaja u posjed druge i treće etaže predmetne zgrade, jer je utvrđeno da su ovi stekli vlasništvo na te dvije etaže povjerenjem u zemljišne knjige,
+
+- da je tržna vrijednost 2/3 sporne nekretnine (druge i treće etaže) u iznosu od 207.672,19 kn,
+
+- da je rješenje o privremenoj mjeri zabrane otuđenja i opterećenja sporne nekretnine od strane Općinskog suda u Šibeniku u parničnom predmetu P-412/83 po tužbi prednika tužitelja protiv prednika prvo do trećetuženih donesena 20. listopada 1983. protekom sedam mjeseci od stavljanja prijedloga za izdavanje privremene mjere,
+
+- da je do prodaje druge i treće etaže sporne zgrade trećim osobama od strane prednika prvo do trećetuženih došlo u intervalu nakon stavljanja prijedloga za izdavanje privremene mjere a do donošenja rješenja o istoj.
+
+Na temelju tako utvrđenih odlučnih činjenica prvostupanjski sud zaključuje da je tužbeni zahtjev tužitelja osnovan u odnosu na prvo do trećetužene do iznosa od 80,00 kn koji iznos predstavlja nominalnu vrijednost 2/3 sporne nekretnine (druge i treće etaže) koju je prednik prvo do trećetuženih dvostruko prodao, te da prvo do trećetuženi drže bez pravne osnove navedeni iznos slijedom čega su prvo do trećetuženi temeljem odredbe čl. 210. st. 3. i 4. Zakona o obveznim odnosima („Narodne novine“, broj: 53/91 – dalje: ZOO) u obvezi vratiti 2/3 kupoprodajne cijene a koja prema nalazu i mišljenju financijskog vještaka na dan 27. ožujka 2007. s pripadajućim kamatama iznosi 80,00 kn. U odnosu na petotuženu Republiku Hrvatsku prvostupanjski sud zaključuje da petotužena nije pasivno legitimirana za naknadu štete zbog nezakonitog rada suca a da četvrtotuženi Grad Šibenik nije odgovoran za nezakoniti rad suca također temeljem odredbe čl. 81. st. 1. Zakona o redovnim sudovima („Narodne novine“, broj: 5/77) iz razloga jer se u konkretnom slučaju ne može zaključiti da bi se radilo o nezakonitom ili nepravilnom radu suca.
+
+Drugostupanjski sud zaključuje da se u konkretnom slučaju radi o odgovornosti prvo do trećetuženih za pravne nedostatke stvari sukladno odredbi čl. 508. st. 1. ZOO koja odgovornost prelazi na njegove univerzalne sukcesore te da je kupac u smislu čl. 510. st. 1. ZOO mogao po svom izboru raskinuti ugovor ili zahtijevati srazmjerno sniženje cijene s time da u svakom slučaju ima pravo na naknadu pretrpljene štete. Stoga drugostupanjski sud zaključuje da tužiteljima na ime potraživanja naknade štete pripada tržna vrijednost prema cijenama u vrijeme provođenja vještačenja za 2/3 sporne nekretnine, odnosno drugu i treću etažu, u visini od 207.672,19 kn. Drugostupanjski sud također smatra da se u odnosu na petotuženu Republiku Hrvatsku radi o promašenoj pasivnoj legitimaciji a da četvrtotuženi Grad Šibenik nije odgovoran temeljem čl. 81. st. 1. Zakona o redovnim sudovima jer Općina Šibenik kao društveno politička zajednica čija je skupština izabrala suca Općinskog suda u Šibeniku, u konkretnom slučaju nije odgovorna jer se u postupanju suca ne može zaključiti da se radi o nezakonitom ili nepravilnom radu samo zbog toga što je odluka o privremenoj mjeri uslijedila sedam mjeseci nakon stavljanja prijedloga za donošenje privremene mjere i što je u međuvremenu došlo do dvostruke prodaje dijela sporne nekretnine.
+
+Tužitelji u reviziji ističu revizijski razlog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP jer da nižestupanjske presude nemaju obrazloženja, odnosno ne sadrže razloge o odlučnim činjenicama te se ne mogu slijedom toga ispitati, dok u odnosu na pogrešnu primjenu materijalnog prava tužitelji smatraju da su nižestupanjski sudovi pogrešno primijenili materijalno pravo, posebice odredbe čl. 190. ZOO prema kojoj su kod određivanja naknade materijalne štete treba dosuditi onu naknadu koja je potrebna da se oštećenikova materijalna situacija dovede u prvobitno stanje. Tužitelji smatraju da su nižestupanjski sudovi pogrešno primijenili odredbu čl. 262. st. 1. i 2. ZOO te čl. 266. st. 2. ZOO u svezi odgovornosti za štetu koja je u konkretnom slučaju počinjena od prednika prvo do trećetuženih prijevarno i s namjerom neispunjenja ugovora. U odnosu na nezakoniti rad suca općinskog suda te odgovornost četvrtotuženika tužitelji u reviziji ističu da su nižestupanjski sudovi pogrešno primijenili odredbu čl. 81. st. 1. Zakona o redovnim sudovima te da se u konkretnom slučaju radi o svim pretpostavkama za odgovornost petotuženika za nezakoniti i nepravilni rad suca.
+
+Suprotno navodima tužitelja nižestupanjski sudovi nisu počinili bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP jer obje nižestupanjske presude sadrže dostatne razloge o odlučnim činjenicama, nema proturječnosti između navedenih razloga o odlučnim činjenicama i stanja spisa slijedom čega se obje nižestupanjske presude mogu valjano ispitati. Stoga nije osnovan revizijski razlog bitne povrede odredaba parničnog postupka koji tužitelji ističu u reviziji.
+
+Nije osnovan niti revizijski razlog pogrešne primjene materijalnog prava.
+
+Ovaj sud u cijelosti prihvaća pravno stajalište drugostupanjskog suda da u konkretnoj pravnoj stvari tužiteljima pripada naknada štete u visini tržne vrijednosti 2/3 sporne nekretnine (druge i treće etaže) i koja tržna vrijednost iznosi prema nalazu i mišljenju vještaka 207.672,19 kn. Tijekom cijelog postupka tužitelji smatraju da im pripada protuvrijednost u EUR-ima 2/3 cijene isplaćene nakon sklopljenog ugovora o kupoprodaji a koja cijena je 1980. godine iznosila 1.273.000,00 tadašnjih dinara. Pogrešno smatraju tužitelji da u smislu odredbe čl. 190. ZOO kao i čl. 262. st. 1. i 2. ZOO im pripada devizna protuvrijednost 2/3 plaćene cijene a na ime naknade štete. Tužiteljima pripada naknada tržne vrijednosti za 2/3 zgrade kako to i traže u postupku i to prema nalazu i mišljenju vještaka na dan donošenja prvostupanjske odluke. Kod toga treba napomenuti da tako utvrđenoj tržnoj vrijednosti nisu prigovarali u postupku niti sami tužitelji.
+
+Ovaj sud također prihvaća da nema pretpostavki za odgovornost četvrtotuženog Grada Šibenika temeljem odredbe čl. 81. st. 1. Zakona o redovnim sudovima koji je bio na snazi u vrijeme kada je prednik tužitelja podnio tužbu protiv prednika prvo do trećetuženih s prijedlogom za izdavanje privremene mjere zabrane otuđenja i opterećenja sporne nekretnine. To iz razloga što se kao nezakoniti i nepravilni rad suca ne može uzeti sama činjenica da nije u primjerenom roku odlučio o prijedlogu za izdavanje privremene mjere, te se zapravo radi o eventualnoj povredi donošenja odluke suda u razumnom roku, i ne može se uzeti u takvim slučajevima da se radi o nezakonitom ili nepravilnom radu u smislu odredbe čl. 81. st. 1. Zakona o redovnim sudovima. Stoga nije osnovan tužbeni zahtjev tužitelja s osnova nezakonitog ili nepravilnog rada suca u odnosu na četvrtotuženika. Tužbeni zahtjev tužitelja nije osnovan u odnosu na petotuženu Republiku Hrvatsku jer se radi o promašenoj pasivnoj legitimaciji obzirom da Republika Hrvatska u spornom razdoblju nije odgovarala za nezakoniti i nepravilni rad sudaca, već je prema odredbi čl. 81. st. 1. Zakona o redovnim sudovima za štetu koju bi nanio sudac svojim nezakonitim ili nepravilnim radom građanima ili pravnim osobama odgovarala društveno politička zajednica čija je skupština izabrala suca a to su bile jedinice lokalne samouprave.
+
+Slijedom navedenog, obzirom da nisu ostvareni revizijski razlozi bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava revizija tužitelja nije osnovana te je temeljem odredbe čl. 393. ZPP valjalo presudi kao u izreci.
+
+Odluka o trošku temelji se na odredbi čl. 155. st. 1. ZPP te tužiteljima ne pripada trošak odgovora na reviziju obzirom da se radi o trošku koji nije bio potreban radi vođenja parnice, a tužitelji u odgovoru na reviziju niti nisu sukladno čl. 164. st. 1. i 2. ZPP određeno naveli koji trošak sastava odgovora na reviziju potražuju.
+
+U Zagrebu, 10. listopada 2013.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v.r.
