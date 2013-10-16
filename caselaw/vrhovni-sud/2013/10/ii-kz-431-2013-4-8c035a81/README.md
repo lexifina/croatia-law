@@ -1,0 +1,12 @@
+# II Kž-431/2013-4, Vrhovni sud Republike Hrvatske, 16.10.2013.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8c035a81-c957-42a3-b7e9-bd27acb6577c
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2013-10-16
+- Publication date on source: 2014-12-17
+- ECLI: ECLI:HR:VSRH:2013:5023
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
