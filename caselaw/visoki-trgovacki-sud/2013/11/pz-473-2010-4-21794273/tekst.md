@@ -1,0 +1,47 @@
+62. Pž-473/10-4
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, u ime Republike Hrvatske, u vijeću sastavljenom od sudaca Kamelije Parać, predsjednice vijeća, Gorane Aralice Martinović, suca izvjestitelja i Lidije Tomljenović, člana vijeća, u pravnoj stvari tužitelja H. D. S., Z., kojeg zastupa punomoćnik P. F., odvjetnik u Z., protiv tuženika T. M., Z., O. O., vl. obrta O., Z., O. O., zbog povrede autorskog prava i radi isplate iznosa od 22.153,39 kn, odlučujući o tuženikovoj žalbi protiv presude Trgovačkog suda u Zagrebu poslovni broj P-136/09 od 29. listopada 2009., u sjednici vijeća održanoj 6. studenoga 2013.
+
+p r e s u d i o j e
+
+I. Odbija se tuženikova žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Zagrebu poslovni broj P-136/09 od 29. listopada 2009. u točki I. izreke, te u dijelu točke II. izreke u kojem je tuženiku naloženo isplatiti tužitelju iznos od 2.565,11 kn s pripadajućim zakonskim zateznim kamatama.
+
+II. Ukida se presuda Trgovačkog suda u Zagrebu poslovni broj P-136/09 od 29. listopada 2009. u dijelu točke II. izreke u kojem je tuženiku naloženo isplatiti tužitelju iznos od 19.588,28 kn s pripadajućim zakonskim zateznim kamatama i naknaditi troškove postupka u iznosu od 7.310,00 kn, te se u tom dijelu predmet vraća prvostupanjskom sudu na ponovan postupak.
+
+Obrazloženje
+
+Trgovački sud u Zagrebu pobijanom presudom zabranio je tuženiku da u svom ugostiteljskom objektu, buffetu O., O. O., Z., priopćava javnosti autorska glazbena djela hrvatskih i stranih autora, snimke izvedbi umjetnika izvođača i snimke sadržane na fonogramima za koje ne posjeduje odobrenje udruge nositelja prava iz čl. 157. Zakona o autorskom pravu i srodnim pravima (točka I. izreke); naložio je tuženiku platiti tužitelju iznos od 22.153,39 kn s pripadajućim zakonskim zateznim kamatama, kao i naknaditi tužitelju troškove postupka u iznosu od 7.310,00 kn (točka II. izreke).
+
+Prvostupanjski sud svoju odluku obrazlaže time što je tužitelj ovlašten za davanje odobrenja korisniku za priopćavanje javnosti autorskih glazbenih djela te iskorištavanje snimljenih izvedbi umjetnika izvođača, a tuženik je priopćavao javnosti glazbu i javno je iskorištavao u svom objektu, buffetu kapaciteta od 0 do 30 osoba, što je prvostupanjski sud utvrdio uvidom u zapisnike o izvršenim kontinuiranim kontrolama javnog korištenja autorskih glazbenih djela za razdoblje od 1. veljače 2008. do 30. rujna 2008., te je bio dužan platiti za svaki mjesec iznos od 320,77 kn, tj. ukupni je dug iznosio 2.565,11 kn. Tuženik je također prema obrazloženju suda kao organizator javnog korištenja glazbe na priredbama (svadbe, krstitke, novogodišnje proslave) prema kontrolama provedenima u razdoblju od 24. prosinca 2006. do 20. rujna 2008. dužan platiti ukupan iznos od 19.588,28 kn, jer to proizlazi iz zapisnika o kontrolama koji su uredno sačinjeni od ovlaštenog zastupnika tužitelja. Tuženik je tijekom postupka tvrdio da se uz njegov caffe bar nalazi veća dvorana koja je s njime povezana vratima, ali taj prostor koriste razne udruge jer je riječ o društvenim prostorijama u kojima on nije naplaćivao korištenje, niti je to mogao, niti je bio organizator svadbenih svečanosti, a nije ni pripremao jela, davao piće, niti organizirao živu glazbu. Jedini razlog za navođenje tuženika kao vlasnika prostora je njegovo ime ispisano na tabli na ulazu u lokal, dostavio je presudu iz prekršajnog postupka, isticao je da ne posluje zadnje dvije godine. Sud je uzeo u obzir iskaz tuženika u dijelu iz kojeg proizlazi da je ponekad u prostoru koji je naznačio kao svoj poslovni prostor koristio glazbenu liniju. Nije prihvatio tvrdnju tuženika da ne posluje u zadnje dvije godine jer je ničim nije dokazao. Tvrdnju tuženika da je on samo koristio „svoj“ prostor na skici (list 114. spisa) sud nije prihvatio jer tuženik sudu nije dostavio nikakav dokaz da je on koristio samo taj prostor, a ne i ostali prostor naveden na skici kao „velika sala“.
+
+Protiv presude je žalbu podnio tuženik zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava. Razloge ožalbljene presude smatra nejasnima, te drži da se zbog toga presuda teško može ispitati. Nejasnim drži obrazloženje da određene činjenice nisu dokazane, zanemarujući određene dokaze koje je tuženik priložio. Ukazuje na nejasnoće u obrazloženju koje se tiču korištenja velike sale, koja nije njegov prostor i nije ju mogao koristiti za organiziranje svadbi. Napominje da je u prekršajnom postupku utvrđeno i dokazano da je tuženik koristio samo svoj poslovni prostor, ali ne i veliku salu. Predlaže ukidanje presude i potražuje naknadu troška žalbenog postupka u iznosu od 1.230,00 kn.
+
+Tužitelj nije podnio odgovor na žalbu.
+
+Žalba je djelomično osnovana.
+
+Ispitavši pobijanu presudu na temelju odredbe čl. 365. st. 2. Zakona o parničnom postupku („Narodne novine“ broj 148/11-pročišćeni tekst i 25/13; u daljnjem tekstu: ZPP), u granicama razloga navedenih u žalbi i pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8., 9., 11., 13. i 14. ZPP-a i na pravilnu primjenu materijalnog prava, ovaj sud je utvrdio da je ona pravilna i zakonita u dijelu naznačenom u točki I. izreke ove presude, dok je u dijelu naznačenom u točki II. izreke ove presude nepravilna i nezakonita.
+
+Iz obrazloženja presude proizlazi da je predmet spora zaštita autorskih prava autora, umjetnika izvođača i proizvođača fonograma te plaćanje naknade zbog neovlaštenog korištenja tih prava od strane tuženika u njegovu ugostiteljskom objektu – buffetu O., O. O., Z., te naknade koja proizlazi iz toga što je tuženik bio organizator javnog korištenja glazbe na priredbama.
+
+Iz žalbenih navoda ne proizlazi da tuženik izričito osporava neovlašteno korištenje glazbe u svome lokalu (riječ je o dijelu tužbenog zahtjeva za iznos od 2.565,11 kn), nego da osporava dio tužbenog zahtjeva koji se tiče organizacije priredbi (riječ je o dijelu tužbenog zahtjeva za iznos od 19.588,28 kn).
+
+Glede spornog dijela tužbenog zahtjeva postoje zapisnici kontrolora tužitelja (list 23. do 79. spisa), iz kojih proizlazi da je u tuženikovu lokalu svirala živa glazba, te da je bila riječ o svadbama i priredbama na kojima je sudjelovalo 60, 70, 80, 100 i 120 osoba. Već u odgovoru na tužbu tuženik je osporavao da je riječ o njegovu prostoru, te da nije ni bio niti mogao biti organizator navedenih priredbi, odnosno da je riječ o nekoj vrsti društvenog doma koja se samo nalazi u istom objektu.
+
+Iz tih zapisnika o priredbama na kojima je bilo žive glazbe proizlazi da je broj osoba znatno nadmašivao kapacitet tuženikova bistroa (0-30 osoba), koji su sami tužiteljevi kontrolori utvrdili u zapisnicima koji se tiču naknade za neovlašteno puštanje glazbe, no iz tih zapisnika ne može se sa sigurnošću utvrditi da je tuženik vlasnik ili korisnik čitavog prostora (velike sale), odnosno da je organizator navedenih priredbi, tim više što je tijekom postupka na to izričito ukazivao.
+
+Iz uvida u zapisnik s ročišta od 15. listopada 2009. (list 113. spisa) proizlazi da je tuženik naveo da se ugovor o korištenju poslovnog prostora nalazi u Skupštini Grada Z. radi rješavanja imovinskog odnosa, te se nije protivio nakon toga istaknutom tužiteljevu prijedlogu da sud zatraži od Grada Z. navedeni ugovor. Sud je taj tužiteljev prijedlog odbio uz obrazloženje da je tužitelj to mogao i sam zatražiti. Nakon toga donesena je presuda uz obrazloženje da tuženik nije dokazao da „velika sala“ nije njegov prostor.
+
+Takvo je obrazloženje nejasno i nelogično, jer iz njega može proizlaziti da bi na tuženiku trebao biti teret dokaza negativne činjenice, a istodobno je odbijen tužiteljev prijedlog da sud pribavi dokumentaciju iz koje bi bilo vidljivo tko je vlasnik navedenog prostora. Ako je tužitelj predlagao određeni dokaz (očito kako bi dokazao da je tuženik vlasnik čitavog prostora), a sud je to odbio uz obrazloženje da je (tužitelj) trebao sam pribaviti taj dokaz, iz čega bi proizlazilo da tužitelj nije dokazao svoju tvrdnju, nejasno je zašto se teret dokaza prebacuje na tuženika i zašto se u tom dijelu usvaja tužbeni zahtjev. Stoga će u ponovnom postupku prvostupanjski sud u skladu s tužiteljevim prijedlogom pribaviti spomenutu dokumentaciju kako bi se utvrdila ta odlučna činjenica.
+
+U tijeku postupka počinjena je, dakle, jedna od bitnih povreda odredaba parničnog postupka na koje drugostupanjski sud pazi po službenoj dužnosti (čl. 354. st. 2. t. 11. ZPP-a), te je nepotpuno utvrđeno činjenično stanje, jer nije proveden predloženi dokaz iz kojeg bi se utvrdilo čiji je sporni prostor naznačen kao „velika sala“, odnosno tko je bio organizator priredbi i tko je ustupio prostor „velike sale“ na korištenje, a to su odlučne činjenice za pravilnu i zakonitu odluku o tom dijelu tužbenog zahtjeva.
+
+Stoga je, na temelju odredbe čl. 368. st. 1. ZPP-a, valjalo u jednom dijelu odbiti tuženikovu žalbu kao neosnovanu i potvrditi pobijanu presudu u dijelu naznačenom u točki I. izreke ove presude, a na temelju odredbe čl. 373. t. 3. ZPP-a ukinuti pobijanu presudu u dijelu naznačenom u točki II. izreke ove presude. U ponovnom postupku prvostupanjski će sud, vodeći računa o primjedbama iz obrazloženja ove presude, provesti dokazni postupak na okolnosti čiji je sporni prostor, tko je organizirao priredbe i tko je ustupio sporni prostor na korištenje, te donijeti novu, pravilnu i zakonitu odluku, pa ovisno o ishodu odlučiti i o troškovima postupka.
+
+U Zagrebu 6. studenoga 2013.
+
+PREDSJEDNICA VIJEĆA
+
+KAMELIJA PARAĆ, v.r.
