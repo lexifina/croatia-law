@@ -1,0 +1,12 @@
+# Pž-9256/2013-3, Visoki trgovački sud Republike Hrvatske, 19.11.2013.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3ffc913d-480a-4b5a-8211-f6f6a2038eb7
+- Court: Visoki trgovački sud Republike Hrvatske
+- Decision date: 2013-11-19
+- Publication date on source: 2023-02-08
+- ECLI: ECLI:HR:VTS:2013:314
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Pž upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
