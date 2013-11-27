@@ -1,0 +1,51 @@
+87. Pž-6788/10-5
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, u ime Republike Hrvatske, po sucu pojedincu Nevenki Marković, u pravnoj stvari tužitelja H. C. d.o.o., OIB …, Z., kojeg zastupa punomoćnik V. R., odvjetnik u S., protiv tuženika L. C. d.o.o., OIB …, G., kojeg zastupa punomoćnik J. Š., odvjetnik u Z., radi isplate iznosa od 45.015,72 kn, odlučujući o tužiteljevoj žalbi protiv presude Trgovačkog suda u Karlovcu poslovni broj P-424/10-13 od 22. rujna 2010., 27. studenoga 2013.
+
+p r e s u d i o j e
+
+I. Odbija se tužiteljeva žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Karlovcu poslovni broj P-424/10-13 od 22. rujna 2010. u točki 1. izreke i u točki 2. izreke u dijelu u kojem je naloženo tužitelju naknaditi tuženiku trošak parničnog postupka u iznosu od 3.075,00 kn.
+
+II. Preinačuje se presuda Trgovačkog suda u Karlovcu poslovni broj P-424/10-13 od 22. rujna 2010. u točki 2. izreke u dijelu u kojem je naloženo tužitelju naknaditi tuženiku trošak parničnog postupka u iznosu od 922,50 kn i rješava:
+
+Odbija se kao neosnovan tuženikov zahtjev za naknadu troška parničnog postupka u iznosu od 922,50 kn.
+
+Obrazloženje
+
+Pobijanom presudom prvostupanjski sud je odbio tužbeni zahtjev koji glasi: „Dužan je tuženik isplatiti tužitelju iznos od 45.015,72 kn sa zakonskom zateznom kamatom, a koja kamata teče od 11. rujna 2008. godine i to po kamatnoj stopi koja se određuje za svako polugodište uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za osam postotnih poena pa do isplate, sve u roku od 15 dana.“ (točka 1. izreke), te je naložio tužitelju naknaditi tuženiku parnični trošak u iznosu od 3.997,50 kn (točka 2. izreke).
+
+Iz njezinog obrazloženja proizlazi da je predmet spora tužiteljev regresni zahtjev protiv tuženika na isplatu iznosa od 45.015,72 kn. Naime, tužitelj je na temelju pravomoćne presude Općinskog suda u Zagrebu poslovni broj Pn-5443/00 od 17. travnja 2007. naknadio štetu u tom iznosu Ž. A., osobi oštećenoj u prometnoj nezgodi koja se dogodila 21. siječnja 1998. na državnoj cesti broj … O.-G. (zbog zaleđenosti kolnika). Svoj regresni zahtjev tužitelj temelji na Ugovoru o redovnom održavanju i zaštiti državnih cesta od 10. veljače 1998. kojim je tuženik preuzeo obvezu izvođenja radova redovnog održavanja i zaštite državnih cesta u razdoblju od 1. veljače do 31. prosinca 1998., kao i obvezu naknade štete korisniku ceste prouzročene neobavljanjem ili nekvalitetnim obavljanjem ugovorenih radova (čl. 7. Ugovora). Prvostupanjski sud je utvrdio da ne postoji tuženikova obveza na naknadu štete, budući da je šteta nastala 21. siječnja 1998., odnosno u vremenu kada stranke još nisu bile u ugovornom odnosu, a nesporno je da prije 1. veljače 1998. nisu imale sklopljeni ugovor o održavanju cesta. Neosnovano tužitelj tvrdi da tuženikova odštetna odgovornost proizlazi iz čl. 70. st. 3. Zakona o javnim cestama i Uredbe o početku rada županijskih uprava za ceste i društva kapitala iz Zakona o javnim cestama od 23. listopada 1997., prema kojoj je tuženik počeo s radom 1. siječnja 1998., budući da je tužiteljev propust što nije pravodobno sklopio s tuženikom ugovor o održavanju i zaštiti državnih cesta, već je to učinio tek 10. veljače 1998. Odluku o troškovima parničnog postupka prvostupanjski sud je donio na temelju odredbe čl. 154. st. 1. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 129/00, 88/01, 117/03, 88/05, 2/07 i 84/08).
+
+Protiv navedene presude žalbu je podnio tužitelj zbog svih žalbenih razloga. Prema tužiteljevom stavu, irelevantno je da Ugovor o održavanju i zaštiti državnih cesta nije datiran od 1. siječnja 1998., jer iz njegovog sadržaja proizlazi da se odnosi na cijelu 1998. godinu. Ukazuje na zakonsku obvezu društava kapitala iz čl. 70. st. 3. Zakona o javnim cestama („Narodne novine“ broj 100/96), pa tako i tuženika, da u skladu s Uredbom o početku rada županijskih uprava za ceste i društva kapitala iz Zakona o javnim cestama („Narodne novine“ broj 112/97) započnu s radom 1. siječnja 1998. Osim toga, tuženik nije tijekom postupka istaknuo prigovor da se nezgoda dogodila prije stupanja na snagu predmetnog ugovora, a što je bio dužan prema čl. 7. Zakona o parničnom postupku. Predlaže ovom sudu ukinuti pobijanu presudu i predmet vratiti prvostupanjskom sudu na ponovno suđenje, podredno predlaže presudu preinačiti u smislu žalbenih navoda.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba nije osnovana, osim u dijelu odluke o trošku.
+
+Ovaj sud je ispitao pobijanu presudu u granicama razloga navedenih u žalbi u skladu s odredbom čl. 365. st. 2. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 58/93, 112/99, 129/00, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11 i 25/13; dalje: ZPP) te pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8., 9. i 11. ZPP-a i na pravilnu primjenu materijalnog prava.
+
+U odnosu na žalbeni razlog pogrešno i nepotpuno utvrđenog činjeničnog stanja, potrebno je navesti da se u ovoj pravnoj stvari radi o trgovačkom sporu male vrijednosti u smislu odredbe čl. 502. st. 1. ZPP-a pa taj žalbeni razlog nije dopušten (arg. a contrario iz čl. 467. st. 1. ZPP-a). Stoga ovaj sud nije ovlašten ispitivati pravilnost i potpunost činjeničnog utvrđenja od strane prvostupanjskog suda.
+
+Nadalje, u postupku koji je prethodio donošenju pobijane presude nije počinjena niti jedna od bitnih povreda odredaba parničnog postupka na koje ovaj sud pazi po službenoj dužnosti, a iz sadržaja žalbe ne proizlazi da tužitelj posebno ukazuje na neku drugu bitnu povredu odredaba parničnog postupka. Prvostupanjski sud je naveo razloge o odlučnim činjenicama koji su jasni i razumljivi.
+
+Predmet spora je tužiteljev regresni zahtjev usmjeren protiv tuženika na isplatu iznosa od 45.015,72 kn. Naime, tužitelj je naknadio štetu koju je oštećeni Ž. A. pretrpio u prometnoj nezgodi koja se dogodila 21. siječnja 1998. na državnoj cesti broj … O.-G. Tužitelj tvrdi da je štetu bio dužan naknaditi tuženik prema odredbi čl. 7. Ugovora o redovnom održavanju i zaštiti državnih cesta od 10. veljače 1998. (list 14. do 15. spisa). Tim ugovorom, sklopljenim između pravnog prednika tužitelja i tuženika, tuženik je preuzeo obvezu obavljati poslove redovnog održavanja i zaštite državne ceste na kojoj se dogodila prometna nezgoda (čl. 1. i 2. Ugovora), kao i obvezu naknade štete korisniku ceste koja nastane tuženikovim neispunjenjem ili neurednim ispunjenjem preuzete ugovorne obveze.
+
+Sporna je sama osnova tužbenog zahtjeva jer tuženik ističe da je Ugovorom o redovnom održavanju i zaštiti državnih cesta od 10. veljače 1998. preuzeo obvezu obavljanja tih poslova za razdoblje od 1. veljače 1998. do 31. prosinca 1998., odnosno za razdoblje nakon što se dogodila predmetna prometna nezgoda.
+
+Ovaj sud u cijelosti prihvaća zaključke prvostupanjskog suda o nepostojanju tuženikove obveze za naknadu utuženog iznosa tužitelju pa se, radi izbjegavanja nepotrebnog ponavljanja, u cijelosti upućuje žalitelja na razloge iznesene u pobijanoj presudi (čl. 375. st. 5. ZPP-a u vezi s čl. 102. st. 2. Zakona o izmjenama i dopunama Zakona o parničnom postupku, „Narodne novine“ broj 25/13).
+
+Neosnovano smatra žalitelj da bi tuženikova obveza na naknadu štete proizlazila iz odredaba čl. 70. st. 3. Zakona o javnim cestama („Narodne novine“ broj 100/96) i Uredbe o početku rada županijskih uprava za ceste i društva kapitala iz Zakona o javnim cestama („Narodne novine“ broj 112/97). Naime, tim odredbama propisano je da će županije osnovati trgovačka društva radi obavljanja poslova redovitog održavanja i zaštite javnih cesta i da će novoosnovana društva početi s radom 1. siječnja 1998. Međutim, iz tih odredaba ne proizlazi tuženikova obveza na naknadu štete koja nastane neodržavanjem ili nekvalitetnim održavanjem određene (konkretne) javne ceste. Tuženikova obveza za obavljanje tih poslova je ugovorna obveza koja nastaje sklapanjem ugovora o redovnom održavanju i zaštiti javnih cesta (čl. 18. Zakona o javnim cestama) pa je i obveza naknade štete, koja nastane neobavljanjem ili neurednim obavljanjem tih poslova, obveza koja nastaje povredom ugovorne obveze, odnosno obveza na naknadu ugovorne štete (čl. 262. i čl. 266. Zakona o obveznim odnosima, „Narodne novine“ broj 53/91, 73/91, 111/93, 3/94, 7/96, 91/96, 112/99 i 88/01).
+
+Međutim, odluka o troškovima parničnog postupka je, uslijed pogrešne primjene materijalnog prava, djelomično pravilna i zakonita.
+
+Pravilno je prvostupanjski sud ocijenio da tuženiku pripada pravo na naknadu parničnog troška jer je uspio u cijelosti u sporu (čl. 154. st. 1. ZPP-a), međutim pogrešno je odmjerio trošak zastupanja po odvjetniku na ročištu od 19. svibnja 2010. po Tbr. 9/1 Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ broj 148/09; dalje: Tarifa). Ovo stoga jer se na navedenom ročištu nije raspravljalo o glavnoj stvari, niti su se izvodili dokazi, već se raspravljalo o procesnim pitanjima pa tuženiku pripada pravo na naknadu troška za poduzimanje te radnje u iznosu od 500,00 kn po Tbr. 9/2 Tarife što uvećano za pripadajući porez na dodanu vrijednost po Tbr. 42. Tarife (23%) iznosi 615,00 kn. Osim toga, pogrešno je postupio prvostupanjski sud priznavši tuženiku trošak sastava podneska predanog na ročištu za glavnu raspravu od 19. svibnja 2010. (datiran od 18. svibnja 2010.) u iznosu od 250,00 kn uvećano za porez na dodanu vrijednost, jer je navode iz tog podneska tuženik mogao iznijeti na ročištu na kojem je podnio taj podnesak. Stoga, po ocijeni ovog suda, trošak sastava tog podneska nije bio potreban za vođenje parnice pa je tuženikov zahtjev za naknadu tog troška neosnovan (čl. 155. st. 1. ZPP-a).
+
+U preostalom je dijelu odluka o troškovima parničnog postupka pravilna i zakonita (čl. 154. st. 1. i čl. 155. ZPP-a). Dakle, ukupni tuženikov opravdani parnični trošak, obračunat pravilnom primjenom materijalnog prava, iznosi 3.075,00 kn. Slijedom iznesenog, pobijana presuda je djelomično potvrđena na temelju odredbe čl. 368. st. 2. ZPP-a (točka I. izreke ove presude) i djelomično preinačena na temelju odredbe čl. 373. t. 3. ZPP-a (točka II. izreke ove presude).
+
+U Zagrebu 27. studenoga 2013.
+
+SUDAC
+
+NEVENKA MARKOVIĆ
