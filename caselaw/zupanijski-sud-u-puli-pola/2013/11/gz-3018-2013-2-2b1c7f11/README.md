@@ -1,0 +1,11 @@
+# Gž-3018/2013-2, Županijski sud u Puli - Pola, 28.11.2013.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2b1c7f11-3e0d-4768-b32b-e3532ed3886b
+- Court: Županijski sud u Puli - Pola
+- Decision date: 2013-11-28
+- Publication date on source: 2025-07-28
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
