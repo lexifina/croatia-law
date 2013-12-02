@@ -1,0 +1,12 @@
+# I Kž-Us-93/2013-3, Vrhovni sud Republike Hrvatske, 2.12.2013.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e77d5aa9-ea99-4f51-a2d3-476b83f88542
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2013-12-02
+- Publication date on source: 2014-04-03
+- ECLI: ECLI:HR:VSRH:2013:4697
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kž-Us
+
+Text is the anonymised text as published by the official court-practice portal.
