@@ -1,0 +1,23 @@
+Broj: Rev-x 761/13-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan predsjednice vijeća, Aleksandra Peruzovića, člana vijeća Viktorije Lovrić članice vijeća, Branka Medančića člana vijeća i Marine Paulić članice vijeća i sutkinje izvjestiteljice u pravnoj stvari tužitelja D. J. iz K., kojeg zastupa punomoćnik J. M., odvjetniku Z., protiv tuženika H. A. Z. d.o.o. iz Z., kojeg zastupa punomoćnica A. K., odvjetnica u Z., radi raskida ugovora, odlučujući o reviziji tužitelja protiv presude Županijskog suda u Zagrebu poslovni broj Gž-2313/10-2 od 12. lipnja 2012. kojom je potvrđena presuda Općinskog građanskog suda u Zagrebu poslovni broj P-1844/01-72 od 30. listopada 2009., u sjednici održanoj 17. prosinca 2013.,
+
+r i j e š i o j e :
+
+Revizija tužitelja odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+Ispitujući u skladu s odredbom čl. 392.b Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08 i 57/11 – dalje: ZPP) dopuštenost revizije ovaj sud je našao da u reviziji nije određeno navedeno pitanje važan za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njihovoj primjeni.
+
+Stoga je, na temelju odredbe čl. 392.b st. 2. ZPP, reviziju tuženika valjalo odbaciti.
+
+U Zagrebu, 17. prosinca 2013.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
