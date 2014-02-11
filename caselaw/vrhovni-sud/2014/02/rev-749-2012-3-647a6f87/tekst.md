@@ -1,0 +1,99 @@
+Broj: Rev 749/12-3
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan predsjednice vijeća, Aleksandra Peruzovića člana vijeća, Viktorije Lovrić članice vijeća, Branka Medančića člana vijeća i suca izvjestitelja te Marine Paulić članice vijeća, u pravnoj stvari tužiteljice B. K. iz Z., zastupane po punomoćniku M. M., odvjetniku u Odvjetničkom društvu M. & P. iz Z., protiv tuženice V. Ž. iz Z., zastupane po punomoćnicima T. T. i I. U., odvjetnicima iz Z., radi utvrđenja ništavosti ugovora, odlučujući o reviziji i dopuni revizije tuženice (u daljnjem tekstu: reviziji) protiv dijela presude i rješenja Županijskog suda u Zagrebu posl. br. Gž-6058/10-4 od 7. lipnja 2011., kojima je djelomično potvrđena a djelomično preinačena presuda Općinskog građanskog suda u Zagrebu posl. br. P-5418/07 od 19. veljače 2010. te (rješenjem) djelomično ukinuta dopunska presuda Općinskog građanskog suda u Zagrebu posl. br. P-5418/07 od 19. travnja 2010. i tužba u dijelu odbačena, u sjednici održanoj 11. veljače 2014.,
+
+r i j e š i o j e :
+
+Revizija tuženice odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+Prvostupanjskom presudom u točci I. izreke odbijen je tužbeni zahtjev za utvrđenje ništavim Ugovora o nagradi od 27. prosinca 2001. te aneksa Ugovora o nagradi od 27. siječnja 2005., sklopljenih između stranaka, a u točci II. izreke tužiteljici je naloženo naknaditi tuženici trošak parničnog postupka od 35.670,00 kn. Dopunskom prvostupanjskom presudom odbijen je eventualni tužbeni zahtjev za utvrđenje ništavim odredbe čl. 2. Ugovora o nagradi sklopljenog između stranaka 27. prosinca 2001., te čl. 1. aneksa Ugovora o nagradi sklopljenog između stranaka 27. siječnja 2005.
+
+Drugostupanjskom presudom u točci I. izreke djelomično je odbijena žalba tužiteljice i potvrđena prvostupanjska presuda u točci I. izreke, u dijelu kojim je odbijen tužbeni zahtjev za utvrđenje ništavim aneksa Ugovora o nagradi od 27. siječnja 2005. i Ugovora o nagradi od 27. prosinca 2001., „osim u dijelu Ugovora o nagradi od 27. prosinca 2001. u čl. II. st. 1. i st. 3. za ugovorenu nagradu prema Tarifi o nagradama i naknadi troškova za rad odvjetnika, te u čl. IV.“.
+
+Pod točkom II. izreke drugostupanjske presude djelomično je preinačena prvostupanjska presuda pod točkom I. izreke kojom je odbijen tužbeni zahtjev za utvrđenje ništavim Ugovora o nagradi od 27. prosinca 2001., „u dijelu u čl. II. st. 1. i st. 3. za ugovorenu nagradu prema Tarifi o nagradama i naknadi troškova za rad odvjetnika i u čl. IV, te pod toč. II. izreke presude“, te je u tome dijelu suđeno:
+
+„1. Utvrđuje se ništavim Ugovor o nagradi od 27. prosinca 2001., sklopljen između tužiteljice B. K. i tužene V. Ž., u dijelu u čl. II. st. 1. i 3. za ugovorenu nagradu prema Tarifi o nagradama i naknadi troškova za rad odvjetnika i u čl. IV.
+
+2. Svaka stranka snosi svoj parnični trošak“.
+
+Drugostupanjskim rješenjem ukinuta je prvostupanjska dopunska presuda te je tužba odbačena u dijelu kojim je zatraženo utvrđenje ništavosti odredbe čl. 2. Ugovora o nagradi od 27. prosinca 2001. te čl. 1. aneksa Ugovora o nagradi od 27. siječnja 2005.
+
+Protiv dijela drugostupanjske presude pod točkom II. izreke tuženica je podnijela reviziju pozivom na odredbu čl. 382. st. 2. Zakona o parničnom postupku, a navodeći da istu podnosi zbog materijalnopravnih i postupovnopravnih pitanja važnih za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni - u smislu odredbe čl. 385.a Zakona o parničnom postupku.
+
+Tužiteljica je odgovorila na reviziju i predložila da se revizija odbaci ili odbije kao neosnovana.
+
+Revizija tuženice nije dopuštena.
+
+Prema odredbi čl. 382. st. 1. toč. 1. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08 i 57/11 - dalje: ZPP-a), a koja se na temelju odredbe čl. 53. st. 4. u svezi s odredbom čl. 36. Zakona o izmjenama i dopunama ZPP-a ("Narodne novine", broj 57/11) primjenjuje na ovaj spor, stranke mogu u ovakvome sporu (radi utvrđenja ništavnim pravnog posla) podnijeti reviziju protiv drugostupanjske presude ako vrijednost predmeta spora pobijanog dijela presude prelazi 200.000,00 kn.
+
+Budući da vrijednost predmeta spora koju je tužiteljica naznačila u tužbi (u smislu odredbe čl. 40. st. 2. ZPP-a) u ovoj parnici ne prelazi 200.000,00 kuna, to revizija tuženice nije dopuštena prema vrijednosnom kriteriju.
+
+Prema odredbama čl. 382. st. 2. ZPP-a, kada reviziju ne mogu podnijeti prema odredbi st. 1. tog članka - kojom je uređen institut redovne revizije, stranke mogu podnijeti reviziju protiv drugostupanjske presude (dalje: izvanrednu reviziju) ako odluka u sporu ovisi o rješenju nekoga materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, primjerice:
+
+1) ako o tom pitanju revizijski sud još uvijek nije zauzeo shvaćanje odlučujući u pojedinim predmetima na odjelnoj sjednici, a riječ je o pitanju o kojemu postoji različita praksa drugostupanjskih sudova,
+
+2) ako je o tom pitanju revizijski sud već zauzeo shvaćanje, ali je odluka drugostupanjskoga suda utemeljena na shvaćanju koje nije podudarno s tim shvaćanjem, 3) ako je o tom pitanju revizijski sud već zauzeo shvaćanje i presuda se drugostupanjskoga suda temelji na tom shvaćanju, ali bi - osobito uvažavajući razloge iznesene tijekom prethodnoga prvostupanjskoga i žalbenoga postupka, zbog promjene u pravnom sustavu uvjetovane novim zakonodavstvom ili međunarodnim sporazumima te odlukom Ustavnoga suda Republike Hrvatske, Europskoga suda za ljudska prava ili Europskog suda - trebalo preispitati sudsku praksu.
+
+U reviziji iz toga st. 2. stranka treba određeno naznačiti pravno pitanje zbog kojeg ju je podnijela uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose te izložiti razloge zbog kojih smatra da je ono važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Predmet spora je zahtjev tužiteljice na utvrđenje ništavnim Ugovora o nagradi (dalje: Ugovor) od 27. prosinca 2001. te aneksa Ugovora o nagradi (dalje: Aneks) od 27. siječnja 2005.
+
+Ugovorom o nagradi od 27. prosinca 2001. ugovoreno je (u čl. I.) da će tuženica kao odvjetnica zastupati tužiteljicu u parničnim, upravnim i inim postupcima pred sudovima i tijelima državne uprave, a (u čl. II. st. 1.) da će tuženica „pored troškova koji joj pripadaju prema Odvjetničkoj tarifi te materijalnih troškova koje bude imala u vezi s vođenjem tih postupaka primiti i nagradu u visini od 10% vrijednosti imovine "polučene" u tim postupcima“ koja prema sporazumu ugovornih strana može biti isplaćena bilo u novcu, bilo u nekretninama ili udjelima, s time da (prema odredbi čl. II. st. 2.) nagrada dospijeva na naplatu nakon pravomoćnog okončanja svakog pojedinog postupka i nakon što tužiteljica primi isplatu ili joj bude predana nekretnina u posjed ili vlasništvo. Ugovoreno je i (odredbom čl. II. st. 3.) da tuženici „ukoliko ne bude zastupala tužiteljicu do pravomoćnog okončanja navedenih postupaka“ pripada pravo na troškove prema Odvjetničkoj tarifi za svaku pojedinačnu radnju, a po pravomoćnom okončanju postupaka da joj pripada pravo na nagradu u okviru ugovorenih 10% razmjerno njenom udjelu u poduzetim radnjama.
+
+Aneksom Ugovora o nagradi od 27. siječnja 2005. dopunjen je članak II. navedenog Ugovora na način da je određeno dospijeće naplate za jednu od nekretnina vraćenih u postupku povrata imovine oduzete za vrijeme jugoslavenske komunističke vladavine.
+
+Prvostupanjski sud je zahtjev tužiteljice ocijenio neosnovanim i odbio uz osnovno i odlučno shvaćanje da Ugovor i Aneks nisu ništavi, i to sve obzirom da ovdje nije riječ o zelenaškom ugovoru iz odredbe čl. 141. st. 1. Zakona o obveznim odnosima ("Narodne novine", broj 53/91, 73/91, 3/94, 7/96, 112/99 i 88/01 - dalje: ZOO-a) niti ugovoru koji se protivi moralu društva, a da ono što je između stranaka ugovoreno nije u suprotnosti s Tbr. 39.a Tarife o nagradama i naknadi troškova za rad odvjetnika ("Narodne novine", broj 69/93, 87/93, 16/94 i 11/96 - dalje Tarifa) - na snazi u vrijeme sklapanja navedenog ugovora.
+
+Prema navedenoj odredbi Tbr. 39.a Tarife (stavak 1.) „U imovinskopravnim stvarima odvjetnici mogu sa strankom ugovoriti nagradu za rad i u razmjeru s uspjehom u postupku odnosno u pravnim radnjama, koje će za stranku poduzeti.“, (stavak 2.) „Gornja granica ugovorenog postotka ne može prijeći 30% od ukupno ostvarenog uspjeha.“, (stavak 3.) „Ugovor iz stavka 1. ovoga članka valjan je samo ako je zaključen u pismenoj formi.“.
+
+Drugostupanjski sud pak smatra, obzirom da se odredba Tarife 39.a nalazi u dijelu Tarife naziva „Posebna vrsta ugovaranja nagrade“, da ako je ugovorena nagrada u razmjeru s uspjehom u postupku, stranke ne mogu ugovoriti još i „uobičajenu“ nagradu za izvršeni rad prema odredbama Tarife (Glava prva, odredbe 1-33). Takav stav potkrepljuje pozivajući se na tumačenje odredbe 39.a Tarife od strane Upravnog odbora Hrvatske odvjetničke komore od 11. lipnja 2001., prema kojem odvjetnik može pored nagrade u razmjeru s uspjehom u postupku naplatiti od stranke po sudu priznat trošak zastupanja ako je to izričito u pisanom obliku ugovoreno - i ocjenjuje da to ovdje nije slučaj jer (da) je riječ o zastupanju u upravnim postupcima povrata imovine u kojima se stranci ne dosuđuje trošak za zastupanje.
+
+Stoga, pozivajući se na odredbe čl. 103. st. 1. i čl. 105. st. 1. ZOO-a, drugostupanjski sud djelomičnim preinačenjem prvostupanjske presude utvrđuje (izrekom osporene presude) ništavim odredbe čl. II st. 1. i st. 3. Ugovora „za ugovorenu nagradu prema Tarifi“ jer da je (prema obrazloženju odluke) takvo ugovaranje nagrade suprotno odredbi čl. 39a Tarife, čl. 18. st. 1. Zakona o odvjetništvu ("Narodne novine", broj 9/94) i čl. 139. Kodeksa odvjetničke etike ("Narodne novine", broj 64/07).
+
+Tuženica je reviziju podnijela zbog slijedećih pravnih pitanja:
+
+1. Ima li odvjetnik, kad ugovori nagradu za svoj rad u razmjeru s uspjehom u postupku (Tbr. 39. toč. 3. OT – ranije Tbr. 39.a toč. 1. i 2. OT), pravo naplatiti od stranke koju zastupa i nagradu za izvršeni rad prema odredbama Tarife (Glava prva, Tbr. 1-33) ukoliko ukupan iznos nagrade ne prelazi 30% od ukupno ostvarenog uspjeha?
+
+2. Da li ugovorna odredba o cijeni rada, koja je izražena djelomično u razmjeru s uspjehom u postupku (Tbr. 39. Toč. 3 OT - ranije Tbr. 39.a toč. 1. i 2. OT), a djelomično u nagradi propisanoj odredbama Tbr. 1-33 OT, predstavlja dvostruko ugovaranje nagrade i da li je takvo ugovaranje nagrade (koje je izraženo djelomično u postotku, a djelomično u nagradi po odredbama Tarife) suprotno čl. 19. Zakona o odvjetništvu ("Narodne novine", broj 9/94), te da li takva ugovorna odredba, s obzirom na zauzeto stajalište revizijskog suda u odluci broj Gzz-105/02 od 27. veljače 2003., može imati za posljedicu djelomičnu ništetnost Ugovora o nagradi od 27. prosinca 2001.?
+
+3. Ima li odvjetnik, kad je sa strankom ugovorio nagradu za svoj rad i u razmjeru s uspjehom u postupku (Tbr. 39. toč. 3. OT - ranije Tbr. 39.a toč. 1. i 2. OT) a ona mu tijekom trajanja sudskih ili drugih postupaka opozove punomoć, pravo obračunati nagradu i trošak u skladu s odredbama Tarife, te da li ima pravo potraživati naknadu štete do namirenja uglavljene nagrade ugovora o zastupanju u slučaju da stranka koju je zastupao ostvari uglavljeno ugovorom o zastupanju, sukladno čl. 779. st. 2. Zakona o obveznim odnosima (ranije čl. 765. st. 2. ZOO)?
+
+4. Može li odredba sadržana u čl. II. st. 3. Ugovora o nagradi od 27. prosinca 2001. biti ništetna ukoliko sadržajno ne odstupa od zakonske odredbe čl. 779. st. 2. ZOO (ranije čl. 765. st. 2. ZOO) i Tumačenja Upravnog odbora Hrvatske odvjetničke komore posl. broj 793/07 od 10. veljače 2007. danog u svezi s primjenom Tbr. 39. toč. 3. Tarife?
+
+5. Da li sudac koji postupa u drugostupanjskom postupku kao član vijeća i sudac izvjestitelj, u smislu odredbe iz čl. 71. st. 1. toč. 7. ZPP može obavljati sudačku dužnost, ako je u sukobu s jednom od stranaka u tom postupku i da li takav sukob predstavlja postojanje okolnosti koje dovode u sumnju njegovu nepristranost?
+
+Revidentica smatra da su navedena pitanja važna za jedinstvenu primjenu zakona budući da o njima postoji različita praksa drugostupanjskih sudova (dostavlja odluku Županijskog suda u Slavonskom Brodu posl. br. Gž-649/10-6 od 6. travnja 2011. te odluku Županijskog suda u Varaždinu posl. br. Gž-3409/11-2 od 6. srpnja 2011.), a da revizijski sud još o istima nije zauzeo shvaćanje, odnosno da bi se moglo očekivati da bi u praksi drugostupanjski sudovi o njima mogli imati različita pravna shvaćanja, suprotna i revizijskoj odluci posl. br. Gzz-105/02 od 27. veljače 2003.
+
+Time što je tako odredila razloge revizije te konstatirala da je podnosi prema odredbama čl. 382. st. 2. i 3. ZPP-a i zbog navedenih pitanja - tuženica nije postupila prema navedenim odredbama.
+
+Naime, iz sadržaja istaknutih odredaba ZPP-a jasno proizlazi da se izvanredna revizija ne može s uspjehom podnijeti samo osnovom tvrdnje da postoje pravna pitanja te pravno shvaćanje drugih sudova koje je u proturječju s shvaćanjem iz osporene presude: to proturječje doista mora i postojati, a sve obzirom da bi tek tada revizijski sud mogao ujednačavati primjenu prava i preispitati sudsku praksu („osigurati jedinstvenu primjenu prava i ravnopravnost svih u njegovoj primjeni“).
+
+U konkretnom slučaju po tuženici postavljena pitanja od 1. do 4. polaze od shvaćanja kojeg tuženica sugerira prihvatiti: da je s tužiteljicom ugovorila nagradu za svoj rad u razmjeru s uspjehom u postupku, dakle u smislu odredbe Tbr. 39. toč. 3. Tarife (ranije Tbr. 39.a toč. 1. i 2.), sve uz nagradu za izvršeni rad prema odredbama Glave prve, Tbr. 1-33k Tarife - te da joj pripada pravo na obje tako ugovorene nagrade.
+
+Međutim, obzirom da se odluke, na sadržaju kojih revidentica zasniva navedeno shvaćanje, ne temelje na istaknutom shvaćanju - već (prema njihovom obrazloženju) na drugom: rješenje Županijskog suda u Slavonskom Brodu posl. br. Gž-649/10-6 od 6. travnja 2011. na shvaćanju da se tužiteljici „ne može osnovano osporiti pravo da traži troškove zastupanja za svaku obavljenu radnju kao i druge troškove u postupku pred Uredom državne uprave“, a presuda Županijskog suda u Varaždinu posl. br. Gž-3409/11-2 od 6. srpnja 2011. na shvaćanju „da tužiteljica svakako zadržava pravo na nagradu za svoj rad prema odredbama Tarife čak i u slučaju utvrđenja predmetnog Ugovora ništavim“ - dok se revizijska odluka posl. br. Gzz-105/02 od 27. veljače 2003. temelji na drugačijoj činjeničnoj i pravnoj osnovi: da kod ugovora o kupoprodaji dionica kod kojeg je cijena bitni sastojak ugovora i kod kojeg je ugovorena viša cijena od zakonom propisane „ništavost dijela ugovorne odredbe o cijeni ima za posljedicu ništavost cijelog ugovora“ - jer ugovor ne može opstati bez ništave odredbe o cijeni (za razliku od prijepornog ugovora: koji može opstati i bez djelomično ništavih odredaba), ovdje se ne može prihvatiti (bar ne iz onog odlučnog: iz razloga kojima tuženica obrazlaže svoju poziciju u postupku) da je pravno shvaćanje na kojemu se osporena presuda temelji pogrešno ili u protivnosti i proturječju s već izraženim shvaćanjima drugih sudova - tako da bi ta shvaćanja stoga (u izvršenju uloge izvanredne revizije) trebalo ujednačavati, a ne može se prihvatiti niti da bi trebalo očekivati drugačija shvaćanja.
+
+Na suprotno ne upućuje niti tumačenje Tbr. 39. toč. 3. Tarife dano po Upravnom odboru Hrvatske odvjetničke komore pod posl. br. 793/07 od 10. veljače 2007. jer je u njemu riječ o pravu odvjetnika „na nagradu i trošak“ u skladu s odredbama Tarife a ne o pravu odvjetnika „na nagradu prema uspjehu i nagradu za pojedinačne radnje i izvršeni rad“.
+
+S prethodnim u svezi, sve i da je prijepornim Ugovorom ugovoreno pravo tuženice na nagradu „u razmjeru s uspjehom u postupku“ i (pored toga) nagradu za izvršeni rad prema Tbr. 1-33k Tarife (obzirom da se u Ugovoru navodi da tuženici „pored troškova koji joj pripadaju prema Odvjetničkoj tarifi te materijalnih troškova koje bude imala u vezi s vođenjem tih postupaka“, dakle: u svakom slučaju troškova - a ne nagrade, pripada i nagrada u visini od 10% vrijednosti imovine "polučene" u tim postupcima), iz razloga na kojima se temelji revizija za zaključiti je da po tuženici postavljena pitanja od 1. do 4. nisu važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Budući da se pitanje pod brojem 5. u podnesenoj reviziji suštinski odnosi na prigovor o zakonitosti postupanja nižestupanjskih sudova, odnosno na prigovor o počinjenoj postupovnoj povredi iz čl. 354. st. 1. u svezi s čl. 71. st. 1. toč. 7. ZPP-a - glede kojeg pitanja drugostupanjski sud nije niti izrazio shvaćanje koje bi bilo (što je ovdje jedino odlučno) u suprotnosti s pravnim shvaćanjem na koje se revidentica poziva i od odgovora na kojeg ne zavisi odluka o predmetu spora (obzirom da se radi o relativnom razlogu za izuzeće suca, dakle razlogu koji se ionako ne može s uspjehom prvi put iznijeti tek u revizijskom stupnju - i na kojeg se stranka može pozivati samo ako ga je bez uspjeha istakla u stupnju koji je za to predviđen – u konkretnom slučaju u odgovoru na žalbu tužiteljice u skladu s odredbom čl. 73. st. 7. ZPP), valja prihvatiti da niti to pitanje nije važno za konkretnu pravnu poziciju tuženice i za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, odnosno (time) da podnesena revizija ni u odnosu na to pitanje nije sastavljena u smislu odredaba čl. 382. st. 2. i 3. ZPP-a i ne ispunjava pretpostavke za njezinu dopuštenost. Revizijski sud pritom ukazuje:
+
+- da osporenu presudu može preispitivati samo u granicama postavljenih pitanja, pa sukladno tome u konkretnom slučaju ne može u svezi tih pitanja preispitivati je li u postupku koji je prethodio ovome pravilno i u potpunosti utvrđeno činjenično stanje i pravilno primijenjeno materijalno pravo,
+
+- da se izvanredna revizija ne može podnijeti niti samo uz određenu naznaku materijalnopravnog ili postupovnopravnog pitanja: mora se raditi o pitanju o kojemu ovisi odluka u konkretnom sporu - a koje bi bilo važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni i glede kojeg postoji različita praksa revizijskog suda ili drugostupanjski sudova iskazana u određeno naznačenim presudama,
+
+- da revizijski sud nije ovlašten sam nalaziti ili kreirati materijalnopravno ili postupovnopravno pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni kao niti razloge zbog kojih revident smatra da bi ono što ističe u reviziji imalo biti važno za odluku o predmetu spora - postojanje kojeg pitanja ili kojih razloga izvanrednu reviziju iz odredaba čl. 382. st. 2. i 3. ZPP-a upravo i razlikuje od redovne revizije iz odredbe čl. 382. st. 1. ZPP-a, kao što nije ovlašten ni ispitivati (tražiti) kriju li se određena pitanja ili takvi razlozi moguće u podacima u spisu ili u praksi sudova - budući bi se takvim ekstenzivnim pristupom tumačenju obveze postupanja po izvanrednoj reviziji izgubila svaka granica između nje i redovne revizije podnesene samo zbog pogrešne primjene procesnog ili materijalnog prava, dok bi se sam doveo u situaciju da određuje pitanje i razloge koji moguće i ne bi odgovarali shvaćanju ili težnji revidenta.
+
+Stoga, a obzirom da nije sastavljena u smislu čl. 382. st. 2. i 3. ZPP-a i ne ispunjava pretpostavke za njezinu dopuštenost, valjalo je na temelju odredaba čl. 392. b. st. 3. i 4. ZPP-a odlučiti kao u izreci - i reviziju tuženice odbaciti odlukom iz izreke ovoga rješenja.
+
+U Zagrebu, 11. veljače 2014.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
