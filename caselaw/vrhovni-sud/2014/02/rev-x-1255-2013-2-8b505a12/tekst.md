@@ -1,0 +1,25 @@
+Broj: Rev-x 1255/13-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Davorke Lukanović-Ivanišević predsjednice vijeća, dr. sc. Jadranka Juga člana vijeća i suca izvjestitelja, Đure Sesse člana vijeća, Mirjane Magud članice vijeća i Željka Šarića člana vijeća, u pravnoj stvari tužitelja R. L. iz N. K., zastupanog po punomoćniku P. K., odvjetniku iz S. B., protiv tužene Republike Hrvatske, zastupane po Općinskom državnom odvjetništvu u Zagrebu, Građansko-upravni odjel, radi povrata stvari, odlučujući o reviziji tužitelja protiv presude Županijskog suda u Slavonskom Brodu broj Gž x-62/13-3 od 29. srpnja 2013., kojom je potvrđena presuda Općinskog građanskog suda u Zagrebu broj P-4689/12-44 od 18. veljače 2013., u sjednici održanoj 26. veljače 2014.,
+
+r i j e š i o j e:
+
+Odbacuje se revizija kao nedopuštena.
+
+Obrazloženje
+
+Predmetna revizija podnesena je na temelju odredbe čl. 382. st. 2. Zakona o parničnom postupku („Narodne novine“, broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13 i 28/13 – dalje: ZPP).
+
+Ocjenjujući pitanje dopuštenosti revizije u skladu s odredbama čl. 392.b) ZPP ovaj sud je ocijenio da revizija nije dopuštena, jer u njoj nije određeno naznačeno pravno pitanje zbog kojeg se podnosi uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose.
+
+U skladu s tim, temeljem odredbe čl. 392.b) st. 2. i st. 4. ZPP reviziju je valjalo odbaciti i riješiti kao u izreci.
+
+U Zagrebu, 26. veljače 2014.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v.r.
