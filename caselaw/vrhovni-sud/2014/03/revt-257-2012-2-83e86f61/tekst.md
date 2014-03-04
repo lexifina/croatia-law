@@ -1,0 +1,55 @@
+Broj: Revt 257/12-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca Katarine Buljan predsjednice vijeća, Aleksandra Peruzovića člana vijeća, Branka Medančića člana vijeća i suca izvjestitelja, Marine Paulić članice vijeća i Slavka Pavkovića člana vijeća, u pravnoj stvari tužitelja D. P. iz Z., zastupanog po punomoćnici G. L., odvjetnici iz Z., protiv tuženice Republike Hrvatske, zastupane po Županijskom državnom odvjetništvu u Zagrebu, Građansko-upravnom odjelu, radi utvrđenja prava vlasništva na dionicama, obveze trpljenja prijenosa prava i upisa promjene vlasništva dionica, odlučujući o reviziji tužitelja protiv presude Visokog trgovačkog suda Republike Hrvatske posl. br. Pž-2987/08-3 od 7. veljače 2012., kojom je potvrđena presuda Trgovačkog suda u Zagrebu posl. br. P-1682/07-12 od 18. siječnja 2008., u sjednici održanoj 4. ožujka 2014.,
+
+r i j e š i o j e :
+
+Revizija tužitelja odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+Drugostupanjskom presudom potvrđena je prvostupanjska presuda kojom su odbijeni zahtjevi:
+
+- na utvrđenje da je tužitelj „vlasnik 289 redovnih dionica serije A P. b. Z. d.d. iz Z., od toga 151 dionice serijskih brojeva od serijskog broja … pa do serijskog broja …, dionice serijskog broja …, te 136 dionica serijskih brojeva od serijskog broja … pa do serijskog broja …“, pa da se tuženica obveže to mu priznati, „a u protivnom će to priznanje zamijeniti Presuda“,
+
+- na obvezivanje tuženice „trpjeti prijenos prava vlasništva dionica iz točke 1. izreke ove presude u knjizi dionica sa svog imena na ime tužitelja“,
+
+- na obvezivanje S. D. A. „izvršiti upis promjene vlasništva dionica iz točke 1. izreke ove presude u knjizi dionica tako što će te dionice upisati u vlasništvo tužitelja“,
+
+- na obvezivanje tuženice naknaditi tužitelju parnični trošak s pripadajućim zateznim kamatama,
+
+- dok je tužitelju naloženo na ime naknade parničnog troška isplatiti tuženici 2.500,00 kn.
+
+Protiv drugostupanjske presude tužitelj je podnio reviziju zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava. Prijedlog tužitelja je da se obje nižestupanjske presude ukinu i predmet vrati na ponovno suđenje.
+
+Odgovor na reviziju nije podnesen.
+
+Revizija nije dopuštena.
+
+Pobijana drugostupanjska presuda donesena je 7. veljače 2012., dakle nakon što je (2. lipnja 2011.) na snagu stupio Zakon o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", broj 57/11 - dalje: ZID ZPP-a/11), slijedom čega se na temelju odredbe čl. 53. st. 4. u svezi s odredbom čl. 29. ZID ZPP-a/11 na ovaj spor glede dopuštenosti revizije primjenjuje novelirana odredba čl. 497. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08 i 57/11 - dalje: ZPP-a), prema kojoj: “Revizija u postupku pred trgovačkim sudovima nije dopuštena ako vrijednost predmeta spora pobijanog dijela pravomoćne presude ne prelazi 500.000,00 kuna“.
+
+Predmet spora su zahtjevi:
+
+- na utvrđenje da je tužitelj vlasnik određenih dionica, pa da se tuženica obveže to mu priznati, „a u protivnom će to priznanje zamijeniti Presuda“,
+
+- na obvezivanje tuženice trpjeti prijenos prava vlasništva dionica u knjizi dionica s svog imena na ime tužitelja, te na obvezivanje S. D. A. izvršiti upis promjene vlasništva dionica u knjizi dionica tako što će te dionice upisati u vlasništvo tužitelja.
+
+Prema odredbi čl. 40. st. 2. ZPP-a, u slučaju kakav je ovdje, kada se tužbeni zahtjevi ne odnose na novčanu svotu, za utvrđivanje prava na izjavljivanje revizije mjerodavna je vrijednost predmeta spora koju je tužitelj naznačio u tužbi.
+
+Tužitelj je u tužbi vrijednost predmeta spora naznačio na 600.000,00 kn, ali je prvostupanjski sud postupajući prema odredbi čl. 40. st. 3. ZPP-a i po prigovoru tuženice tu vrijednost odredio na ročištu od 8. siječnja 2008. na 28.900,00 kn i ta se vrijednost tijekom postupka nije mijenjala - pa je mjerodavnom valja uzeti i za ocjenu dopuštenosti revizije.
+
+Slijedom toga, a budući da niti vrijednost predmeta spora ne prelazi 500.000,00 kn, revizija koju je tužitelj izjavio protiv osporene presude nije dopuštena.
+
+Kako revident reviziju nije niti podnio pozivom na odredbu čl. 382. st. 2. ZPP-a, kojom je propisano: „u slučajevima u kojima je ne mogu podnijeti prema odredbi stavka 1. ovoga članka, stranke mogu podnijeti reviziju protiv drugostupanjske presude ako odluka u sporu ovisi o rješenju nekoga materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni“, revizijski sud podnesenu reviziju ne može razmatrati u smislu te odredbe.
+
+Stoga je reviziju tužitelja valjalo odbaciti kao nedopuštenu (na temelju odredbe čl. 392. st. 1. ZPP-a).
+
+U Zagrebu, 4. ožujka 2014.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v.r.
