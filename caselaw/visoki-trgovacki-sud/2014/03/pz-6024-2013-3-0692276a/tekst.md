@@ -1,0 +1,65 @@
+52. Pž-6024/13-3
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, u ime Republike Hrvatske, u vijeću sastavljenom od sudaca Mladena Šimundića, predsjednika vijeća, Raoula Dubravca, suca izvjestitelja i Josipa Turkalja, člana vijeća, u pravnoj stvari tužitelja V. d.o.o. u stečaju, Z., protiv tuženika D. H. iz Z., kojeg zastupa punomoćnik I. H., odvjetnik u Z., radi isplate iznosa od 1,018.607,45 kn, odlučujući o tuženikovoj žalbi protiv presude Trgovačkog suda u Zagrebu poslovni broj P-829/07 od 5. svibnja 2009., u sjednici vijeća održanoj 18. ožujka 2014.
+
+p r e s u d i o j e
+
+I. Djelomično se odbija tuženikova žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Zagrebu poslovni broj P-829/07 od 5. svibnja 2009. u dijelu stavka prvog izreke kojim se tuženiku nalaže isplatiti tužitelju iznos od 1,018.607,45 kn i u stavku drugom izreke.
+
+II. Djelomično se preinačuje presuda Trgovačkog suda u Zagrebu poslovni broj P-829/07 od 5. svibnja 2009. u dijelu stavka prvog izreke kojim se tuženiku nalaže isplatiti tužitelju zakonske zatezne kamate na iznos od 1,018.607,45 kn i sudi:
+
+Nalaže se tuženiku platiti tužitelju zatezne kamate koje na iznos od 1,018.607,45 kn teku od 5. svibnja 2009. do isplate po stopi propisanoj čl. 29. st. 2. Zakona o obveznim odnosima uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena.
+
+III. Odbija se kao neosnovan tužiteljev zahtjev za naknadu troškova odgovora na žalbu u iznosu od 14.247,40 kn.
+
+Obrazloženje
+
+Prvostupanjskom presudom nalaže se tuženiku naknaditi tužitelju štetu u iznosu od 1,018.607,45 kn s pripadajućim zakonskim zateznim kamatama koje teku od donošenja presude do isplate i parnični trošak u iznosu od 34.839,20 kn. Prema obrazloženju pobijane odluke tuženik je kao član uprave tužitelja povrijedio svoju obvezu vođenja poslova društva s pozornošću urednog i savjesnog gospodarstvenika te je društvu nastala šteta u utuženom iznosu. Tužitelj je prodao robu društvu S. koje je robu dalje prodalo P. B. d.d. Ovo je društvo platilo isporučenu robu S. d.o.o. koje isporučenu robu nije platilo tužitelju. Tužitelj je pokrenuo ovršni postupak protiv S. d.o.o., ali nije uspio naplatiti utuženi iznos. Tuženik je bio član uprave i jedini član društva tužitelja te član društva i uprave u S. d.o.o.., a preostali član tog društva je jedini dioničar P. B. d.d. Svoj poslovni udio u tužitelju tuženik je prenio na društvo V. d.o.o. i u razdoblju dok je prije prijenosa poslovnog udjela bio uprava tužitelja nije poduzeo radnje da od S. d.o.o. naplati dužni iznos. Tuženikove tvrdnje da je osoba koja je vodila knjigovodstvene poslove u tužitelju i u S. d.o.o. prenijela na žiro-račun svojeg obrta, a za koje činjenice tuženik nije znao dok nije prestao biti član tužitelja i njegova uprava, sud je ocijenio neosnovanim jer uprava društva odgovora za uredno vođenje poslovnih knjiga i vođenje poslova unutarnjeg nadzora.
+
+Protiv prvostupanjske odluke tuženik je podnio žalbu zbog svih žalbenih razloga s prijedlogom da drugostupanjski sud žalbu uvaži i presudu ukine. U bitnom navodi da tužitelju nije nastala šteta već se radi o običnom fakturiranom i nenaplaćenom potraživanju prema S. d.o.o. To potraživanje egzistira i nije došlo do umanjenja tužiteljeve imovine, jer u imovinu ulaze i potraživanja neke osobe. Ako postoji potraživanje nema umanjenja i štete. Direktor društva ne odgovara za štetu ako dospjela tražbina nije naplaćena. U tužiteljevom knjigovodstvu potraživanje prema S. d.o.o. samo je fiktivno bilo zatvoreno iz razloga jer je osoba koja je vodila knjigovodstvo nezakonitim radnjama prenijela novčana sredstva na račun svojeg obrta zbog čega je tuženik podnio protiv te osobe kaznenu prijavu. Tuženik nije vodio poslovne knjige već je taj posao bio u nadležnosti treće osobe. Tuženik je pokušao naplatiti zadužnicama potraživanje od treće osobe nakon čega bi bilo podmireno dugovanje tužitelju S. d.o.o. Smatra da tužitelj nije pokušao poduzeti sve radnje u naplati svojeg potraživanja čime je doprinio vlastitoj šteti. Tuženik nalazi da je onemogućen u raspravljanju pred sudom jer sud nije prihvatio dokazne prijedloge saslušanjem svjedoka.
+
+U odgovoru na žalbu tužitelj osporava žalbene navode i predlaže žalbu kao neosnovanu odbiti i potvrditi prvostupanjsku presudu. U bitnom navodi da se tuženik ne može pozivati na isključivu odgovornost knjigovođe jer je morao postupati s pozornošću urednog i savjesnog gospodarstvenika i štiteći interese tužitelja. Neosnovano tuženik tvrdi da tužitelj u pokrenutom ovršnom postupku protiv svojeg dužnika nije poduzeo radnje da naplati svoje potraživanje, jer S. nema nikakve imovine iz koje bi se tužitelj mogao naplatiti. Tuženik se ne može osloboditi odgovornosti time što je podnio kaznenu prijavu protiv knjigovođe jer je bio dužan vršiti nadzor nad poslovanjem svih osoba u društvu.
+
+Žalba nije osnovana, osim u dijelu zahtjeva za isplatu zateznih kamata, ali ne zbog razloga iznesenih u žalbi.
+
+Pobijanu presudu ovaj je drugostupanjski sud ispitao u skladu s odredbom čl. 365. st. 1. i 2. i čl. 381. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 123/08, 57/11, 148/11-pročišćeni tekst, 25/13, dalje: ZPP), u granicama razloga navedenih u žalbi, pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8., 9., 11.,13. i 14. ZPP-a i na pravilnu primjenu materijalnog prava.
+
+Pobijana odluka protivno žalbenim navodima nije zahvaćena nekom od bitnih povreda odredaba parničnog postupka na koje ovaj sud pazi po službenoj dužnosti. Izreka pobijane presude je jasna i razumljiva, a u obrazloženju presude su izneseni razlozi o odlučnim činjenicama i ne postoji proturječnost o odlučnim činjenicama između onog što se u razlozima presude navodi o sadržaju zapisnika o iskazima danim u postupku i samih tih zapisnika. Presuda je donesena uz pravilnu primjenu odredaba čl. 252. st. 1. i 2. u vezi s čl. 430., čl. 428. st. 1. Zakona o trgovačkim društvima („Narodne novine“ broj 111/93, 34/99, 52/00, 118/03, 107/07, 146/08, 152/11, 111/12, 144/12, dalje: ZTD).
+
+U odnosu na dosuđene zatezne kamate tuženik je dužan platiti zatezne kamate iako je pogrešno shvaćanje prvostupanjskog suda da je u odnosu na zatezne kamate nakon 1. siječnja 2008. moguće odlučiti na način da vjerovniku dosudi zakonske zatezne kamate bez navođenja stope propisane odredbom čl. 29. st. 2. Zakona o obveznim odnosima („Narodne novine“ broj 35/05, 41/08, dalje: ZOO-05) koju je u ovom slučaju potrebno primijeniti uzevši u obzir da se ne radi o potraživanju iz trgovačkog ugovora već tuženik duguje zatezne kamate uvećanjem eskontne stope Hrvatske narodne banke za pet postotnih poena. Pravilnom primjenom odredbe čl. 29. st. 2. ZOO-a valjalo je pazeći na pravilnu primjenu odredaba materijalnog pravo po službenoj dužnosti preinačiti pobijanu odluku u dijelu kojom je sud prihvatio zahtjev za isplatu zakonskih zateznih kamata jer je Zakon o kamatama („Narodne novine“ broj 94/04) prema odredbi čl. 1164. prestao važiti 1. siječnja 2008.
+
+Stoga je djelomično preinačena pobijana presuda.
+
+Ovaj drugostupanjski sud prihvaća činjenično stanje utvrđeno prvostupanjskom presudom kao i primjenu materijalnog prava u dijelu glavnog potraživanja te sukladno odredbi čl. 375. st. 5. ZPP-a neće posebno obrazlagati presudu.
+
+Tuženik neosnovano navodi da je presuda zahvaćena žalbenim razlogom bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 6. ZPP-a jer je prvostupanjski sud onemogućio tuženika da raspravlja pred sudom time što je odbio izvođenje dokaza koje mu idu u korist. Prvostupanjski je sud, s obzirom na tužbenu osnovu, činjenice koje je tužitelj naveo u tužbi i one koje među strankama nisu sporne pravilno odlučio o izvođenju dokaza sukladno svojim ovlaštenjima iz čl. 220. st. 2. ZPP-a.
+
+Naime, tuženik je predložio izvođenje dokaza saslušanjem svjedoka na okolnost tko je bio odgovorna osoba tužitelja i koje je mjere poduzeo tuženik (list 46. spisa), kao i na koji je način utvrđen dug prema tužitelju te da je tuženik prilikom primopredaje ukazao na postojeći dug radi počinjenog kaznenog djela. Članovi uprave moraju voditi poslove društva s pozornošću urednog i savjesnog gospodarstvenika, a ako povrijede svoje obveze odgovaraju za štetu društvu kao solidarni dužnici. U slučaju spora mora dokazati da su primijenili pozornost urednog i savjesnog gospodarstvenika (čl. 252. st. 1. i 2. ZTD-a). Predloženim dokazima ne bi se utvrdile odlučne činjenice tuženikovog oslobođenja od odgovornosti za štetu koja je nastala tužitelju.
+
+Tuženik u žalbi i tijekom postupka navodi da je treća osoba koja je vodila knjigovodstvo tijekom 2005. godine prebacila iznos od 500.901,81 kn i tijekom 2006. godine iznos od 608.604,55 kn na svoj žiro-račun, ali navodi da za te zlouporabe nije odgovoran jer nije vodio poslovne knjige već je treća osoba obavljala veći dio tog posla. Ti su žalbeni navodi protivni zakonskoj odredbi čl. 428. st. 1. ZTD-a kojom je propisano da uprava društva odgovora za uredno vođenje poslovnih knjiga i vođenja poslova unutarnjeg nadzora kako to pravilno navodi prvostupanjski sud. Član uprave odgovara društvu za štetu ako ne samo svojom aktivnom radnjom već i propustom povrijedi dužnost koju ima prema društvu, ako to prouzroči štetu društvu i ako je ponašanje člana uprave skrivljeno.
+
+U konkretnoj situaciji tuženik je prema nespornim utvrđenjima prvostupanjskog suda bio jedini član tužitelja i njegova uprava, član uprave i društva treće osobe kojoj je tužitelj prodao robu koja nije naplaćena, a jedini dioničar društva kojem je treća osoba prodala robu bio je ujedno i član društva i uprave treće osobe. Prema tome tuženik je sasvim izvjesno znao da pravni posao kojim je trećoj osobi S. d.o.o. prodao robu sklopljen protivno odredbi čl. 49. u vezi s čl. 41. ZTD-a jer se radi o sklapanju ugovora sa samim sobom. Prema vlastitim tvrdnjama knjigovodstvene poslove u tužitelju i trećoj osobi obavljala je ista osoba koja je vlasnik knjigovodstvenog servisa, a tuženik je, unatoč tim činjenicama, u jednom duljem vremenskom razdoblju propustio vršiti unutrašnji nadzor vođenja poslovnih knjiga i s tim u vezi kontrolirati je li tužiteljev dužnik platio svoje dugovanje. Tuženik u žalbi zapravo potvrđuje utvrđenja prvostupanjskog suda o propuštanju vršenja unutarnjeg nadzora kada navodi da je upravo tuženik otkrio da su tužiteljeva potraživanja prema S. d.o.o. fiktivno zatvorena. Ovo stoga što je kaznenu prijavu tuženik podnio tek 24. srpnja 2006. kad je prestao biti član uprave i društva tužitelja i kad je novac već bio prenesen na račun knjigovođe.
+
+Međutim, sasvim je nejasno kakvo je bilo stanje tužiteljevog žiro-računa u vrijeme dospijeća potraživanja prema trećoj osobi i fiktivnih plaćanja, a tuženik na te okolnosti nije predložio izvođenje dokaza. Iz spisa nije vidljivo kad je roba prodana trećoj osobi, ali je izvjesno da dospijeće plaćanja ispostavljenih računa prema podacima iz rješenja o ovrsi bilo u razdoblju od siječnja do lipnja 2006. godine. Neposredno prije nego su počela dospijevati tužiteljeva potraživanja tuženik je 19. prosinca 2005. uz naknadu od 150.000,00 EUR prenio V. d.o.o. 60% svog poslovnog udjela, a 28. lipnja 2006. preostalih 40% za naknadu od 90.000,00 EUR. Pokrenuti ovršni postupak je po svemu sudeći bez mogućnosti naplate, slijedom čega tužitelju je izvjesno nastala šteta, koju je tuženik prema navedenim činjeničnim utvrđenjima i izvedenim dokazima izazvao skrivljeno.
+
+Neosnovano tuženik u žalbi navodi da potraživanje koje tužitelj ne može naplatiti predstavlja nenaplaćeno potraživanje, a ne štetu. Kad treća osoba nije platila potraživanje tužitelju je zbog nenaplaćenog potraživanja nastala šteta jer mu je umanjena imovina u visini nenaplaćenog iznosa, a koju je skrivio tuženik. Tuženik je uz žalbu dostavio i zadužnice na kojima je ovjeren potpis knjigovođe 5. srpnja 2006., podatke o nemogućnosti naplate rješenja o ovrsi na računu knjigovođe, te sporazum o tuženikovom prestanku ugovora o radu te navodi da je sud propustio utvrditi tužiteljev doprinos nastaloj šteti jer je nije dokazao koje je sve radnje poduzeo u svrhu naplate potraživanja prema S. d.o.o. Radi se o novim činjenicama i novim dokazima koje nije moguće iznositi u žalbi slijedom čega one nisu predmet ispitivanja drugostupanjskog suda.
+
+U odnosu na troškove postupka pravilno je sud odlučio sukladno odredbi čl. 154. st. 1. i čl. 155. ZPP-a s obzirom na postignuti uspjeh u parnici i za to dao valjane razloge.
+
+Slijedom navedenog valjalo je sukladno odredbi čl. 368. st. 1. i čl. 373. t. 3. ZPP-a odbiti žalbu kao neosnovanu i potvrditi prvostupanjsku presudu, odnosno djelomično preinačiti.
+
+Tužiteljev zahtjev za naknadu troškova odgovora na žalbu je odbijen jer se ne radi o troškovima koji su bili potrebni za vođenje parnice.
+
+U Zagrebu 18. ožujka 2014.
+
+PREDSJEDNIK VIJEĆA
+
+MLADEN ŠIMUNDIĆ, v.r.
+
+Za točnost otpravka
+
+ovlašteni službenik
+
+BRANKICA CURMAN
