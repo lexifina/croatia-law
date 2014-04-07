@@ -1,0 +1,51 @@
+Posl.br. Gž-1845/13-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Puli-Pola, u vijeću sastavljenom od sudaca toga suda i to: Melihe Bahtijarević Pekić, kao predsjednice vijeća, te Nataše Babić, kao suca izvjestitelja i Dolores Peruško, kao člana vijeća, u pravnoj stvari tužitelja-protutuženika Č. P. iz P., zastupanog po punomoćnicima M. K., R. M. B., L. M., I. K. i S. P., odvjetnicima iz P., protiv tuženika- protutužitelja G. P. iz P., radi isplate, te u pravnoj stvari protutužitelja G. P., protiv protutuženika Č. P., radi utvrđenja prava vlasništva, odlučujući o žalbi tužitelja-protutuženika protiv presude Općinskog suda u Puli-Pola posl.br. P-415/10-115 od 04. prosinca 2012. godine, na sjednici vijeća 7.travnja 2014.
+
+p r e s u d i o j e
+
+Odbija se žalba tužitelja, protutuženika, Č. P., te se potvrđuje presuda Općinskog suda u Puli-Pola posl.br. P-415/10-115 od 04. prosinca 2012. godine.
+
+Obrazloženje
+
+Prvostupanjskom presudom odbijen je tužbeni zahtjev tužitelja kojim je od tuženika tražio isplatu 749.700,00 kuna sa zakonskom zateznom kamatom, kako je navedeno u st. I. izreke prvostupanjske presude, dok je u st. II.toč.1 izreke prvostupanjske presude prihvaćen protutužbeni zahtjev tuženika-protutužitelja G. P. kojim je utvrđeno da su u ½ dijela k.č.br. zgr. 99 k.o. P. i kč. br. zgr. 98 k.o. P. u ½ dijela u suvlasništvu L. R. i L. M., tada upisane u zk.ul.br. 62 k.o. P., a koje su iste stekle nakon smrti ostaviteljice L. C. rođ. S. umrle 1956. godine, a koje su upisane temeljem rješenja o nasljeđivanju O-304/58 od 08.10.1958. godine od ostaviteljice L. C., nacionalizirane stupanjem na snagu Zakona o nacionalizaciji najamnih zgrada i građevinskog zemljišta 26.12.1958. godine, te su time stekle status društvenog vlasništva, sa pravom korištenja O.P.
+
+Nadalje, st. II.toč.2 izreke presude utvrđeno je da su ništavi upisi u zemljišnim knjigama, sve kako je navedeno u tom dijelu presude, pa se nalaže brisanje zemljišnoknjižnih upisa navedenih u tom stavku uz istovremeni upis prava korištenja, upravljanja i raspolaganja u korist O. P. u ½ dijela, te upis prava vlasništva u korist G. P. Odlučeno je i o parničnom trošku.
+
+Protiv navedene prvostupanjske presude tužitelj-protutuženik Č. P., (dalje tužitelj) podnio je pravovremenu žalbu zbog bitne povrede odredaba parničnog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja, te pogrešne primjene materijalnog prava. N. da prvostupanjska presuda ima više procesnih i materijalnopravnih nedostataka. To stoga što se presudom odlučuje o pravima osoba koje uopće nisu stranke ovog postupka, univerzalnih pravnih sljednika L. R. i L. M., odnosno tužiteljevog pravnog prednika G. S.. Tuženik je podnio protutužbu kao brisovnu tužbu 08. ožujka 2006. godine. Takvom tužbom mogu se štititi samo već upisana knjižna prava. Tuženik tek protutužbom zahtjeva zemljišnoknjižni upis prava korištenja, upravljanja i raspolaganja bivše O. P., odnosno svog prava suvlasništva, te je tek u završnici ovog parničnog postupka dostavio u spis rješenje Narodnooslobodilačkog odbora O. P. od 9. prosinca 1959. godine, što ne daje tuženiku pravo za pobijanje ranijih upisa. Tužitelj je bio savjesni stjecatelj predmetnih nekretnina, koje je valjano kupio temeljem ugovora o prodaji od upisanog zemljišnoknjižnog vlasnika, koji je svoje pravo suvlasništva stekao nasljeđivanjem od pok. R. L., a čije je pravo suvlasništva, umjesto ranijeg prava korištenja upisano temeljem rješenja Z-968/99 od 05. ožujka 1999. godine. Tim rješenjem je istovremeno upisano pravo suvlasništva G. P. na drugoj polovini predmetnih nekretnina. Tuženik se nije žalio na to rješenje, a već tada je trebao reagirati žalbom odnosno brisovnom tužbom, ukoliko je smatrao da je povrijeđen u knjižnom pravu. Za podnošenje brisovne tužbe nastupila je zastara. Žalitelj kupnjom predmetnih nekretnina nije nesavjestan zemljišnoknjižni stjecatelj jer nije znao, niti je iz okolnosti slučaja mogao znati za nevaljanost prednikove uknjižbe, koja je izvršena temeljem rješenja o nasljeđivanju. Žalitelj ukazuje da se ovdje osnažuje nepravda učinjena nacionalizacijom, a djelomično ispravljena Zakonom o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine. Međutim, kako na navedenim nekretninama nije bila upisana nacionalizacija, već su bili upisani pravni prednici žalitelja, isti nisu niti mogli podnijeti zahtjev za naknadu temeljem tog Zakona, a niti to tužitelj može učiniti danas. Prvostupanjski sud aktu nacionalizacije, po Zakonu o nacionalizaciji najamnih zgrada i građevnog zemljišta daje posebnu pravnu snagu, tako da utvrđuje ništavim sve događaje koji su se događali u posljednjih 50 godina, da bi na kraju danas tužitelju oduzeo pravo vlasništva umjesto da presuda ima isti učinak koji predviđa i Zakon o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine, odnosno da se ispravi povijesna nepravda učinjena na štetu privatnog vlasništva. Stoga je žalbeni prijedlog da se pobijana presuda preinači i prihvati tužbeni zahtjev, a protutužbeni zahtjev odbije kao neosnovan, odnosno podredno ukine i predmet vrati sudu na ponovno suđenje uz naknadu troška prvostupanjskog postupka i troška žalbe.
+
+Sa žalbom tužitelja postupljeno je sukladno odredbi čl. 359. Zakona o parničnom postupku.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba tužitelja nije osnovana.
+
+Prvostupanjski sud je odbio tužbeni zahtjev tužitelja kojim je tražio isplatu naknade za gospodarenje suvlasničkim dijelom nekretnina upisanih u suvlasništvo žalitelja iz razloga što je prihvatio protutužbeni zahtjev tuženika G. P. i istog utvrdio suvlasnikom predmetnih nekretnina i u drugoj polovici suvlasničkog dijela, onog na kojem je upisan tužitelj. Takva odluka prvostupanjskog suda je pravilna i zakonita i nije dovedena u pitanje žalbenim navodima žalitelja.
+
+Neosnovano žalitelj kao žalbeni razlog ističe bitnu povredu odredaba parničnog postupka, jer niti jedna povreda postupka na koju ovaj sud drugog stupnja pazi po službenoj dužnosti nije počinjena, a niti žalitelj konkretno ističe koja bi to povreda postupka bila počinjena.
+
+Žalitelj u ovoj fazi postupka više ne osporava činjenicu da su predmetne nekretnine bile nacionalizirane temeljem Zakona o nacionalizaciji najamnih zgrada i građevinskog zemljišta, te se ne osporava da su pravni prednici tužitelja nacionalizacijom izgubili pravo privatnog vlasništva po samom Zakonu, dakle neovisno o donošenju posebnog rješenja i upisa nacionalizacije u zemljišne knjige. Međutim u toku postupka je tuženik i dostavio u spis rješenje Narodnog odbora O. P. od 09.12.1959. godine, koje je deklaratorno i iz kojeg je utvrđeno da su predmetne nekretnine nacionalizacijom postale društveno vlasništvo. Ono što žalitelj ističe je da tuženik G. P. nije mogao podnijeti brisovnu tužbu jer nikada nije bio upisan kao zemljišno-knjižni vlasnik predmetnih nekretnina.Taj žalbeni navod je osnovan jer se brisovnom tužbom štite povrijeđena knjižna prava osoba koje su bile upisane u zemljišnu knjigu, a tuženik to nije bio, jer je bilo upisano društveno vlasništvo, bez navođenja korisnika. (čl. 129 Zakona o zemljišnim knjigama).
+
+Međutim karakter tužbe definira njen tužbeni zahtjev, a u istom tuženik traži utvrđenje ništavim upisa tužitelja i njegovih pravnih prednika, te upis prava vlasništva tuženika. Dakle, radi se o tužbi na utvrđenje ništavosti i utvrđenje prava vlasništva, a ne o brisovnoj tužbi, te je neosnovan i žalbeni navod žalitelja o zastari predmetne tužbe, jer iste nisu vezane uz rok i ne zastarijevaju.
+
+Tužbeni zahtjev tuženika osnovan je s obzirom na čl. 130.st.1 Zakona o vlasništvu i drugim stvarnim pravima, koji propisuje da tko stekne pravo vlasništva temeljem zakona, ovlašten je to pravo upisati u zemljišne knjige. Zahtjev na utvrđenje ništavim upisa prava vlasništva osnovan je, jer stjecanje prava vlasništva na tim nekretninama bilo je protivno prinudnim propisima, čl. 6. Zakona o nacionalizaciji najamnih zgrada i građevinskog zemljišta (Sl.list FNRJ 52/58) koji je propisivao zabranu prometa i nasljeđivanja nacionaliziranih nekretnina.
+
+Neosnovan je žalbeni navod da se pobijanom presudom odlučivalo o pravima osoba koje nisu uopće bile stranke postupka, jer te osobe više nemaju nikakvih prava na predmetnim nekretninama, a brisanje upisa tih osoba, pravnih prednika tužitelja, izvršeno je radi ukidanja posljedica ništavih upisa.
+
+Žalitelj ističe da je savjesni stjecatelj predmetnih nekretnina, jer je iste kupio od pravnog prednika, također savjesnog stjecaoca. Čl. 130.st.2. Zakona o vlasništvu i drugim stvarnim pravima propisano je da se vlasništvo nekretnine stečene na temelju zakona ne može suprotstaviti pravu onoga tko, postupajući s povjerenjem u zemljišne knjige, u dobroj vjeri je upisao svoje pravo na nekretnini dok još pravo koje je bilo stečeno temeljem zakona nije bilo upisano.
+
+Tužitelja ne štiti načelo zaštite povjerenja u istinitost i potpunost zemljišnih knjiga, jer je ono suspendirano čl. 388. st. 5. Zakona o vlasništvu i drugim stvarnim pravima, a i s obzirom na podatke iz zemljišne knjige, gdje je kao kultura upisano neplodno, parkiralište i neplodno, cesta, tužitelj je morao i mogao znati, odnosno barem posumnjati da se ne radi o nekretninama koje mogu biti u pravnom prometu, jer je tužitelj sa prebivalištem u Puli, pa s obzirom na namjenu tih nekretnina, trebao je posumnjati u to da je njegov pravni prednik, prodavatelj, vlasnik nekretnina koje u naravi predstavljaju javne površine, cestu i parkiralište u samom centru grada.
+
+Žalitelj se poziva i na Zakon o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine, međutim nije žalitelj taj kojem su navedene nekretnine nacionalizirane, a eventualna problematika povrata takve imovine, koja nije kao nacionalizirana upisana u zemljišne knjige, nije predmet odluke o ovom tužbenom i protutužbenom zahtjevu, a o tome se uostalom rješava u upravnom postupku.
+
+Iz navedenog razloga, kako prvostupanjski sud nije počinio niti jednu bitnu povredu postupka, te kako je činjenično stanje nesporno, a i pravilnom primjenom materijalnog prava prvostupanjsku presudu valjalo je potvrditi, to je temeljem čl. 368 st. 2. Zakona o parničnom postupku presuđeno kao u izreci ove presude.
+
+U Puli-Pola, 7.travanj 2014.
+
+Predsjednica vijeća
+
+Meliha Bahtijarević-Pekić,v.r.
