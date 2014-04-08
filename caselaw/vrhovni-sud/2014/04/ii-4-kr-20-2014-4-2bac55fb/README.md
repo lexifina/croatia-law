@@ -1,0 +1,12 @@
+# II-4 Kr-20/2014-4, Vrhovni sud Republike Hrvatske, 8.4.2014.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2bac55fb-64bb-45d4-8bc6-4207b87323f8
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2014-04-08
+- Publication date on source: 2014-04-25
+- ECLI: ECLI:HR:VSRH:2014:3302
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II-4 Kr upisnik (postupak prenošenja nadležnosti i rješavanje sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
