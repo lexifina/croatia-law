@@ -1,0 +1,103 @@
+Poslovni broj: Gžnš-367/2013
+
+Republika Hrvatska
+
+Županijski sud u Splitu
+
+Split, Gundulićeva 29a
+
+Poslovni broj: Gžnš-367/2013
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Splitu, po sucu tog suda Vicku Prančiću, kao sucu pojedincu, u pravnoj tužitelja A. V. iz S., koga zastupaju punomoćnici V. L. i Ž. V., odvjetnici u S., protiv tuženika: 1. I. V., 2. S. V. i 3. A. V., svi iz S., koje zastupa punomoćnik E. D., odvjetnik u S., radi naknade štete, odlučujući o žalbama tužitelja i tuženika protiv presude Općinskog suda u Splitu posl. br. P2-10825/09 od 6. rujna 2013., 15. svibnja 2014.,
+
+p r e s u d i o j e
+
+I. Odbija se žalba tuženika I. V., S. V. i A. V. kao neosnovana i potvrđuje presuda Općinskog suda u Splitu posl. br. P2-10825/09 od 6. rujna 2013. u pobijanom dijelu kojim je prihvaćen tužbeni zahtjev za isplatu iznosa od 7.000,00 kuna s pripadajućim zateznim kamatama.
+
+II. Djelomično se prihvaća žalba tužitelja te se preinačuje presuda Općinskog suda u Splitu posl. br. P2-10825/09 od 6. rujna 2013. u pobijanom dijelu kojim je odbijen tužbeni zahtjev za isplatu iznosa od 8.000,00 kuna na ime neimovinske štete i u tom dijelu sudi:
+
+Nalaže se tuženicima I. V., S. V. i A. V. da u roku od 15 dana solidarno isplate tužitelju na ime naknade neimovinske štete i daljnji iznos od 5.000,00 kuna sa zateznim kamatama od 29. prosinca 2009. do isplate po stopi koja se određuje za svako polugodište uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena, dok se preostali zahtjev za isplatu iznosa od 3.000,00 kuna sa zateznim kamatama odbija.
+
+III. Nalaže se tuženicima I. V., S. V. i A. V. da u roku od 15 dana solidarno naknade tužitelju parnični trošak u iznosu od 5.608,43 kuna sa zateznom kamatom po stopi koja se određuje za svako polugodište uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena, koja je na iznos od 4.647,50 kuna teče od 6. rujna 2013. do isplate, a na iznos od 960,93 kuna od 15. svibnja 2014. do isplate.
+
+Obrazloženje
+
+Prvostupanjskom presudom naloženo je tuženicima I. V., S. V. i A. V. da solidarno isplate tužitelju iznos od 7.000,00 kuna sa zakonskom zateznom kamatom od 29. prosinca 2009. do isplate po stopi koja se određuje za svako polugodište uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena, dok je preostali zahtjev za isplatu iznosa od 9.000,00 kuna sa zateznim kamatama odbijen. Odlukom o troškovima postupka naloženo je tuženicima da solidarno naknade tužitelju parnični trošak u iznosu od 4.189,70 kuna sa zateznim kamatama od presuđenja do isplate po stopi koja se određuje za svako polugodište uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena.
+
+Protiv navedene presude tužitelj i tuženici su podnijeli žalbu.
+
+Tužitelj pobija presudu u dijelu kojim je odbijen tužbeni zahtjev za naknadu neimovinske štete u iznosu od 8.000,00 kuna zbog svih žalbenih razloga iz članka 353. stavka 1. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99,88/01, 117/03, 88/05, 2/07,84/08, 96/08, 123/08,57/11, 148/11, 25/13 i 28/13- u daljnjem tekstu: ZPP) s prijedlogom da se presuda u pobijanom dijelu preinači na način da se tužitelju na ime naknade neimovinske štete dosudi i daljnji iznos od 8.000,00 kuna sa zateznim kamatama od 29. prosinca 2009. do isplate te ukupni parnični trošak prema priloženom troškovniku a uz to i trošak za sastavljanje žalbe i za sudsku pristojbu za žalbu, podredno ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+Tuženici pobijaju presudu u dijelu kojim je prihvaćen tužbeni zahtjev u pogledu glavne stvari i sporednih traženja – kamata i troškova postupka, također zbog svih žalbenih razloga iz članka 353. stavka 1. ZPP-a s prijedlogom da se presuda u pobijanom dijelu preinači tako da se u cijelosti odbije tužbeni zahtjev, a tužitelja obveže na snašanje parničnog troška, podredno ukine i predmet vrati prvostupanjskom sudu na ponovno odlučivanje i raspravljanje. Zahtijevaju naknadu troškova za sastavljanje žalbe i za sudsku pristojbu za žalbu u ukupnom iznosu od 2.918,75 kuna.
+
+Odgovori na žalbe nisu podneseni.
+
+Žalba tužitelja je djelomično osnovana.
+
+Žalba tuženika je neosnovana.
+
+Suprotno žalbenim navodima tužitelja u postupku pred prvostupanjskim sudom nije ostvarena bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP- a jer presuda nema nedostataka zbog kojih se ne može ispitati. Pobijana presuda sadrži jasne i razumljive razloge o svim pravno odlučnim činjenicama za ovaj spor, te ne postoji proturječje o odlučnim činjenicama između onoga što se u razlozima presude navodi u sadržaju isprava ili zapisnika o iskazima danim u postupku i samih tih isprava ili zapisnika. Ocjena svih provedenih dokaza izvršena je na način propisan člankom 8. ZPP-a, pri čemu je sva svoja stečena uvjerenja prvostupanjski sud opravdao opširnim, uvjerljivim i nadasve logičnim razlozima. Druga je stvar što tužitelj ne prihvaća razloge prvostupanjskog suda glede utvrđenih okolnosti koje su od značenja za odluku o visini štete i iznosi svoje drukčije viđenje ocjene provedenih dokaza. Time, međutim, nije ostvarena bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP-a.
+
+Tuženici su u žalbi naveli da pobijaju prvostupanjsku presudu i zbog bitne povrede odredaba parničnog postupka, ali u žalbi ni sadržajno ni oznakom zakonskog članka nisu pobliže odredili ni obrazložili koju bitnu povredu odredaba parničnog postupka je počinio prvostupanjski sud.
+
+Ispitivanjem pak pobijane presude, sukladno odredbi članka 365. stavka 2. ZPP-a, nisu utvrđene postupovne povrede iz članka 354. stavka 2. točke 2., 4., 8., 9., 13. i 14. ZPP-a, na koje ovaj drugostupanjski sud pazi po službenoj dužnosti.
+
+Suprotno žalbenim navodima tužitelja i tuženika, prvostupanjski je sud u provedenom postupku pravilno i potpuno utvrdio sve pravno odlučne činjenice za donošenje zakonite i pravilne odluke u ovom sporu.
+
+Predmet spora u ovom stadiju postupka je zahtjev tužitelja da mu tuženik A. V. (dalje: trećetuženik) kao štetnik, a tuženici I. V. i S. V. (dalje: prvotuženik i drugotuženica) kao roditelji trećetuženika naknade neimovinsku štetu zbog povrede prava osobnosti na tjelesno zdravlje koju je pretrpio u vezi sa zadobivenim ozljedama koje mu je nanio trećetuženik. Prvostupanjski je sud na temelju provedenih dokaza i njihove valjane ocjene pravilno utvrdio da je trećetuženik, koji je rođen …, dana 12. rujna 2008. ispred Prometno-tehničke škole u S. fizički napao tužitelja i udario ga nekoliko puta šakom u glavu te mu nanio tjelesne ozljede po glavi. Utvrđeno je da tužitelj tada nije fizički napao trećetuženika, nego je trećetuženik sa svojim prijateljima došao tražiti tužitelja ispred tužiteljeve škole s namjerom da se s njim obračuna u vezi s prethodnim sukobom koji su oni kao igrači suparničkih momčadi imali tijekom odigravanja utakmice između NK H. za koji je igrao trećetuženik, i NK P. za koji je igrao tužitelj, otprilike tjedan dana prije štetnog događaja i da tužitelj nije pridonio nastanku štetnog događaja. Nije sporno da je drugotuženik kao gledatelj bio na utakmici koja se odigravala između NK H. i NK P. i da je vidio da je njegov sin koji je u igru ušao zadnjih 20 minuta, "nabrijan" da pokaže što zna, faulirao tužitelja i da je među njima došlo do koškanja.
+
+U postupku je također utvrđeno da su unutar obitelji tuženika vladali skladni i harmonični odnosi te da je trećetuženik imao nizak prag tolerancije na sukobe s nekim izvan obitelji i da je sve svoje stvari držao za sebe s namjerom da ih rješava bez roditelja, koji su za štetni događaj saznali naknadno ne pridajući tome potrebnu važnost.
+
+Navedena odlučna utvrđenja prvostupanjskog suda su u skladu sa sadržajem provedenih dokaza u postupku, koje je prvostupanjski sud kritički analizirao i savjesno ocijenio, i to kako svaki posebno tako i u međusobnoj povezanosti, te je određeno i iscrpno izložio koje činjenice i iz kojih razloga uzima dokazanim ili nedokazanim te zbog čega vjeruje iskazu tužitelja te je na temelju takve ocjene izveo pravilan zaključak da je upravo trećetuženik navedene prigode zadao tjelesne ozljede tužitelju. Za navedena utvrđenja i pravni zaključak prvostupanjski je sud u obrazloženju presude naveo jasne i valjane razloge koje tuženici svojim žalbenim navodima nisu doveli u sumnju, pa zbog toga ta utvrđenja u cijelosti prihvaća i ovaj drugostupanjski sud.
+
+S obzirom na navedena činjenična utvrđenja pravilno je prvostupanjski sud primijenio materijalno pravo kada je ocijenio da su tuženici odgovorni za nastalu štetu tužitelju.
+
+Naime, trećetuženik, koji je u vrijeme nastanka štetnog događaja bio maloljetan, odgovara za štetu primjenom članka 1051. stavka 3. Zakona o obveznim odnosima ("Narodne novine", broj 35/05 i 41/08 – u daljnjem tekstu: ZOO) prema općim pravilima o odgovornosti za štetu, dakle, prema odredbi članka 1045. stavka 1. ZOO-a, kojom je propisano da onaj tko drugome prouzroči štetu dužan je naknaditi je ako ne dokaže da je šteta nastala bez njegove krivnje.
+
+Neosnovano tuženici ističu prigovor da je i tužitelj i svojim ponašanjem pridonio nastanku štete jer činjenično stanje utvrđeno u provedenom postupku u pogledu tijeka događanja ispred Prometno-tehničke škole, gdje je došlo do ozljeđivanja tužitelja, isključuje osnovanost navedenog prigovora. Tužitelj, naime, svojim ponašanjem ni verbalno ni fizički nije pridonio nastanku štetnog događaja. Okolnost da je nekoliko dana prije na utakmici došlo do konflikta između tužitelja i trećetuženika ne može se smatrati tužiteljevim doprinosom nastanku štete.
+
+Neosnovano prvotuženik i drugotuženica osporavaju pravilnost zaključka prvostupanjskog suda da u konkretnom slučaju postoji i njihova odgovornost za štetu nastalu tužitelju.
+
+Prema odredbi članka 1056. stavka 4. ZOO-a roditelji odgovaraju za štetu što je prouzroči drugom njihovo maloljetno dijete koje je navršilo sedam godina života, osim ako dokažu da je šteta nastala bez njihove krivnje. Dakle, roditelji odgovaraju po kriteriju presumirane krivnje, što znači da je na njima teret dokaza, e da bi se oslobodili odgovornosti za štetu, da je šteta nastala bez njihove krivnje. Pojam krivnje je vezan za standard pažnje.
+
+Prema odredbi članka 63. stavka 1. Ustava Republike Hrvatske ("Narodne novine", broj 56/90, 135/97, 113/00, 28/01, 76/10 i 5/14) roditelji su dužni odgajati, uzdržavati i školovati djecu te imaju pravo i slobodu da samostalno odlučuju o odgoju djece, dok je stavkom 2. istog članka propisano da su roditelji odgovorni osigurati pravo djetetu na potpun i skladan razvoj njegove osobnosti. Prema odredbi članka 93. stavka 1. Obiteljskog zakona ("Narodne novine", broj 116/03, 17/04, 136/04, 107/07, 57/11, 61/11 i 25/13 – u daljnjem tekstu: ObZ) roditelji imaju dužnost i pravo odgajati dijete kao slobodnu, humanu, domoljubnu, moralnu, marljivu, osjećajnu i odgovornu osobu, poštujući načela ravnopravnosti spolova, kako bi bila pripremljena za skladan obiteljski i društveni život s pozitivnim odnosom prema prirodi. Odgoj djeteta mora biti u skladu s njegovom dobi i zrelosti te s pravom djeteta na slobodu savjesti, vjerskog i drugog uvjerenja (stavak 2. članka 93. ObZ-a). U odredbi članka 93. stavka 1. ObZ-a prepoznaje se društvena uloga roditeljskog odgoja jer roditelji odgajajući svoje dijete postižu dvojake učinke – razvijanje osobnosti djeteta (društvena potreba individualizacije) i uvođenje djeteta u svijet odraslih (potreba socijalizacije).
+
+U kontekstu odredbe članka 1056. stavka 4. ZOO-a koja uređuje odgovornost roditelja za štetu koju prouzroči njihovo maloljetno dijete koje je navršilo sedam godina života poseban naglasak zaslužuju one smjernice odgoja iz članka 93. stavka 1. ObZ-a prema kojima roditelj treba odgajati dijete kao "slobodnu, humanu, moralnu, marljivu, osjećajnu i odgovornu osobu" što znači da mu trebaju ukazati na razliku između dopuštenoga i nedopuštenoga, dobroga i lošeg, poželjnog i nepoželjnog ponašanja u društvu. Svrha odgoja je da se dijete pripremi za društveni život u kojemu će ono kad postane odrastao čovjek sa stajališta odštetnog prava imati razuman i odgovoran odnos prema svih ljudskim ponašanjima čija posljedica može biti nastanak štete. U tom smislu roditelji su dužni ne samo skrbiti o odgoju djeteta, nego i voditi nadzor nad djetetovim ponašanjem. Okvir potrebnog i dužnoga nadzora roditelja nad ponašanjem djeteta određuje se prema dobi, osobinama i karakteru djeteta, kao i po predvidljivosti djetetova štetnog ponašanja. Je li roditelj udovoljio svojoj dužnosti nadzora prosuđuje se po tome je li on učinio ono što bi razboriti roditelj prema razumnim očekivanjima u konkretnoj situaciji morao poduzeti radi sprječavanja štete koju njegovo dijete može prouzročiti trećim osobama.
+
+Prvostupanjski je sud valjano ocijenio da prvotuženik i drugotuženica tijekom postupka nisu dokazali da je štete nastala bez njihove krivnje. Naime, okolnost da prvotuženik i drugotuženica kao roditelji nisu odgojno zapustili prvotuženika, kako to proizlazi iz Sinteze nalaza i mišljenja stručnog tima Centra, ne znači da oni nisu odgovorni za štetu koju je nanio trećetuženik. Odgovornost roditelja za štetu koju je prouzročilo njihovo maloljetno dijete postoji, kako je prethodno obrazloženo, ne samo onda kada su zanemarili obvezu skrbi i odgoja djeteta, nego i onda kada nisu u dovoljnoj mjeri vodili nadzor nad djetetom, tj. kad su propustili sva ona nastojanja i mjere koje su potrebne da se dijete pouči o pravilnom ponašanju prema ljudima, u društvu i sa prijateljima. Prvotuženik i drugotuženica nisu dokazali da je njihov nadzor nad maloljetnim sinom – trećetuženikom bio pravilan, odnosno da su u okviru roditeljske dužnosti nadzora nad maloljetnim sinom poduzeli potrebne mjere za usmjeravanje njegova ponašanja u situacijama, pa i konfliktnim, koje su morali i mogli očekivati. Iz reakcije drugotuženika neposredno nakon odigrane utakmice usmjerene prema trećetuženiku, tj. da se ne svađa s tužiteljem dade se nedvojbeno zaključiti da je bio svjestan da se njihov sukob može nastaviti, pa i eskalirati i izvan sportskog natjecanja te su kod takvog stanja stvari prvotuženik i drugotuženica kao roditelji trebali pojačati nadzor i poduzeti odgovarajuće mjere kako bi to spriječili, a što su oni očito propustili učiniti. Stoga su i oni odgovorni za nastalu štetu tužitelju.
+
+Odlučujući o visini štete prvostupanjski je sud na temelju provedenih liječničkih vještačenja utvrdio da je u navedenom štetnom događaju tužitelj zadobio kontuzije glave i to u području lica, tjemene regije i lijeve strane brade, te je zadobio i dvije razderno-gnječne rane i to jednu s lijeve strane brade, a drugu u tjemenoj regiji. Tužitelj je bio podvrgnut RTG snimanjima pri čemu na kostima glave i donje čeljusti nisu nađene traumatske promjene. Utvrđeno je da je tužitelj trpio fizičke bolove jakog intenziteta jedan sat, srednjeg intenziteta jedan dan i lakog intenziteta ukupno deset dana po dva sata dnevno, a bolovi su se pojavljivali kod održavanja osobne higijene, pri žvakanju hrane, brijanju i slično. Kod tužitelja su od posljedica zadobivenih ozljeda ostali ožiljci, i to ožiljak na lijevoj strani brade koji se vidi kao svijetli tračak bez dlaka u dužini od 2 cm i ožiljak u tjemenoj regiji smješten više prema sljepoočnoj kosti u kosmatom dijelu glave, što predstavlja naruženost lakog stupnja. Utvrđeno je da zadobivene ozlijede kod tužitelja nisu dovele do trajnog umanjenja životnih aktivnosti. Tužitelj je trpio u trenutku ozljeđivanja primarni strah jakog intenziteta u trajanju 2-3 minute, a zatim se nastavio strah jakog intenziteta koji je mogao potrajati 24 sata, a održavan je mjestom ozljeđivanja (glava) kraćim trpljenjem boli jakog intenziteta i samom činjenicom da je u trenutku ozljeđivanja tužitelj bio u adolescentnoj fazi razvoja. Zatim se nastavio strah srednjeg intenziteta koji je potrajao prvih sedam dana, a uglavnom je obilježen mogućnošću ponovnog susreta ili napada od strane napadača, a nakon toga je trpio strah blagog intenziteta idućih šest tjedana sve do obrade kliničkog psihologa od 10. studenoga 2008.
+
+Tužitelj neosnovano prigovara nalazu i mišljenju vještaka N. B., dr. med., specijalista maksilofacijalne kirurgije, jer je taj vještak vrlo opširno i uvjerljivo dao svoj nalaz i mišljenje pozivajući se na medicinsku dokumentaciju, pri čemu je odgovorio na primjedbe tužitelja iznesene na ročištu na kojemu je vještak dao svoj nalaz i mišljenje, pa je prvostupanjski sud s pravom prihvatio njegov nalaz i mišljenje kao stručan i objektivan te nije imao potrebe za provođenjem drugog vještačenja kako je to predložio tužitelj.
+
+S pravom tužitelj u žalbi ističe da je prvostupanjski sud pogrešno primijenio materijalno pravo kada je ocijenio da pravičnu novčanu naknadu za pretrpljenu neimovinsku štetu čini iznos od 7.000,00 kuna, dok u tom pogledu suprotne tvrdnje tuženika nisu osnovane.
+
+Prema odredbi članka 1100. stavka 1. ZOO-a u slučaju povrede prava osobnosti sud će, ako nađe da to težina povrede i okolnosti slučaja opravdavaju, dosuditi pravičnu novčanu naknadu, nezavisno od naknade imovinske štete, a i kad nje nema. U smislu odredbe članka 1100. stavka 2. ZOO-a sud je dužan pri odlučivanju o visini pravične novčane naknade voditi računa o jačini i trajanju povredom izazvanih fizičkih boli, duševnih boli i straha, cilju kojemu služi ta naknada, ali o tome da se njome ne pogoduje težnjama koje nisu spojive sa njezinom naravi i društvenom svrhom.
+
+Uzimajući u obzir vrstu i težinu ozljeda, a naročito mjesto na kojem je tužitelj zadobio ozljede (udarci u glavu – lice i tjeme) i neugodnosti koje je tužitelj imao u vezi s liječenjem (previjanje i toalete obrađenih razderno-gnječnih rana, RTG snimanje, poteškoće pri žvakanju hrane i dr.), intenzitet i trajanje pretrpljenih fizičkih bolova i straha te duševnih boli zbog naruženosti, po ocjeni ovoga suda, pravična novčana naknada za pretrpljenu neimovinsku štetu je ukupno iznos od 12.000,00 kuna. Stoga je tužitelju na ime naknade neimovinske štete valjalo dosuditi i daljnji iznos od 5.000,00 kuna.
+
+S obzirom na izneseno trebalo je na temelju odredbe članka 368. stavka 1. ZPP-a odbiti žalbu tuženika kao neosnovanu i potvrditi prvostupanjsku presudu u dijelu kojim je prihvaćen tužbeni zahtjev za naknadu štete, a primjenom odredbe članka 373. točke 3. ZPP-a djelomičnim prihvaćanjem žalbe tužitelja preinačiti prvostupanjsku presudu u pobijanom odbijajućem dijelu te odlučiti kao u izreci.
+
+Budući da je prvostupanjska presuda djelomično preinačena, valjalo je na temelju odredbe članka 166. stavka 2. ZPP-a odlučiti o troškovima cijelog postupka.
+
+Uspjeh tužitelja u ovoj parnici, u kojoj su bili sporni osnova i visina tužbenog zahtjeva, iznosi 75%, a tuženika 25%, pa je razmjerno tom uspjehu stranaka odlučeno o troškovima prvostupanjskog postupka.
+
+Troškovi tužitelja u prvostupanjskom postupku za sastavljanje tužbe i zastupanje na ročištima, računajući i porez na dodanu vrijednost te sudsku pristojbu za presudu, iznose 7.062,50 kuna, od čega tužitelju s obzirom na njegov uspjeh u parnici (75%) pripada trošak u iznosu od 5.296,87 kuna. Tom iznosu treba dodati iznos od 1.400,00 kuna na ime troškova vještačenja koji su tužitelju priznati u cijelosti, što onda iznosi 6.696,87 kuna.
+
+Troškovi tuženika u prvostupanjskom postupku za sastavljanje odgovora na tužbu i podneska od 3. lipnja 2013. te za zastupanje na ročištima, računajući i porez na dodanu vrijednost i sudsku pristojbu za odgovor na tužbu, iznose 8.197,50 kuna, od čega tuženicima s obzirom na njihovu uspjeh u parnici (25%) pripada trošak u iznosu od 2.049,37 kuna.
+
+Troškovi tužitelja u drugostupanjskom postupku s obzirom na vrijednost pobijanog dijela (8.000,00 kuna) iznose za sastavljanje žalbe 937,50 kuna i za sudsku pristojbu za žalbu 600,00 kuna, odnosno ukupno 1.537,50 kuna. Kako je tužitelj u drugostupanjskom postupku uspio s 62,5% od ukupnog troška drugostupanjskog postupka mu pripada iznos od 960,93 kuna.
+
+Tuženici nisu u uspjeli sa žalbom pa im ne pripadaju ni troškovi drugostupanjskog postupka.
+
+Kada se prebiju troškovi koji strankama pripadaju s obzirom na njihov uspjeh u parnici, proizlazi da su tuženici dužni naknaditi tužitelju parnični trošak u iznosu od 5.608,43 kuna.
+
+U Splitu 15. svibnja 2014.
+
+Sudac:
+
+Vicko Prančić, v. r.
