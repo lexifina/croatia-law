@@ -1,0 +1,71 @@
+Broj: Revt 138/13-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u Zagrebu u vijeću sastavljenom od sudaca dr. sc. Jadranka Juga predsjednika vijeća, Đure Sesse člana vijeća, Mirjane Magud članice vijeća i sutkinje izvjestiteljice, Željka Šarića člana vijeća i Marine Paulić članice vijeća, u pravnoj stvari tužitelja N. I. A. Z., Švicarska, kojeg zastupa punomoćnik D. Š., odvjetnik u V., protiv tuženika 1. S. m. G. d.o.o. u stečaju iz Ž., kojeg zastupa punomoćnik K. V., odvjetnik u O., i 2. S. d.d. iz Ž., kojeg zastupa punomoćnik R. J., odvjetnik u O., radi pobijanja pravnih radnji i isplate, odlučujući o reviziji tužitelja protiv presude i rješenja Visokog trgovačkog suda Republike Hrvatske broj Pž-2103/09-4 od 7. studenoga 2012., kojom je djelomično potvrđena, a djelomično ukinuta presuda Trgovačkog suda u Osijeku broj P-20/08 od 11. veljače 2009., u sjednici održanoj 18. lipnja 2014.,
+
+p r e s u d i o j e:
+
+I. Revizija tužitelja u dijelu kojim pobija presudu Visokog trgovačkog suda Republike Hrvatske broj Pž-2103/09-4 od 7. studenoga 2012. u toč. I. izreke odbija se kao neosnovana.
+
+II. Odbija se zahtjev drugotuženika za naknadu troška odgovora na reviziju.
+
+r i j e š i o j e:
+
+Revizija tužitelja u dijelu kojim pobija rješenje Visokog trgovačkog suda Republike Hrvatske broj Pž-2103/09-4 od 7. studenoga 2012. u toč. I. izreke odbija se kao neosnovana.
+
+Obrazloženje
+
+Presudom suda prvog stupnja odbijen je kao neosnovan tužbeni zahtjev kojim je tužitelj tražio da se ponište (fak. utvrdi da su bez pravnog učinka prema stečajnoj masi) pravne radnje sklopljene između oba tuženika pobliže navedene u izreci presude, te su sve navedene pravne radnje bez učinka prema prvotuženiku S. m. G. d.o.o. u stečaju i da se drugotuženiku S. d.d. naloži da vrati u stečajnu masu iznose pobliže navedene u izreci presude, kao i tuženicima naloži solidarno naknaditi tužitelju troškove parničnog postupka (toč. I. izreke presude). Istom presudom sud prvog stupnja je naložio tužitelju da prvotuženiku naknadi troškove parničnog postupka 854.000,00 kn, a drugotuženiku 856.500,00 kn (toč. II. izreke presude).
+
+Rješenjem suda prvog stupnja je odbačen zahtjev prvotuženika za osiguranje parničnih troškova u ovoj pravnoj stvari kao nepravodoban.
+
+Presudom suda drugog stupnja odbijena je žalba tužitelja kao neosnovana i potvrđena prvostupanjska presuda u toč. I. izreke u dijelu u kojem je odbijen kao neosnovan tužbeni zahtjev da se ponište pravne radnje sklopljene između tuženika pobliže navedene u toč. I. izreke, te da su sve navedene pravne radnje bez učinka prema S. m. G. d.o.o. u stečaju i da se drugotuženiku naloži vratiti u stečajnu masu iznose pobliže označene u navedenoj točki izreke i u dijelu u kojem je odbijen zahtjev tužitelja za naknadom troška parničnog postupka, te u toč. II. izreke te presude u dijelu u kojem je tužitelju naloženo drugotuženiku S. d.d. naknaditi parnične troškove u iznosu od 856.500,00 kn, a prvotuženiku S. m. G. d.o.o. u stečaju u iznosu od 732.610,00 kn. U točki II. izreke drugostupanjske presude preinačena je prvostupanjska presuda u dijelu u kojem je tužitelju naloženo da prvotuženiku S. m. G. d.o.o. u stečaju naknadi parnične troškove 121.390,00 kn, te je suđeno da se odbija kao neosnovan zahtjev prvotuženika S. m. G. d.o.o. u stečaju za naknadom troška parničnog postupka u iznosu od 121.390,00 kn.
+
+Rješenjem suda drugog stupnja ukinuta je presuda prvostupanjskog suda u toč. I. izreke u dijelu u kojem je odbijen kao neosnovan tužbeni zahtjev tužitelja da se utvrdi da su bez pravnog učinka prema stečajnoj masi pravne radnje sklopljene između tuženika, a pobliže navedene u toč. I. izreke drugostupanjske presude, te da su sve navedene pravne radnje bez učinka prema S. m. G. d.o.o. u stečaju i da se drugotuženiku naloži da vrati u stečajnu masu iznose pobliže navedene u toč. I. drugostupanjskog rješenja i u tom dijelu tužba je odbačena, u toč. II. odbijena je žalba prvotuženika S. m. G. d.o.o. u stečaju kao neosnovana i potvrđeno rješenje prvostupanjskog suda broj P-20/08 od 11. veljače 2009.. Konačno, odbijen je zahtjev drugotuženika S. d.d. Ž. za naknadu troška odgovora na žalbu (toč. III. izreke).
+
+Protiv drugostupanjske presude i drugostupanjskog rješenja u dijelu s kojim nije uspio u postupku, reviziju je podnio tužitelj zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava, s prijedlogom da Vrhovni sud Republike Hrvatske ukine nižestupanjske odluke i predmet vrati sudu prvog stupnja na ponovan postupak. U odgovoru na reviziju drugotuženik je predložio reviziju tužitelja protiv presude i rješenja drugostupanjskog suda odbiti kao neosnovanu. Drugotuženik je popisao trošak odgovora na reviziju.
+
+Revizija nije osnovana.
+
+Tužitelj je u reviziji samo nabrojio bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. u vezi s čl. 8., čl. 219., čl. 300. st. 2. Zakona o parničnom postupku („Narodne novine“, broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08 i 57/11 – dalje: ZPP), te one iz čl. 354. st. 2. toč. 6. i toč. 11. ZPP, kao i čl. 375. st. 1. ZPP, a nije naveo kojim su radnjama sudovi nižeg stupnja učinili te bitne povrede. Revizijski sud ispituje pobijanu presudu samo u granicama razloga određeno navedenih u reviziji (čl. 392. a) st. 1. ZPP). Prema čl. 386. st. 1. ZPP u reviziji stranka treba određeno navesti i obrazložiti razloge zbog kojih je podnosi. Razlozi koji nisu tako obrazloženi neće se uzeti u obzir (čl. 386. st. 2. ZPP). Budući da se tužitelj samo pozvao na navedene odredbe ZPP u kojima je riječ o bitnim povredama odredaba parničnog postupka bez obrazloženja o tome u čemu se one ogledaju, ovaj sud takve razloge nije ovlašten uzeti u obzir.
+
+Relevantne činjenice za ishod ovog spora i nisu sporne, jer ih sam tužitelj navodi u reviziji i na njih se poziva. Naime, tužitelj navodi: a) da je u tužbi koju je podnio 11. rujna 2002. istakao zahtjev za poništenje pravnih radnji (koje su navedene u izreci prvostupanjske i drugostupanjske presude) i da drugotuženik vrati u stečajnu masu primljene iznose, b) da je podneskom od 17. veljače 2003. „preinačio tužbeni zahtjev“ tako što je zatražio poništenje pojedinačno navedenih pravnih radnji, te da su iste bez učinka prema stečajnoj masi i da se naloži drugotuženiku da vrati u stečajnu masu pojedinačno navedene iznose, c) da je podneskom od 10. listopada 2008. „uskladio tužbeni zahtjev“ tako da je zatražio poništenje pojedinačno navedenih pravnih radnji, a fakultativno (eventualno) da se utvrdi da su bez pravnog učinka prema stečajnoj masi i drugotuženiku naloži da u stečajnu masu vrati pojedinačno navedene iznose.
+
+Tužitelj smatra da nije riječ o dva različita tužbena zahtjeva nego samo o jednom tužbenom zahtjevu što ovaj sud jednako, kao i sud drugog stupnja, ne prihvaća. U pitanju su različiti tužbeni zahtjevi. Pobojnost pravnog posla (čl. 111. do 117. Zakona o obveznim odnosima – „Narodne novine“, broj: 53/91, 73/91, 58/93, 111/93, 3/94, 107/95, 7/96, 91/96, 112/99, 129/00 i 88/01 – dalje: ZOO) potpuno je različit pravni institut od pobijanja pravnih radnji stečajnog dužnika (čl. 127. do 144. Stečajnog zakona – „Narodne novine“, broj: 44/96, 29/99 i 129/00 – dalje: SZ). Različite su pretpostavke, osobe koje su aktivno legitimirane, rokovi i tužbeni zahtjevi. Ugovor je pobojan ako ga je sklopila ograničeno sposobna osoba, ako je pri njegovu sklapanju bilo mana u pogledu volje strana, te kad je to zakonom određeno (čl. 111. ZOO). Aktivno je legitimirana samo ugovorna strana u čijem je interesu pobojnost ustanovljena, a tužbom može tražiti da se ugovor poništi (čl. 112. st. 1. ZOO). Pravo zahtijevati poništenje ugovora prestaje istekom roka od jedne godine od saznanja za razdoblje pobojnosti, a u svakom slučaju istekom roka od tri godine od dana sklapanja ugovora (čl. 117. ZOO).
+
+S druge strane pobijanje pravnih radnji stečajnog dužnika po naravi stvari i nije moguće ako nije otvoren stečajni postupak. Pobijanjem se traži utvrđenje da je pravna radnja bez učinka prema stečajnoj masi. Aktivno legitimirani subjekt jest stečajni vjerovnici i stečajni upravitelji u ime stečajnog dužnika. Razlozi za pobijanje ne tiču se valjanosti pravnog posla (mane volje i sl.). Predmet pobijanja su upravo valjani pravni poslovi, a svrha pobijanja je ujednačeno namirenje svih stečajnih vjerovnika. Pretpostavka je da se pravnom radnjom remeti ujednačeno namirenje vjerovnika (čl. 127. st. 1. SZ). Radnje se moraju ticati imovine stečajnog dužnika, moraju biti poduzete u određenom vremenu prije otvaranja stečajnog postupka (a koje je različito ovisno o tome radi li se o kongruentnom namirenju – čl. 128. SZ i inkongruentnom namirenju – čl. 129. SZ, kojom se vjerovnici izravno oštećuju – čl. 130. SZ itd.), te da su u njima stvorene takve posljedice što imaju značaj razloga za pobijanje (oštećenje vjerovnika ili pogodovanje pojedinih vjerovnika).
+
+Prema odredbi čl. 141. st. 5. SZ ako se zahtjev za pobijanje pravne radnje prihvati, pobijana pravna radnja je bez učinka prema stečajnoj masi i protivna je strana dužna vratiti u stečajnu masu sve imovinske koristi na osnovi pobijane radnje. Iz te odredbe proizlazi da tužba kojom se traži pobijanje pravne radnje stečajnog dužnika nužno mora sadržavati zahtjev na utvrđenje da je pobijana pravna radnja „bez učinka prema stečajnoj masi“. Sam tužitelj je naveo da je tužbom od 11. rujna 2002. tražio „poništenje pravnih radnji“. Prva od radnji navedenih u tužbi je „cesija br. 63 od 25. srpnja 1998.“. Dakle, tužitelj je zatražio da sud donese presudu: poništava se cesija broj 63 od 25. srpnja 1998. Takav tužbeni zahtjev nije identičan sa zahtjevom da je ta cesija „bez učinka prema stečajnoj masi“, niti je sud mogao (ili trebao) tužbeni zahtjev kojim se traži poništenje ugovora o cesiji „prepoznati“ kao zahtjev za pobijanje pravne radnje stečajnog dužnika (zahtjev da je cesija bez učinka prema stečajnoj masi).
+
+Pravilno su sudovi odbili tužbeni zahtjev za poništenje u tužbi navedenih pravnih poslova. Neosnovanost tužbenog zahtjeva proizlazi već iz činjenica navedenih u tužbi, jer i sam tužitelj tvrdi da su pravni poslovi čije poništenje traži sklopljeni između tuženika.
+
+Prema odredbi čl. 112. st. 1. ZOO ugovorna strana u čijem je interesu pobojnost ustanovljena može tražiti da se ugovor poništi. Budući je nesporno da tužitelj nije ugovorna strana iz ugovora (pravnih poslova) čije poništenje traži, to nije aktivno legitimiran tražiti poništenje.
+
+Što se tiče zahtjeva koji se odnosi na pobijanje pravnih radnji stečajnog dužnika (na utvrđenje da su radnje navedene u tužbi bez učinka prema stečajnoj masi), pravilno je drugostupanjskim rješenjem tužba u tom dijelu odbačena kao nedopuštena. Prema odredbi čl. 141. st. 2. SZ tužba za pobijanje pravnih radnji može se podnijeti u roku od dvije godine od otvaranja stečajnog postupka, a najkasnije do zaključenja stečajnog postupka. Radi se o prekluzivnom roku, pa istekom roka od dvije godine dolazi do gubitka prava na tužbu, bez obzira što stečajni postupak možda još nije zaključen. Taj procesnopravni prekluzivni rok može biti i kraći od dvije godine, a to će biti u slučaju kada je stečajni postupak zaključen prije isteka roka od dvije godine. Podrazumijeva se da se nakon zaključenja stečajnog postupka tužba ne može podnijeti bez obzira na to što u vrijeme njegovog podnošenja nije istekao rok od dvije godine (zbog toga dio zakonskog teksta „a najkasnije do zaključenja stečajnog postupka“ i nije bio potreban, te je Zakonom o izmjenama i dopunama Stečajnog zakona – „Narodne novine“, broj: 82/06 brisan).
+
+Tužitelj u reviziji posebno naglašava da je u podnesku od 17. veljače 2003. istakao zahtjev da su pravne radnje navedene u tužbi „bez učinka prema stečajnoj masi“, te da je podneskom od 10. listopada 2008. samo uskladio tužbeni zahtjev tako što je zatražio da se pravne radnje ponište, te fakultativno (eventualno) „da se utvrdi da su bez pravnog učinka prema stečajnoj masi“.
+
+Prema ocjeni ovoga suda nije odlučno je li tužitelj zatražio pobijanje pravnih radnji stečajnog dužnika podneskom od 17. veljače 2003. ili tek podneskom od 10. listopada 2008. Odlučno je da takav tužbeni zahtjev nije istaknut u tužbi koja je podnesena 11. rujna 2002. (u tužbi je istaknut samo zahtjev za poništenje pravnih poslova i posljedično tome zahtjev za vraćanje primljenih novčanih svota, ali ne i zahtjev koji bi bio usmjeren na pobijanje pravnih radnji stečajnog dužnika), odnosno u roku propisanom odredbom čl. 141. st. 2. SZ. Prihvaćajući navode tužitelja da je u podnesku od 17. veljače 2003. podnio zahtjev za pobijanje pravnih radnji stečajnog dužnika time što je zatražio da sud pored zahtjeva za poništenje pravnih poslova presudi i da su „bez učinka prema stečajnoj masi“, proizlazi da je zahtjev istaknut nakon isteka prekluzivnog roka od dvije godine. Naime, stečajni postupak je otvoren rješenjem Trgovačkog suda u Osijeku broj St-156/00 od 12. veljače 2001., pa je rok od dvije godine iz čl. 141. st. 2. SZ počeo teći 13. veljače 2001., te je istekao 13. veljače 2003.. Zahtjev za pobijanje pravnih radnji stečajnog dužnika, kako je već navedeno, istaknut je podneskom tužitelja od 17. veljače 2003., dakle, nakon isteka roka od dvije godine.
+
+Obzirom na izloženo, neodlučni su revizijski razlozi kojima se ukazuje na pogrešnu primjenu odredbe čl. 127. (opći uvjeti za pobijanje pravnih radnji) i čl. 131. (posebni uvjeti za pobijanje pravnih radnji).
+
+Navodi revizije kojima se preocjenjuju izvedeni dokazi i prigovara pravilnosti utvrđenog činjeničnog stanja sukladno čl. 385. ZPP nisu razlozi zbog kojih je dopušteno podnijeti reviziju.
+
+Zbog svega navedenog na temelju odredbe čl. 393. ZPP valjalo je reviziju tužitelja protiv drugostupanjske presude odbiti kao neosnovanu (toč. I. izreke).
+
+Odbijen je zahtjev drugotuženika za naknadu troška odgovora na reviziju, jer ta parnična radnja nije bila potrebna - čl. 166. st. 1. u svezi čl. 155. st. 1. ZPP (toč. II. izreke presude).
+
+Na temelju odredbe čl. 393. u svezi čl. 400. st. 3. ZPP odlučeno je kao u izreci rješenja.
+
+U Zagrebu, 18. lipnja 2014.
+
+Predsjednik vijeća:
+
+dr. sc. Jadranko Jug, v.r.
