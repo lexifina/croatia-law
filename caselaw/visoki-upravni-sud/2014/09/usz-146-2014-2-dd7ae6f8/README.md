@@ -1,0 +1,11 @@
+# Usž-146/2014-2, Visoki upravni sud Republike Hrvatske, 24.9.2014.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=dd7ae6f8-829d-4521-9e28-279e5e0fe9e1
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2014-09-24
+- Publication date on source: 2017-09-05
+- Decision type: Odluka
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
