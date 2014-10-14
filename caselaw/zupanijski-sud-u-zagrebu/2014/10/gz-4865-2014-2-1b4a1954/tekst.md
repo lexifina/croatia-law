@@ -1,0 +1,111 @@
+Poslovni broj 25 Gž-4865/14-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, u vijeću sastavljenom od sudaca toga suda Ines Smoljan kao predsjednice vijeća, Ksenije Jakovčević kao suca izvjestitelja i članice vijeća te Dubravke Burcar kao članice vijeća, u pravnoj stvari tužitelja K. Ž. iz Z., kojeg zastupaju punomoćnici I. Ž., odvjetnik u Z. i V. M., odvjetnik iz Odvjetničkog društva "M. i p." j.t.d. u Z., protiv tuženice C. o. d.d. Z., zastupane po punomoćniku J. M., odvjetniku iz Odvjetničkog društva M. i L. u Z., radi utvrđenja ništavosti i isplate, odlučujući o žalbama stranaka protiv presude Općinskog građanskog suda u Zagrebu, poslovni broj P-580/97-224 od 5. ožujka 2014., ispravljene rješenjem istog suda i poslovnog broja od 2. lipnja 2014., u sjednici vijeća održanoj dana 14. listopada 2014.,
+
+p r e s u d i o j e
+
+I Odbija se žalba tužitelja kao neosnovana i potvrđuje presuda Općinskog građanskog suda u Zagrebu poslovni broj P-580/97-224 od 5. ožujka 2014. godine ispravljena rješenjem istog suda i posl. broja od 2. lipnja 2014. pod stavkom I, II i III izreke.
+
+II Odbija se žalba tuženika kao neosnovana i potvrđuje navedena presuda ispravljena rješenjem istog suda i posl. broja od 2. lipnja 2014. u dijelu u kojem tuženik nije uspio sa zahtjevom za naknadom troškova parničnog postupka.
+
+III Odbija se tuženik sa zahtjevom za naknadu troškova u povodu pravnog lijeka.
+
+Obrazloženje
+
+Ispravljenom prvostupanjskom presudom odbijen je tužiteljev zahtjev na utvrđenje da su ništave odredbe čl. 4., 5. i 6. izvansudske nagodbe sklopljene 15. veljače 1999. između stranaka koje glase:
+
+"G. K. Ž. ovim izjavljuje da je, na dan kada C. O. izvrši svoju obvezu iz čl. 3. ove nagodbe, u cijelosti namiren u svim svojim potraživanjima prema C. O., s naslova naknade nematerijalne štete i materijalne štete, sudskih troškova, uključujući sudske pristojbe, troškove vještačenja i zastupanja i s naslova naknade ma kojih drugih troškova. Toga dana prestaje i obveza C. O. na daljnju isplatu rente prema presudi Općinskog suda u Dubrovniku
+
+Na dan kada C. O. izvrši svoju obvezu iz čl. 3. ove nagodbe, g. K. Ž. povući će tužbu i odreći se tužbenog zahtjeva u parničnom postupku koji se pred Općinskim sudom u Zagrebu vodi pod poslovnim brojem P-580/97.
+
+Sklapanjem i izvršenjem ove nagodbe, njezine su ugovorne strane u cijelosti konačno uredile odnose o pitanjima na koja se odnosi, te se obje strane odriču prava pokretanja ma kakvog postupka radi ponovnog ili drugačijeg uređenja tih pitanja".
+
+Odbijen je i zahtjev tužitelja za isplatu iznosa od 2.263.600,08 EUR sa zateznom kamatom na pojedine iznose pobliže navedene u izreci na ime još neisplaćene naknade štete zbog izgubljene zarade u razdoblju od 25. svibnja 1985. do 31. prosinca 2013., kao i na isplatu daljnje rente zbog izgubljene zarade od 1. siječnja 2014. pa nadalje u mjesečnom iznosu od 10.000,00 EUR, najkasnije do svakog 5. u sljedećem mjesecu sa zateznom kamatom od dospijeća pa do isplate kao i zahtjev za naknadu parničnog troška sa zateznom kamatom od presuđenja pa do isplate (st. I izreke). Odbijen je i daljnji tužbeni zahtjev na poništenje navedenih odredaba izvansudske nagodbe sklopljene između stranaka 15. veljače 1999. i na isplatu još neisplaćene naknade štete zbog izgubljene zarade u razdoblju od 25. svibnja 1985. do 31. prosinca 2013. u iznosu od 2.263.600,08 EUR sa zateznom kamatom na pojedine iznose pobliže navedene u izreci, kao i zahtjev za isplatu rente zbog izgubljene zarade od 1. siječnja 2014. pa nadalje u mjesečnom iznosu od 10.000,00 EUR, najkasnije do svakog 5. u sljedećem mjesecu sa zateznom kamatom od dospijeća pa do isplate te zahtjev za naknadu parničnog troška sa zateznom kamatom od presuđenja pa do isplate (st. II izreke), a tužitelju je naloženo naknaditi tuženoj parnični trošak u iznosu od 1.756.875,00 kn sa zateznom kamatom od presuđenja pa do isplate (st. III izreke).
+
+Protiv navedene presude pod stavkom I, II i III izreke žali se tužitelj zbog svih žalbenih razloga iz čl. 353. st. 1. Zakona o parničnom postupku ("Narodne novine", broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11, 25/13 i 28/13-dalje: ZPP). te predlaže žalbu usvojiti dok tuženik pobija odluku o parničnom trošku u dijelu u kojem nije uspio sa svojim zahtjevom zbog pogrešne primjene materijalnog prava i predlaže žalbu usvojiti uz naknadu troška žalbe.
+
+U odgovorima na žalbu stranke međusobno osporavaju iznesene žalbene navode i predlažu žalbe protivne strane odbiti kao neosnovane s time da tuženik potražuje uz trošak žalbe i trošak odgovora na žalbu.
+
+Žalbe stranaka nisu osnovane.
+
+Suprotno tvrdnji žalitelja, sud prvog stupnja je u obrazloženju presude dao jasne i dostatne razloge o odlučnim činjenicama, koji nisu u proturječnosti s izrekom presude niti s onim što se u razlozima presude navodi o sadržaju isprava i samih tih isprava. Ne postoje niti drugi nedostaci zbog kojih pravilnost pobijane odluke ne bi bilo moguće ispitati pa se nije ostvario žalbeni razlog iz čl. 354. st. 2. toč. 11. ZPP, na koju povredu odredaba parničnog postupka ukazuje tužitelj u svojoj žalbi.
+
+Isto tako, nisu pobijanom presudom, a ni postupkom koji joj je prethodio počinjene druge bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. ZPP na koje sud drugog stupnja pazi po službenoj dužnosti na temelju odredbe čl. 365. st. 2. ZPP, a nije se ostvarila niti u žalbi tužitelja označena bitna povreda odredaba parničnog postupka iz odredbe čl. 354. st. 1. u svezi čl. 8. ZPP.
+
+Na te žalbene navode valja odgovoriti da je sud prvog stupnja, u skladu s odredbom čl. 8. ZPP, odlučio koje će činjenice uzeti kao dokazane prema svom uvjerenju, i to prema savjesnoj i brižljivoj ocjeni svakog dokaza zasebno i svih dokaza zajedno, te na temelju rezultata cjelokupnog postupka. Taj sud dao je uvjerljive i logične razloge na osnovu točno kojih određenih dokaza sud uzima za utvrđenu i koju činjenicu, a koju ne i zašto. Polazeći od utvrđenja:
+
+-da je tužitelj, rođen ... u S.., stradao u prometnoj nesreći dana 19. lipnja 1971. u kojoj je teško tjelesno ozlijeđen isključivom krivnjom osiguranika tuženika, kada je, pored ostalih teških tjelesnih ozljeda izgubio vid na jednom oku, zbog kojih je postao trajno nesposoban za obavljanje svog zanimanja-pomorca, trajno su mu uništene mogućnosti daljnjeg razvoja i napredovanja u profesiji pomorskog polivalentnog časnika uslijed čega gubi na svojoj zaradi,
+
+-da je tužitelj u međuvremenu 1992. godine postao španjolski državljanin gdje je još 1982. zasnovao svoju obitelj,
+
+-da je tužitelj u vrijeme ozljeđivanja bio u dobi od 25 godina, zaposlen kao drugi časnik palube sa jednom godinom navigacije kao prvi časnik palube, na neodređeno vrijeme kod njemačkog brodara za sva plovna područja,
+
+-da je pravomoćnom presudom Okružnog suda u Dubrovniku posl. broj P-1/77 od 10. listopada 1977. tužitelju priznato pravo na rentu po osnovi izgubljene zarade počem od 1. listopada 1978. godine pa do 30. rujna 1976. prema zaradi koju bi ostvarivao kao drugi časnik palube na njemačkom brodu, a od 1. listopada 1976. priznato mu je da bi napredovao te mu je dosuđena renta u visini zarade koju ostvaruje prvi časnik palube na domaćem brodu brodarskog poduzeća A. p. u D., koja renta mu je i povećavana i to presudom Općinskog suda u Dubrovniku posl. broj P-130/81 od 17. travnja 1981. koja je preinačena presudom Okružnog suda u Dubrovniku posl. broj Gž-296/81 kao i presudom Općinskog suda u Dubrovniku posl. broj P-829/93 od 3. travnja 1984. kojom mu je dosuđena protuvrijednost deviznog dodatka kojeg osu ostvarivali naši pomorci, po kojim presudama je tuženik uredno postupao i isplaćivao mu dosuđene iznose,
+
+-da je tužitelj 25 svibnja 1985. godine podnio tužbu Osnovnom sudu u Mostaru radi izmjene prethodno navedene pravomoćno dosuđene rente smatrajući da su se u međuvremenu okolnosti promijenile pa da bi, da nije bilo nezgode, ostvario zaradu kao zapovjednik broda duge plovidbe na stranom brodu, koji sud se rješenjem od 21. prosinca 1993. oglasio stvarno i mjesno nenadležnim i predmet ustupio na rješavanje sudu u Republici Hrvatskoj-Općinskom sudu u Dubrovniku, koji sud je taj predmet prema uputi Ministarstva pravosuđa RH trebao vratiti natrag diplomatskim putem sudu koji ga je ustupio budući se nakon 8. listopada 1991. radi o sudovima dviju država, ali predmet nije vraćen već je po prijedlogu tužitelja priklopljen predmetnom spisu,
+
+-da je tužitelj predmetnu tužbu podnio dana 24. veljače 1994. radi povišenja rente od 1. ožujka 1994. pa nadalje kao i radi isplate razlike do stvarne štete zbog izgubljene zarade u razdoblju od 1. siječnja 1985. do 28. veljače 1994. tvrdeći da bi u međuvremenu po redovnom tijeku stvari stekao status i radno mjesto kapetana u njemačkom pomorstvu,
+
+-da su stranke tijekom predmetnog postupka dana 15. veljače 1999. zaključile izvansudsku nagodbu u kojoj je navedeno da istom stranke cjelovito i konačno razrješuju sva sporna pitanja u svezi sa štetnim događajem od 19. lipnja 1971. s naslova nematerijalne i materijalne štete, sudskih i bilo kojih drugih troškova. Tužitelj se obvezao povući predmetnu tužbu i odreći tužbenog zahtjeva, a tužena se obvezala povući tužbu u postupku pred Općinskim sudom u Dubrovniku pod brojem P-307/97 pokrenutom radi ukidanja rente zbog izgubljene zarade tužitelju sa danom 30. travnja 1997. dosuđene pravomoćnim presudama Općinskog suda u Dubrovniku broj P-130/81 i P-829/83
+
+-da je navedenu nagodbu tužitelj potpisao uz prisustvo svog tadašnjeg punomoćnika odvjetnika dr L. V.,
+
+-da je prema sklopljenoj nagodbi tužena isplatila iznos od 1.800.000,00 DEM u roku od 8 dana od dana sklapanja nagodbe i to 1.700.000,00 DEM na devizni račun tužitelja i 100.000,00 DEM na račun punomoćnika tužitelja
+
+-da je tužitelj podneskom od 19. travnja 1999. opozvao podnesak o povlačenju predmetne tužbe i odricanju od tužbenog zahtjeva koji opoziv je prvostupanjski sud u pobijanoj presudi utvrdio valjanim,
+
+-da je tužitelj dana 14. veljače 2000. podnio tužbu radi utvrđenja ništavom sklopljene nagodbe da bi tijekom postupka konačno specificirao tužbeni zahtjev na način da je zatražio da sud utvrdi da su ništave odredbe iz čl. 4,5 i 6 navedene nagodbe podredno na njihovo poništenje, koji spis je prvostupanjski sud spojio na predmetni spis, a konačno postavljenim tužbenim zahtjevom tužitelj je osim navedenog zatražio isplatu razlike do stvarne štete zbog izgubljene zarade u razdoblju od 25. svibnja 1985. pa do 31. prosinca 2013. u iznosu od 2.263.600,08 EUR sa zateznim kamatama na pojedine iznose pobliže navedene u izreci, a od 1. siječnja 2014. pa nadalje rentu zbog izgubljene zarade u mjesečnom iznosu od po 10.000,00 EUR, najkasnije do svakog 5. u sljedećem mjesecu sa pripadajućom zateznom kamatom od dospijeća pa do isplate, sud prvog stupnja je utvrdio da ne postoje razlozi zbog kojih bi sporne odredbe izvansudske nagodbe imale značajke zelenaškog ugovora u smislu odredbe čl. 141. st. 1. Zakona o obveznim odnosima ("Narodne novine", broj: 53/91, 91/92, 112/99, 88/01 i 117/03 – dalje: ZOO) jer nije utvrđeno da bi sklapanjem te nagodbe na strani tuženika bila ostvarena očita nesrazmjerna korist kao jedna od kumulativno i istovremeno propisanih pretpostavki potrebnih za utvrđenje da bi ugovoru tom dijelu bio ništav, pa je tužbeni zahtjev u cijelosti odbio.
+
+Odluku prvostupanjskog suda prihvaća i ovaj sud.
+
+Okolnost da pred inozemnim sudom-Osnovnom sudu u Mostaru već teče parnica između istih stranaka po tužbi od 25. svibnja 1985. godine kojom je tužitelj zatražio izmjenu pravomoćno dosuđene rente u razdoblju od 25. svibnja 1985. godine pa nadalje ne predstavlja zapreku da se u pogledu istog zahtjeva među istim strankama pokrene nova parnica pred sudom u Republici Hrvatskoj pa je utoliko pogrešna ocjena tužene da bi se u konkretnom slučaju radilo o litispendenciji. Prema čl. 80. Zakona o rješavanju sukoba zakona s propisima drugih zemalja u određenim odnosima ("Narodne novine", broj 53/91-dalje ZRSZ) sud u Republici Hrvatskoj prekida postupak jedino ako je u tijeku i prvo pred stranim sudom pokrenut postupak u istoj pravnoj stvari između istih stranaka, ali samo na zahtjev stranke, kakav zahtjev (bar za sada) u konkretnom slučaju nije stavljen.
+
+Međutim, unatoč navedenom, zahtjev tužitelja za naknadu štete u ovom postupku koji se odnosi na razdoblje od 25. svibnja 1985. godine pa do podnošenja predmetne tužbe je pravilno odbijen.
+
+Naime, u smislu odredbe čl. 195. ZOO oštećenik ima mogućnost izabrati način na koji će ostvarivati svoje pravo na naknadu štete: u obliku novčane rente ili sukcesivno utuživati nastalu štetu. Kad se oštećenik opredijelio za novčanu rentu i kad za to postoji pravomoćna presuda, kao u konkretnom slučaju, tada povećanje dosuđene rente može tražiti samo u okviru i na temelju odredbe čl. 196. ZOO-za ubuduće. Pri tom nije od značaja što je tuženica plaćala tužitelju dobrovoljno veći iznos od ranije dosuđenog i ta okolnost ne dovodi tužitelja u povoljniji položaj. Stoga oštećenik kojem je priznato pravo na rentu s naslova izgubljene zarade ne može za proteklo razdoblje tražiti i daljnji iznos na ime nastale razlike između dosuđene rente i zarade koju bi eventualno ostvarivao u međuvremenu, već samo izmjenu postojeće rente za ubuduće odnosno od dana podnošenja tužbe.
+
+Suprotno tvrdnji žalitelja, a s obzirom na naprijed iznijeta utvrđenja, i prema stavu ovog suda drugog stupnja nisu ispunjeni zakonom propisani kumulativni uvjeti da bi se odredbe iz čl. 4,5 i 6 izvansudske nagodbe od 15. veljače 1999. utvrdile ništavim dok odluku prvostupanjskog suda kojom odbija i njegov zahtjev za njihovo poništenje tužitelj žalbom i ne osporava.
+
+Iz sadržaja izvansudske nagodbe proizlazi da stranke suglasno pristupaju sklapanju nagodbe u namjeri cjelovitog i konačnog razrješenja svih međusobnih spornih pitanja u svezi sa štetnim događajem od 19. lipnja 1971. godine i da je u nagodbi navedena svota isplaćena na ime svih potraživanja naknade nematerijalne i materijalne štete kao i svih troškova, kada prestaje obveza tužene na daljnju isplatu rente prema presudi Općinskog suda u Dubrovniku broj P-829/83, a tužitelj se obvezao povući predmetnu tužbu i odreći se tužbenog zahtjeva.
+
+Naime, da bi određeni ugovor, pa i pojedine ugovorne odredbe, bio ništav u smislu čl. 141. ZOO moraju biti kumulativno i istovremeno ispunjeni uvjeti i to s jedne strane da je oštećeni ugovaratelj na sklapanje za sebe nepovoljnog ugovora pristao zbog na njegovoj strani nepovoljnih okolnosti (stanje nužde ili teških materijalnih prilika, nedovoljnog iskustva, lakomislenosti ili zavisnosti) koje su ga prisilile na sklapanje takvog ugovora, a s druge strane da postoji korist koja je u očitom nesrazmjeru s onim što je druga strana dala odnosno između obveza kako bi ih morala ispuniti druga strana i obveze koju je preuzela zelenaškim ugovorom, a pri tom i da je ta druga strana znala o postojanju kod oštećenog ugovaratelja za nepovoljne okolnosti, te da je takvu njegovu situaciju i iskoristila da bi za sebe polučila korist. Teret dokaza o postojanju navedenih činjenica koje određeni ugovor ili ugovorne odredbe čine zelenaškim na onome je tko to tvrdi, a to je u konkretnom slučaju, na tužitelju.
+
+Tužitelj je prilikom potpisivanja nagodbe bio u dobi 54 godine pa se ne može reći da je bio neiskusan i lakomislen već je dapače bio u mogućnosti istu pročitati, tražiti razjašnjenje eventualnih nejasnoća i svojih prava i obveza po istoj odnosno zatražiti vrijeme kako bi se konzultirao s punomoćnikom koji je tada bio prisutan i odgoditi potpisivanje nagodbe radi toga, što nije učinio već je nagodbu dragovoljno vlastoručno potpisao bez ičijeg nagovora ili prisile te potom i preuzeo novac. Osim toga, tužitelj se nije nalazio u radnom ili kakvom drugom zavisnom položaju od tuženika.
+
+Sud prvog stupnja pravilno je ocijenio da ne postoji očiti nesrazmjer između onog što je tužena strana isplatila tužitelju prema izvansudskoj nagodbi od 15. veljače 1999. i između obveza kako ih je ona morala ispuniti u predmetnom postupku po tužbi od 24. veljače 1994. Naime, po ocjeni ovog suda, izvjesno je da bi tužitelj, da nije bilo štetnog događaja, po redovnom tijeku stvari napredovao u svojoj profesionalnoj karijeri do pozicije zapovjednika (kapetana) broda, ali nije izvjesno da bi stekao upravo status i radno mjesto kapetana u njemačkom pomorstvu na brodu duge plovidbe ili na brodu za specijalne terete te da bi ostvarivao plaću radnog mjesta na kojem je utemeljio svoj zahtjev jer su prema njemačkim propisima važećim u utuženom razdoblju do 2006. godine (Pravilnik o minimalnom broju kapetana i brodskih oficira na brodovima nautičke i mašinsko tehničke brodske službe kao i njihova izobrazba i osposobljavanje od 19. kolovoza 1970. i 11. veljače 1985., Uvjerenje o osposobljenosti za kapetana mogli steći samo njemački državljani, a tužitelj u ovom postupku nije dokazao izvjesnost stjecanja njemačkog državljanstva. S druge strane, strani državljani su mogli postati kapetani brodova u vlasništvu njemačke kompanije koji ne plovi pod njemačkom nacionalnom zastavom, ali tužitelj u okviru tih plaća nije postavio svoj tužbeni zahtjev.
+
+Suprotno žalbenim navodima, pitanje njemačkog državljanstva je u konkretnom slučaju odlučno jer sud odlučuje isključivo u granicama postavljenog zahtjeva, koji je tužitelj utemeljio na plaći radnog mjesta kapetana broda u njemačkom pomorstvu (najprije kapetana broda duge plovidbe, a potom kapetana broda za specijalne terete) za koje tužitelj nije dokazao da bi ga po redovnom tijeku stvari stekao, dok iz rezultata provedenog postupka proizlazi da je izvansudskom nagodbom tužitelju renta kapitaliziran na bazi plaće koju bi tužitelj ostvario kao kapetan broda u A. p. D..
+
+Pri tome valja reći da su stranke sklopile nagodbu odnosno ugovor koji po svojoj prirodi sadrži popuštanje obiju ugovornih strana radi okončanja spora i neizvjesnosti.
+
+Budući da tužitelj u žalbi upire da iz rezultata provedenog postupka proizlazi da se tuženik u odnosu na tužitelja koristio stanjem nužde, teškim materijalnim stanjem i zavisnošću tužitelja prema tuženiku, žalitelju valja odgovoriti da na temelju iznesenih činjeničnih utvrđenja proizlazi da navedene nepovoljne okolnosti na strani tužitelja nisu postojale.
+
+Naime, postojanje nužde u smislu rečene odredbe podrazumijeva postojanje takvog stanja u kojem se nalazi neka osoba tako da joj je jedini izlaz iz istog sklopiti za sebe nepovoljan zelenaški ugovor. Tuženik je čitavo vrijeme do sklapanja izvansudske nagodbe uredno isplaćivao tužitelju pravomoćno dosuđenu rentu pa čak dobrovoljno i u većem iznosu od ranije dosuđenog. Tužitelj se samo uopćeno poziva na nuždu kao razlog zbog kojeg je sklopio spornu nagodbu, a da pri tom ne navodi konkretne okolnosti koje bi opravdavale zaključak o njezinu postojanju, već zapravo upire na dugotrajnost postupka i svoje teško materijalno stanje.
+
+Međutim, ni tvrdnje tužitelja o njegovom teškom materijalnom stanju jer je zbog dugotrajnosti ovog postupka bio izložen troškovima putovanja i života u Z. i znatnim troškovima liječenja uz redovite mjesečne prihode po osnovi pravomoćno dosuđene rente nije moguće prihvatiti jer on nije bio osoba bez osnovnih sredstava za život, niti mu je tužena uskraćivala isplatu nespornog dijela naknade.
+
+Stoga, i po ocjeni ovog suda, tužitelj nije dokazao postojanje niti jedne od zakonom propisanih nepovoljnih okolnosti na svojoj strani pa nije ispunjen niti preostali uvjet da je tužena znala za postojanje takvih okolnosti i da je takvu njegovu situaciju iskoristila da bi za sebe polučila korist.
+
+Zbog izloženog, ostala žalbena razlaganja tužitelja su bez realne podloge u sadržaju prikupljene procesne i činjenične građe.
+
+Kako dakle tijekom postupka nije utvrđeno postojanje očitog nesrazmjera između onoga što je tužena strana ugovorila u svoju korist i onoga što je po izvansudskoj nagodbi dala tužitelju, a na strani tužitelja nije postojala niti jedna od nepovoljna okolnost zbog kojih bi odredbe čl. 4., 5 i 6 izvansudske nagodbe imale značenje zelenaškog ugovora, kao ništavog pravnog posla, dok se u smislu odredaba čl. 1089. i 1090. ZOO, stranke mogle valjano nagoditi na način kako je to i učinjeno, sud prvog stupnja je pravilno primijenio materijalno pravo kada je odbio zahtjev tužitelja za utvrđenje ništavosti čl. 4., 5 i 6. sklopljene izvansudske nagodbe. Jednako tako sud prvog stupnja je pravilno primijenio materijalno pravo kada je odbio zahtjev tužitelja na poništenje čl. 4., 5 i 6. sklopljene izvansudske nagodbe. S obzirom da su stranke sklopljenom izvansudskom nagodbom cjelovito i konačno razriješile sva međusobna sporna pitanja u predmetnom postupku i postupku pred Općinskim sudom u Dubrovniku radi ukidanja rente (broj P-829/83) pravilno je prvostupanjski sud odbio zahtjev tužitelja za naknadu pretrpljene štete zbog izgubljene zarade u utuženom razdoblju u iznosu od 2.263.600,08 EUR sa zatraženom zateznom kamatom i zahtjev za daljnje povišenje rente od 1. siječnja 2014. pa nadalje u mjesečnom iznosu od po 10.000,00 EUR.
+
+I odluka prvostupanjskog suda o troškovima postupka pod stavkom III izreke je pravilna i zakonita kako po osnovi tako i po visini pa i toj odluci žalitelj neosnovano prigovara.
+
+Neosnovano tuženik u žalbi osporava odluku o parničnom trošku u dijelu u kojem nije uspio sa svojim zahtjevom za naknadu parničnog troška.
+
+Ovo iz razloga što je prvostupanjski sud pri donošenju te odluke imao u vidu samo potreban parnični trošak stranaka (čl. 155. st. 1. i 2. ZPP) te je naknadu za pojedine parnične radnje utvrdio pravilnom primjenom Tarife o nagradama i naknadi troškova za rad odvjetnika ("Narodne novine", broj: 91/04 i 37/05, 148/09), imajući u vidu specificirane troškove.
+
+Slijedom iznesenog, valjalo je, na temelju odredbe čl. 368. st. 1. ZPP-a odlučiti kao u izreci.
+
+Kako tužena nije uspjela sa podnesenom žalbom, to je temeljem odredbe čl. 166. st. 1. ZPP u svezi čl. 154. st. 1. ZPP odbijen njegov zahtjev za naknadom troška žalbe, dok je zahtjev za naknadu troška odgovora na žalbu odbijen jer taj trošak nije bio potreban (čl. 155. st. 1. ZPP).
+
+U Zagrebu 14. listopada 2014.
+
+Predsjednica vijeća:
+
+Ines Smoljan
