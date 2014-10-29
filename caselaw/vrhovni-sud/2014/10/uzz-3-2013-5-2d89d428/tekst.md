@@ -1,0 +1,69 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Uzz 3/13-5
+
+U IME REPUBLIKE HRVATSKE
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Davorke Lukanović-Ivanišević, predsjednice vijeća, dr. sc. Jadranka Juga člana vijeća, Mirjane Magud članice vijeća, Željka Šarića člana vijeća i Ljiljane Hrastinski Jurčec, članice vijeća i sutkinje izvjestiteljice, u upravnom sporu tužitelja Fonda za naknadu oduzete imovine, Z., protiv rješenja Ministarstva pravosuđa Republike Hrvatske, Uprava za građansko pravo, Klasa:
+
+UP/II-942-01/07-01/469, ur. broj: 514-04-02-03/1-09-2 od 8. svibnja 2008., radi naknade za oduzetu imovinu, odlučujući o zahtjevu za zaštitu zakonitosti Državnog odvjetništva Republike Hrvatske poslovni broj GZ-DO-6/13 od 31. siječnja 2013., protiv presude Visokog Upravnog suda Republike Hrvatske broj Us-10508/2009-11 od 13. rujna 2012., u sjednici održanoj 29. listopada 2014.,
+
+p r e s u d i o j e:
+
+Zahtjev za zaštitu zakonitosti se uvažava te se ukida presuda Visokog upravnog suda Republike Hrvatske poslovni broj Us-10508/11 od 13. rujna 2012. u dijelu kojim je poništeno rješenje Ministarstva pravosuđa Republike Hrvatske, Uprava za građansko pravo, Klasa:
+
+UP/II-942-01/07-01/469, ur. broj: 514-04-02-03/1-09-2 od 8. svibnja 2008., kojim su poništene toč. 11. i 12. izreke te dio točke 18. izreke koji se odnosi na točke 11. i 12. izreke rješenja Ureda državne uprave u Ličko – senjskoj županiji, Službe za prostorno uređenje, zaštitu okoliša, graditeljstvo i imovinskopravne poslove, Ispostava N.; Klasa: UP/I-942- 05/00-01/18, ur. br. 2125-05/3-07-15 od 19. ožujka 2007., i predmet vraća u tom dijelu Visokom upravnom sudu Republike Hrvatske na ponovno suđenje.
+
+Obrazloženje
+
+Drugostupanjskim upravnim rješenjem Ministarstva pravosuđa Republike Hrvatske, Uprava za građansko pravo (dalje u tekstu: drugostupanjsko upravno tijelo), Klasa: UP/II- 942-01/07-01/469, ur. broj: 514-04-02-03/1-09-2 od 8. svibnja 2008., poništene su toč. 11. i 12. izreke te dio točke 18. izreke koji se odnosi na točke 11. i 12. izreke rješenja Ureda državne uprave u Ličko–senjskoj županiji, Službe za prostorno uređenje, zaštitu okoliša, graditeljstvo i imovinskopravne poslove, Ispostava N., Klasa: UP/I-942-05/00-01/18, ur. br. 2125-05/3-07-15 od 19. ožujka 2007. (toč. 1. izreke). Točkom 2. izreke tog drugostupanjskog upravnog rješenja u preostalom su dijelu odbijene su kao neosnovane žalbe H. M. iz Z. (dalje u tekstu: ovlaštenik naknade) i Fonda za naknadu oduzete imovine (dalje u tekstu: tužitelj). Pobijanom presudom Visokog Upravnog suda Republike Hrvatske broj Us-10508/11 od 13. rujna 2012., uvažena je tužba tužitelja i poništeno je drugostupanjsko upravno rješenje Ministarstva pravosuđa Republike Hrvatske u točki 1. izreke (kojim su poništene toč. 11. i 12. izreke te dio točke 18. izreke koji se odnosi na točke 11. i 12. izreke prvostupanjskog upravnog rješenja Ureda državne uprave u Ličko–senjskoj županiji, Službe za prostorno uređenje, zaštitu okoliša, graditeljstvo i imovinskopravne poslove, Ispostava N. (dalje u tekstu: prvostupanjsko upravno tijelo).
+
+Protiv dijela ove presude (koji se odnosi na točku I. izreke drugostupanjskog rješenje - na poništenje točke 11. i 12. izreke te dijela točke 18. izreke prvostupanjskog rješenja) Državno odvjetništvo Republike Hrvatske je podnijelo zahtjev za zaštitu zbog pogrešne primjene materijalnog prava. Predlaže da se zahtjev za zaštitu zakonitosti prihvati i ukine presuda Visokog upravnog suda Republike Hrvatske u pobijanom dijelu i vrati sudu na ponovni postupak, podredno da se presuda u pobijanom dijelu preinači i odbije tužba (u dijelu koji se odnosi na način obračuna visine naknade).
+
+Odgovor na zahtjev za zaštitu zakonitosti je podnesen. U odgovoru na zahtjev za zaštitu zakonitosti tuženik je predložio uvažiti kao osnovan ovaj zahtjev za zaštitu zakonitosti.
+
+Zahtjev za zaštitu zakonitosti je osnovan.
+
+Pobijana je presuda ispitana samo u granicama zahtjeva za zaštitu zakonitosti u smislu odredbe čl. 49. Zakona o upravnim sporovima („Narodne novine“, broj 53/91, 9/92 i 77/92 – dalje: ZUS), koja se na temelju odredbe čl. 90. Zakona o upravnim sporovima ("Narodne novine" broj 20/10) primjenjuje na ovaj spor.
+
+Rješenjem prvostupanjskog upravnog tijela od 19. ožujka 2007., u točkama 11. i 12. izreke rješenja (koje su poništene osporenim rješenjem drugostupanjskog upravnog tijela od 8. svibnja 2008.), utvrđena je naknada za oduzeto poljoprivredno zemljište i to: za zemljište na k.č. broj 1621/1, k.o. N. u iznosu od 4.516,20 kn, a za zemljište na k.č. broj 1621/2, k.o. N. u iznosu 3.626,12 kn.
+
+Iz navedenog prvostupanjskog upravnog rješenja proizlazi da je vrijednost predmetnog poljoprivrednog zemljišta utvrđena po kriterijima propisanim Pravilnikom o mjerilima za utvrđivanje vrijednosti oduzetog poljoprivrednog zemljišta, šuma i šumskog zemljišta („Narodne novine“, broj 18/04 – dalje: Pravilnik iz 2004.), koji je stupio na snagu u veljači 2004. i koji je bio na snazi u vrijeme donošenja prvostupanjskog i drugostupanjskog rješenja. Drugostupanjsko upravno tijelo je odlučujući o žalbi ovlaštenika naknade - H. M. iz Z., uvažilo njegovu žalbu poništilo upravno rješenje prvostupanjskog tijela u odnosu na ove nekretnine (zemljište na k.č. broj 1621/1, k.o. N. i zemljište na k.č. broj 1621/2, k.o. N.) uz obrazloženje da nisu utvrđene odlučne činjenice za ocjenu mogućnosti naturalnog povrata (riječ je o zemljišnim česticama koje se nalaze na rubu građevinskog područja i koje nikad nisu izgrađene, a u posjedu su fizičkih osoba za koje u postupku nije utvrđeno da su vlasnici zemljišta, odnosno imaju li valjanu pravnu osnovu za stjecanje vlasništva).
+
+Visoki upravni sud Republike Hrvatske je pobijanom presudom poništio osporeno drugostupanjsko upravno rješenje u cijelosti, s tim da se u odnosu na dio drugostupanjskog rješenja na koje se odnosi ovaj zahtjev za zaštitu zakonitosti (poništene toč. 11. i 12. izreke te dio točke 18. izreke koji se odnosi na točke 11. i 12. izreke prvostupanjskog rješenja) pozvao na odredbu čl. 37. st. 2. Ustavnog zakona o Ustavnom sudu Republike Hrvatske („Narodne novine“, broj 49/02 – pročišćeni tekst, dalje: Ustavni zakon). Tom je odredbom Ustavnog zakona propisano da će sud u slučaju kada u postupku utvrdi da drugi propis koji bi trebalo primijeniti, odnosno pojedina njegova odredba nije suglasna s Ustavom i zakonom, na konkretan slučaj neposredno primijeniti zakon, a Ustavnom sudu će podnijeti zahtjev za ocjenu suglasnosti spornog propisa, odnosno pojedine njegove odredbe s Ustavom i zakonom.
+
+Naime, Visoki upravni sud smatra da odredba čl. 4. st. 2. Pravilnika o mjerilima za utvrđivanje vrijednosti oduzetog poljoprivrednog zemljišta, šuma i šumskog zemljišta („Narodne novine“, broj 18/04, dalje u tekstu: Pravilnik iz 2004.) nije u suglasju s odredbom čl. 3., 14. st. 2. i čl. 90. st. 4. Ustava Republike Hrvatske („Narodne novine“, broj 85/10 - pročišćeni tekst - dalje: Ustav). U obrazloženju ove ocjene o protivnosti (nesuglasnosti) navedenih odredbi Pravilnika iz 2004. Ustavu Republike, sud navodi kako odredba čl. 4. st. 2. Pravilnika iz 2004. propisuje da će se u postupcima pokrenutim po odredbama Zakona o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine ("Narodne novine" broj 92/96, 39/99, 42/99, 92/99, 43/00, 131/00, 27/01, 65/01, 118/01, 80/02 i 81/02, dalje: Zakon o naknadi), u kojima do dana stupanja na snagu Pravilnika nije doneseno prvostupanjsko rješenje, za izračun visine naknade primijeniti kriteriji iz tog Pravilnika. Međutim, Visoku upravni sud smatra da u ovom slučaju treba primijeniti stari Pravilnik o mjerilima za utvrđivanje vrijednosti oduzetog poljoprivrednog zemljišta, šuma i šumskog zemljišta („Narodne novine“, broj 58/98 i 106/0 - dalje: Pravilnik iz 1998.), kojim je utvrđivanje visine naknade za oduzeto poljoprivredno zemljište regulirano na povoljniji način nego je to učinjeno Pravilnikom iz 2004. Stoga je uvažio tužbu te poništio osporeno rješenje i predmet vratio na ponovni postupak s uputom da u ponovljenom postupku treba primijeniti (stari) Pravilnik iz 1998.
+
+U prilog ovakvom pravnom pristupu Visoki upravni sud se još pozvao na pravno shvaćanje zauzeto na sjednici Imovinskopravnog odjela tog Suda održanoj 15. ožujka 2001. Prema tom shvaćanju se u upravnom postupku primjenjuju podzakonski propisi koji su bili na snazi u vrijeme pokretanja upravnog postupka.
+
+U zahtjevu za zaštitu zakonitosti se, u bitnom, navodi da su upravna tijela u ovom postupku opravdano primijenila Pravilnik iz 2004., jer na to upućuje citirana prijelazna odredba čl. 4. st. 2. tog Pravilnika, odnosno da se u predmetnom slučaju ne može primijeniti Pravilnik iz 1998. (s izmjenama i dopunama iz 2001.) jer on nije bio na snazi u vrijeme donošenja prvostupanjskog upravnog rješenja (19. ožujka 2007.).
+
+Dakle, osnovno pitanje za ocjenu zakonitosti pobijane odluke jest je li odredbom čl. 4. st. 2. Pravilnika iz 2004. propisana retroaktivna primjena tog podzakonskog akta, odnosno li je li moguće primijeniti novi propis (Pravilnik iz 2004.) na situaciju (postupak) koja je započela prije njegovoga stupanja na snagu, ali nije dovršena.
+
+Prema ocjeni ovoga suda, pravni pristup Visokog upravnog suda navedenom pitanju nije pravilan jer je pogrešan zaključak da odredba čl. 4. st. 2. Pravilnika iz 2004. nije suglasna s Ustavom. Stoga je pogrešna i uputa na primjenu Pravilnika iz 1998. (tzv. exceptio illegalitatis), što je pobijanom odlukom učinjeno pozivom na odredbu čl. 37. st. 2. Ustavnog zakona o Ustavnom sudu Republike Hrvatske.
+
+Naime, odredba čl. 90. st. 4. Ustava Republike Hrvatske određuje da zakoni i drugi propisi državnih tijela i tijela koja imaju javne ovlasti ne mogu imati povratno djelovanje, uz iznimku prema kojoj samo pojedine odredbe zakona mogu imati povratno djelovanje ako za to postoje posebno opravdani razlozi.
+
+U smislu navedene odredbe potrebno je prethodno navesti kako, po pravnom shvaćanju ovoga suda, odredba čl. 4. st. 2. Pravilnika iz 2004. ne propisuje retroaktivno djelovanje tog podzakonskog propisa. Naime, da bi uopće moglo biti riječi o retroaktivnoj primjeni odredaba nekog propisa potrebno je da primjena navedene djeluju na neko subjektivno pravo koje je stečeno prije stupanja na snagu novog propisa. Stečena prava su, dakle subjektivna prava nastala (stečena) u prošlom pravnom poretku koji je zamijenjen novim po kojemu ta prava ne bi mogla nastati. U konkretnom slučaja takvih prava ranije nije bilo (nisu nastala) jer se pravo na naknadu stječe tek donošenjem rješenja o naknadi u postupku pokrenutom pred nadležnim upravnim tijelom prema pravilima Zakona o naknadi za oduzetu imovinu. Mjerila za utvrđivanje vrijednosti oduzete imovine (poljoprivredna zemljišta, šume i šumsko zemljište namijenjeno za gradnju), prema odredbi čl. 63. Zakona o naknadi, donosi ministar poljoprivrede, šumarstva i vodnoga gospodarstva.
+
+Dakle, podnošenjem zahtjeva za povrat imovine nastao je (između ovlaštenika naknade H. M. kao stranke u upravnom postupku i upravnog tijela kojemu je zahtjev podnesen) samo odnos u kojemu tužitelj ima pravo zahtijevati da se odluči o njegovom zahtjevu, a upravno tijelo ima obvezu o tom zahtjevu odlučiti. Ovlaštenik naknade podnošenjem zahtjeva nije stekao pravo na odluku točno određenog sadržaja (pravo na naturalni povrat ili naknada u određenoj visini). Upravno tijelo je, u smislu odredbe čl. 4. st. 1. Zakona o općem upravnom postupku („Narodne novine“ broj: 53/91) upravnu stvar dužno riješiti na temelju zakona i drugih propisa, te općih akata ustanova i drugih pravnih osoba koje one donose na temelju javnih ovlasti, pa predmetnoj situaciji slučaju nema određenog stečenog prava na strani podnositelja zahtjeva za povrat imovine koje bi se moglo dovesti u pitanje novim podzakonskim propisom, niti je podnošenjem zahtjeva nastao kakav obveznopravni odnos kod kojeg se prava i obveze stranaka prosuđuju prema materijalno pravnim propisima koji su bili u primjeni u vrijeme nastanka takvog odnosa.
+
+Tome treba dodati kako je pravno shvaćanje o tome da prijelazna odredba čl. 4. st. 2. Pravilnika iz 2004. ne propisuje retroaktivno djelovanje njegovih odredbi i da se taj Pravilnik primjenjuje na buduće slučajeve (u kojima do dana stupanja na snagu Pravilnika nije doneseno prvostupanjsko rješenje), te da navedena odredba Pravilnika nije u suprotnosti s Ustavom Republike Hrvatske, već izraženo u odluci ovoga Vrhovnoga suda Republike Hrvatske (rješenje poslovnog broja Uzz 45/12-6 od 26. studenoga 2012.).
+
+Stoga, po ocjeni ovog suda i suprotno stajalištu Visokog upravnog suda Republike Hrvatske izraženom u pobijanoj presudi, u predmetnoj pravnoj stvari za utvrđivanje visine naknade za oduzeto poljoprivredno zemljište valja primijeniti Pravilnik iz 2004., na što upućuje odredba čl. 4. st. 2. tog Pravilnika. Pri tome se naglašava da Vrhovni sud Republike Hrvatske kod odlučivanja o pravnim lijekovima iz svoje nadležnosti nije vezan pravnim shvaćanjima Visokog upravnog suda.
+
+Zbog pogrešnog pravnog pristupa i ograničavanjem obrazloženja svoje odluke samo na primjenu pravila u vezi s utvrđivanjem visine naknade za oduzeto poljoprivredno zemljište Visoki upravni sud propustio je razmotriti i ocijeniti pravilnost rješenja drugostupanjskog tijela (Ministarstvo pravosuđa, Uprava za građansko pravo) s obzirom na razloge poništenja prvostupanjskog rješenja (zbog toga što nisu utvrđene odlučne činjenice za ocjenu mogućnosti naturalnog povrata), pa utoliko nema mjesta za preinaku pobijane presude.
+
+Slijedom navedenog, valjalo je prihvatiti zahtjev za zaštitu zakonitosti te ukinuti presudu Visokog upravnog suda Republike Hrvatske u pobijanom dijelu i predmet vratiti na ponovno odlučivanje (čl. 50. st. 2. ZUS).
+
+Zagreb, 29. listopada 2014.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v.r.
