@@ -1,0 +1,1 @@
+Revr-1309/2013-2, Vrhovni sud Republike Hrvatske, 18.11.2014.
