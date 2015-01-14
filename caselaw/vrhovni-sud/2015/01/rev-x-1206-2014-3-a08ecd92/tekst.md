@@ -1,0 +1,43 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev-x 1206/14-3
+
+U IME REPUBLIKE HRVATSKE
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, Renate Šantek članice vijeća, Gordane Jalšovečki članice vijeća i sutkinje izvjestiteljice, dr. sc. Ante Perkušića člana vijeća i Željka Pajalića člana vijeća, u pravnoj stvari tužiteljice-protutužene T. P. iz R., koju zastupa punomoćnica G. G., odvjetnica u R., protiv tuženika-protutužitelja I. P. iz K., radi utvrđenja i predaje u posjed, odlučujući o reviziji tuženika-protutužitelja protiv rješenja Županijskog suda u Rijeci poslovni broj Gž-4655/11-2 od 11. ožujka 2014., kojom je potvrđeno rješenje Općinskog suda u Rijeci poslovni broj P- 3494/04 od 15. travnja 2011., u sjednici održanoj 14. siječnja 2015.,
+
+r i j e š i o j e:
+
+Odbacuje se revizija tuženika-protutužitelja kao nedopuštena.
+
+Obrazloženje
+
+Drugostupanjskim rješenjem potvrđeno je prvostupanjsko rješenje kojim je stavljena izvan snage opomena za plaćanje sudske pristojbe na žalbu podnesenu 6. travnja 2011.
+
+Protiv drugostupanjskog rješenja reviziju je podnio tuženik-protutužitelj na temelju odredbe čl. 382. st. 2. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 123/08, 57/11, 25/13, 28/13 - dalje: ZPP). Predlaže da se nižestupanjska rješenja preinače, podredno da se ukinu i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+Odgovor na reviziju nije podnesen.
+
+Revizija nije dopuštena.
+
+Iz sadržaja revizije slijedi da reviziju izjavljuje tuženik-protutužitelj, no u spisu ne prileži potvrda da je tuženik-protutužitelj položio pravosudni ispit.
+
+Temeljem odredbe čl. 91.a ZPP-a reviziju može izjaviti odvjetnik, a slijedom odredbe st. 2. istog čl. iznimno reviziju može izjaviti i sama stranka ili njen opunomoćenik koji nije odvjetnik pod uvjetom da imaju položen pravosudni ispit.
+
+Stranka ili njen opunomoćenik u tom slučaju dužni su uz reviziju dostaviti potvrdu o položenom pravosudnom ispitu u izvorniku ili u preslici iz koje bi bilo vidljivo da stranka odnosno opunomoćenik koji nije odvjetnik imaju položen pravosudni ispit.
+
+Kako tijekom postupka revident nije dostavio potvrdu iz koje bi slijedilo da ima položen pravosudni ispit, niti je takva potvrda dostavljena uz reviziju, revizija je nedopuštena i stoga ju je valjalo temeljem čl. 392.b st. 1. ZPP-a odbaciti.
+
+Zbog svega gore navedenog riješeno je kao u izreci.
+
+Zagreb, 14. siječnja 2015.
+
+Predsjednik vijeća:
+
+Željko Glušić, v. r.
