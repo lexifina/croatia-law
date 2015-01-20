@@ -1,0 +1,12 @@
+# I Kž-732/2014-4, Vrhovni sud Republike Hrvatske, 20.1.2015.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=94ccc80b-8218-434c-aee3-7850cd5f7e07
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2015-01-20
+- Publication date on source: 2015-02-20
+- ECLI: ECLI:HR:VSRH:2015:885
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
