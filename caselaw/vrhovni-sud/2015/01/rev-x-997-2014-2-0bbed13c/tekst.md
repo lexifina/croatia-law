@@ -1,0 +1,57 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev-x 997/14-2
+
+U IME REPUBLIKE HRVATSKE
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Renate Šantek predsjednice vijeća, Gordane Jalšovečki članice vijeća, Damira Kontreca člana vijeća, dr. sc. Ante Perkušića člana vijeća i suca izvjestitelja, te Željka Pajalića člana vijeća, u pravnoj stvari tužitelja „A.“ d.d. P., kojeg zastupa punomoćnica O. M., dipl. iur. kod tužitelja, protiv tuženika: 1. E. K. iz M., 2. Ž. M. iz M., 3. I. Š. iz Š., i 4. Z. L. iz M., koje zastupa punomoćnik D. P., odvjetnik u P., radi utvrđenja i dr., odlučujući o reviziji tužitelja protiv presude Županijskog suda u Puli - Pola broj Gž - 503/14-2 od 12. svibnja 2014., kojom je preinačena presuda Općinskog suda u Puli - Pola broj P - 1654/12-80 od 10. siječnja 2014., u sjednici održanoj 28. siječnja 2015.,
+
+r i j e š i o j e:
+
+Revizija tužitelja odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+Drugostupanjskom presudom prihvaćena je žalba tuženika i preinačena prvostupanjska presuda na način da je odbijen zahtjev tužitelja na utvrđenje da je vlasnik nekretnina označenih kao čest. zem. 1210., 1208/6., 1209/2. i 1209/3. z.u. 1264. k.o. M., čime su tuženici dužni tužitelju priznati to pravo i izdati mu tabularnu ispravu pogodnu za upis prava vlasništva u zemljišne knjige, a tuženica pod 1. ispravu pogodnu za brisanje prava plodouživanja na navedenim nekretninama. Odlukom o troškovima postupka obvezan je tužitelj naknaditi tuženicima iznos od 13.461,72 kune, te trošak žalbe u visini od 2.323,50. kuna.
+
+l. 382.
+
+Protiv drugostupanjske presude tužitelj je podnio reviziju pozivom na odredbe č st. 1. i 2. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13 i 28/13 – dalje: ZPP), s prijedlogom da revizijski sud prihvati reviziju, ukine pobijanu presudu i predmet vrati na ponovno suđenje.
+
+Na reviziju nije odgovoreno.
+
+Revizija je nedopuštena.
+
+Prema odredbi čl. 382. st. 1. ZPP-a, stranke mogu podnijeti reviziju protiv drugostupanjske presude:
+
+- ako vrijednost predmeta spora pobijanog dijela presude prelazi 200.000,00 kuna,
+
+- ako je presuda donesena u sporu o postojanju ugovora o radu, odnosno prestanku radnog odnosa ili radi utvrđenja postojanja radnog odnosa, te
+
+- ako je drugostupanjska presuda donesena prema odredbama čl. 373.a i 373.b ovog Zakona.
+
+Prema st. 2. i 3. citirane odredbe ZPP-a, u slučajevima u kojima stranke ne mogu podnijeti reviziju prema odredbi čl. 382. st. 1. ZPP-a, mogu je podnijeti protiv drugostupanjske presude ako odluka o sporu ovisi o rješenju nekoga materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, u kojem slučaju stranka treba određeno naznačiti pravno pitanje zbog kojeg ju je podnijela uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose, te izložiti razloge zbog kojih smatra da je ono važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni. Dakle, revizija u ovom slučaju treba sadržavati tri elementa, i to određeno navedeno pravno pitanje, da je riječ o pitanju o čijem rješenju ovisi odluka u konkretnom sporu i određeno navedeni razlog zbog kojeg revident smatra da je to pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni. U okolnostima kada u reviziji izostane bilo koji od navedenih elemenata nisu ispunjene pretpostavke za razmatranje osnovanosti revizije. Naime, prema odredbi čl. 392.b ZPP-a revizija se odbacuje kao nedopuštena ako u njoj nije određeno naznačeno pravno pitanje zbog kojega se podnosi uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose, zato što u njoj nisu određeno izloženi razlozi zbog kojih podnositelj smatra da je to pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, te ako pravno pitanje zbog kojega je ona izjavljena nije važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+U konkretnom slučaju vrijednost predmeta spora ne prelazi 200.000,00 kuna pa nije dopuštena revizija iz čl. 382. st. 1. toč. 1. ZPP-a. Isto tako, nije riječ o sporu koji je pokrenuo radnik protiv odluke o postojanju ugovora o radu, odnosno prestanku radnog odnosa ili radi utvrđenja postojanja radnog odnosa (u smislu odredbe čl. 382. st. 1. toč. 2. ZPP-a), dok nisu ispunjene pretpostavke ni odredbe čl. 382. st. 1. toč. 3. ZPP-a (da je drugostupanjska presuda donesena prema odredbama čl. 373.a i 373.b ovog Zakona). U navedenom nisu ispunjene pretpostavke za podnošenje revizije u smislu citirane odredbe čl. 382. st. 1. ZPP-a, pa je temeljem odredbe čl. 392. st. 1. ZPP-a istu valjalo odbaciti.
+
+S druge strane, tužitelj izjavljuje reviziju i temeljem odredbe čl. 382. st. 2. ZPP-a. U izjavljenoj reviziji tužitelj postavlja dva materijalnopravna pitanja: 1. „Da li je tužitelj u konkretnom slučaju imao pravo na stjecanje vlasništva pretvorbom na zemljištu i turističkim bungalovima koji su mu priznati u temeljni kapital, na temelju činjenice da je dokazao izvanknjižno pravo korištenja, upravljanja i raspolaganja?“ i 2. „Da li je tužitelj ispunio uvjet od 10. godina vremena potrebnog za stjecanje vlasništva dosjelosti i da li vrijeme potrebno za dosjedanje uopće teče u odnosu na nasljednike koji nisu mogli postati vlasnici?“ Tužitelj postavlja i postupovnopravno pitanje: „Da li je sud u ovom slučaju, utvrdivši da tužitelj nije dokazao trasu i površinu ceste nepravilno primijenio pravilo o teretu dokazivanja, iako je tijekom postupka tuženik tvrdio da tužitelj ne može steći vlasništvo jer na predmetnim nekretninama postoji cesta?“
+
+Izlažući razloge zbog kojih smatra da su pitanja važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, tužitelj kod prvog materijalnopravnog pitanja navodi da je odluka drugostupanjskog suda utemeljena na shvaćanju koje nije podudarno sa shvaćanjem revizijskog suda (Revx – 266/12, Gzz – 70/05, Rev – 1293/07, Rev – 1370/08, Revt – 167/08, Rev – 2585/95, Rev – 154/94, Rev – 1207/08 i Rev – 515/09), kod drugog materijalnopravnog pitanja da shvaćanje drugostupanjskog suda nije podudarno sa shvaćanjem revizijskog suda (Rev – 1196/64), odnosno da o ovom pitanju revizijski sud još uvijek nije zauzeo shvaćanje, a kod postupovnopravnog pitanja da je nižestupanjski sud pobijanu presudu utemeljio na pogrešnom pravnom shvaćanju.
+
+Obzirom na prvo postavljeno materijalnopravno pitanje, valja reći da je u konkretnom slučaju drugostupanjski sud odbio zahtjev tužitelja na činjeničnom utvrđenju da čest. zem. 1209/2., 1209/3 i 1208/6. k.o. M. pretvorbom nisu procijenjene u vrijednost temeljnog kapitala društva, odnosno da je čest. zem. 1210. k.o. M. procijenjena u vrijednost temeljnog kapitala društva, ali da istu presijeca županijska prometnica dok tužitelj tijekom postupka nije predložio sudu dokaze iz kojih bi se nedvojbeno utvrdilo u kom dijelu nekretnina predstavlja zemljište na kojem je tužitelj stekao pravo vlasništva, a u kojem dijelu ista predstavlja javnu cestu. Dakle, zahtjev tužitelja odbijen je jer nekretnine označene kao čest. zem. 1209/2., 1209/3 i 1208/6. k.o. M. nisu unijete u društveni kapital pravne osobe u postupku pretvorbe (čl. 47. Zakona o privatizaciji /"Narodne novine" broj 21/96, 71/97, 16/98 i 73/00/, čl. 390. i 390.a Zakona o vlasništvu i drugim stvarnim pravima /"Narodne novine" broj 91/96, 68/98, 137/99, 73/00, 114/01, 79/06, 141/06, 146/08, 38/09, 153/09 i 143/12 – dalje ZV/), odnosno jer nekretninu označenu kao čest. zem. 1210. k.o. M. u jednom dijelu presijeca županijska prometnica (dakle, u kom dijelu predstavlja javno dobro u općoj uporabi u smislu odredbe čl. 3. Zakona o cestama /"Narodne novine" broj 84/11, 22/13 i 54/13), dok tužitelj tijekom postupka nije predložio sudu dokaze iz kojih bi se nedvojbeno utvrdilo u kom dijelu nekretnina predstavlja zemljište na kojem je tužitelj stekao pravo vlasništva, a u kojem dijelu ista predstavlja javnu cestu. Tako pitanje, kako ga je postavio tužitelj, nije pitanje o kojem ovisi odluka u ovom sporu, dok revizijski sud, shodno odredbi čl. 382. st. 2. i 3. ZPP-a, nije ovlašten sam kreirati pravna pitanja, niti je ovlašten ispitivati (tražiti) kriju li se takva pitanja moguće u ostalim prigovorima tužitelja na osporenu presudu. Takvim ekstenzivnim pristupom tumačenju obveze postupanja po izvanrednoj reviziji izgubila bi se granica između nje i redovne revizije, dok bi se sud doveo u situaciju da formulira pitanja koja moguće i ne bi odgovarala shvaćanju ili težnji revidenta. Kako prvo postavljeno materijalnopravno pitanje nije pitanje o kojem ovisi odluka u ovom sporu to nije udovoljeno pretpostavkama propisanim odredbom čl. 382. st. 2. i 3. ZPP-a za dopuštenost izvanredne revizije po ovom pitanju. Obzirom na drugo postavljeno materijalnopravno pitanje, valja reći da je u konkretnom slučaju drugostupanjski sud odbio zahtjev tužitelja na činjeničnom utvrđenju da tužitelj u stjecanju prava vlasništva po ovom osnovu nije ispunio pretpostavku samostalnog posjeda ove nekretnine kroz zakonom određeno vrijeme od 10. godina (dakle pretpostavke iz odredbe čl. 159. st. 1. i 2. ZV-a), pa pitanje „ ...je li tužitelj ispunio uvjet od 10. godina vremena potrebnog za stjecanje vlasništva dosjelošću ...“ u biti predstavlja činjenično pitanje. Naime, odgovor na ovo pitanje ovisi o konkretnom činjeničnom supstratu u svakom pojedinom predmetu, pa ne može niti biti riječi o nepodudarnom pravnom shvaćanju na koje se tužitelj poziva. U tom smislu, obzirom na navedene razloge drugostupanjske odluke u kojima je odbijen zahtjev tužitelja na utvrđenje prava vlasništva nad nekretninom po ovom osnovu, drugi dio pitanja ...da li vrijeme potrebno za dosjedanje uopće teče u odnosu na nasljednike koji nisu mogli postati vlasnici ... nije pitanje o kojem ovisi odluka u ovom sporu.
+
+Kod trećeg - postupovnopravnog pitanja revident u reviziji nije određeno izložio razloge zbog kojih smatra da je ovo pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni. Naime, u reviziji se samo općenito ističe da je pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, što nije dovoljno za ocjenu dopuštenosti revizije u smislu cit. odredbi čl. 382. st. 2. i 3. ZPP-a. Isto tako, da bi se postavljena pravna pitanja mogla smatrati važnim za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni u smislu citirane odredbe čl. 382. st. 2. i 3. ZPP-a nije dovoljno samo navesti da se zbog toga što revident ima različito pravno shvaćanje od onoga koje je zauzeto u pobijanoj odluci može očekivati i različita praksa drugostupanjskih sudova o određenom pravnom pitanju.
+
+Slijedom izloženog, kako u reviziji nisu određeno izloženi razlozi zbog kojih podnositelj smatra da su pitanja važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, odnosno kako se postavljena pitanja ne mogu smatrati važnim za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, valjalo je temeljem odredbe čl. 392.b st. 2. i 3. ZPP-a odlučiti kao u izreci.
+
+Zagreb, 28. siječnja 2015.
+
+Predsjednica vijeća
+
+Renata Šantek, v.r.
