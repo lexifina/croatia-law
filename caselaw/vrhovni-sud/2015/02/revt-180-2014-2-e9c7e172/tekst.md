@@ -1,0 +1,91 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revt 180/14-2
+
+U IME REPUBLIKE HRVATSKE
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Katarine Buljan predsjednice vijeća, Aleksandra Peruzovića člana vijeća, Viktorije Lovrić članice vijeća, Branka Medančića člana vijeća i suca izvjestitelja i Marine Paulić članice vijeća, u pravnoj stvari tužitelja C. p. d.o.o. iz K., kojeg zastupa punomoćnik P. H., odvjetnik u Odvjetničkom društvu J., V. & H. iz Z., protiv tuženika H. l. d.o.o. iz Z., kojeg zastupa punomoćnik M. O., odvjetnik u Odvjetničkom društvu Ž. & p. iz Z., radi naknade štete, odlučujući o reviziji tužitelja protiv presude Visokog trgovačkog suda Republike Hrvatske posl. br. Pž-7607/13-4 od 22. listopada 2013., kojom je preinačena presuda Trgovačkog suda u Zagrebu posl. br. P- 2538/03 od 15. travnja 2009., u sjednici održanoj 24. veljače 2015.,
+
+p r e s u d i o j e :
+
+Revizija tužitelja odbija se kao neosnovana.
+
+Obrazloženje
+
+Drugostupanjskom presudom preinačena je prvostupanjska presuda i odbijen tužbeni zahtjev na obvezivanje tuženika isplatiti tužitelju 3.295.023,38 kn s pripadajućim i u izreci presude određenim zateznim kamatama od 1. siječnja 2001. do naplate i naknadom parničnih troškova od 522.351,20 kn, dok je tužitelju naloženo isplatiti tuženiku na ime parničnog troška 420.416,88 kn i odbijen zahtjev tuženika za naknadu parničnog troška od 156.455,52 kn.
+
+Protiv drugostupanjske presude tužitelj je podnio reviziju zbog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. ZPP-a te pogrešne primjene materijalnog prava. Predlaže da se osporena presuda preinači, podredno ukine - i predmet vrati drugostupanjskom sudu na ponovno odlučivanje.
+
+Tuženik nije odgovorio na reviziju.
+
+Revizija nije osnovana.
+
+Revizijski sud pobijanu drugostupanjsku presudu ispitao je u smislu odredbe čl. 392.a. st. 1. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11 - 148/11 pročišćeni tekst, 25/13 i 28/13 - dalje: ZPP-a), a koja se na temelju odredbe čl. 53. st. 4. u svezi s odredbom čl. 36. Zakona o izmjenama i dopunama ZPP-a ("Narodne novine", broj 57/11) i odredbom čl. 102. st. 1. Zakona o izmjenama i dopunama ZPP-a ("Narodne novine", broj 25/13) primjenjuje na ovaj spor, samo u onom dijelu u kojem se ona pobija revizijom i samo u granicama razloga određeno navedenih u reviziji.
+
+Suprotno tvrdnji revidenta, pobijana presuda sadrži pravilno sačinjeno obrazloženje (prema odredbi čl. 375. st. 1. ZPP-a), s jasnim razlozima - iz kojih se može provjeriti i koji proizlaze iz sadržaja zapisnika priloženih spisu, a kako je njome drugostupanjski sud odgovorio na sve žalbene navode relevantne za odluku o predmetu spora, nije ostvarena bitna povreda iz odredbe čl. 354. st. 2. t. 11. ZPP-a.
+
+Nije ostvaren niti revizijski razlog pogrešne primjene materijalnog prava.
+
+Pogrešna primjena materijalnog prava postoji kad sud nije primijenio odredbu materijalnog prava koju je trebao primijeniti ili kad tu odredbu nije pravilno primijenio (čl. 356. ZPP-a).
+
+Predmet spora je zahtjev tužitelja na obvezivanje tuženika isplatiti mu 3.295.023,38 kn s pripadajućim zateznim kamatama od 1. siječnja 2001. do naplate. Tužitelj drži da je zbog postupanja tuženika protivno s njime sklopljenim ugovorom i njegovim aneksima od 15. prosinca 1999. (odnosno zbog nepridržavanja onog što je s njime ugovorio) ostvario „manji promet“ (gledano na onog kojeg bi po redovnom toku stvari ostvario da se postupalo prema ugovorenom: da je tuženik od njega nabavljao robu određenu ugovorom i aneksima) - i da stoga trpi utuženu štetu „za izmaklu dobit zbog propusta tuženika naručiti isključivo od tužitelja robu za 2000.“, naknadu koje potražuje.
+
+Sporno je u revizijskom stupnju je li tuženik zbog neispunjenja obveza iz sklopljenog ugovora i aneksa i (time) „izmakle koristi“ tužitelja obvezan isplatiti tužitelju 3.295.023,38 kn s pripadajućim zateznim kamatama.
+
+Cijeneći da je osporena presuda, donesena povodom pravnog lijeka podnesenog protiv prvostupanjske presude - s kojom čini (obzirom da može postojati jedino slijedom odluke suda prvog stupnja) određeno pravno jedinstvo, temeljena na činjeničnom utvrđenju prvostupanjskog suda - jasno izraženim u prvostupanjskoj presudi, u postupku koji je prethodio ovome utvrđeno je:
+
+- da su Ugovorom o poslovnoj suradnji broj 01-1765/97 od 18. srpnja 1997., sklopljenim „na određeno vrijeme od pet godina“ („imajući u vidu sva potrebita ulaganja u opremu izvršioca u iznosu od 6.000.000,00 kn“) - između tuženika H. l. d.o.o. iz Z. (kao naručitelja) i tvrtke Lj. G. d.d. iz K. (kao izvršitelja), stranke Ugovora ugovorile (odredbom čl. 1. Ugovora) međusobnu poslovnu suradnju „glede izrade i isporuke listića …, listića …, listića …, … i …, … i …, te robno-novčane lutrije“, s time da se naručilac (tuženik) Ugovorom obvezao da će sve svoje potrebe za proizvodima iz odredbe čl. 1. Ugovora naručivati kod izvršioca - tako da će se (čl. 5. Ugovora) „potrebne količine potrebnih proizvoda definirati godišnjim ugovorima za svaki pojedini proizvod, a koji će biti aneksi ovom ugovoru“,
+
+- da su Ugovorom o ustupanju Ugovora od 28. listopada 1999., sklopljenim između Tiskare Lj. G. d.d. iz K., kao ustupioca, C. p. d.o.o. iz K. (ovdje tužitelja), kao primaoca, i tuženika kao naručitelja, stranke i (ujedno) potpisnici Ugovora: utvrdile da između tuženika kao naručitelja i Tiskare Lj. G. kao izvršitelja postoji navedeni Ugovor o poslovnoj suradnji broj 01-1765/97 od 18. srpnja 1997. - „realizacija kojeg je u tijeku“ (a sastavni dio kojeg čine sklopljeni aneksi tom ugovoru i Ugovor o nabavi robe za 1999. broj 01-960/99 od 29. ožujka 1999.); ugovorile da Tiskara Lj. G. d.d. ustupa sve navedene ugovore C. p. d.o.o. - tako da C. p. d.o.o. „postane nositelj svih njezinih ugovornih prava i obveza“ - s pristankom H. l. d.o.o. (kao druge strane ugovornog odnosa na ustupanje svih ugovora),
+
+- da je prethodno navedenim Ugovorom, primjena kojeg je ugovorena od 1. studenoga 1999., tužitelj C. p. d.o.o. postao novi suugovaratelj naručioca H. l. d.o.o. iz Ugovora o poslovnoj suradnji broj 01-1765/97 te sklopljenih aneksa tom Ugovoru i Ugovora o nabavi robe za 1999. broj 01-960/99, odnosno „nositelj svih prava i obveza izvršioca iz tih ugovornih odnosa od 1. studenoga 1999.“ - a Tiskara Lj. G. (koja „odgovora primaocu za pravovaljanost ustupljenih ugovora“) se „oslobodila tih prava i obveza“,
+
+- da su Ugovorom o poslovnoj suradnji broj 01-3118/99 od 15. prosinca 1999., sklopljenim „na određeno vrijeme od godine dana“ između tuženika H. l. d.o.o. (kao naručitelja) i tužitelja C. p. d.o.o. (kao izvršitelja), stranke Ugovora (pozivom na „obostrani poslovni interes temeljen na Ugovoru o ustupanju Ugovora broj 01-2739/99 od 27. listopada 1999.“) ugovorile poslovnu suradnju glede „izrade i isporuke listića … - SC papir, listića … - OCR papir (online), …, termorole za online obradu, robno-novčane lutrije, tombolske kartice i … kartice“, s time da se tuženik kao naručitelj Ugovorom obvezao da će sve proizvode navedene u Ugovoru naručivati kod izvršitelja (tužitelja) - tako da će se „potrebne količine potrebnih proizvoda definirati godišnjim ugovorima za svaki pojedini proizvod, a koji će biti aneksi ovom Ugovoru“,
+
+- da niti jedan od navedenih ugovora ne sadrži naznaku određenog ili odredivog predmeta obveze (količine i vrste robe koja bi se ugovorima imala naručiti) i takvu naznaku (određene ili odredive) cijene,
+
+- da je aneksima Ugovoru o poslovnoj suradnji broj 01-3118/99, sklopljenim (a bilo ih je devet) 15. prosinca 1999. između tužitelja i tuženika, naručitelj (tuženik) naručio a izvršitelj (tužitelj) se obvezao izraditi i isporučiti: (prvim) listiće …, … i … i … za elektronsku obradu u količini od 15.000.000 komada za ukupno 1.950.000,00 kn; (drugim) listiće … i 13 i … za on line u količini od 10.000.000 komada za ukupno 900.000,00 kn; (trećim) listiće … u količini od 15.000.000 komada za ukupno 1.950.000,00 kn; (četvrtim) listiće … u količini od 5.000.000 komada za ukupno 1.975.000,00 kn; (petim) listiće srećke robno-novčane lutrije u količini od 4.000.000 komada za ukupno 500.000,00 kn; (šestim) tombolske kartice jednostavne tombole u količini od 12.000.000 komada za ukupno 336.000,00 kn; (sedmim) tombolske kartice za … u količini od 20.000.000 komada za ukupno 700.000,00 kn; (osmim) listiće … i … u količini od 20.000.000 komada za ukupno 1.800.000,00 kn; (devetim) termorole za on line obradu u količini od 50.000 komada za ukupno 1.825.000,00 kn,
+
+- da se Ugovor o poslovnoj suradnji broj 01-3118/99 s (devet) aneksa (sklopljenih) 15. prosinca 1999. ispunjavao (kako tužitelj navodi) „do otprilike polovice 2000.“ - do kada je tuženik naručivao ugovorene proizvode od tužitelja, ali je „u drugoj polovici godine tuženik proizvode počeo naručivati i od ostalih dobavljača, suprotno potpisanom Ugovoru i Aneksima ugovora“,
+
+- da niti jedan od navedenih ugovora ili aneksa ugovora nije sklopljen uz prethodno proveden postupak javnog nadmetanja da se takav sklopi i da se uz to nadmetanje provede nabava robe.
+
+Drugostupanjski sud je na temelju takvih utvrđenja zahtjev tužitelja ocijenio neosnovanim i odbio uz osnovni i odlučan zaključak da su aneksi ugovora od 15. prosinca 1999., a na kojima tužitelj temelji tužbeni zahtjev, ništavi - obzirom da su sklopljeni (u svezi s ugovorom) bez javnog nadmetanja i time protivno zakonu koji je propisivao takvo nadmetanje za potrebe sklapanja takvih aneksa ugovora, tako da iz takvog ugovora i tih njegovih aneksa tužitelj ne može ostvarivati ono što tužbenim zahtjevom potražuje.
+
+Pravno shvaćanje drugostupanjskog suda je pravilno.
+
+Predmet spora valja raspraviti:
+
+- u smislu odredbe čl. 103. stavak 1. Zakona o obveznim odnosima ("Narodne novine", broj 53/91, 73/91, 111/93, 3/94, 107/95, 7/96, 91/96, 112/99 i 88/01 - dalje: ZOO-a), koji se ovdje primjenjuje na temelju odredbe čl. 1163. st. 1. ZOO-a ("Narodne novine", broj 35/05 i 41/08), prema kojoj odredbi: „Ugovor, koji je protivan Ustavu Republike Hrvatske, prisilnim propisima te moralu društva ništav je ako cilj povrijeđenog pravila ne upućuje na neku drugu sankciju ili ako zakon o određenom slučaju ne propisuje što drugo.“,
+
+- u smislu Uredbe o postupku nabave roba i usluga i ustupanju radova ("Narodne novine", broj 33/97, od 28. ožujka 1997. - dalje: Uredba), koja se primjenjivala od 1. travnja 1997. i odnosi se (čl. 3. st. 2. podstavak 2.) i na poslovanje tuženika kao društva čiji je osnivač i vlasnik Republika Hrvatska - a kojom su utvrđena temeljna pravila i uvjeti, te način i postupci za provedbu nabave roba i usluga i ustupanja radova, a kojom je propisano: (odredbom čl. 4. st. 1.) „Subjekti navedeni u članku 3. obvezni su primijeniti odredbe ove Uredbe na svaku nabavu čija je ukupna vrijednost roba, usluga ili radova u proračunskoj godini veća od 200.000,00 kuna.“, (odredbom čl. 6. st. 1.) „Osnovni način nabave je javno nadmetanje“, (odredbom čl. 7. st. 1.) „Javno nadmetanje provodi naručitelj radi odabira najpovoljnije ponude između najmanje tri ponuditelja“, (odredbom čl. 19. st. 1.) „ Novčanom kaznom od 5.000,00 do 25.000,00 kuna kaznit će se odgovorna osoba naručitelja za slijedeće prekršaje: 1. ako nabavi robu, usluge ili ustupi radove bez provedbe postupka nabave po ovoj Uredbi….“,
+
+- u smislu Zakona o nabavi robe, usluga i ustupanju radova ("Narodne novine", broj 142/97 od 31. prosinca 1997 - dalje: Zakon o nabavi) koji je na snagu stupio 8. siječnja 1998., a primjenjuje se od 2. ožujka 1998. - kada je prestala važiti Uredba (čl. 62. Zakona), a kojim je za isti (navedeni) slučaj nabave roba i usluga i ustupanju radova iz Uredbe propisano: (odredbom čl. 57.) „Ništavi su ugovori sklopljeni protivno Zakonom propisanim postupcima, radnjama i djelima kojima se vrši podjela vrijednosti nabave na svote koje su ispod propisanih vrijednosti da bi se izbjegla primjena pojedinih odredbi Zakona…, vrši nabava prijebojem tražbina tj. bez provedenog postupka nadmetanja, provodi nabava s različitim od ovim Zakonom utvrđenih uvjeta ili sklapa ugovor s ponuditeljem koji nije odabran kao najpovoljniji…, te iz razloga izmjena i dopuna ugovora o nabavi roba i usluga kojima se protivno članku 23. stavka 1. točki 4. i članku 61. ovoga Zakona ugovaraju jednokratne ili višekratne dodatne nabave u svoti koja je veća za preko 20% od vrijednosti nabave ugovorene osnovnim ugovorom“, (odredbama čl. 61. st. 1. i 2.) „Svi ranije sklopljeni dugoročni ugovori o nabavi, po isteku valjanosti, moraju se obnoviti sukladno ovom Zakonu.“, „Svi postupci nabave koji su počeli i za koje nije sklopljen ugovor o nabavi do dana primjene ovoga Zakona dovršit će se na temelju postupka nabave prema Uredbi o postupku nabave roba i usluga i ustupanju radova ("Narodne novine", broj 33/97)“.
+
+Polazeći od prethodno navedenih odredaba Uredbe i Zakona o nabavi, ugovori o nabavi robe o kojima je u ovima riječ moraju sadržavati (da bi bili valjani i provedivi) naznaku određene ili odredive cijene robe koja se naručuje (nabavlja), i to ne samo stoga što svaki pravni posao nabave iz tih odredaba podrazumijeva ugovor koji će pored naznake određenog ili odredivog predmeta obveze (prema odredbi čl. 50. st. 1. ZOO-a, predmet obveze je „odrediv ako ugovor sadrži podatke s pomoću kojih se može odrediti ili su strane ostavile trećoj osobi da ga odredi“) sadržavati i naznaku takve cijene (pri čemu valja prihvatiti da je cijena odrediva ako ugovor sadrži dovoljno podataka s pomoću kojih bi se ona mogla odrediti), već i zbog onog što je tim odredbama propisano i zbog ostvarenja svrhe tih odredaba: kako bi se moglo preispitati je su li ugovori sklopljeni u skladu s tim odredbama, konkretno i za ovaj postupak odlučno - s postupkom javnog nadmetanja.
+
+Upravo u svezi toga, Ugovor o poslovnoj suradnji broj 01-1765/97 od 18. srpnja 1997., kao i Ugovor o ustupanju Ugovora od 28. listopada 1999. te Ugovor o poslovnoj suradnji broj 01-3118/99 od 15. prosinca 1999., nisu sklopljeni protivno Uredbi i Zakonu o nabavi i (time) sami za sebe i bez njihovih aneksa (tužitelj je tu u pravu) valjani su u odnosu na ono što je propisano Uredbom i Zakonom o nabavi: oni niti nemaju značaj ugovora o nabavi iz Uredbe i Zakona o nabavi, već onih kako i glase (o poslovnoj suradnji i ustupanju) - i ne sadrže naznaku određene ili odredive cijene (pa niti naznaku određenog ili odredivog predmeta obveze, naznaku količine i vrste robe koja bi se imala nabaviti ili koja se naručuje: a koja je bila relevantna za određivanje cijene obzirom da je kasnije sklopljenim aneksima cijena određena po količini - po listićima lutrije) da bi se iz nje moglo utvrditi je li tuženiku bilo zabranjeno sklopiti ih bez javnog nadmetanja, odnosno je su li bili sklopljeni protivno zakonu i je su li (takvi, a prema odredbi čl. 103. st. 1. ZOO-a) ništavni.
+
+Međutim, čak gledano u svjetlu takvih, valjanih, tužitelj samo na njima ne može (niti to čini) s uspjehom temeljiti utuženo potraživanje „izgubljene zarade“, i to zbog navedenog: obzirom da ne sadrže određene ili odredive predmete obveze (naznaku količine i vrste robe) i cijenu i nisu ujedno i ugovori o nabavi, tužitelj samo na njima nije mogao ostvarivati zaradu - pa ovu neispunjenjem istih ugovora nije mogao niti „izgubiti“.
+
+U okolnostima konkretnog slučaja, prema utvrđenom činjeničnom stanju - koje se u revizijskom stupnju ne može preispitivati (argument iz odredaba čl. 385. ZPP-a), značaj ugovora o nabavi o kojima je riječ u Uredbi i Zakonu o nabavi ima samo svaki od navedenih (devet) aneksa - sklopljenih pozivom na navedene ugovore o poslovnoj suradnji, a kojim aneksima (pojedinačno svakim) je (tek) određen predmet nabave (količina i vrsta robe) i cijena robe koja se naručuje - i samo u odnosu na svakog od njih pojedinačno treba cijeniti i njihovu valjanost kako je propisuje (za ovaj slučaj relevantno, a obzirom na vrijeme kada su sklopljeni) Zakon o nabavi.
+
+Valja pritom imati na umu da vrstu i prirodu ugovora ne određuje naslov kojeg mu stranke (iz bilo kojih razloga) daju - a koji ne mora uvijek pratiti sadržaj ugovora da bi ugovor bio valjan, već njegov stvaran sadržaj: upravo stoga je i pravilno pravno shvaćanje drugostupanjskog suda da navedene „anekse“, sastavljene u svezi s ugovorima na koje se pozivaju, a jer u sadržaju imaju sve ono što bi trebali sadržavati i ugovori o nabavi, valja tretirati kao ugovore o nabavi - i to pojedinačno svakog, a ne kako to pogrešno navodi tužitelj i prvostupanjski sud prihvaća, kao ugovore kojima se samo realizira „osnovni Ugovor o poslovnoj suradnji broj 01-1765/97 od 18. srpnja 1997.“ - i koji se ne mogu smatrati „novosklopljenim“.
+
+Tako ocijenjeni - kao pravno samostalni i sa značajem (vezano s ugovorima o poslovnoj suradnji na koje se pozivaju) ugovora o nabavi, aneksi (njih devet) Ugovora o ustupanju Ugovora od 28. listopada 1999. te Ugovora o poslovnoj suradnji broj 01-3118/99 od 15. prosinca 1999. pojedinačno - a jer nisu sklopljeni uz prethodno javno nadmetanje (iako se svaki pojedinačno odnosi na nabavu robe čija ukupna vrijednost prelazi 200.000,00 kuna), ništavi su (u smislu odredbe čl. 57. Zakona o nabavi, na snazi u vrijeme kada su ti Ugovori i njihovi aneksi sklopljeni).
+
+S prethodno navedenim u svezi, zbog posljedica ništavosti tih aneksa, a jer takvi ne mogu stvarati pravno relevantne učinke ugovora o nabavi, time što ih tuženik (kao sklopljene protivno prisilnom propisu, odredbama Zakona o nabavi) nije izvršavao - tuženik nije počinio nešto što nije smio (obzirom da se nitko ne može obvezati da ispuni ugovore čije je sklapanje zakonom zabranjeno i time ništave), pa tužitelj slijedom toga ne može s uspjehom zahtijevati obvezivanje tuženika isplatiti mu zaradu koju je (kako tvrdi) izgubio neispunjenjem takvih (ništavih) aneksa.
+
+Stoga, kako nisu ostvareni razlozi navedeni u podnesenoj reviziji, odnosno kako je uz izloženo (pravilno) pravno shvaćanje - drugostupanjski sud pravilno zahtjev tužitelja ocijenio neosnovanim i odbio (čime je pravilno primijenio materijalno pravo), o reviziji tužitelja valjalo je odlučiti kao u izreci ove presude (na temelju odredbe čl. 393. ZPP-a).
+
+Zagreb, 24. veljače 2015.
+
+Predsjednica vijeća
+
+Katarina Buljan, v.r.
