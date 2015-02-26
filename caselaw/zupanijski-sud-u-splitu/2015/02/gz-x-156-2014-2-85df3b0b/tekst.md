@@ -1,0 +1,111 @@
+Republika Hrvatska
+
+Županijski sud u Splitu
+
+Split, Gundulićeva 29a
+
+Poslovni broj: Gžx-156/2014-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Splitu, u vijeću sastavljenom od sudaca ovoga suda Vedrane Perkušić, predsjednice vijeća, te Marije Šimičić, članice vijeća i sutkinje izvjestiteljice i mr.sc. Ivan Tironija, člana vijeća, u pravnoj stvari tužitelja R. P. iz S., kojeg zastupa punomoćnica S. P., odvjetnica u S., protiv tuženika M. T. iz S., kojeg zastupa punomoćnik M. Š., odvjetnik u S., radi isplate, odlučujući o žalbi tužitelja protiv presude Općinskog suda u Splitu, broj II P- 2308/06 od 12. prosinca 2013., u sjednici vijeća održanoj 26. veljače 2015.,
+
+p r e s u d i o j e:
+
+Odbija se žalba tužitelja kao neosnovana i potvrđuje se presuda Općinskog suda u Splitu, broj II P-2308/06 od 12. prosinca 2013. u pobijanom dijelu pod točkom I. izreke, kojim je odbijen njegov tužbeni zahtjev, kao što potvrđuje i u dijelu pod točkom II. izreke, kojim je obvezan naknaditi tuženiku parnični trošak i u dijelu pod točkom III. izreke, kojim je odbijen njegov zahtjev da mu tuženik naknadi parnični trošak.
+
+Obrazloženje
+
+Prvostupanjskom presudom odbijen je tužbeni zahtjev tužitelja kojim je tražio da se obveže tuženika da mu u roku od 15 dana i pod prijetnjom ovrhe isplatiti iznos od 561.159,00 kuna sa zakonskim zateznim kamatama od 23. studenoga 2001. pa do isplate (točka I. izreke).
+
+Odlukom o troškovima postupka obvezan je tužitelj u roku od 15 dana naknaditi tuženiku parnični trošak u iznosu od 60.337,50 kuna, dok je za više zatraženi parnični trošak u iznosu od 7.887,50 kuna zahtjev tuženika odbijen (točka II. izreke), s time što je odbijen i zahtjev tužitelja da mu tuženik u roku do 15 dana naknadi parnični trošak u iznosu od 125.432,00 kuna (točka III. izreke).
+
+Protiv te presude žalbi se tužitelj pobijajući je u cijelosti, ali kako nema pravni interes pobijati je u dijelu pod točkom II. izreke, kojim je odbijen zahtjev tuženika za više zatraženi parnični trošak, to je pobija u preostalom dijelu, zbog svih žalbenih razloga iz odredbe članka 353. stavka 1. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03 i 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11-pročišćeni tekst, 25/13 i 43/13 – u daljnjem tekstu: ZPP), s prijedlogom da se predmetna presuda u tom dijelu ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba nije osnovana.
+
+Predmet ovoga spora je zahtjev tužitelja prema tuženiku za isplatu iznosa od 561.159,00 kuna sa zakonskim zateznim kamatama od 23. studenoga 2001. pa do isplate, a kojeg temelji na potvrdi od 23. studenoga 2001.
+
+Među strankama je i u ovoj fazi postupka sporno, je li tuženik u obvezi na temelju navedene potvrde, koja u biti predstavlja ugovor o zajmu isplatiti tužitelju utuženi iznos, odnosno je li iznos naveden u toj potvrdi osobni dug tuženika ili dug trgovačkog društva C. B. M. d.o.o. S. (u daljnjem tekstu: C. B. M. d.o.o. S.), kojeg je tuženik u utuženo vrijeme bio direktor, pa je slijedom toga sporna pasivna legitimacija tuženika, kao i aktivna legitimacija tužitelja.
+
+Prvenstveno se u odnosu na žalbene navode tužitelja kojima tvrdi da je prvostupanjski sud povrijedio procesne odredbe ZPP-a, kada nije dozvolio da se ponovno otvori zaključena glavna rasprava zbog novih dokaza koje je tužitelj pribavio, ističe, da u smislu odredbe članka 305. ZPP-a, stranka nema pravo predlagati da se ponovno otvori glavna rasprava, budući da odluka o ponovnom otvaranju već zaključene glavne rasprave ovisi isključivo o ocjeni vijeća odnosno suca.
+
+Naime, iz spisa proizlazi da je glavna rasprava u ovoj pravnoj stvari zaključena 28. listopada 2013. i da je tada određeno ročište za objavu presude za 12. prosinca 2013., a da je tužitelj podnio prijedlog za preotvaranje raspravljanja prvostupanjskom sudu 09. prosinca 2013. uz koji je priložio nove dokaze i to očitovanje A. n. od 29. studenog 2013. i izjavu J. B. od 3. prosinca 2013.
+
+Prema odredbi članka 305. ZPP-a, sudac pojedinac, odnosno vijeće tijekom vijećanja i glasanja može odlučiti da se glavna rasprava ponovno otvori ako je to potrebno radi dopune postupka ili razjašnjenja pojedinih važnijih pitanja.
+
+Budući da u smislu citirane odredbe tužitelj kao stranka nema pravo predlagati da se ponovno otvori zaključena glavna rasprava, to je pravilno postupio prvostupanjski sud kada nije prihvatio navedeni prijedlog tužitelja, jer odluka o ponovnom otvaranju već zaključene glavne rasprave ovisi isključivo o ocjeni suca, a ne stranke, pa ne prihvaćajući taj prijedlog prvostupanjski sud nije počinio bitnu povredu odredaba parničnog postupka, kako to pogrešno u žalbi tvrdi tužitelj.
+
+Prvostupanjski je sud po provedenom dokaznom postupku u odnosu na meritum spora utvrdio slijedeće odlučno činjenično stanje:
+
+- da je tužitelj kod Štedno-kreditne zadruge M. 2001. podignuo kredit u iznosu od 45.000,00 DEM koji iznos je predao tuženiku, tadašnjem direktoru trgovačkog društva C. B. M. d.o.o. S., radi realizacije projekta izgradnje garažno-poslovnog centra M. u S., čiji je nositelj bilo upravo trgovačko društvo C. B. M. d.o.o. S.,
+
+- da je tužitelj u cijelosti Štedno-kreditnoj zadruzi M. vratio kredit, a što je razvidno i iz potvrde Štedno-kreditne zadruge M. od 07. travnja 2006.,
+
+- da je iznos kredita s kamatama naveden u potvrdi od 23. studenoga 2001.,
+
+- da iz te potvrde od 23. studenoga 2001. proizlazi kako tom potvrdom trgovačko društvo C. B. M. d.o.o. S. (već je navedeno da se označuje u tekstu skraćeno: C. B. M. d.o.o. S.) zastupano po direktoru M. T., ovdje tuženiku, potvrđuje da je 07. veljače 2001. primilo od tužitelja iznos od 45.000,00 DEM po kreditu Štedno-kreditne zadruge M. koji mu zajedno s kamatama priznaje te potvrđuje da je 19. studenoga 2000. od Ž. L. primilo iznos od 15.000,00 DEM koju pozajmicu zajedno s pripadajućim kamatama priznaje, da se trgovačko društvo C. B. M. d.o.o. S. na ime uplaćenih sredstava po obje osnove,
+
+- da se temeljem te pozajmice od tužitelja i od Ž. L., obvezalo trgovačko društvo C. B. M. d.o.o. S. tužitelju uplatiti iznos od 230.000,00 DEM u protuvrijednosti u kunama i to po realizaciji prodaje tvrtke C. B. M. d.o.o. ili prava građenja poslovnog centra s parkiralištem novom investitoru,
+
+- da je tom potvrdom određeno i da ukoliko do 31. prosinca 2001. C. B. M. d.o.o. ne isplati dug da će tužitelju izdati bjanko mjenicu,
+
+- da je navedenu potvrdu potpisao tuženik M. T. i da je ista ovjerena pečatom trgovačkog društva C. B. M. d.o.o. S.,
+
+- da iz Ugovora o ustupanju i preuzimanju realizacije izgradnje garažno-poslovnog centra M. od 28. ožujka 2002. proizlazi kako su ga sklopili C. B. M. d.o.o. S., zastupan po direktoru M. T. kao ustupitelj te trgovačko društvo I. d.o.o. S. kao preuzimatelj,
+
+-da tim ugovorom ustupitelj na preuzimatelja ustupa izradu i realizaciju projekta izgradnje garažno-poslovnog centra M. u S.,
+
+- da se tim ugovorom preuzimatelj obvezao priznati sva uložena sredstva do dana preuzimanja,
+
+- da je tužiteljevo potraživanje ustupitelj priznao potvrdom od 23. studenoga 2001.,
+
+- da iz Ugovora o kupoprodaji zaključenog 07. studenoga 2006. između trgovačkog društva I. d.o.o. S. kao prodavatelja i trgovačkog društva I. d.o.o. S. kao kupca. proizlazi kako je I. d.o.o. S. prenijela ¼ prava građenja zasnovanog u svrhu izgradnje garažno- poslovne građevine M. u S. trgovačkom društvu I. d.o.o.,
+
+- da je I. d.o.o. S. preuzela sve novčane obveze društva C. B. M. d.o.o. S. iz ugovora s kupcima, izvođačima, ulagačima koje su navedene u popisu tražbina sastavljenog između C. B. M. d.o.o. S. i I. d.o.o. S., a koja specifikacija čini sastavni dio ugovora (čl. 3. ugovora), i - da iz specifikacije tražbina uz ugovor o kupoprodaji prava vlasništva proizlazi da je u rubrici C pod založna prava evidentirana tražbina S. P. i Ž. L. u iznosu od 40.726,00 EUR (79.654,00 DEM).
+
+S obzirom na navedeno prvostupanjski je sud smatrao da je iznos od 230.000,00 DEM naveden u potvrdi od 23. studenoga 2001. dug trgovačkog društva C. B. M. d.o.o. (C. B. M. d.o.o.) S., ne osoban dug njegovog tadašnjeg direktora M. T., ovdje tuženika, budući da je za navedeni iznos, u koji je uračunat kredit kojeg je tužitelj podigao kod Štedno-kreditne zadruge M., a koji je dan C. B. M. d.o.o. S. radi realizacije projekta poslovnog centra na M. (45.000,00 DEM plus kamate) te pozajmica Ž. L. C. d.o.o. S. (15.000,00 DEM s pripadajućim kamatama), u potvrdi izričito navedeno da se radi o dugu trgovačkog društva C. B. M. d.o.o. S., jer je potvrda i ovjerena pečatom društva C. B. M. d.o.o. S. i potpisana je od tuženika M. T., a koji da ju je potpisao kao osoba ovlaštena za zastupanje tog društva. Da je to tako prvostupanjski je zaključio i temeljem iskaza svjedoka S. Č. koji je bio prisutan dogovorima između tužitelja i tuženika, a koji je kazao kako je kredit od Štedno kreditne zadruge M. posuđen za realizaciju projekta poslovnog centra na M., s tim što se isti nije mogao sjetiti je li tuženik rekao da se radi o osobnom dugu, ali je kazao da je tuženik u svim poslovima i pregovorima vezano za poslovni projekt na M. istupao kao direktor društva.
+
+Nadalje je prvostupanjski sud smatrao kako su Ugovorom o ustupanju i preuzimanju realizacije izgradnje garažno-poslovnog centra M. od 28. ožujka 2002. prava i obveze vezano za projekt M. prenesena na treću osobu I. d.o.o. S. koja se izričito članku 2. točki 3. citiranog ugovora obvezala priznati sva uložena sredstva do dana preuzimanja, pa tako i ona od tužitelja jer je njegovo potraživanje nastalo tijekom 2001., s time što je naveo i da su sve novčane obveze društva I. prema ulagačima u projekt M., a tužiteljevo ulaganje da jest novčano ulaganje u projekt na M., Ugovorom o kupoprodaji od 07. studenoga 2006. s I. d.o.o. S. prenesene na trgovačko društvo I. d.o.o. S., pa tako i novčane obveze društva C. B. M. d.o.o. S. iz ugovora s kupcima, izvođačima, ulagačima, koji su navedene u popisu tražbina sastavljenom između C. B. M. d.o.o. S. i I. d.o.o. S., koja specifikacija čini sastavni dio potonjeg ugovora, a u kojoj su specifikaciji navedena ulaganja Ž. L. i S. P. od 40.726,00 EUR (79.654,00 DEM).
+
+Također je prvostupanjski sud smatrao kako je u potvrdi od 23. studenoga 2001. bio uključen dug C. B. M. d.o.o. S. prema Ž. L., a koji dug je uračunat u ukupan dug prema tužitelju obzirom na to da je upravo tužitelj Ž. L. platio uloženo u C. B. M. d.o.o. S. te kako se u specifikaciji ponovno spominje ime Ž. L., ali ovaj put uz ime supruge tužitelja i njegove punomoćnice u ovom postupku S. P., to je zaključio da se očito radi o dugu iz potvrde od 23. studenoga 2001., a što da tužitelj i ne osporava jer tužbom traži razliku između iznosa navedenog u potvrdi i onog priznatog u specifikaciji.
+
+Ujedno je prvostupanjski sud zaključio kako je trgovačko društvo C. B. M. d.o.o. S. svoje obveze s osnova ulaganja u projekt na M. prenijelo na I. d.o.o., a ovo potom na I. d.o.o. S., čime da je prenijelo i dug po osnovi citirane potvrde, pa da stoga u ovom slučaju ne može biti riječi o osobnom dugu tuženika jer da onda taj dug društvo C. B. M. d.o.o. S. ne bi moglo prenijeti na treće osobe. Osim toga, prvostupanjski sud navodi i to, da nije jasno zbog čega bi se dio duga navedenog u potvrdi smatrao dugom društva C. B. M. d.o.o. S. a preostali dio osobnim dugom tuženika, odnosno, zašto bi postojala dva različita načina naplate duga utvrđenog u potvrdi ako je isti, prema navodima tužitelja, osobni dug tuženika, posebno imajući u vidu da je u svim pregovorima s trećim osobama (I. d.o.o. S. i I. d.o.o. S.) tuženik istupao kao direktor C. B. M. d.o.o. S., a što je potvrdio i svjedok T. T., imatelj udjela u tvrtki I. d.o.o S., koji je kazao da su potraživanja temeljem ulaganja u projekt M. bila razvrstana, da su postojala potraživanja kupaca, drugih vjerovnika, izvođača i da je to sve bilo napravljeno u jednom vještvu, s time što mu nije bilo poznato da bi postojale dvije kvote-kvota M. T. i kvota tvrtke C. B. M. d.o.o. S., i da je sve na papiru i da iz priložene specifikacije proizlazi da je jedino tražbina prema društvu C. B. M. d.o.o. S., a ne prema tuženiku M. T.
+
+Prvostupanjski je sud nakon navedenog utvrđenog odlučnog činjeničnog stanja odustao od izvođenja dokaza saslušanjem svjedoka A. B. odgovorne osobe Štedno-kreditne zadruge M. na okolnost dogovora između tužitelja i tuženika da utuženi iznos predstavlja osobni dug tuženika, smatrajući da iz svih dokaza izvedenih tijekom postupka i to pogotovo prethodno navedenih Ugovora o prijenosu prava od 28. veljače 2002. i Ugovora o kupoprodaji od 07. studenoga 2006. proizlazi da se radilo o dugu trgovačkog društva C. B. M. d.o.o. S., pri tome navodeći kako to društvo, na treće osobe ne bi moglo prenijeti tuđi, nego samo svoj dug, a obzirom na to da tužitelj nije u spis priložio niti ugovor o kreditu na koji se poziva, niti se sam izjasnio na koji način se on to dogovarao s tuženikom, niti se već saslušani svjedok S. Č. koji je prisustvovao razgovorima o tome mogao izjasniti (ali je rekao da je tuženik istupao kao direktor društva, a ne osobno), pa je slijedom toga taj sud smatrao da se taj dokaz ukazao suvišnim, navodeći da nije dokazana ni aktivna legitimacija tužitelja. Odbio je i prijedlog za saslušanjem Ž. L. jer među strankama nije sporno da je tražbinu Ž. L. prema društvu C. B. M. d.o.o. S. podmirio tužitelj zbog čega je tužitelju i priznata potvrdom od 23. studenog 2001.
+
+U odnosu na pozivanje tužitelja na odredbu članka 10. Zakona o trgovačkim društvima ("Narodne novine", broj 111/93, 34/99, 121/99 – vjerodostojno tumačenje, 52/00 – odluka USRH, - u daljnjem tekstu: ZTD), kojom je propisano da se član društva kapitala ne može pozvati na to da ne odgovara za obveze društva ako se koristi društvom za to da bi postigao cilj koji mu je inače zabranjen, ako koristi društvo za to da bi oštetio vjerovnike, ako protivno zakonu upravlja imovinom društva kao da je to njegova, ako u svoju korist ili u korist neke druge osobe umanji imovinu društva, iako je znao ili morao znati da ono neće moći podmiriti svoje obveze, prvostupanjski je sud naveo da se u ovom slučaju radi o odgovornosti člana društva za obveze društva, a ne o odgovornosti člana za njegove osobne obveze.
+
+Slijedom toga, prvostupanjski je sud naveo kako je pozivanjem na ovu odredbu tužitelj, zapravo kontradiktoran svojim prvotnim navodima iz tužbe da je utuženi iznos osobni dug tuženika jer ova odredba izričito govori o odgovornosti za obveze društva, pri tome ističući da je C. B. M. d.o.o. S. sve svoje obveze s osnova ulaganja u projekt na M. prenio na treću osobu 2002., ujedno navodeći kako se tuženik da je imao namjeru oštetiti vjerovnike, zasigurno ne bi zalagao kod trećih osoba da preuzmu projekt s obzirom na to da je društvo C. B. M. d.o.o. S. upalo u financijske poteškoće (što potvrđuje i svjedok T. T. u svome iskazu), pa je taj sud zaključio kao ne postoji odgovornost tuženika ni po ovoj osnovi jer su obveze društva prenesene na treću osobu.
+
+Također je prvostupanjski sud naveo kako nije osnovano pozivanje tužitelja ni na odredbu članka 408. ZTD-a, koja regulira pitanje povrata zajma člana društva društvu i povrata zajma treće osobe društvu za koji joj je bilo dano osiguranje u stečajnom postupku, pri tome navodeći da do stečajnog postupka društva C. B. M. d.o.o. S. nije došlo, jer je isti brisan iz sudskog registra temeljem rješenja Trgovačkog suda u Splitu Tt-11/3369-1 od 19. srpnja 2012. zbog nepodnošenja godišnjih financijskih izvješća tri godine uzastopce, s time što navodi da tužitelj kao treća osoba nije ni dobio nikakvo osiguranje.
+
+Konačno prvostupanjski sud smatra da tuženik tužitelju ne odgovara ni za štetu, navodeći, da ako bi tuženik i odgovarao za štetu, da bi se onda radilo o šteti po ugovornom odnosu i to zajmu tužitelja upravo tuženiku, a ne društvu C. B. M. d.o.o. S., međutim, taj ugovorni odnos da nije dokazan, a ako bi šteta predstavljala kamate koje je tužitelj trebao plaćati po kreditu jer ga tuženik nije vraćao, za navesti je da su te kamate i uračunate u dug od 230.000,00 DEM utvrđen potvrdom iz 2001. i da se onda opet radi o ugovornoj obvezi (i to društva C. B. M. d.o.o. S.), a ne o naknadi štete. Ako bi se pak radilo o odgovornosti člana uprave za neispunjenje obveza društva vjerovnicima društva u smislu odredbi ZTD-a, prvostupanjski sud zaključuje da tužitelj time opovrgava sve svoje prethodne tvrdnje o tome da se radi o osobnom dugu tuženika jer odredbama ZTD-a, propisana je odgovornost člana društva za obveze društva, a ne o odgovornosti člana uprave za njegove vlastite obveze, budući da je tražbina prema C. B. M. d.o.o. S., s osnova ulaganja u projekt na M. prenesena na drugo društvo i više se ne radi o obvezi društva kojemu je tuženik član uprave, a sam tuženik da je kao direktor trgovačkog društva C. B. M. d.o.o. S. poduzeo radnje kako bi to društvo ustupilo prava i obveze iz navedenog projekta trećoj osobi upravo kako bi se projekt spasio (što potvrđuje i svjedok T. T.), pa prvostupanjski sud smatra da tuženik nije odgovoran što predmetno potraživanje tužitelja ili njegove supruge naknadno nije namireno od trećih osoba.
+
+S obzirom na sve navedeno, prvostupanjski je sud smatrao kako tužitelj nije dokazao ni aktivnu ni pasivnu legitimaciju, kao ni da su se ispunile pretpostavke propisane odredbom članka 557. Zakona o obveznim odnosima ("Narodne novine" , broj 53/91, 73/91, 111/93, 3/94, 107/95, 7/96, 112/99 i 88/01 – u daljnjem tekstu:ZOO), koji se u ovom slučaju primjenjuje sukladno odredbi članka 1163. stavak 1. Zakona o obveznim odnosima ("Narodne novine", broj 35/05, 41/08, 125/11), kojom je propisano da se ugovorom o zajmu zajmodavac obvezuje predati zajmoprimcu određeni iznos novca ili određenu količinu drugih zamjenjivih stvari, a zajmodavac se obvezuje da mu poslije stanovitog vremena isti iznos novca odnosno istu količinu stvari iste vrste i kvalitete vrati, pri tome navodeći kako se nisu ispunile pretpostavke iz drugih odredbi koje je sud prethodno naveo, zbog čega je odbio tužbeni zahtjev tužitelja u cijelosti kao neosnovan.
+
+Činjenična utvrđenja prvostupanjskog suda kao pravilna i potpuna prihvaća i ovaj žalbeni sud, a na tako utvrđeno činjenično stanje pravilno je taj sud primijenio i materijalno pravo, kada je odbio tužbeni zahtjev tužitelja prvenstveno iz razloga što tuženik u ovoj pravnoj stvari nije pasivno legitimiran, jer prema utvrđenju prvostupanjskog suda stranke nisu sudionici u obveznom odnosu, a da bi tuženik osobno kao fizička osoba na temelju potvrde od 23. studenoga 2001., bio dužan izvršiti obveze iz te potvrde, odnosno da bi bio odgovoran za njezino ispunjenje u smislu odredbe članka 17. stavka 1. ZOO-a. Ovo stoga, jer prema nedvojbenom utvrđenju prvostupanjskog suda u ovom slučaju nije riječi o osobnom dugu tuženika, već o dugu društva C. B. M. d.o.o. S., a koje je društvo na prethodno detaljno navedeni način taj dug prenijelo na treće društvo. Da je to tako proizlazi i iz svih izvedenih dokaza u ovom postupku, kao i iz navedene potvrde koju je potpisao tuženik M. T., u svojstvu ovlaštene osobe, tj. direktora C. B. M. d.o.o. S., budući da je ovjerena pečatom tog trgovačkog društva punog naziva C. B. M. d.o.o. S.
+
+Međutim, imajući u vidu navedena utvrđenja prvostupanjskog suda po shvaćanju ovog suda nije pravilno prvostupanjski postupio kada je prihvatio kao osnovan prigovor nedostatka aktivne legitimacije na strani tužitelja.
+
+Naime, aktivna legitimacija stranke jest ovlaštenje stranke za vođenje konkretne parnice, pa ta legitimacija predstavlja odraz konkretnog pravnog odnosa stranke prema predmetu konkretnog spora.
+
+Stoga je tužitelj kod dokazivanja aktivne procesne legitimacije dužan dokazati da ima pravni interes pokrenuti određenu parnicu protiv određenog tuženika kad bi postojale građanskopravne pretpostavke za koje on samo tvrdi da postoje.
+
+Kako je u konkretnom slučaju tužitelj učinio vjerojatnim postojanje pravnog interesa za vođenje ove parnice, tužitelj je, suprotno tvrdnji tuženika po shvaćanju ovoga suda aktivno legitimirana u ovoj pravnoj stvari.
+
+Okolnost što se tužitelj nije izjasnio na koji se način dogovarao s tuženikom i što nije dao svoj stranački iskaz, te što je njegova supruga (koja je ujedno i njegova punomoćnica u ovom postupku), bila aktivno uključena u realizaciju svih poslova vezanih za predmetno potraživanje nema utjecaja na aktivnu legitimaciju tužitelja u ovoj parnici, ali je tužbeni zahtjeve pravilno odbijen zbog nedostatka pasivne legitimacije na strani tuženika, što se ponovno ističe, a kako je sve to pravilno zaključio i prvostupanjski sud. Isto tako, pravilno je donesena i odluka o troškovima postupka primjenjujući odredbu članka 154. stavka 1. ZPP-a.
+
+S obzirom na izneseno, primjenom odredbe članka 375. stavka 5. ZPP-a, izostavlja se daljnje posebno obrazloženje kao suvišno iz razloga što tužitelj opširnim žalbenim navodima ocjenu svih izvedenih dokaza ničim nije doveo u sumnju, pa se radi nepotrebnog ponavljanja, upućuju na obrazloženje pobijane odluke, kojom je prvostupanjski sud dao jasne i valjane razloge o tome zašto je donio odluku koja je predmet ovog žalbenog postupka, a koje razloge kao pravilne prihvaća i ovaj drugostupanjski sud, što se ponovno navodi, dok se u odnosu na isticanje novih činjenica i prilaganje privatnih isprava koje tužitelj iznosi u žalbi i prilaže uz žalbu, ističe, da ih ovaj drugostupanjski sud ne može cijeniti, s obzirom na to da je odredbom članka 352. stavkom 1. ZPP-a, propisano da se u žalbi ne mogu iznositi nove činjenice niti predlagati novi dokazi, osim ako se oni odnose na bitne povrede odredaba parničnog postupka zbog kojih se žalba može izjaviti, a o čemu u konkretnom slučaju nije riječ.
+
+Kako nisu ostvareni žalbeni razlozi tužitelja zbog kojih se prvostupanjska presuda pobija, kao ni oni na koje ovaj drugostupanjski sud pazi po službenoj dužnosti u smislu odredbe članka 365. stavka 2. ZPP-a, to je njegovu žalbu valjalo odbiti kao neosnovanu, a prvostupanjsku presudu potvrditi temeljem odredbe članka 368. stavka 1. ZPP-a, kao i odluku o troškovima postupka u pobijanom dijelu, te odlučiti kao u izreci ove presude.
+
+U Splitu 26. veljače 2015.
+
+Predsjednica vijeća:
+
+Vedrana Perkušić, v. r.
