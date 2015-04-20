@@ -1,0 +1,43 @@
+Broj: 37 Gž R-6/15-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Županijski sud u Varaždinu, po sutkinji toga suda Tanji Novak-Premec, kao sucu pojedincu, u pravnoj stvari tužiteljice N. S., OIB: … iz N. V. P., koju zastupaju punomo ć nici M. F., B. P. V. i A. P., odvjetnici u Z. odvjetni č kom uredu u V., protiv tuženice O. P., OIB:…, koju zastupa punomo ć nica Z. K. P., odvjetnica u V., radi utvr đ enja nedopuštenosti odluke tuženice i isplate, povodom žalbe tuženice izjavljene protiv rješenja Op ć inskog suda u Varaždinu od 03. velja č e 2015.g. broj: 18 P-1016/14-7, dana 20. travnja 2015. godine,
+
+r i j e š i o j e :
+
+Žalba tuženice odbija se kao neosnovana te se potvr đ uje rješenje Op ć inskog suda u Varaždinu broj: 18 P-1016/14-7 od 03. velja č e 2015.g. u pobijanoj to č .II/ izreke .
+
+U nepobijanoj to č .I/ izreke prvostupanjsko rješenje ostaje neizmijenjeno.
+
+Obrazloženje
+
+Rješenjem broj:P-1016/14-7 od 03. velja č e 2015.g. u to č .I. izreke prvostupanjski sud oglasio se stvarno nenadležnim za postupanje po tužbi tužiteljice protiv tuženice radi utvr đ enja nedopustivosti odluke tuženice – Rješenja o prestanku radnog odnosa od 30. travnja 2014.g. Klasa:12-02/14- 01/11, Ur.broj:2186-06-14-424 i utvr đ enja da radni odnos tužiteljice nije prestao, te da ć e se predmet ustupiti Upravnom sudu Republike Hrvatske na daljnje postupanje. To č .II/ izreke odre đ eno je da za preostali dio tužbe koji se odnosi na isplatu pla ć e, naknade štete zbog neodra đ enog otkaznog roka, otpremnine i naknade štete zbog neiskorištenog godišnjeg odmora ostaje nadležnost prvostupanjskog suda.
+
+Navedeno rješenje u to č .II/ izreke pobija tuženica zbog pogrešne primjene materijalnog prava kako to proizlazi iz sadržaja žalbe s prijedlogom ovom sudu da preina č i prvostupanjsko rješenje u tom dijelu na na č in da se sud oglasi nenadležnim i u odnosu na pla ć e, naknade štete zbog neodra đ enog otkaznog roka, otpremnine i naknade zbog neiskorištenog godišnjeg odmora.
+
+Žalba tuženice nije osnovana.
+
+Imaju ć i u vidu da tužiteljica u predmetnom postupku tužbenim zahtjevom traži utvr đ enje nedopuštenosti rješenja tuženice o prestanku radnog odnosa od 30. travnja 2014.g. Klasa:12-02/14-01/11, Ur.broj:2186-06-14-424 i utvr đ enje da njezin radni odnos kod tuženice nije prestao, te da joj tuženica isplati pla ć u za razdoblje od 01. svibnja 2014.g. pa do vra ć anja na rad, a za slu č aj da utvrdi neosnovanost tog zahtjeva, da joj tuženica naknadi štetu zbog neodra đ enog otkaznog roka, te da joj isplati otpremninu i naknadu štete zbog neiskorištenog godišnjeg odmora, pozivom na Zakon o službenicima i namještenicima u lokalnoj i podru č noj (regionalnoj) samoupravi („ Narodne novine“ broj:86/08 i 61/11), prvostupanjski sud primjenom odredbi č l.116. tog Zakona prema kojima se odredbe istog Zakona primjenjuju i na prava i obveze namještenika vezano za prijem i prestanak službe koje se primjenjuju i za službenike, zaklju č uje da je tužiteljica bila ovlaštena protiv pobijanog rješenja pokrenuti upravni spor kako je to odre đ eno u odredbi č l.6. tog Zakona te da stoga o dopuštenosti pobijanog rješenja tuženice kao upravnom aktu nije ovlašten odlu č ivati op ć inski sud ve ć je o tome ovlašten odlu č ivati upravni sud za razliku od preostalog dijela tužbenog zahtjeva koji se odnosi na isplatu i naknadu štete.
+
+Pobijaju ć i prvostupanjsko rješenje u to č .II/ izreke u kojoj prvostupanjski sud odre đ uje svoju stvarnu nadležnost za su đ enje o tužbenom zahtjevu tužiteljice za isplatu pla ć e, naknade štete zbog neodra đ enog otkaznog roka, otpremnine i naknade štete zbog neiskorištenog godišnjeg odmora, tuženica citira odredbu č l.5. Zakona o službenicima i namještenicima u lokalnoj i podru č noj (regionalnoj) samoupravi te obzirom na sadržaj te zakonske odredbe smatra da prvostupanjski sud previ đ a da je propisana ista procedura i u odnosu na prava i obveze službe odnosno namještenja koja proizlaze iz prijama u službu odnosno u vezi s njezinim prestankom. Smatra da je prvostupanjski sud bio dužan na identi č ni na č in postupiti i u odnosu na odlu č ivanje o pla ć i, otpremnini i naknadi štete te se oglasiti stvarno nenadležnim, jer i odredba č l.6. Zakona o službenicima i namještenicima u lokalnoj i podru č noj (regionalnoj) samoupravi na identi č an na č in propisuje postupak povodom žalbe protiv rješenja iz č l.5. st.1. istog Zakona koje se može odnositi i na prava i obveze vezano uz prijam ili prestanak, a što se stavlja u nadležnost pro č elniku te se protiv istog može pokrenuti upravni spor.
+
+Izneseno materijalnopravno stajalište žalbe ne može se prihvatiti pravilnim.
+
+Naime, odredbom č l.5. st.1. i st.2. Zakona o službenicima i namještenicima u lokalnoj i podru č noj (regionalnoj) samoupravi na koju ukazuje i žalba, odre đ eno da se o prijemu u službu, rasporedu na radno mjesto te o drugim pravima i obvezama službenika kao i o prestanku službe odlu č uje rješenjem, a to rješenje donosi pro č elnik ili službena osoba kojoj je rješavanje o tome utvr đ eno opisom poslova radnog mjesta, sukladno Pravilniku o unutarnjem redu dok je odredbom č l.6. tog Zakona odre đ eno je da se protiv rješenja iz č l.5. st.1. može izjaviti žalba op ć inskom na č elniku, gradona č elniku odnosno županu u roku od 15 dana od dana dostave rješenja, ako tim Zakonom nije druk č ije odre đ eno (st.1.) o kojoj je op ć inski na č elnik, gradona č elnik, odnosno župan dužan odlu č iti u roku 30 dana od primitka žalbe (st.2.) te da protiv tog rješenja (iz č l.5. st.2.) žalba nije dopuštena, ali se može pokrenuti upravni spor (st.3.) i to u roku 30 dana od dana dostave rješenja op ć inskog na č elnika, gradona č elnika odnosno župana ( č l.7.). Navedene odredbe se temeljem č l.116. istog Zakona na odgovaraju ć i na č in primjenjuje na prijam, prava, obveze i odgovornosti namještenika.
+
+U konkretnom slu č aju tuženica je pobijanim rješenjem isklju č ivo odlu č ila o prestanku radnog odnosa tužiteljice, dakle nije donijela upravni akt kojim bi odlu č ila o pravu tužiteljice na isplatu pla ć e, otpremnine i na naknadu štete č iju bi zakonitost u upravnom sporu sukladno odredbi č l.3. st.1. Zakonom o upravnim sporovima („Narodne novine“ broj: 201/10, 143/12 i 152/14 – dalje: ZUP) kao pojedina č noj odluci kojom bi kao javno pravno tijelo u smislu odredbe č l.2. st.2. ZUP-a odlu č ila o pravu, obvezi ili pravnom interesu u upravnoj stvari protiv kojeg nije dopušteno izjaviti redovni pravni lijek.
+
+Imaju ć i u vidu ve ć naprijed citiranu odredbu č l.3. ZUP-a koja odre đ uje što je predmet upravnog spora, te odredbu č l.34. st.1. to č .10. Zakona o parni č nom postupku („Narodne novine“ broj: 53/91; 91/92; 112/99; 88/01; 117/03; 88/05; 2/07 - odluka US RH; 84/08; 96/08 - odluka US RH; 123/08 - ispravak; 57/11; 148/11 - pro č iš ć eni tekst, 25/13 i 89/14 – Odluka USRH – dalje: ZPP) koja odre đ uje da op ć inski sudovi u parni č nom postupku uvijek sude u prvom stupnju u sporovima iz radnog odnosa te u svim drugim sporovima iz č l.34. st.1. istog Zakona koji nisu u nadležnosti trgova č kih sudova ili kojih drugih sudova (st.2.), jasno je da su upravni sudovi nadležni odlu č ivati samo o zakonitosti pojedina č nih odluka kojom je javno pravno tijelo odlu č ilo o pravu, obvezi ili pravnom interesu u upravnoj stvari protiv kojeg nije dopušteno izjaviti redovni pravni lijek, a ne i o imovinskopravnim zahtjevima iz radnog odnosa – zahtjevima za isplatu – ve ć su o tome nadležni odlu č ivati op ć inski sudovi.
+
+Zbog naprijed iznesenog prvostupanjski sud utemeljeno je ocijenio da je stvarno nenadležan za su đ enje o zahtjevu tužiteljice za isplatu pla ć e, otpremnine i naknade, pa kako u prvostupanjskom postupku nije po č injena ni jedna bitna povreda odredaba parni č nog postupka na koje ove ovaj sud temeljem odredbe č l.365. st.2. u vezi č l.381. ZPP-a pazi po službenoj dužnosti, valjalo je žalbu tuženice odbiti kao neosnovanu i osnovom odredbe č l.380. st.2. u vezi č l.368. st.1. ZPP-a potvrditi prvostupanjsko rješenje u pobijanoj to č .II/ izreke.
+
+U nepobijanoj to č .I/ izreke prvostupanjsko rješenje ostaje neizmijenjeno obzirom da drugostupanjski sud osnovom odredbe 365. st.1. u vezi č l.381. ZPP-a ispituje prvostupanjsko rješenje u onom dijelu u kojemu se pobija žalbom. No, valja ukazati prvostupanjskom sudu da je za odlu č ivanje o zakonitosti pobijanog rješenja o otkazu temeljem odredbe č l.9. Zakona o podru č jima i sjedištima sudova („Narodne novine“ broj: 128/14) koji je stupio na snagu 01. sije č nja 2015.g., stvarno nadležan Upravni sud u Zagrebu kao mjesno nadležan sud za podru č je Varaždinske županije.
+
+U Varaždinu, dana 20. travnja 2015. godine
+
+S U T K I NJ A :
+
+Tanja Novak-Premec,v.r.
