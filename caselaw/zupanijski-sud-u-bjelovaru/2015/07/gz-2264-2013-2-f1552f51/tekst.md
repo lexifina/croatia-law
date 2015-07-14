@@ -1,0 +1,71 @@
+Gž-2264/2013-2
+
+Županijski sud u Bjelovaru, kao drugostupanjski sud, po sucu Vladimiru Šestaku, kao sucu pojedincu, u pravnoj stvari tužitelja M. L. iz S. P., OIB:…, kojeg zastupaju punomoćnici iz Zajedničkog odvjetničkog ureda J. D., M. B., P. M. i H. Č., odvjetnici u G., protiv tužene C. o. d. d. Z., F. B., B., koju zastupa punomoćnica A. E., dipl. iur., radi naknade štete, odlučujući o žalbi tužitelja i žalbi tužene protiv presude Općinskog suda u Daruvaru, Stalna služba u Garešnici, broj 414/11-70 od 29. travnja 2013. godine, dana 14. srpnja 2015. godine
+
+p r e s u d i o j e
+
+Odbija se kao neosnovana žalba tužitelja i žalba tužene, te se potvrđuje presuda Općinskog suda u Daruvaru, Stalna služba u Garešnici, broj P-414/11-70 od 29. travnja 2013. godine.
+
+Odbija se zahtjev tužene za naknadom troškova žalbe.
+
+Obrazloženje
+
+U izreci citiranom presudom naloženo je tuženoj da tužitelju na ime naknade štete isplati iznos od 2.725,00 kn sa zakonskom zateznom kamatom po eskontnoj stopi Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećane za pet postotnih poena tekućom od 01. veljače 2009. godine do isplate (točka I. izreke); tužena je obvezana tužitelju na ime troškova liječenja isplatiti iznos od 250,00 kn sa zakonskom zateznom kamatom po eskontnoj stopi Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećane za pet postotnih poena tekućom od 29. travnja 2013. godine do isplate (točka II. izreke); odbijen je dio tužbenog zahtjeva za isplatom iznosa od 7.625,00 kn sa zakonskom zateznom kamatom od 01. studenoga 2008. godine i za isplatom zakonske zatezne kamate na iznos od 250,00 kn za razdoblje od 01. studenoga 2008. godine do 28. travnja 2013. godine i na iznos od 2.725,00 kn za razdoblje od 01. studenoga 2008. godine do 30. siječnja 2009. godine (točka III. izreke), te je tuženoj naloženo da tužitelju nadoknadi troškove parničnog postupka u iznosu od 5.779,24 kn (točka IV. izreke), dok je rješenjem prvostupanjskog suda od 29. travnja 2013. godine primljeno na znanje povlačenje prijedloga za prekidom postupka.
+
+Protiv te presude žalbu podnose obje stranke, i to tužitelj u odnosu na odbijajući dio tužbenog zahtjeva iz točke III. izreke i u odnosu na odluku o troškovima parničnog postupka iz točke IV. izreke zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava s prijedlogom da se pobijana presuda ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje; te tužena u odnosu na dosuđujući dio tužbenog zahtjeva iz točke I. i II. izreke i odluku o troškovima parničnog postupka iz točke IV. izreke zbog bitne povrede odredaba parničnog postupka, pogrešno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava s prijedlogom da se presuda preinači i odbije tužbeni zahtjev ili ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+Odgovor na žalbe stranaka nisu podneseni.
+
+Žalbe stranaka nisu osnovane.
+
+Neosnovan je žalbeni navod tužene da se presuda ne može ispitati, jer protivno tim navodima žalbe pobijana presuda sadrži jasne, razumljive i neproturječne razloge o odlučnim činjenicama, koji imaju podlogu u stanju spisa i izvedenim dokazima, a nema niti nekih drugih nedostataka, tako da se može ispitati njezina pravilnost, pa stoga nije počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. Zakona o parničnom postupku („Narodne novine" broj 148/11. – pročišćeni tekst, 25/13., dalje: ZPP) na koju neutemeljeno žalbom ukazuje tužena.
+
+Nije u pravu tužena ni kada u žalbi ističe da je prvostupanjski sud prekoračio tužbeni zahtjev time što je pri utvrđivanju visine pravične novčane naknade po osnovu naruženosti kao kvalifikatorne okolnosti utvrdio pravo tužitelja na novčani iznos od 5.000,00 kn, iako je tužitelj po toj kvalifikatornoj okolnosti zahtijevao iznos od 2.500,00 kn. Točno je da je tužitelj po toj kvalifikatornoj okolnosti zahtijevao upravo taj novčani iznos, odnosno nakon umanjenja za procijenjeni stupanj (60%) vlastite krivnje za nastanak prometne nezgode iznos od 1.000,00 kn. Međutim, kako se ne radi o posebnom vidu štete, već samo kvalifikatornoj okolnosti (duševni bolovi zbog naruženosti) koja uz ostale okolnosti (fizičke boli, strah) služi pri utvrđivanju visine pravične novčane naknade za povredu prava osobnosti na tjelesno i duševno zdravlje, prvostupanjski sud djelomičnim prihvaćanjem tužbenog zahtjeva i utvrđivanjem pritom tužiteljeva prava na veći novčani iznos po toj kvalifikatornoj okolnosti uzimajući u obzir veći stupanj krivnje tužitelja za nastanak štete u odnosu na novčani iznos i stupanj krivnje s kojim je tužitelj računao nije prekoračio tužbeni zahtjev, pa stoga nije počinio niti bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 12. ZPP- a.
+
+Pri donošenju pobijane presude i u postupku koji je tome prethodio prvostupanjski sud nije počinio niti neku drugu bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 2., 4., 8., 9., 13. i 14. ZPP-a na koje sud drugog stupnja u smislu čl. 365. st. 2. ZPP-a pazi po službenoj dužnosti.
+
+Neosnovano obje stranke žalbama osporavaju pravilnost i potpunost utvrđenog činjeničnog stanja i time uvjetovanu i pravilnu primjenu materijalnog prava.
+
+Naime, na temelju savjesne ocjene u postupku izvedenih dokaza prvostupanjski sud utvrđuje sljedeće činjenice:
+
+- da je dana 13. listopada 2008. godine u mjestu B. ispred kbr. … na "T" raskrižju došlo do prometne nezgode u kojoj je sudjelovalo osobno vozilo marke V. G., reg. oznake BJ…, kojim je upravljao tužitelj i osobno vozilo marke R. C., registarske oznake BJ…, kojim je upravljao Z. Š., a koje je od automobilske odgovornosti osigurano kod tužene, te da se vozilo tužitelja kretalo županijskom cestom iz smjera B. i na raskrižju s lokalnom cestom skretalo u lijevo prema naselju P., a vozilo osiguranika tužene županijskom cestom iz smjera G. zadržavajući pravac kretanja prema B.;
+
+- da je brzina kretanja vozila na tom dijelu prometnice prometnim znakom bila ograničena na 50 km/h, da je zbog magle bila smanjena vidljivost, te da je međusobna mogućnost uočavanja vozila postojala na udaljenosti do 50 m;
+
+- da je gledano uzdužno na kolnik do kontakta dvaju vozila došlo u položaju prednjeg desnog kotača vozila osiguranika tužene na početku pronađenog traga zanošenja tog vozila, a gledano poprečno na kolnik na desnoj polovini kolnika za smjer kretanja vozila osiguranika tužene na udaljenosti od 1,5 m ulijevo od desnog ruba kolnika;
+
+- da se u trenutku kada tužitelj s vozilom skreće u lijevo i prelazi na za tužiteljev pravac kretanja lijevu stranu kolnika vozilo osiguranika tužene nalazi udaljeno 47,8 m;
+
+- da se u trenutku sudara vozilo tužitelja kreće 15 km/h, dok se vozilo osiguranika tužene u trenutku sudara i neposredno prije sudara kreće brzinom od 71 km/h;
+
+- da je do izbjegavanja nastanka prometne nezgode moglo doći u slučaju da je tužitelj odustao od radnje skretanja u lijevo, te da se uz poduzeto intenzivno kočenje vozilo osiguranika tužene kretalo brzinom do 68 km/h, odnosno uz prikočivanje brzinom od 50 km/h.
+
+Polazeći od tako pravilno utvrđenih činjenica ispravnim se ukazuje zaključak prvostupanjskog suda da za nastanak ove prometne nezgode izazvane motornim vozilima u pokretu postoji obostrana krivnja sudionika prometne nezgode.
+
+Naime, u smislu čl. 57. st. 2. Zakona o sigurnosti prometa na cestama („Narodne novine“ broj 67/08., 48/10., 74/11., 80/13., 158/13., 92/14., 64/15., dalje: ZSPC) vozač koji skreće ulijevo dužan je propustiti vozilo koje, dolazeći iz suprotnog smjera, zadržava smjer svojeg kretanja ili skreće desno. Stoga je pravilan zaključak prvostupanjskog suda da je tužitelj pri poduzimanju radnje skretanja ulijevo na "T" raskrižju bio dužan propustiti vozilo osiguranika tužene koje mu je dolazilo iz suprotnog smjera zadržavajući smjer kretanja, a koje je kraj prihvaćenog nalaza i mišljenja prometno tehničkog vještaka I. P. mogao uočiti i u okolnostima uslijed magle smanjene vidljivosti (do 50 m) s obzirom da se u trenutku kada započinje skretanje ulijevo vozilo osiguranika tužene nalazilo udaljeno 47,8 m.
+
+Osim toga, pravilno je utvrđenje da za nastanak prometne nezgode postoji i krivnja osiguranika tužene koji se kritične zgode kretao nepropisnom brzinom od 71 km/h. Naime, na tom je dijelu prometnice u mjestu B. brzina kretanja bila ograničena na 50 km/h, a osiguranik tužene bi prema utvrđenju prvostupanjskog suda zasnovanom na nalazu i mišljenju prometno-tehničkog vještaka izbjegao sudar da se kretao propisanom brzinom od 50 km/h, pa je njegova brzina kretanja bila protivna čl. 53. st. 1. ZSPC-a i suprotno žalbenim navodima tužene u uzročnoj vezi s nastankom prometne nezgode. Stoga se neprihvatljivim i bez uporišta u izvedenim dokazima ukazuju žalbeni navodi tužene kako je prometna nezgoda uzrokovana isključivom krivnjom tužitelja, a neodlučnim su ocijenjeni navodi da je prekršajni postupak radi izazivanja prometne nezgode pokrenut samo protiv tužitelja.
+
+Ocjenjujući kraj utvrđenih nepropisnih radnji u prometu stupanj krivnje svakog sudionika za nastanak prometne nezgode pravilno je prvostupanjski sud u smislu čl. 1072. st. 2. Zakona o obveznim odnosima ("Narodne novine" broj 35/05., 41/08., dalje: ZOO) zaključio da je tužitelj u većem stupnju kriv za nastanak prometne nezgode i to u omjeru od 75%, a osiguranik tužene u omjeru od 25%, pa stoga neosnovano obje stranke žalbom osporavaju pravilnost takve ocjene. Doduše, pogrešno pritom prvostupanjski sud u krivnju tužitelju računa i nevezivanje sigurnosnim pojasom, jer iz nalaza i mišljenja medicinskog vještaka Z. S. M. proizlazi kako je tužitelj i da je bio vezan pojasom mogao zadobiti ozljede u vidu natučenja zbog mogućeg udarca u prednji ili bočni dio auta, te da medicinski vještak ne može razlučiti da li bi da je tužitelj koristio pojas i u kojoj mjeri posljedice ozljeđivanja bile manje, no pogrešnim zaključkom u vezi nekorištenja pojasa nije dovedena u pitanje pravilnost ocjene o stupnju krivnje tužitelja za nastanak prometne nezgode.
+
+Stoga je prvostupanjski sud pravilno primijenio materijalno pravo iz zakonskih odredbi citiranih u obrazloženju pobijane presude kada je razmjerno utvrđenom stupnju krivnje osiguranika tužene djelomično prihvatio tužbeni zahtjev, te tuženu obvezao da tužitelju na ime pravične novčane naknade za povredu prava osobnosti na tjelesno i duševno zdravlje isplati iznos od 2.725,00 kn, koji se razlučen po kvalifikatornim okolnostima odnosi na fizičke bolove u iznosu od 600,00 kn, strah u iznosu od 875,00 kn i na duševne bolove zbog naruženosti u iznosu od 1.250,00 kn, kao i da mu na ime naknade imovinske štete za troškove liječenja isplati iznos od 250,00 kn, sveukupno iznos od 2.975,00 kn. Neosnovano tužena osporava pravilnost pobijane presude i u dijelu kojim je na dosuđeni iznos neimovinske štete obvezana platiti zakonsku zateznu kamatu od 01. veljače 2009. godine kao dana podnošenja odštetnog zahtjeva. Naime, u ovom stadiju postupka između stranaka nije sporno da se tužitelj dopisom s nadnevkom 30. siječnja 2009. godine obratio tuženoj sa zahtjevom za naknadom neimovinske štete, te da je tužena svojim očitovanjem od 09. veljače 2009. godine otklonila postojanje svoje obveze. Odredbom čl. 12. st. 1. Zakona o obveznim osiguranjima u prometu ("Narodne novine" broj 151/05., 36/09., 75/09., 76/13. 152/14., dalje: ZOOP) propisana je obveza odgovornog osiguratelja da u slučaju neimovinske štete najkasnije u roku od 30 dana od podnošenja odštetnog zahtjeva oštećenoj osobi dostavi obrazloženu ponudu za naknadu štete, odnosno utemeljeni odgovor ako su sporni odgovornost i visina štete, dok je st. 4. tog članka propisano pravo oštećenika na isplatu zatezne kamate od podnošenja odštetnog zahtjeva u slučaju neizvršenja obveze isplate naknade štete u navedenom roku. Stoga tužitelj na temelju čl. 12. st. 1. i 4. ZOOP-a na dosuđeni iznos neimovinske štete ima pravo na zakonsku zateznu kamatu od dana podnošenja odštetnog zahtjeva, dok u odnosu na imovinsku štetu za troškove liječenja koja nije bila predmet odštetnog zahtjeva i čija je visina utvrđena prema cijenama u vrijeme donošenja presude ima pravo na zakonsku zateznu kamatu od dana donošenja presude, pa ni u tom dijelu žalbe stranaka nisu osnovane. Doduše, prvostupanjski se sud kod određivanja zatezne kamate od podnošenja zahtjeva pogrešno poziva na čl. 1103. ZOO-a, no i pravilnom primjenom čl. 12. st. 4. u vezi st. 1. ZOOP-a trebalo je jednako odlučiti.
+
+Neosnovano obje stranke osporavaju pravilnost odluke o troškovima parničnog postupka. Naime, tužitelj je tužbom zahtijevao isplatu iznosa od 18.550,00 kn, a zahtjev mu je djelomično prihvaćen u iznosu od 2.975,00 kn, pa je stoga pravilno prvostupanjski sud tužiteljev uspjeh u postupku utvrdio u omjeru 16,04% i shodno tome pravilno obvezao tuženu da mu razmjerno uspjehu nadoknadi troškove parničnog postupka potrebne za vođenje parnice, koji se odnose na troškove zastupanja po odvjetniku odmjerene u skladu s Tarifom o nagradama i naknadi troškova za rad odvjetnika ("Narodne novine" broj 142/12., Tbr. 48.) i vrijednosti predmeta spora u vrijeme poduzimanja pojedine radnje, te u cijelosti priznate troškove medicinskog i prometno tehničkog vještačenja, tako da pravilno odmjereni troškovi tužitelja iznose 6.004,26 kn, odnosno nakon prijeboja s pravilno i razmjerno uspjehu tužene priznatim troškovima tužene (sudska pristojba za odgovor na tužbu) u iznosu od 225,02 kn, troškovi tužitelja iznose 5.779,24 kn. Slijedom izloženih razloga primjenom čl. 368. ZPP-a valjalo je žalbe stranaka odbiti kao neosnovane i potvrditi prvostupanjsku presudu.
+
+Rješenje prvostupanjskog suda od 29. travnja 2013. godine kojim je primljeno na znanje povlačenje prijedloga za prekidom postupka kao ne pobijano ostaje neizmijenjeno. Kraj neosnovanosti žalbe odbijen je zahtjev tužene za naknadom troškova žalbe nastalih uslijed njena podnošenja (čl. 154. st. 1. u vezi čl. 166. st. 1. ZPP-a).
+
+Iz navedenih razloga odlučeno je kao u izreci.
+
+U Bjelovaru 14. srpnja 2015. godine
+
+S U D A C
+
+Vladimir Šestak
+
+OPĆINSKOM SUDU U BJELOVARU
+
+STALNA SLUŽBA U GAREŠNICI
+
+Vraća se spis sa 4 primjerka
+
+drugostupanjske odluke.-
