@@ -1,0 +1,65 @@
+Poslovni broj: Usž-157/15-2
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sutkinja toga suda Dijane Vidović predsjednice vijeća, Sanje Otočan i Fedore Lovričević-Stojanović, članica vijeća, te više sudske savjetnice Blaženke Drdić, zapisničarke, u upravnom sporu tužiteljice mldb. L. H., Č., koju zastupa majka i zakonska zastupnica A. H., Č., i tužiteljice A. H., Č., obje zastupane po opunomoćeniku D. P., odvjetniku u V., protiv tuženika Hrvatskog zavoda za zdravstveno osiguranje, Direkcije, Z., radi prava na naknadu troškova prijevoza i smještaja u svrhu ostvarivanja zdravstvene zaštite, odlučujući o žalbi tužiteljica protiv presude Upravnog suda u Osijeku, poslovni broj: UsI-1107/14-7 od 23. siječnja 2015., na sjednici vijeća održanoj 13. svibnja 2015.
+
+p r e s u d i o j e
+
+Žalba se odbija i potvrđuje presuda Upravnog suda u Osijeku, poslovni broj: UsI- 1107/14-7 od 23. siječnja 2015.
+
+Obrazloženje
+
+Osporavanom presudom Upravnog suda u Osijeku odbijen je tužbeni zahtjev kojim su tužiteljice tražile poništavanje rješenja tuženika, klasa: UP/II-502-08/14-01/116, urbroj: 338- 01-21-14-2 od 11. kolovoza 2014., naknadu troškova prijevoza u visini troškova prijevoza javnim prijevoznim sredstvima po najnižoj cijeni i prema najkraćoj relaciji prema službenom daljinomjeru javnog prijevoznika i naknadu troškova smještaja majke malodobne tužiteljice zbog skrbi o djetetu za vrijeme bolničkog liječenja djeteta, za razdoblje od 1. kolovoza 2011. do 22. kolovoza 2011. te od 1. kolovoza 2012. do 22. kolovoza 2012. u iznosu i pod uvjetima utvrđenim općim aktom Zavoda.
+
+Protiv navedene presude, tužiteljice (u daljnjem tekstu: žaliteljice) podnose žalbu zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, pogrešne primjene materijalnog prava i bitne povrede pravila postupka. U bitnom ističu da pravo na naknadu troškova prijevoza do najbližeg ugovornog subjekta Zavoda, sukladno članku 63. stavku 1. Pravilnika o pravima, uvjetima i načinu ostvarivanja prava iz obveznog zdravstvenog osiguranja („Narodne novine“ 67/09., 116/09., 4/10., 13/10., 88/10., 131/10., 1/11., 16/11., 87/11., 137/11., 39/12., 69/12., 126/12., 38/13., 77/13., 101/13., 103/13., 119/13. i 125/13. – Ispravak), može ostvariti osoba temeljem putnog naloga izdanog od izabranog doktora primarne zdravstvene zaštite koji je izdao uputnicu za traženu zdravstvenu zaštitu. Ističu da putni nalog, sukladno članku 95. stavku 5. navedenog Pravilnika, predstavlja valjanu pravnu osnovu za isplatu troškova prijevoza ako je pravilno ispunjen i sadrži sve potrebne podatke, ako su ispunjeni uvjeti iz članka 63. Pravilnika te ako je putni nalog realiziran u ugovornoj zdravstvenoj ustanovi naznačenoj na putnom nalogu. Kako su putni nalozi koji prileže spisu, pravilno ispunjeni, sadrže sve potrebne podatke te realizirani u ugovornoj zdravstvenoj ustanovi koja je na njima i naznačena, žaliteljice smatraju da im pripada traženo pravo. Pored toga navode da prvostupanjski sud nije uzeo u obzir odobrenje Hrvatskog zavoda za zdravstveno osiguranje, Područnog ureda R. za liječenje u L. V. L., ovjereno i potpisano od strane ovlaštenog dr. spec. Z. S. Polazeći od toga, smatraju da bi žalbu trebalo barem djelomično uvažiti i to u odnosu na 2012. godinu, za koju je pribavljeno odobrenje za liječenje malodobne žaliteljice u L. V. L.. Ističe da u odnosu na točku 3. petita, prvostupanjska presuda ne sadrži razloge, što je u suprotnosti s člankom 60. stavkom 4. Zakona o upravnim sporovima („Narodne novine“, 20/10., 143/12. i 152/14.; u daljnjem tekstu: ZUS).
+
+Predlažu da Sud uvaži žalbu, poništi prvostupanjsku presudu i sam riješi upravnu stvar.
+
+U odgovoru na žalbu tuženik u cijelosti ostaje kod navoda koje je iznosio u tijeku prvostupanjskog upravnog spora.
+
+Žalba nije osnovana.
+
+U konkretnom slučaju mjerodavan je Zakon o obveznom zdravstvenom osiguranju („Narodne novine“, 80/13. i 137/13.; u daljnjem tekstu: Zakon) kojim je u članku 62. stavku 1. propisano da osigurana osoba radi ostvarivanja prava na zdravstvenu zaštitu iz obveznoga zdravstvenog osiguranja ima pravo na naknadu troškova prijevoza pod uvjetom da je radi korištenja zdravstvene zaštite upućena izvan mjesta prebivališta, odnosno boravišta te da ne ispunjava uvjete za korištenje sanitetskog prijevoza propisane pravilnikom ministra nadležnog za zdravlje iz članka 19. stavka 2. točke 18. toga Zakona i utvrđene općim aktom Zavoda. Stavkom 6. članka 62. Zakona propisano je da osigurana osoba koja zdravstvenu zaštitu želi koristiti u drugoj ugovornoj zdravstvenoj ustanovi, odnosno ordinaciji ugovornog doktora privatne prakse ili kod drugog ugovornog isporučitelja pomagala na području Republike Hrvatske, a ne tamo gdje je upućena ima pravo ostvariti tu zdravstvenu zaštitu na teret sredstava obveznoga zdravstvenog osiguranja, ali bez prava na naknadu za troškove prijevoza i prava na sanitetski prijevoz.
+
+Uvjeti i postupak ostvarivanja prava na naknadu troškova prijevoza nastalih radi korištenja zdravstvene zaštite osiguranih osoba upućenih izvan mjesta prebivališta, odnosno boravka, u vrijeme osiguranog slučaja kao i podnošenja zahtjeva bili su uređeni Pravilnikom o pravima, uvjetima i načinu ostvarivanja prava iz obveznog zdravstvenog osiguranja („Narodne novine“ 67/09., 116/09., 4/10., 13/10., 88/10., 131/10., 1/11., 16/11., 87/11., 137/11., 39/12., 69/12., 126/12., 38/13., 77/13., 101/13., 103/13., 119/13. i 125/13. – Ispravak; u daljnjem tekstu: Pravilnik).
+
+Člankom 72. Pravilnika propisano je da osiguranoj osobi u skladu s odredbama Zakona i toga Pravilnika pripada pravo na naknadu troškova prijevoza ako je zbog korištenja zdravstvene zaštite iz obveznog zdravstvenog osiguranja upućena iz mjesta svoga prebivališta, odnosno boravka u ugovornu zdravstvenu ustanovu, odnosno kod ugovornog zdravstvenog radnika privatne prakse ili ugovornom isporučitelju ortopedskih i drugih pomagala u drugo mjesto pod određenim uvjetima.
+
+Člankom 73. stavkom 1. Pravilnika, između ostalog je propisano da osigurana osoba ostvaruje pravo na naknadu troškova prijevoza na osnovi putnog naloga izdanog od izabranog doktora primarne zdravstvene zaštite koji je izdao uputnicu za traženu zdravstvenu zaštitu, odnosno ovlaštenog radnika Zavoda za ostvarivanje prava na ortopedska i druga pomagala u skladu s općim aktom Zavoda.
+
+Člankom 104. stavkom 4. Pravilnika propisano je da putni nalog predstavlja valjanu pravnu osnovu za isplatu troškova prijevoza samo ako je pravilno ispunjen i sadrži sve tražene podatke, ako su ispunjeni uvjeti iz članka 72. toga Pravilnika za ostvarivanje prava na naknadu troškova prijevoza radi korištenja zdravstvene zaštite na osnovi izdanog putnog naloga iz članka 73. toga Pravilnika te ako je putni nalog realiziran u ugovornoj zdravstvenoj ustanovi, ordinaciji ugovornog doktora privatne prakse, odnosno kod ugovornog isporučitelja ortopedskih i drugih pomagala koji su naznačeni na putnom nalogu.
+
+Iz spisa predmeta razvidno je da je žaliteljica A. H. 16. travnja 2014. podnijela Hrvatskom zavodu za zdravstveno osiguranje, Područnom uredu O., zahtjev za izdavanje prvostupanjskog rješenja o pravu na naknadu troškova prijevoza uz pratnju, radi korištenja zdravstvene zaštite malodobne žaliteljice u ugovornoj ustanovi, L. V. L. te o pravu na naknadu troškova smještaja za jednog roditelja. Predmetni zahtjev odnosi se na razdoblje liječenja malodobne žaliteljice, uz pratnju majke, u razdoblju od 1. kolovoza 2011. do 22. kolovoza 2011., kao i u razdoblju od 1. kolovoza 2012. do 22. kolovoza 2012. Žaliteljica je uz zahtjev priložila putne naloge koje je izabrani doktor izdao za ostvarivanje zdravstvene zaštite u L. V. L., ovjerene u tom L., kao i obavijest Zavoda, Regionalnog ureda O. o povratu putnih naloga i razlozima povrata, medicinsku dokumentaciju, nalaz, mišljenje i ocjenu Liječničkog povjerenstva od 9. srpnja 2012. te odobrenje produljenja bolničkog liječenja medicinskom rehabilitacijom Područnog ureda R. od 6. kolovoza 2012.
+
+Rješenjem klasa: UP/I-502-08/14-01/10, urbroj: 338-14-14-14-2 od 8. svibnja 2014., žaliteljičin je zahtjev odbijen, dok je rješenjem tuženika klasa: UP/II-502-08/14-01/116, urbroj: 338-01-21-14-2 od 11. kolovoza 2014. odbijena žalba protiv prvostupanjskog rješenja s obrazloženjem da je malodobna žaliteljica zdravstvenu zaštitu koristila u drugoj ugovornoj ustanovi, a ne u onoj ugovornoj ustanovi u koju je upućena od strane liječničkog povjerenstva Zavoda.
+
+Iz podataka spisa proizlazi da je ocjenom Liječničkog povjerenstva Područnog ureda Zavoda u O. od 27. srpnja 2011., malodobnoj žaliteljici odobreno bolničko liječenje medicinskom rehabilitacijom u trajanju od 21 dan u bolnici T. u C. te da je ocjenom istog liječničkog povjerenstva od 9. srpnja 2012., žaliteljici odobreno bolničko liječenje medicinskom rehabilitacijom u trajanju od 14 dana u bolnici T. u C.
+
+Nije sporno da je malodobna žaliteljica, uz pratnju majke, medicinsku rehabilitaciju u navedenim razdobljima obavila u L. V. L.
+
+U upravnom sporu prvostupanjski je sud, nakon provedene rasprave, uvida u spis kao i ocjene provedenih dokaza, utvrdio da tužbeni zahtjev nije osnovan. U obrazloženju osporavane presude, iznio je kronologiju upravnog postupka koji je prethodio upravnom sporu, ocijenio dokaze pribavljene tijekom upravnog postupka te naveo mjerodavne propise koji su primijenjeni u konkretnom slučaju. U obrazloženju prvostupanjske presude, između ostalog, je navedeno da iz spisa upravnog tijela proizlazi da je bolnica T. u C. u cijelosti u mogućnosti pružiti odgovarajuću zdravstvenu zaštitu žaliteljici te da žaliteljica u upravnom sporu nije predložila dokaze kojima bi eventualno mogla osporiti tu činjenicu.
+
+Ocjenjujući osnovanost žalbenih navoda, ovaj Sud polazi od činjenice da su postupak radi upućivanja na bolničko liječenje medicinskom rehabilitacijom i postupak radi naknade troškova prijevoza radi takvog liječenja dva različita postupka u kojima se utvrđuju različite odlučne činjenice. Pravo na naknadu troškova prijevoza može ostvariti osoba koja je zbog korištenja zdravstvene zaštite iz obveznog zdravstvenog osiguranja upućena u određenu ugovornu zdravstvenu ustanovu i koja je koristila zdravstvenu zaštitu u zdravstvenoj ustanovi u koju je upućena. Nije sporno da je žaliteljica, u propisanom postupku, od strane ovlaštenih tijela tuženika, upućena na bolničko liječenje medicinskom rehabilitacijom u bolnicu T. u C. Međutim, žaliteljica je svojevoljno obavila preporučeno liječenje u drugoj ustanovi (u koju nije bila upućena od strane nadležnog tijela). Stoga u konkretnom slučaju nisu ispunjeni uvjeti za priznavanje prava na naknadu troškova prijevoza. Sud smatra potrebnim napomenuti da je u postupku radi upućivanja na liječenje, žaliteljica mogla osporavati odluku kojom je upućena u određenu ustanovu. Kako ona to nije učinila, odluka o upućivanju u ustanovu postala je pravomoćna i ona ne može biti predmet preispitivanja u ovom upravnom sporu.
+
+Što se tiče žaliteljičine tvrdnje da su putni nalozi pravilno ispunjeni i sadrže sve potrebne podatke te realizirani u ugovornoj zdravstvenoj ustanovi koja je u njima i naznačena, Sud ističe da se pravo na naknadu troškova prijevoza ostvaruje na temelju putnog naloga samo ako je putni nalog ispunjen sukladno odluci o upućivanju u određenu zdravstvenu ustanovu, a ne u slučaju kad je putni nalog popunjen na način koji nije sukladan toj odluci. Stoga u konkretnom slučaju putni nalog na kojemu je, suprotno odluci o upućivanju u određenu ustanovu, navedena neka druga zdravstvena ustanova, prema gore navedenim odredbama Pravilnika, ne može biti valjana osnova za ostvarivanje prava na naknadu troškova prijevoza.
+
+Kako je u upravnom postupku, odnosno upravnom sporu utvrđeno da je žaliteljica kao osigurana osoba u naprijed navedenim razdobljima zdravstvenu zaštitu koristila u drugoj ugovornoj ustanovi, a ne u ustanovi u koju ju je uputilo nadležno liječničko povjerenstvo, ovaj Sud smatra da je prvostupanjski sud pravilno primijenio mjerodavne, gore navedene odredbe Zakona i Pravilnika te pravilno utvrdio da žaliteljici ne pripada traženo pravo. Glede žalbenih navoda usmjerenih na pobijanje prvostupanjske presude u dijelu koji se odnosi na naknadu troškova smještaja uz malodobnu žaliteljicu, Sud ističe da tom zahtjevu nije moguće udovoljiti s obzirom na činjenicu da niti u vrijeme nastanka osiguranog slučaja, odnosno toga troška, a ni u vrijeme podnošenja zahtjeva nije postojao opći akt tuženika kojim bi bio uređen postupak ostvarivanja toga prava, kao ni pretpostavke za njegovo ostvarivanje, a što je prema izričitoj odredbi članka 36. stavka 1. točke 3. Zakona, uvjet za ostvarivanje toga prava. Stoga propust prvostupanjskog suda u obrazloženju tog dijela presude nije utjecao na zakonitost presude kao cjeline.
+
+Slijedom iznijetog, valjalo je, na temelju članka 74. stavka 1. ZUS-a, odbiti žalbu kao neosnovanu i potvrditi prvostupanjsku presudu.
+
+U Zagrebu 13. svibnja 2015.
+
+Predsjednica vijeća
+
+Dijana Vidović,v.r.
