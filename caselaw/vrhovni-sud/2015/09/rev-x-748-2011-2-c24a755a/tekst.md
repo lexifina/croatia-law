@@ -1,0 +1,67 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev-x 748/11-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, Renate Šantek članice vijeća, Gordane Jalšovečki članice vijeća, Damira Kontreca člana vijeća i dr. sc. Ante Perkušića člana vijeća i suca izvjestitelja, u pravnoj stvari tužitelja – protutuženika: 1. Z. H. iz Z., kojeg zastupa punomoćnica B. T. odvjetnica u Z. i 2. M. B. iz S., kojeg zastupa punomoćnik M. L., odvjetnik u Z., protiv tuženika – protutužitelja S. B. iz Z., kojeg zastupaju punomoćnici iz Odvjetničkog društva J., V. i H. sa sjedištem u Z., radi isplate i dr., odlučujući o reviziji stranaka protiv presude Županijskog suda u Zadru, broj Gž - 154/10 od 22. ožujka 2011., kojom je potvrđena presuda Općinskog suda u Zadru broj P- 3955/05 od 18. rujna 2009., u sjednici održanoj 2. rujna 2015.,
+
+r i j e š i o j e:
+
+Prihvaća se revizija tužitelja – protutuženika pod 1. i 2. te se u pobijanom dijelu kojim je odbijen tužbeni zahtjev tužitelja – protutuženika pod 1. i 2., kao i u odluci o troškovima postupka, ukida presuda Županijskog suda u Zadru broj Gž - 154/10 od 22. ožujka 2011. i presuda Općinskog suda u Zadru broj P - 3955/05 od 18. rujna 2009. i predmet u ovom dijelu vraća prvostupanjskom sudu na ponovno suđenje.
+
+Revizija tuženika – protutužitelja odbacuje se kao nedopuštena.
+
+O troškovima parničnog postupka koji su nastali u povodu izjavljene revizije odlučit će se u konačnoj odluci.
+
+Obrazloženje
+
+Drugostupanjskom presudom odbijene su žalbe tužitelja – protutuženika i tuženika – protutužitelja i potvrđena prvostupanjska presuda kojom je: - odbijen tužbeni zahtjev tužitelja – protutuženika pod 1. na isplatu iznosa od 25.564,59 EUR prema srednjem tečaju HNB-a na dan isplate s pripadajućom zateznom kamatom na ovaj iznos od 1. srpnja 1997. do isplate (izreka pod I.1. prvostupanjske presude), - odbijen tužbeni zahtjev tužitelja – protutuženika pod 1. na isplatu iznosa od 51.129,18 EUR prema srednjem tečaju HNB-a na dan isplate s pripadajućom zateznom kamatom na ovaj iznos od 1. srpnja 1997. do isplate (izreka pod I.2. prvostupanjske presude), - odbijen tužbeni zahtjev tužitelja – protutuženika pod 2. na isplatu iznosa od 75.000,00 EUR protuvrijednosti u kunama prema srednjem tečaju HNB-a na dan isplate s pripadajućom zateznom kamatom na ovaj iznos od 1. srpnja 1997. do isplate (izreka pod II. prvostupanjske presude), - odbijen protutužbeni zahtjev tuženika – protutužitelja na utvrđenje da je ništetan ugovor o zastupanju zaključen dana 1. travnja 1997., odnosno 12. lipnja 1997. između Z. H. i M. B. s jedne strane i S. B. s druge strane (izreka pod III. prvostupanjske presude), – odlučeno da svaka stranka snosi svoje troškove postupka (izreka pod IV. prvostupanjske presude).
+
+Protiv drugostupanjske presude reviziju su podnijeli tužitelji – protutuženici pod 1. i 2., te tuženik – protutužitelj. Tužitelji – protutuženici pod 1. i 2. pobijaju drugostupanjsku presudu zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava u dijelu kojim je odlučeno o njihovom tužbenom zahtjevu i o troškovima parničnog postupka, s prijedlogom da revizijski sud preinači pobijanu presudu shodno navodima iznesenim u reviziji, odnosno ukine drugostupanjsku i prvostupanjsku presudu i predmet vrati prvostupanjskom sudu na ponovno suđenje. Tuženik – protutužitelj pobija drugostupanjsku presudu zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava u dijelu kojim je odlučeno o protutužbenom zahtjevu i o troškovima parničnog postupka, s prijedlogom da revizijski sud preinači pobijanu presudu shodno navodima iznesenim u reviziji, odnosno da istu ukine i predmet vrati na ponovno suđenje.
+
+Tuženik – protutužitelj je odgovorio na reviziju tužitelja – protutuženika pod 2. s prijedlogom da se ista odbije kao neosnovana.
+
+Revizija tužitelja – protutuženika pod 1. i 2. je osnovana.
+
+Revizija tuženika – protutužitelja nije dopuštena.
+
+Prema odredbi čl. 392.a Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08 i 123/08 – dalje: ZPP, a kojeg je u ovom postupku primijeniti temeljem odredbe čl. 53. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku "Narodne novine" broj 57/11), u povodu revizije iz čl. 382. st. 1. ovog Zakona revizijski sud ispituje pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i u granicama razloga određeno navedenih u reviziji, pazeći po službenoj dužnosti na pogrešnu primjenu materijalnog prava i na bitne povrede odredaba parničnog postupka iz članka 354. st. 2. točke 8. ovog Zakona.
+
+Po svojoj pravnoj prirodi protutužba je samostalna tužba, pa se pitanje dopuštenosti revizije protiv presude kojom je odlučeno o tužbenom i protutužbenom zahtjevu ocjenjuje samostalno u odnosu na svaki od tih zahtjeva. U konkretnom slučaju protutužbeni zahtjev se ne odnosi na novčanu svotu, pa je mjerodavna vrijednost predmeta spora koju je tužitelj u protutužbi naznačio (čl. 40. st. 2. ZPP-a). Tuženik – protutužitelj je podnoseći protutužbeni zahtjev propustio odrediti vrijednost predmeta spora (list 96. do 102. spisa). Vrijednost predmeta spora po protutužbenom zahtjevu do zaključenja glavne rasprave nije odredio niti prvostupanjski sud, a kako to nalaže odredba čl. 40. 4. ZPP-a. Prema odredbi čl. 40. st. 5. ZPP-a, ako vrijednost predmeta spora u smislu naprijed navedene odredbe (čl. 40. st. 4. ZPP- a) do zaključenja glavne rasprave ne utvrdi niti prvostupanjski sud, smatrat će se da je vrijednost predmeta spora 50.000,00 kuna. Utoliko vrijednost predmeta spora pobijanog dijela presude koji se odnosi na protutužbeni zahtjev ne prelazi granični iznos dopuštenosti revizije od 100.000,00 kuna u smislu odredbe čl. 382. st. 1. t. 1. ZPP-a. Navedenim je temeljem odredbe čl. 392. st. 1. ZPP-a valjalo odbacit reviziju tuženika – protutužitelja kao nedopuštenu.
+
+Predmet spora je zahtjev tužitelja – protutuženika pod 1. i 2. (u daljnjem tekstu: tužitelji) za isplatu po osnovu naknade štete zbog povrede prethodno postojeće (ugovorne) obveze od strane tuženika – protutužitelja (u daljnjem tekstu: tuženik).
+
+U provedenom postupku nižestupanjski sudovi utvrdili su: - da je između tužitelja pod 1. i 2., te tuženika (rođenog 11. lipnja 1979.) sklopljen „Ugovor o zastupanju“ 1. travnja 1997. uz znanje roditelja tuženika (dakle, u vrijeme dok je tuženik bio maloljetan), te ugovor istog sadržaja 12. lipnja 1997. (dakle, u vrijeme kada je tuženik punoljetnošću stekao poslovnu sposobnost), - da je navedenim ugovorima uz preciziranje činidbe ugovornih stranaka predviđeno i plaćanje odštete tužiteljima pod 1. i 2. u okolnostima da tuženik potpiše ugovor s nogometnim klubom na teritoriju Republike Hrvatske ili nogometnim klubom u inozemstvu bez pisane dozvole tužitelja, - da je s trenutkom sklapanja navedenih ugovora na snazi bio Pravilnik o radu posrednika u transferima igrača Hrvatskog nogometnog saveza iz 1995. (u daljnjem tekstu: Pravilnik HNS-a iz 1995.) koji je odredbom čl. 13. st. 2. regulirao da ugovor o posredovanju „treba biti ograničen na period od dvije godine i da može biti obnovljen uz sporazum obiju stranaka“, - da je tuženik u dopisu od 20. travnja 1999. (kojeg su tužitelji primili 27. travnja 1999.) izjavio da „raskida ugovor o zastupanju zaključen 1. travnja 1997.“, te – da je tuženik u svibnju 1999. bez odobrenja tužitelja pod 1. i 2. sklopio ugovor s NK D..
+
+U navedenom stanju stvari prvostupanjski sud je odbio zahtjev tužitelja cijeneći da je tuženik ugovor s NK D. (u svibnju 1999.) sklopio nakon što je s tužiteljima pisanom izjavom od 20. travnja 1999. (koja je tužiteljima dostavljena 27. travnja 1999.) raskinuo ugovor, čime tuženik prema shvaćanju prvostupanjskog suda ne može odgovarati tužiteljima za štetu zbog povrede prethodno postojeće obveze, jer je ta obveza jednostranim raskidom ugovora od strane tuženika prethodno prestala. Drugostupanjski sud odbio je žalbu tužitelja i u ovom dijelu potvrdio prvostupanjsku presudu cijeneći da je ugovor sklopljen između stranaka s trenutkom kada je tuženik potpisao ugovor s NK D. prethodno prestao protekom vremena od dvije godine primjenom odredbe čl. 13. st. 2. Pravilnika HNS-a iz 1995.
+
+Međutim, osnovano tužitelji u reviziji ističu da su nižestupanjske odluke donijete uz pogrešnu primjenu materijalnog prava. Naime, „Ugovor o zastupanju“ kojeg su stranke sklopile 1. travnja 1997. (koji je i formalno konvaldiran potpisom od 12. lipnja 1997.) prema svom sadržaju predstavlja ugovor o posredovanju u smislu odredbi čl. 813. do 826. Zakona o obveznim odnosima ("Narodne novine" broj 53/91, 73/91, 111/93, 3/94, 7/96, 91/96, 112/99 i 88/01 - dalje: ZOO) kojeg je u ovoj pravnoj stvari primijeniti temeljem odredbe čl. 1163. st. 1. Zakona o obveznim odnosima ("Narodne novine" broj 35/05, 41/08 i 125/11). Naime, kod ovog ugovora u smislu citiranih odredbi glavna obveza posrednika sastoji se od faktičnog rada (traženju i ako ono bude uspješno, dovođenju treće osobe u vezu s nalogodavcem kako bi oni sklopili ugovor), a ne u poduzimanju nekoga pravnog posla (kada bi bila riječ o ugovoru o nalogu).
+
+U smislu navedenih odredbi (jer drukčije nije regulirano odredbama Zakona o sportu /"Narodne novine" broj 71/06, 150/08, 124/10, 124/11, 86/12, 94/13 i 85/15/ koji kao lex specialis odredbama čl. 5., 12., 27.,31., 38., 46. i 47. posebno uređuje pravni status menadžera u sportu) riječ je o dvostranoobveznom, konsenzualnom i neformalnom ugovoru čiji je bitan sastojak suglasnost ugovornih strana o obvezi posrednika da će nastojati naći i dovesti u vezu s nalogodavateljem treću osobu kako bi nalogodavatelj i treća osoba pregovarali o sklapanju jednog ili više ugovora određenog tipa pod uvjetima u kojima nalogodavatelj želi sklopiti ugovor s trećima. Naime, za nastanak ovog ugovora, ugovorne strane se ne moraju suglasiti o proviziji, jer obveza plaćanja (u okolnostima kad stranke drukčije nisu odredile) postoji ex lege (čl. 822. st. 1. i 2. ZOO-a). Isto tako bi pod pretpostavkama iz odredbe čl. 71. st. 2. ZOO- a bile valjane i usmene pogodbe ugovora koji je voljom ugovornih stranaka (jer poseban oblik ugovora zakonom nije propisan) sklopljen u posebnom (u konkretnom slučaju pisanom) obliku o sastojcima koji ne predstavljaju prethodno navedeni bitni sastojak ugovora.
+
+U navedenom i sadržaj Pravilnika HNS-a iz 1995. na kojeg se pozivaju nižestupanjski sudovi može predstavljati samo opće uvjete ugovora (u smislu odredbi čl. 142. – 144. ZOO-a) koji se primjenjuju u okolnostima predviđenim odredbom čl. 142. st. 1., 2. i 3. ZOO-a, tj. kad su se ugovorne strane na njega pozvale. U tom slučaju, opći uvjeti dopunjavali bi posebne odredbe konkretnog ugovora i činili bi sastavni dio ugovora. Međutim, u okolnostima kada se opći uvjeti ne slažu s nekom od posebnih odredaba ugovora o kojem je riječ, primjenjuju se posebne odredbe ugovora (čl. 142. st. 4. ZOO-a), s tim da se glede tumačenja odnosa između ugovornih odredaba i općih uvjeta primjenjuju pravila o tumačenju ugovora (čl. 99. – 102. ZOO-a).
+
+Je li u konkretnom slučaju shodno odredbi čl. 142. st. 1., 2. i 3. ZOO-a dolazi do primjene ovih općih uvjeta, te ako se isti primjenjuju, je li se u spornim pitanjima slažu s nekom od posebnih odredaba ugovora o kojem je riječ (uključujući i usmene pogodbe o nebitnim sastojcima koje su valjane u pretpostavkama iz odredbe čl. 71. st. 2. ZOO-a) nižestupanjski sudovi su zbog pogrešnog pravnog pristupa propustili utvrditi.
+
+Kada je riječ o opozivu naloga za posredovanje valja reći da u skladu s odredbom čl. 816. ZOO-a nalogodavac može opozvati nalog za posredovanje. U tom smislu opoziv naloga je jednostrano očitovanje volje nalogodavca koje proizvodi pravne učinke od trenutka kad ga je posrednik primio, odnosno kad je mogao saznati za njegov sadržaj. Međutim, navedenom odredbom uređene su i dvije pretpostavke valjanosti opoziva i to da se nalogodavac u konkretnom slučaju nije odrekao tog prava, te da odricanje prema okolnostima konkretnog slučaja nije protivno načelu savjesnosti i poštenja. U okolnostima kada je nalogodavatelj koji se odrekao prava na opoziv opozvao nalog, kao i u okolnostima kada je opoziv suprotan načelu savjesnosti (čl. 12. ZOO-a), odgovara posredniku za naknadu štete.
+
+Iako su tužitelji tijekom postupka prigovorili da u konkretnom slučaju nisu bile ispunjene pretpostavke u kojima je tuženik bio ovlašten jednostrano raskinuti ugovor, nižestupanjski sudovi zbog pogrešnog pravnog pristupa nisu utvrdili naprijed navedene relevantne činjenice u primjeni odredbe čl. 816. ZOO-a.
+
+Zbog pogrešne primijene materijalnog prava činjenično stanje ostalo je nepotpuno utvrđeno pa ne postoje uvjeti za preinačenje nižestupanjskih presuda. Navedenim je na temelju odredbe čl. 395. st. 2. ZPP-a valjalo prihvatiti reviziju tužitelja pod 1. i 2., ukinuti obje nižestupanjske presude u dijelu kojim je odbijen tužbeni zahtjev tužitelja pod 1. i 2., kao i u odluci o troškovima postupka i predmet u ovom dijelu vratiti prvostupanjskom sudu na ponovno suđenje.
+
+U nastavku postupka prvostupanjski sud će raspraviti sporna pitanja ukazana ovim rješenjem, a zatim će donijeti novu presudu.
+
+S obzirom da je ovaj sud ukinuo nižestupanjske presude, o troškovima revizijskog postupka odlučit će prvostupanjski sud u konačnoj odluci (čl. 166. st. 3. ZPP-a).
+
+Zagreb, 2. rujna 2015.
+
+Predsjednik vijeća:
+
+Željko Glušić, v.r.
