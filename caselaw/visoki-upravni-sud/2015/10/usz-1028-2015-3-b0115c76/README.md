@@ -1,0 +1,11 @@
+# Usž-1028/2015-3, Visoki upravni sud Republike Hrvatske, 5.10.2015.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b0115c76-6e5d-4d94-9d91-90d8a26b7738
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2015-10-05
+- Publication date on source: 2019-04-29
+- Decision type: Odluka
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
