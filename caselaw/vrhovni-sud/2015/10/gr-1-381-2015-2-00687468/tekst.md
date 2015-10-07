@@ -1,0 +1,33 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gr1 381/15-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske po sutkinji mr. sc. Luciji Čimić, u pravnoj stvari prvotužiteljice A. S., V., drugotužitelja I. N., K. M., i trećetužiteljice V. N., K. M., koje zastupa punomoćnik D. C., odvjetnik u V., protiv tuženika M. P., vlasnika obrta „G.“-privatni mjernik M. P., V., radi isplate, odlučujući o zahtjevu Općinskog suda u Varaždinu za određivanje drugog stvarno nadležnog suda u predmetu poslovni broj P-488/15 od 17. rujna 2015., 7. listopada 2015.,
+
+r i j e š i o j e:
+
+Odbija se zahtjev kao neosnovan.
+
+Obrazloženje
+
+Općinski sud u Varaždinu zatražio je od Vrhovnog suda Republike Hrvatske da se za postupanje u ovom predmetu odredi drugi stvarno nadležni sud iz razloga što je supruga tuženika službenica toga suda raspoređena na poslove ovlaštenog zemljišnoknjižnog referenta.
+
+Zahtjev nije osnovan.
+
+Odredbom čl. 68. st. 1. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07 – odluka USRH, 84/08, 123/08, 57/11 i 25/13 – dalje: ZPP) propisano je da nadležni sud prvog stupnja može sam ili na prijedlog stranke zatražiti od najvišeg suda određene vrste da odredi da u pojedinom predmetu postupa drugi stvarno nadležni sud s njegova područja ako je očito da će se tako lakše provesti postupak ili za to postoje drugi važni razlozi.
+
+Okolnost da je supruga tuženika službenica Općinskog suda u Varaždinu, raspoređena na poslove ovlaštenog zemljišnoknjižnog referenta, nije sama po sebi važan razlog za određivanje drugog stvarno nadležnog suda za postupanje u ovom parničnom predmetu. Stoga je na temelju odredbe čl. 68. st. 1. i 3. ZPP odlučeno kao u izreci rješenja.
+
+Zagreb, 7. listopada 2015.
+
+SUTKINJA
+
+mr. sc. Lucija Čimić, v. r.
