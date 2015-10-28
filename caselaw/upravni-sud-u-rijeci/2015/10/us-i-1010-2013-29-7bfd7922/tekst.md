@@ -1,0 +1,53 @@
+Poslovni broj: 2 UsI-1010/13-29
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Rijeci, po sucu dr. sc. Alenu Rajku, uz sudjelovanje zapisničarke Sofije Germovšek, u upravnom sporu tužiteljice I. K., iz C., Š. V. N. 53, koju zastupaju opunomoćenici S. B. i M. F. A., odvjetnici u R., I. Z. 2/2, protiv tuženika Hrvatskog zavoda za zdravstveno osiguranje, Direkcije, Zagreb, Margaretska 3, kojeg zastupaju službene osobe I. M. K. i L. D., radi prava iz obveznoga zdravstvenog osiguranja s osnove ozljede na radu, 28. listopada 2015.,
+
+p r e s u d i o j e
+
+Odbija se tužbeni zahtjev radi poništenja rješenja Hrvatskog zavoda za zdravstveno osiguranje, Direkcije, KLASA: UP/II-502-03/13-01/171, URBROJ: 338-01-21-13-2 od 6. svibnja 2013., radi poništenja rješenja Hrvatskog zavoda za zdravstveno osiguranje, Područnog ureda u Rijeci, KLASA: UP/I-502-03/13-01/51, URBROJ: 338-08-81-13-02 od 21. veljače 2013., radi priznavanja tužiteljici ozljede pretrpljene 3. siječnja 2013. ozljedom na radu kao i svih prava iz obveznoga zdravstvenog osiguranja za slučaj ozljede na radu, podredno radi vraćanja predmeta prvostupanjskom tijelu na ponovni postupak, te radi nadoknade troškova ovoga upravnog spora.
+
+Obrazloženje
+
+Prvostupanjskim rješenjem Hrvatskog zavoda za zdravstveno osiguranje, Područnog ureda u Rijeci, KLASA: UP/I-502-03/13-01/51, URBROJ: 338-08-81-13-02 od 21. veljače 2013., tužiteljici, zaposlenoj kod poslodavca B. d.o.o. Z., ozljedom na radu nije priznata ozljeda pretrpljena 3. siječnja 2013., dijagnoza: druge bolesti intervertebralnog sustava MKB (M51), te joj nastavno nisu priznata prava iz obveznoga zdravstvenog osiguranja za slučaj ozljede na radu. Svoju odluku prvostupanjsko tijelo utemeljilo je, u bitnome, na utvrđenju da je kod tužiteljice riječ o stečenoj predispoziciji zdravstvenog stanja, tj. o ataci kronične degenerativne bolesti kralježnice, slijedom čega nisu ispunjeni uvjeti za priznavanje ozljede na radu. Tuženik je rješenjem, KLASA: UP/II-502-03/13-01/171, URBROJ: 338-01-21-13-2 od 6. svibnja 2013., odbio žalbu tužiteljice protiv prvostupanjskog rješenja. Utvrđenje pravilnosti prvostupanjskog rješenja tuženik je, u bitnome, utemeljio na nalazu, mišljenju i ocjeni svojega Liječničkog povjerenstva od 3. svibnja 2013. godine.
+
+Tužiteljica osporava zakonitost tuženikove odluke i tvrdi, u bitnome, da predmetna ozljeda u cijelosti odgovara zakonskoj definiciji ozljede na radu, da unatoč ranijim bolovima u kralježnici do ove ozljede nije imala disk herniju, te da osporavana odluka nije sukladna medicinskoj dokumentaciji tužiteljice.
+
+Tužiteljica predlaže da Sud poništi osporeno rješenje, da poništi prvostupanjsko rješenje, te da sam riješi stvar na način da tužiteljici prizna ozljedu na radu i pripadajuća prava iz obveznoga zdravstvenog osiguranja, podredno da predmet vrati prvostupanjskom tijelu na ponovni postupak. Ujedno potražuje naknadu troškova ovoga upravnog spora u ukupnom iznosu od 23.111,00 kuna (PDV uključen), uvećano za sudske pristojbe.
+
+Tuženik u odgovoru na tužbu ostaje, u osnovi, kod navoda osporenog rješenja, te predlaže da Sud odbije tužbeni zahtjev.
+
+U ovome sporu provedena je rasprava, na ročištima održanim 15. listopada 2014. i 22. listopada 2015. godine.
+
+Sud je izveo dokaze uvidom u dokumentaciju koja se nalazi u spisu predmeta upravnog postupka u kojem je doneseno osporeno rješenje i u spisu ovoga upravnog spora, te je na prijedlog tužiteljice izveo dokaz medicinskim vještačenjem po prof. dr. sc. D. L., sudskom vještaku – specijalistu neurokirurgije, sa zadaćom utvrditi stručno-medicinsku osnovanost nalaza, mišljenja i ocjene Liječničkog povjerenstva tuženika od 3. svibnja 2013. godine. Sud nije prihvatio prijedlog tužiteljice za izvođenje dokaza saslušanjem svjedokinje M. Ž., tužiteljičine kolegice, te saslušanjem tužiteljice kao stranke, imajući u vidu da je činjenica odlučna za rješavanje ovoga upravnog spora stručno-medicinske naravi, pa bi izvođenje tih dokaza bilo protivno načelu učinkovitosti (čl. 8. Zakona o upravnim sporovima, „Narodne novine“, broj 20/10, 143/12 i 152/14, u nastavku teksta: ZUS). U odnosu na prijedlog saslušanja tužiteljice kao stranke dodatno se napominje da je riječ tek o supsidijarnome dokaznom sredstvu (čl. 264. Zakona o parničnom postupku, „Narodne novine“, broj 53/01, 91/92, 112/99, 88/01, 117/03, 84/08, 123/08, 57/11, 148/11 – proč. tekst, 25/13 i 89/14, vezano za čl. 33. st. 5. ZUS-a).
+
+Na temelju razmatranja svih činjeničnih i pravnih pitanja, Sud je utvrdio da tužbeni zahtjev nije osnovan.
+
+Prema članku 35. točki 5. Pravilnika o pravima, uvjetima i načinu ostvarivanja prava iz obveznog zdravstvenog osiguranja u slučaju ozljede na radu i profesionalne bolesti („Narodne novine“, broj 1/11 i 153/11), ozljeda na radu neće se priznati osiguranoj osobi iz članka 34. toga Pravilnika, ako je do ozljede, odnosno bolesti došlo zbog urođene ili stečene predispozicije zdravstvenog stanja koje mogu imati za posljedicu bolest.
+
+Među strankama ovoga upravnog spora sporno je da li su u predmetnom slučaju ispunjene pretpostavke za nepriznavanje ozljede na radu primjenom odredbe članka 35. točke 5. navedenog Pravilnika.
+
+Osporeno rješenje tuženika temelji se, u bitnome, na nalazu, mišljenju i ocjeni Liječničkog povjerenstva tuženika od 3. svibnja 2013., koje je postupak utvrđivanja odlučnih stručno-medicinskih činjenica provelo sukladno odredbama Pravilnika o pravima, uvjetima i načinu ostvarivanja prava iz obveznog zdravstvenog osiguranja u slučaju ozljede na radu i profesionalne bolesti, kao i Pravilnika o ovlastima i načinu rada ovlaštenih doktora i liječničkih povjerenstava Hrvatskog zavoda za zdravstveno osiguranje („Narodne novine“, broj 113/09, 126/09, 4/10, 88/10, 1/11, 50/11 i 87/11), te Sud ocjenjuje da je spomenuti nalaz mogao činiti valjanu podlogu za odlučivanje tuženika u ovoj stvari. Sud uvjerljivim smatra i dopunu tog nalaza od 6. veljače 2015., sastavljenu od strane Liječničkog povjerenstva tuženika na poziv Suda u ovome sporu u odnosu na dio prigovora medicinske naravi sadržanih u tužbi. Nadalje, stranke nisu iznijele suštinske primjedbe na nalaz i mišljenje sudskog vještaka prof. dr. sc. D. L. od 1. lipnja 2015., koji nalaz i Sud ocjenjuje potpunim te uvjerljivim. Pri tome je tužiteljica, podneskom od 9. srpnja 2015., u cijelosti prihvatila taj nalaz, te se poziva na sudsku praksu razvijenu u kontekstu odgovornosti za štetu u parničnom postupku po kojoj je u obzir potrebno uzeti dominantni uzrok ozljede, što je ovdje – prema sudskom vještaku – ozljeda na poslu (2/3), u odnosu na posljedice degenerativnih promjena (1/3). Podneskom od 31. srpnja 2015., kojem je priloženo očitovanje Liječničkog povjerenstva od 23. srpnja 2015., tuženik, pak, upire na dijelove nalaza i mišljenja sudskog vještaka prema kojima se može smatrati da su kod tužiteljice i ranije postojale značajne promjene na kralježnici koje su nužno degenerativne prirode, te po kojem hernija vjerojatno ne bi nastala da tužiteljica nije imala degenerativnih promjena, pa tuženik zaključuje da se predmetna tužiteljičina bolest ne može direktno i isključivo uzročno-posljedično povezati s događajem od 3. siječnja 2013. godine. Za rješavanje ove upravne stvari nije mjerodavna opća građanskopravna regulacija odgovornosti za štetu, na koju su poziva tužiteljica, već posebni upravnopravni propisi na području obveznoga zdravstvenog osiguranja, kojima je uređena javnopravna materija specifičnog odnosa osiguranja. U tom se odnosu, između ostalog, ozljeda ili bolest koja je u određenom dijelu (ne nužno dominantnom) nastala zbog urođene ili stečene predispozicije zdravstvenog stanja ne priznaje kao osnova ozljede na radu i s time povezanih prava, iako se priznaje npr. kao osnova za bolovanje, tj. radi se o riziku koji nije pokriven normativnim okvirom mjerodavnim za regulaciju odnosa između osiguranika i nositelja obveznoga zdravstvenog osiguranja.
+
+Bolesti vezane uz rad češće se javljaju u određenoj radnoj populaciji, a uzrokovane su s više faktora, pri čemu radno mjesto pogoršava bolest. Za nastanak spomenutih bolesti nisu odgovorni samo radni uvjeti, jer će ti zdravstveni poremećaji nastati samo kod onih osoba koje već imaju određenu predispoziciju, a u ovu skupinu bolesti spadaju i degenerativne promjene kralježnice kod fizičkih radnika te kod radnika koji rade u nepovoljnome i prisilnom položaju tijela. U takvoj situaciji se zbog postojanja kronične bolesti ne može priznati da je konkretna radnja u okviru radnog procesa isključivi razlog nastanka ozljede, a konkretan događaj na poslu prouzročuje određenu štetu u zdravstvenom stanju radnika, ali to – prema mjerodavnim posebnim propisima – može biti, primjerice, osnova za otvaranje bolovanja, ali ne i za priznavanje ozljede na radu.
+
+U spomenutome normativnom okviru i nalaz sudskog vještaka prof. dr. sc. D. L., prema kojem su degenerativne promjene uzrok predmetnog događaja u 1/3 te da do hernije vjerojatno ne bi došlo bez ranijih degenerativnih promjena ide u prilog osnovanosti osporavane odluke tuženika.
+
+Prvostupanjsko tijelo je, dakle, pravilno utvrdilo da je u ovom slučaju bila ispunjena pretpostavka za uskratu priznavanja predmetne ozljede tužiteljice ozljedom na radu propisana odredbom članka 35. točke 5. Pravilnika o pravima, uvjetima i načinu ostvarivanja prava iz obveznog zdravstvenog osiguranja u slučaju ozljede na radu i profesionalne bolesti, što je tuženik osnovano potvrdio, sve zbog razloga navedenih u obrazloženjima prvostupanjskoga i drugostupanjskog rješenja, izlaganjima tuženika u ovome sporu, te u nalazu i mišljenju vještačenja provedenog u ovom sporu, koje razloge prihvaća i ovaj Sud. Također, javnopravna tijela u predmetnom postupku pravilno su primijenila odredbe materijalnog prava, koje odredbe su citirane u obrazloženjima prvostupanjskoga i drugostupanjskog rješenja.
+
+Uzevši u obzir navedeno, osporena odluka tuženika ocjenjuje se zakonitom. Trebalo je stoga, na temelju članka 57. stavka 1. ZUS-a, tužbeni zahtjev odbiti kao neosnovan.
+
+Iako je donesena presuda kojom je tužbeni zahtjev odbijen, tužiteljica nije pozvana na plaćanje sudske pristojbe za tužbu i presudu, jer je oslobođena plaćanja sudskih pristojbi na temelju odredbe članka 16. stavka 1. točke 16., u vezi sa člankom 5. stavkom 1. Zakona o sudskim pristojbama („Narodne novine“, broj 74/95, 57/96, 137/02, 26/03, 125/11, 112/12 i 157/13).
+
+U Rijeci, 28. listopada 2015.
+
+S u d a c
+
+Dr. sc. Alen Rajko, v.r.
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog Suda u tri (3) primjerka, u roku od 15 dana od dana primitka prijepisa ove presude.
