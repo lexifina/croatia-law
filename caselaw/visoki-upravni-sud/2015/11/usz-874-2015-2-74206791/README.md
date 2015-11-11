@@ -1,0 +1,11 @@
+# Usž-874/2015-2, Visoki upravni sud Republike Hrvatske, 11.11.2015.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=74206791-af49-43fb-9dad-e19e94cd2528
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2015-11-11
+- Publication date on source: 2017-11-23
+- Decision type: Odluka
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
