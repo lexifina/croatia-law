@@ -1,0 +1,71 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev 1811/15-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca dr. sc. Jadranka Juga predsjednika vijeća, Davorke Lukanović-Ivanišević članice vijeća i sutkinje izvjestiteljice, Đure Sesse člana vijeća, Mirjane Magud članice vijeća i Željka Šarića člana vijeća, u ovršnom predmetu ovrhovoditelja H. V., pravne osobe za upravljanje vodama iz Z., kojeg zastupa punomoćnica N. Š., odvjetnica u R., protiv ovršenika L. P. vlasnika obrta S. L., R., radi naplate novčane tražbine, odlučujući o reviziji ovrhovoditelja protiv rješenja Županijskog suda u Rijeci poslovni broj Gž-1449/2015-2 od 25. ožujka 2015., kojim je ukinuto rješenje Općinskog suda u Rabu poslovni broj Ovr-323/10 od 30. ožujka 2011. i odbačen prijedlog za ovrhu, u sjednici održanoj 10. veljače 2016.,
+
+r i j e š i o j e:
+
+1. Ukida se rješenje Županijskog suda u Rijeci poslovni broj Gž-1449/2015-2 od 25. ožujka 2015. i predmet vraća tom sudu na ponovni postupak.
+
+2. O trošku postupka povodom revizije odlučit će se konačnom odlukom.
+
+Obrazloženje
+
+Rješenjem suda prvog stupnja je na temelju ovršnih isprava konačnih i izvršnih rješenja ovrhovoditelja donesenih u upravnom postupku po službenoj dužnosti: klasa UP/I- 325-08/06-12/2257 urbroj 374-3304-2-06-1 od 20. siječnja 2006., klasa UP/I-325-08/05- 13/3972 urbroj 374-3304-2-05-1 od 1. travnja 2005., klasa UP/I-325-08/04-13/3944 urbroj 374-3304-2-04-1 od 1. travnja 2004. i klasa UP/I-325-08/06-12/0002257 urbroj 374-3304-2- 06-2 od 29. lipnja 2006., određena je predložena ovrha na novčanim sredstvima ovršenika po računima kod banaka pljenidbom i prijenosom tražbine radi naplate za iznos od 3.015,00 kn s pripadajućim zateznim kamatama i troškovima ovršnog postupka.
+
+Rješenjem suda drugog stupnja ukinuto je rješenje o ovrsi prvostupanjskog suda, ukinute su provedene ovršne radnje i prijedlog za ovrhu odbačen, te odbijen ovrhovoditeljev zahtjev za naknadu troškova sastava odgovora na žalbu.
+
+Protiv drugostupanjskog rješenja reviziju je podnio ovrhovoditelj na temelju odredbe čl. 400. u vezi s odredbom čl. 382. st. 2. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 57/11 i 25/13, dalje: ZPP). Predlaže ukinuti drugostupanjsko rješenje i predmet vratiti tom sudu na ponovno odlučivanje.
+
+Odgovor na reviziju nije podnesen.
+
+Revizija je osnovana.
+
+U ovršnom postupku na temelju 12. st. 1. Ovršnog zakona (Narodne novine broj 57/96, 29/99, 42/00, 173/03, 194/03, 151/04, 88/05, 121/05, i 67/08, dalje: OZ) dopuštena je revizija iz čl. 382. st. 2. ZPP. Tom odredbom je propisano da u slučajevima u kojima se ne može podnijeti revizija prema odredbi stavka 1. istog članka, stranka može podnijeti reviziju protiv drugostupanjske presude, ako odluka o sporu ovisi o rješenju nekog materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Iz sadržaja revizije proizlazi da ovrhovoditelj postavlja sljedeće pitanje:
+
+„Je li za određivanje i provedbu ovrhe na temelju ovršnog rješenja H. v. kojim je obračunata naknada za uređenje voda nadležan sud?“
+
+Ovrhovoditelj navodi da shvaćanje na kojemu se pobijano rješenje temelji (o sudskoj nenadležnosti za prisilnu naplatu naknade za uređenje voda) nije pravilno te da je u suprotnosti sa shvaćanjem izraženim u različitim odlukama više drugostupanjskih sudova.
+
+Pobijano rješenje je, sukladno čl. 392.a st. 2. ZPP, ispitano samo u dijelu kojem se pobija revizijom i samo zbog istaknutog pitanja koje je važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni zbog kojega je revizija podnesena.
+
+Predmet ovog ovršnog postupka jest prisilna naplata naknade za uređenje voda na temelju ovršnih isprava, izvršnih rješenja o utvrđenju naknade za uređenje voda koja su donijele H. v.
+
+Prvostupanjski sud je na temelju izvršnih rješenja ovrhovoditelja odredio predloženu ovrhu, smatrajući da je nadležan.
+
+Drugostupanjski sud, naprotiv, smatra da ne proizlazi sudska nadležnost pa je rješenje o ovrsi ukinuo i prijedlog za ovrhu odbacio.
+
+Zaključak o nenadležnosti suda drugostupanjski sud temelji na odredbama Zakona o financiranju vodnog gospodarstva (Narodne novine 153/09, dalje: ZFVG) iz kojih proizlazi da se naknada za uređenje voda obračunava i naplaćuje uz komunalnu naknadu prema propisima o komunalnom gospodarstvu (Zakona o komunalnom gospodarstvu - "Narodne novine" broj 26/03- pročišćeni tekst, 82/04, 178/04, 38/09, 79/09, 153/09 i 49/11 - dalje: ZKG), pa da se ovrha protiv svih obveznika naknade za uređenje voda, koja se obračunava uz komunalnu naknadu, provodi prema propisima o ovrsi komunalne naknade za koju ovrhu je nadležno upravno tijelo.
+
+Prema odredbi čl. 16. st. 1. ZFVG naknadu za uređenje voda obračunavaju H. v. te je i naplaćuju, osim u slučaju iz čl. 17. tog Zakona. Naknada za uređenje voda obračunava se rješenjem o obračunu naknade za uređenje voda koje donose H. v. (st. 2.).
+
+Odredbom čl. 17. st. 1. ZFVG propisano je da na nekretnine na koje se obračunava i naplaćuje komunalna naknada prema propisima o komunalnom gospodarstvu, jedinice lokalne samouprave, uz tu naknadu, naplaćuju i naknadu za uređenje voda.
+
+Odredbama ZFVG različito je propisan postupak naplate, ovisno o tome jesu li rješenje kojim se obračunava naknada za uređenje voda donijele H. v. ili je rješenje o obračunu naknade za uređenje voda uz određivanje komunalne naknade prema propisima o komunalnom gospodarstvu, postupajući prema odredbi čl. 17. st. 1. ZFVG, donijela jedinica lokalne samouprave.
+
+Tako je odredbom čl. 72. st. 1. ZFVG propisano da se protiv svih obveznika naknade za uređenje voda, koja se obračunava uz komunalnu naknadu, izvršenje provodi prema propisima o izvršenju komunalne naknade i na način kako se izvršava komunalna naknada, dok prema odredbi čl. 73. st. 2. ZFVG ovrhu protiv obveznika vodnih naknada, za koje rješenje o obračunu donose H. v., osim u slučaju iz čl. 71. st. 1. ZFVG (ovrha na novčanim sredstvima na poslovnim računima protiv pravnih osoba, obrtnika i osoba koje obavljaju djelatnosti u vidu slobodnih zanimanja), pokreću H. v. kao ovrhovoditelj po Ovršnom zakonu.
+
+Odredbom čl. 1. OZ propisano je da se tim Zakonom uređuje postupak po kojem sudovi i javni bilježnici provode prisilno ostvarenje tražbina na temelju ovršnih i vjerodostojnih isprava (ovršni postupak) te postupak po kojem sudovi i javni bilježnici provode osiguranje tražbina (postupak osiguranja), ako posebnim zakonom nije drukčije određeno.
+
+Kada je odredbom iz čl. 73. st. 2. ZFVG propisano da H. v. kao ovrhovoditelj pokreću postupak ovrhe po Ovršnom zakonu protiv obveznika vodnih naknada za koje rješenje o obračunu donose H. v., onda je time zapravo propisana sudska nadležnost za određivanje i provedbu ovrhe na temelju rješenja o obračunu kojega donose H. v. radi naplate naknade za uređenje voda.
+
+Dakle, za određivanje i provedbu ovrhe na temelju izvršnog rješenja H. v. kojim je obračunata naknada za uređenje voda i naloženo njeno plaćanje, nadležan je sud. Slijedom navedenog, valjalo je na temelju odredbe čl. 394. st. 1. ZPP u vezi čl. 400. st. 3. i čl. 19. st. 1. OZ ukinuti drugostupanjsko rješenje i predmet vratiti drugostupanjskom sudu na ponovni postupak.
+
+Odluka o troškovima postupka u povodu pravnog lijeka ostavljena je za konačnu odluku (čl. 166. st. 3. ZPP).
+
+Zagreb, 10. veljače 2016.
+
+Predsjednik vijeća:
+
+dr. sc. Jadranko Jug, v.r.
