@@ -1,0 +1,61 @@
+Poslovni broj: Usž-2251/15-2
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga suda Sanje Otočan predsjednice vijeća, Fedore Lovričević-Stojanović i Dijane Vidović članica vijeća, te sudske savjetnice Žanet Vidović, zapisničarke, u upravnom sporu tužiteljice N. M. iz G., koju zastupa opunomoćenik R. G., odvjetnik u Z., protiv tuženika Ministarstva branitelja, Zagreb, Savska cesta 66, radi priznavanja statusa člana obitelji smrtno stradaloga hrvatskog branitelja iz Domovinskog rata, odlučujući o žalbi tuženika protiv presude Upravnog suda u Rijeci, poslovni broj: 3 UsI-1309/13-20 od 1. listopada 2015., na sjednici vijeća održanoj 3. ožujka 2016.,
+
+p r e s u d i o j e
+
+I Poništava se presuda Upravnog suda u Rijeci, poslovni broj: 3 UsI-1309/13- 20 od 1. listopada 2015.
+
+II Tužbeni zahtjev tužiteljice se odbija.
+
+III Na snazi ostaje rješenje tuženika, klasa: UP/II-562-02/13-0004/293, urbroj: 522-04/1-3-13-6 od 4. lipnja 2013.
+
+Obrazloženje
+
+Osporenom presudom Upravnog suda u Rijeci poništeno je citirano rješenje tuženika kao i prvostupanjsko rješenje Ureda državne uprave u L.-s. ž., Službe za društvene djelatnosti G., klasa: UP/I-562-02/09-04/52, urbroj: 2125-04/7-13-13 od 12. ožujka 2013. te se tužiteljici priznaje status člana obitelji smrtno stradalog hrvatskog branitelja iz Domovinskog rata i pravo na obiteljsku invalidninu iza pok. hrvatskog branitelja M. M. (I točka izreke). Ujedno je naloženo prvostupanjskome tijelu da u roku od 30 dana od dana zaprimanja pravomoćne presude o tome donese odgovarajuće rješenje kojim će tužiteljici priznati sva prava koja joj temeljem odluke navedene u točki I izreke presude pripadaju (II točka izreke). Osporavanim rješenjem tuženika od 4. lipnja 2013. odbijena je žalba tužiteljice protiv navedenog prvostupanjskog rješenja od 12. ožujka 2013., kojim je odbijen njen zahtjev za priznavanje statusa člana obitelji smrtno stradaloga hrvatskog branitelja iz Domovinskog rata i pravo na obiteljsku invalidninu, s obrazloženjem da je Prvostupanjsko liječničko povjerenstvo u nalazu i mišljenju broj: 18 I od 20. veljače 2013. utvrdilo da smrt hrvatskoga branitelja nije u uzročno posljedičnoj vezi s bolesti, pogoršanjem bolesti, odnosno pojavom bolesti, u izravnom sudjelovanju hrvatskog branitelja iz Domovinskog rata u obrani suvereniteta Republike Hrvatske.
+
+Protiv navedene presude Upravnog suda u Rijeci tuženik (u daljnjem tekstu: žalitelj) je podnio žalbu zbog bitne povrede odredaba sudskog postupka, pogrešne primjene materijalnog prava i nepotpuno utvrđenoga činjeničnog stanja. U bitnome navodi da je prvostupanjski sud temeljio svoju odluku na nalazu sudskog vještaka, a da pritom isti nije usporedio s nalazima vještaka nadležnih liječničkih povjerenstava (tuženika). Žalitelj ističe kako nalaz vještaka u sudskom postupku nedvojbeno ukazuje da su stanoviti čimbenici (pušenje i alkohol) bili značajni uzročnici bolesti zbog kojih je suprug tužiteljice umro. Napominje također da je praksa Visokog upravnog suda izražena kroz niz presuda pokazala da se nalazi vještačenja moraju uspoređivati i ocjenjivati zajedno sa svim drugim dokazima provedenim u postupku. Mišljenja je kako je izreka presude proturječna s obzirom da Sud tužiteljici utvrđuje status člana obitelji smrtno stradaloga hrvatskog branitelja i priznaje pravo na obiteljsku invalidninu (I točka izreke), a ujedno nalaže prvostupanjskom tijelu da donese odgovarajuće rješenje kojim će tužiteljici priznati sva prava koja joj proizlaze iz točke I izreke presude.
+
+Zbog svega navedenog u žalbi žalitelj predlaže Visokom upravnom sudu da prvostupanjsku presudu poništi.
+
+U skladu s odredbom članka 71. stavka 1. Zakona o upravnim sporovima ("Narodne novine" 20/10., 143/12. i 152/14., dalje u tekstu: ZUS) tužiteljica je pozvana odgovoriti na žalbu Ministarstva branitelja. Na žalbu nije odgovoreno.
+
+Žalba je osnovana.
+
+Citirana rješenja tuženika donesena su nakon presude Visokog upravnog suda Republike Hrvatske poslovni broj: Us-339172010-4 od 21. studenoga 2012. kojom je Sud poništio prethodna rješenja Ministarstva obitelji, branitelja i međugeneracijske solidarnosti odnosno rješenja Ureda državne uprave u L.-s. ž., Službe za društvene djelatnosti G., oba iz 2010. jer su ta rješenja bila donijeta primjenom odredbe članka 15. Zakona o izmjenama i dopuni Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji ("Narodne novine" 137/09.). S obzirom da je Odlukom Ustavnog suda Republike Hrvatske, broj: U-I-4042/2005 i dr., od 15. prosinca 2010. ("Narodne novine" 146/2010.) ukinut članak 15. potonje citiranoga Zakona, Visoki upravni sud je pozivom na članak 58. stavak 5. Ustavnog zakona o Ustavnom sudu Republike Hrvatske ("Narodne novine" 99/99., 29/02. i 42/02.) konstatirao kako na dan stupanja odluke Ustavnog suda Republike Hrvatske (27. prosinca 2010.) o zahtjevu tužiteljice nije bilo pravomoćno odlučeno pa su zbog toga prethodna rješenja poništena i predmet je vraćen prvostupanjskome tijelu na ponovni postupak.
+
+Uvodno citirani upravni akti (od 4. lipnja 2013. te od 12. ožujka 2013.) utemeljeni su nalazima i mišljenjima nadležnih liječničkih povjerenstava pribavljenih sukladno odredbama Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji ("Narodne novine" 174/04., 92/05., 2/07., 107/07., 65/09., 137/09., 146/10., 55/11., 140/12., 19/13. - pročišćeni tekst, 33/13., 148/13. i 92/14., dalje u tekstu: ZOPHBDR). Prema članku 126. toga Zakona pribavljen je nalaz drugostupanjskog liječničkog Povjerenstva broj: 1519/13 od 30. travnja 2013., koje je sukladno nalazu i mišljenju prvostupanjskog liječničkog Povjerenstva broj 18/I od 20. veljače 2013., utvrdilo da smrt hrvatskog branitelja M. M. iz G., koji je preminuo 19. lipnja 2006. zbog karcinoma ždrijela s metastazama, nije u uzročno posljedičnoj vezi s bolesti, pogoršanjem bolesti, odnosno pojavom bolesti u izravnom sudjelovanju hrvatskoga branitelja iz Domovinskog rata u obrani suvereniteta Republike Hrvatske. U obrazloženju navedenog drugostupanjskog liječničkog povjerenstva izložene su bitne činjenice iz kojih proizlazi da je pok. M. M. sudjelovao u Domovinskom ratu od 30. kolovoza 1991. do 24. srpnja 1992. te od 15. ožujka 1993. do 7. srpnja 1993. Prvi medicinski nalaz je nalaz psihijatra s dijagnozom alkoholizma i alkoholnog delirija (Delirium tremens). Zadnja psihijatrijska kontrola bila je 20. listopada 1994. Liječničko povjerenstvo decidirano konstatira da nakon toga datuma nema medicinske dokumentacije sve do 11. svibnja 2005. kada je nađen, a kasnije potvrđen, karcinom bazne usne šupljine s metastazama u vratu. Provedeno je kirurško, radijacijsko i citostatsko liječenje. Hrvatski branitelj je preminuo 19. lipnja 2006.
+
+Nesporno je da se bolest kod hrvatskog branitelja pokazala (diagnosticirala)12 godina nakon razvojačenja. Slijedi zaključak drugostupanjskog liječničkog povjerenstva kako nema medicinskog utemeljenja kojim bi se zloćudna bolest ždrijela nakon 12 godina mogla dovoditi u svezu sa sudjelovanjem u ratu.
+
+U predmetnom upravnom sporu održane su rasprave dana 12. veljače 2015. i 1. listopada 2015., a Sud je izveo dokaz medicinskoga vještačenja od sudskog vještaka prof. dr. sc. D. M., doktora medicine, specijalista otorinolaringologije. U pisanom izvješću od 16. srpnja 2015., navedeni vještak je nakon analize medicinske dokumentacije pok. hrvatskog branitelja M. M. iskazao mišljenje kako se i sada djelomično slaže s mišljenjem kolega (mišljenje K.-a R. od 18. svibnja 2009.) prema kojemu su stresne situacije u ratu pogodovajući čimbenici razvoja tumora ždrijela. Vještak je naveo da na pojavu karcinoma ždrijela najčešće utječu pušenje cigareta i žestoki alkohol. U zaključnom mišljenju iskazao je da je pok. hrvatski branitelj zbog ratnih stradanja i stresne situacije, pojačanog pušenja i uživanja alkohola doživio razvoj tumora ždrijela, te da, citat: „…pojavljivanje spomenutih oboljenja su moguća posljedica sudjelovanja u obrani suvereniteta Republike Hrvatske“. Na raspravi održanoj 1. listopada 2015. vještak je ostao kod svoga očitovanja te dodao da je stres uzrokovao pušenje i konzumiranje alkohola što je rezultiralo pojavom bolesti.
+
+Iz obrazloženja presude prvostupanjskoga suda kao bitno proizlazi da je sud temeljio svoju odluku na potonje navedenom nalazu (izvješću) sudskog vještaka. Pravnu osnovu za takovu odluku taj sud nalazi u činjenici da je medicinsko vještačenje sudskog vještaka jedino učinkovito dokazno sredstvo koje tužitelju u upravnom sporu stoji na raspolaganju prilikom osporavanja zakonitosti upravnih akata kada se to osporavanje poziva na pogrešno utvrđenje odlučnih stručno-medicinskih činjenica. Stajalište je prvostupanjskoga suda kako nalaz i mišljenje neovisnog sudskog vještaka ne bi mogao biti podloga za donošenje kasacijske presude tj. za poništenje osporenoga rješenja i vraćanje predmeta tuženiku na ponovni postupak, jer bi takovo postupanje bilo protivno načelu tzv. jednakosti oružja kao jednom od bitnih elemenata ustavnog i konvencijskog prava na pravično suđenje. U slučaju kasacijske odluke, tuženik bi u ponovnom postupku mogao ustrajati pri svom stajalištu pa se tzv. začarani krug u korist stranke može prekinuti samo reformacijskom sudskom presudom. Imajući navedeno u vidu, kako je naprijed navedeno, prvostupanjski je sud poništio osporavano rješenje tuženika i meritorno riješio predmetnu upravnu stvar.
+
+Visoki upravni sud smatra kako u osporavanoj presudi nije učinjena bitna usporedba između dokaznih sredstava svake stranke u postupku (nalaza i mišljenja tijela vještačenja tuženika s izvješćem sudskog vještaka) te na osnovi usporedbe donesen zaključak o dokaznoj snazi između dokaznih sredstava. Postupajući na taj način povrijeđeno je u biti načelo jednakosti oružja. Prvostupanjski je sud, naime, samo konstatirao da nalaz sudskog vještaka čini pouzdanu osnovu za zaključak o odlučnim činjenicama predmetne upravne stvari, ali nije iskazao svoje mišljenje zbog čega upravo taj nalaz (odnosno izvješće) predstavlja nepobitan dokaz u postupku (jači dokaz od dokaza žalitelja).
+
+Propisana mogućnost da sud slobodno ocjenjuje dokaze i utvrđuje činjenice te da uzima u obzir činjenice utvrđene u postupku donošenja osporene odluke, kojima nije vezan, i činjenice koje je sam utvrdio (članak 33. stavak 1. i 2. ZUS-a) ne daje (ujedno) mogućnost da sud ne mora jasno obrazložiti zašto je na stanovitim činjenicama odnosno dokazima utemeljio svoju presudu.
+
+Visoki upravni sud, naprotiv, nakon analize svih podataka upravnog i sudskog spisa te poglavito spomenutih nalaza i mišljenja liječničkoga povjerenstva žalitelja te nalaza (izvješća) sudskog vještaka poklanja vjeru nalazu i mišljenju liječničkoga povjerenstva žalitelja, jer u istome nakon izloženih bitnih činjenica, stoji nesporan zaključak o nepostojanju medicinskog temelja da se zloćudna bolest (nakon 12 godina) može dovesti u vezu sa sudjelovanjem u Domovinskom ratu. U spomenutom mišljenju sudskoga vještaka stoji znanstvena konstatacija da na pojavu maligne bolesti najčešće utječu pušenje i žestoki alkohol. Međutim, u zaključku istoga vještaka dijagnosticirana je bolest samo moguća posljedica sudjelovanja pok. branitelja u obrani suvereniteta Republike Hrvatske. Treba imati na umu da je člankom 5. stavkom 2. ZOPHBDR-a propisano da bolest, pogoršanje bolesti, odnosno pojava bolesti mora biti neposredna posljedica sudjelovanja hrvatskog branitelja u Domovinskom ratu.
+
+Ovaj Sud prihvaća u potpunosti shvaćanje prema kojemu ratne stresne situacije mogu dovesti do pojačanog pušenja i konzumiranja alkohola, ali ima pritom u vidu utvrđenje iz nalaza i mišljenja drugostupanjskog liječničkog povjerenstva kako stres ne djeluje kancerogeno s odgodom od desetak godina.
+
+S obzirom na utvrđenje spomenute uzročno posljedične veze između bolesti od koje je umro pok. hrvatski branitelj i njegova sudjelovanja u Domovinskom ratu prvostupanjski je sud priznao status i pravo koje se temelji na pogrešnoj primjeni materijalnog prava. Slijedom navedenoga odlučeno je na temelju odredbe članka 74. stavka 2. ZUS-a kao u izreci.
+
+U Zagrebu 3. ožujka 2016.
+
+Predsjednica vijeća
+
+Sanja Otočan, v.r.
