@@ -1,0 +1,63 @@
+Broj: 15 Gž-3000/15-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E NJ E
+
+Županijski sud u Varaždinu po sucu toga suda Dubravki Vincekovi ć kao sucu pojedincu u pravnoj stvari tužitelja V. I. O. d.o.o., OIB:. . ., Z. zastupanog po punomo ć niku T. R., odvjetniku u Z., protiv tuženika V. B., OIB:… iz S. . I. Z., zastupanog po punomo ć niku P. M., odvjetniku iz O. E. i Š. u Z., radi isplate, a povodom žalbe tužitelja izjavljene protiv presude i rješenja Op ć inskog gra đ anskog suda u Zagrebu, Stalne službe u Dugom Selu od 11. svibnja 2015. g. br. 168 Povrv-6471/15-8, dana 09. ožujka 2016. g.
+
+p r e s u d i o i r i j e š i o j e :
+
+Žalba tužitelja odbija se kao neosnovana i potvr đ uje se presuda i rješenje Op ć inskog gra đ anskog suda u Zagrebu, Stalne službe u Dugom Selu br. 168 Povrv-6471/15-8 od 11. svibnja 2015. g.
+
+Obrazloženje
+
+Pobijanom presudom u to č . I. izreke odbijen je tužbeni zahtjev tužitelja da mu tuženik isplati iznos od 196,30 kn sa zakonskom zateznom kamatom teku ć om na iznos od 78,83 kn od 26. srpnja 2013. g. do isplate i na iznos od 117,47 kn od 29. kolovoza 2013. g. do isplate, te da mu naknadi troškove ovršnog postupka u iznosu od 220,00 kn sa zakonskom zateznom kamatom teku ć om od 20. prosinca 2013. g. do isplate.
+
+Istom presudom u to č . II. izreke naloženo je tužitelju naknaditi tuženiku trošak parni č nog postupka u iznosu od 625,00 kn, dok je u to č . III. izreke tužitelj odbijen sa zahtjevom za naknadu troškova parni č nog postupka u iznosu od 725,00 kn.
+
+Rješe nje m istog s uda ukin ut je platni n alog s adržan u rješenju o ovrsi javnog bilježnika M. J. iz Z. br. Ovrv-24126/13 od 20. prosinca 2013. g.
+
+Pravodobno izjavljenom žalbom tužitelj pobija navedenu presudu i rješenje zbog bitne povrede odredaba parni č nog postupka i pogrešne primjene materijalnog prava, s prijedlogom da se pobijana presuda preina č i u smislu žalbenih navoda i obveže tuženika na naknadu troškova parni č nog postupka.
+
+Na žalbu tužitelja nije odgovoreno.
+
+Žalba tužitelja nije osnovana.
+
+Obrazlažu ć i pobijanu presudu prvostupanjski sud navodi da je ovaj postupak proveden povodom prigovora tuženika izjavljenog protiv javnobilježni č kog rješenja o ovrsi br. Ovrv-24126/13 od 20. prosinca 2013. g. kojim je odre đ ena ovrha radi naplate nov č ane tražbine tužitelja u iznosu od 196,30 kn koju je tuženik osporio u osnovi i visini.
+
+Obzirom na sadržaj tužbenog zahtjeva tužitelja postavljenog na pripremnom ro č ištu od 14. travnja 2014. g. prvostupanjski sud je ukinuo platni nalog sadržan u javnobilježni č kom rješenju o ovrsi, sukladno odredbi č l. 452. st. 1. Zakona o parni č nom postupku (NN.53/91; 91/92; 112/99; 88/01; 117/03, 88/05; 2/07; 84/08; 96/08; 123/08; 57/11; 148/11 i 25/13 - dalje: ZPP) i nastavio je raspravljanje o osnovanosti postavljenog tužbenog zahtjeva.
+
+Predmet spora je zahtjev tužitelja za isplatu naknade za izvršenu uslugu opskrbe vodom u iznosu od 196,30 kn.
+
+U odnosu na sporno pitanje osnove i visine tužbenog zahtjeva prvostupanjski sud polazi od sadržaja odredbe č l. 20. st. 5. Zakona o komunalnom gospodarstvu (NN.26/03-pro č iš ć eni tekst, 82/04, 110/04, 178/04, 38/09, 79/09, 153/09, 49/11, 84/11, 90/11, 144/12, 94/13 i 153/13) kojom je odre đ eno da cijenu komunalne usluge pla ć a vlasnik nekretnine ili korisnik usluge kad je vlasnik obvezu ugovorom prenio na tre ć u osobu, a visinu cijene, na č in obra č una i na č in pla ć anja usluge odre đ uje isporu č itelj usluge, u konkretnom slu č aju tužitelj prema st. 2. iste odredbe.
+
+Prvostupanjski sud isti č e da se u konkretnom slu č aju radi o sporu male vrijednosti u smislu odredbe č l. 458. st. 1. ZPP-a i da su stranke ovlaštene na pripremnom ro č ištu iznositi nove č injenice i predlagati nove dokaze samo ako ih bez svoje krivnje nisu mogle iznijeti ranije, sukladno odredbi č l. 461.a st. 3. ZPP-a, a ako su stranke na pripremnom ro č ištu iznijele nove č injenice i predložile nove dokaze sud ih ne ć e uzeti u obzir prema st. 4. iste odredbe, koja odredba se primjenjuje i u sporovima male vrijednosti koji su nastavljeni povodom prigo v o r a pr otiv platn og n aloga tako da su stranke dužne u nastavljenom parni č nom postupku predložiti sve dokaze do održavanja pripremnog ro č išta. Tužitelju je prigovor tuženika dostavljen 22. listopada 2014. g., dok je poziv za pripremno ro č ište primio 02. ožujka 2015. g., pa je prema ocjeni prvostupanjskog suda imao dovoljno vremena o č itovati se na tuženikov prigovor i podnijeti dokaze do održavanja pripremnog ro č išta, zbog č ega primjenom odredbe č l. 461.a st. 4. ZPP-a nije uzeo u obzir tužiteljeve navode i isprave koje je podnio tek na pripremnom ro č ištu od 14. travnja 2015. g.
+
+Na temelju uvida u izvadak iz poslovnih knjiga od 18. prosinca 2013. g. (list 2 spisa) prvostupanjski sud je utvrdio da je tužitelj evidentirao dugovanje tuženika u iznosu od 78,83 kn (po ra č unu br. 17132686 od 15. lipnja 2013. g. s dospije ć em 26. srpnja 2013. g., koji ra č un je glasio na iznos od 145,77 kn) i u iznosu od 117,47 kn (po ra č unu br. 17347850 od 01. kolovoza 2013. g. s dospije ć em 29. kolovoza 2013. g.), ali da iz izvatka iz poslovnih knjiga nije vidljivo na koje razdoblje se odnosi utužena tražbina, niti je vidljiv na č in obra č una tražbine tužitelja, a teret dokazivanja visine dugovanja tuženika je na tužitelju u smislu odredbe č l. 219. st. 1. ZPP-a koji do održavanja pripremnog ro č išta nije predložio dokaze radi utvr đ ivanja sporne visine i na č ina obra č una tražbine u smislu odredbe č l. 20. st. 2. Zakona o komunalnom gospodarstvu, pa je prvostupanjski sud primjenom odredbe č l. 221.a ZPP-a visinu dugovanja ocijenio nedokazanom, tim više što iz preslike virmana priložene uz prigovor tuženika (list 6 spisa) proizlazi da je 07. kolovoza 2013. g. tuženik platio iznos od 500,00 kn na ime podmirenja svoje obveze za 2013. g., koja uplata nije evidentirana u izvatku iz poslovnih knjiga tužitelja na dan 18. prosinca 2013. g., slijedom č ega je zahtjev tužitelja ocijenio neosnovanim.
+
+Tužitelj u žalbi ukazuje na bitnu povredu odredaba parni č nog postupka iz č l. 354. st. 2. to č . 6. ZPP-a smatraju ć i da mu nezakonitim postupanjem prvostupanjskog suda nije dana mogu ć nost raspravljanja u postupku, citiraju ć i djelomi č no sadržaj obrazloženja pobijane presude uz tvrdnju da je "utužene ra č une kao svoje dokazne prijedloge iznio ve ć u prijedlogu za ovrhu, a ne tek na pripremnom ro č ištu kada ih je fizi č ki dostavio u spis", pa smatra da ih je sud trebao uzeti u obzir. Žalbena tvrdnja tužitelja o nezakonitom postupanju prvostupanjskog suda nije osnovana. Naime, iz sadržaja spisa proizlazi da je prigovor tuženika (kojim u cijelosti osporava osnovu i visinu tražbine tužitelja) dostavljen tužitelju od strane prvostupanjskog suda 22. listopada 2014. g., a prigovor tuženika dostavljen je tužitelju i od strane Op ć inskog gra đ anskog suda u Zagrebu uz rješenje od 16. svibnja 2014. g. i dostava je tužitelju izvršena 30. svibnja 2014. g., kako to proizlazi iz dostavnice priložene na listu 12 spisa, dok je pripremno ro č ište održano 14. travnja 2015. g. za koje je tužitelju dostavljen poziv 02. ožujka 2015. g., pa je pravilan zaklju č ak prvostupanjskog suda da je tužitelj imao na raspolaganju više nego dovoljno vremena o č ito v ati s e n a prigo v o r tuže nika i priložiti dokaze prije održavanja pripremnog ro č išta, zbog č ega č injenice iznesene na pripremnom ro č ištu i priložene isprave opravdano nije uzeo u obzir primjenom odredbe č l. 461.a st. 4. ZPP-a, slijedom č ega je pozivanje tužitelja u žalbi na sadržaj ovršnog prijedloga bez ikakve osnove i nema nikakvog utjecaja na ocjenu zakonitosti postupanja prvostupanjskog suda, pa je i istaknuti žalbeni razlog bitne povrede odredaba parni č nog postupka iz č l. 354. st. 2. to č . 6. ZPP-a neosnovan.
+
+Tužitelj isti č e i žalbeni razlog bitne povrede odredaba parni č nog postupka iz č l. 354. st. 2. to č . 11. ZPP-a koju obrazlaže tvrdnjom da prvostupanjski sud u obrazloženju presude navodi da je tuženik iznos od 500,00 kn platio 07. kolovoza 2013. g. (na ime podmirenja svoje obveze za 2013. g.) iako iz priložene preslike virmana proizlazi da je uplata izvršena 07. lipnja 2013. g., pa o odlu č noj č injenici postoji proturje č nost izme đ u onoga što se u razlozima presude navodi o sadržaju isprave i same te isprave.
+
+To č no je da iz priložene preslike virmana proizlazi da je iznos od 500,00 kn tuženik platio 07. lipnja 2013. g. Me đ utim, pogrešna oznaka mjeseca (kolovoz umjesto lipanj) izvršene uplate koja je o č igledno rezultat greške u pisanju potpuno je bezna č ajna kraj č injenice da je ta uplata izvršena tijekom 2013. g. i da u izvatku iz poslovnih knjiga tužitelja nije evidentirana, protivno žalbenim tvrdnjama tužitelja, budu ć i da je evidentirana jedino uplata od 66,94 kn, pa se nedvojbeno ne radi o nedostatku zbog kojeg se pravilnost presude ne bi mogla ispitati, slijedom č ega niti žalbeni razlog bitne povrede odredaba parni č nog postupka iz č l. 354. st. 2. to č . 11. ZPP-a nije osnovan.
+
+Žalbeni razlog pogrešne primjene materijalnog prava tužitelj nalazi u pogrešnom utvr đ enju prvostupanjskog suda da je na njemu (tužitelju) teret dokaza da nije pla ć eno dugovanje, uz tvrdnju da se u konkretnom slu č aju radi o ra č unima za razdoblje od 23. svibnja 2013. do 28. lipnja 2013. g. i za razdoblje od 28. lipnja 2013. do 28. srpnja 2013. g. u visini i s dospije ć em kako je to navedeno u izvodu iz otvorenih stavki. Obzirom na utvr đ enje prvostupanjskog suda da je teret dokazivanja sporne visine duga na tužitelju, a uz č injenicu da je u svom prigovoru tuženik naveo da je uplatom iznosa od 500,00 kn podmirio svoje obveze za 2013. g., tužitelj smatra da je na tuženiku bio teret dokazivanja da je uplatom navedenog iznosa podmiren i dug koji u trenutku uplate još nije niti nastao, tj. dug koji se odnosi na kasnije obveze jer tužitelj ne može dokazivati negativnu č injenicu.
+
+Obrazloženje žalbenog razloga pogrešne primjene materijalnog prava ukazuje na potpuno pogrešno tuma č enje sadržaja obrazloženja pobijane presude. Naime, prvostupanjski sud je pravilno utvrdio da iz priloženog izvoda iz poslovnih knjiga tužitelja od 18. prosinca 2013. g. nije vidljivo na koje razdoblje se utužena tražbina odnosi, niti na č in obra č una tražbine, a teret dokazivanja spornih č injenica je na tužitelju koji do održa v a nja pripr e m n og r o č išta nije predložio nikakve dokaze u odnosu na visinu i na č in obra č una tražbine, zbog č ega je primjenom pravila o teretu dokazivanja iz č l. 221a. ZPP-a prvostupanjski sud pravilno zaklju č io da sporne č injenice na kojima temelji svoj zahtjev tužitelj nije dokazao.
+
+Prema tome, žalbeni navodi tužitelja protivni su sadržaju obrazloženja pobijane presude, pri č emu valja napomenuti da razdoblje na koje se odnose ra č uni nije vidljivo iz priloženog izvatka iz poslovnih knjiga, niti je te č injenice tužitelj iznosio tijekom prvostupanjskog postupka, pa se radi o novim č injenicama koje tužitelj prvi put iznosi u žalbi, a koje u žalbi nije ovlašten iznositi, sukladno odredbi č l. 352. st. 1. ZPP-a koja se primjenjuje i u postupku u sporovima male vrijednosti u smislu odredbe č l. 457. st. 1. ZPP-a, pri č emu valja ukazati da se u tim sporovima presuda (ili rješenje) može pobijati samo zbog bitne povrede odredaba parni č nog postupka i pogrešne primjene materijalnog prava, kako je to nazna č eno i u pouci o pravnom lijeku sadržanoj u pobijanoj presudi, što zna č i da se presuda u takvim sporovima ne može pobijati zbog pogrešno i/ili nepotpuno utvr đ enog č injeni č nog stanja, pa niti č injenice na koje tužitelj ukazuje u žalbi ne mogu imati nikakav zna č aj za ocjenu pravilnosti pobijane presude.
+
+Prema sadržaju uvodnog dijela žalbe tužitelj pobija i prvostupanjsko rješenje kojim je ukinut platni nalog sadržan u javnobilježni č kom rješenju o ovrsi od 20. prosinca 2013. g., ali u žalbi ne navodi nikakve razloge pobijanja, niti se uop ć e osvrnuo na taj dio prvostupanjske odluke, pa je nedvojbeno da tužitelj ni č im nije doveo u pitanje pravilnost pobijanog rješenja koje je prvostupanjski sud donio pravilnom primjenom odredbe č l. 452. st. 1. ZPP-a.
+
+Stoga je valjalo žalbu tužitelja kao neosnovanu odbiti i potvrditi presudu prvostupanjskog suda u to č . I. izreke temeljem odredbe č l. 368. st. 1. ZPP-a, uklju č uju ć i i odluku o troškovima postupka u to č . II. i III. izreke koju je prvostupanjski sud pravilno temeljio na odredbi č l. 154. st. 1. u vezi s č l. 155. ZPP-a, kao i rješenje istog suda temeljem odredbe č l. 380. to č . 2. ZPP-a.
+
+U Varaždinu, 09. ožujka 2016. godine
+
+S U D A C :
+
+Dubravka Vincekovi ć ,v.r.
