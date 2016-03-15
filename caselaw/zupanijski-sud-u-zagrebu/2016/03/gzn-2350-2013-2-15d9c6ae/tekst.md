@@ -1,0 +1,65 @@
+Poslovni broj 14 Gžn-2350/13-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, u vijeću sastavljenom od sudaca toga suda Paule Božić kao predsjednice vijeća, Sandre Artuković Kunšt kao izvjestiteljica i članice vijeća i Jasenke Grgić kao članice vijeća, u pravnoj stvari tužitelja D. G. iz S. K., kojeg zastupa D. P., odvjetnik iz Z., protiv tuženika "C. o." d.d. F. Z. iz Z., uz sudjelovanje umješača na strani tuženika O. V. H.-N., kojeg zastupa A. K. odvjetnik iz Odvjetničkog društva H., K., Š., B. i partneri iz Z., radi naknade štete, odlučujući o žalbama tužitelja i umješača protiv presude Općinskog suda u Sesvetama poslovni broj P-1616/12 od 18. srpnja 2013. godine u sjednici vijeća održanoj dana 15. ožujka 2016.,
+
+p r e s u d i o j e
+
+I Odbija se žalba tužitelja kao neosnovana i potvrđuje se presuda Općinskog suda u Sesvetama poslovni broj P-1616/12 od 18. srpnja 2013. godine.
+
+Odbija se tužitelj sa zahtjevom za naknadu troška žalbenog postupka.
+
+II Odbija se žalba umješača i potvrđuje rješenje o trošku sadržano u stavku II izreke presude Općinskog suda u Sesvetama poslovni broj P-1616/12 od 18. srpnja 2013. godine u dijelu u kojem nije prihvaćen zahtjev umješača za naknadu troška preko iznosa dosuđenog u stavku II izreke iste presude.
+
+Odbija se umješač sa zahtjevom za naknadu troška žalbenog postupka.
+
+Obrazloženje
+
+Presudom prvostupanjskog suda odbijen je tužitelj sa tužbenim zahtjevom kojim je tražio da se naloži tuženiku isplatiti po osnovi naknade štete s naslova duševnih boli zbog smanjenja životne aktivnosti iznos od 50.000,00 kn zajedno sa zakonskom zateznom kamatom koja teče od dana donošenja prvostupanjske presude pa do isplate (stavak I, točka 1 izreke pobijane presude), zatim isplatiti tužitelju na ime neisplaćene a dospjele mjesečne rente za tuđu pomoć i njegu ukupan iznos od 186.147,62 kn zajedno sa zakonskom zateznom kamatom koje teku na pojedine mjesečne iznose počevši od 1. veljače 1991. godine pa nadalje do 1. siječnja 2011. godine (kao što je navedeno u stavku I, točka 2. pobijane presude), kao i sa zahtjevom za isplatu buduće mjesečne rente za tuđu pomoć i njegu u iznosu od 1.317,93 kn mjesečno svakog prvog u mjesecu za tekući mjesec, sve dok za to budu postojali zakonski razlozi (stavak I, točka 3 pobijane presude). Odbijen je tužitelj i sa zahtjevom za isplatu novčane rente zbog izgubljene zarade - razlike u plaći u ukupnom iznosu od 130.647,74 kn sa zakonskom zateznom kamatom na pojedine mjesečne iznose ovog potraživanja počevši od 10. veljače 1991. godine pa nadalje do 10. prosinca 2010. godine (kao u stavku I točka 4. pobijane presude), te sa zahtjevom za isplatu novčane rente zbog razlike u plaći u iznosu od 828,00 kn svakog prvog u mjesecu za prethodni mjesec, sve dok za to budu postojali zakonski razlozi (stavak i, točka 5 pobijane presude). U stavku II izreke sud prvog stupnja naložio je tužitelju da umješaču nadoknadi parnični trošak u iznosu od 26.460,00 kn.
+
+Protiv navedene presude žalbu podnosi tužitelj iz svih žalbenih razloga i predlaže da ovaj sud pobijanu presudu preinači, podredno da ju ukine i vrati predmet prvostupanjskom sudu na ponovni postupak, uz naknadu troška.
+
+Žali se i umješač i to na odluku o naknadi parničnog troška i traži naknadu troška žalbenog postupka.
+
+Ovaj sud ne nalazi da bi tijekom prvostupanjskog postupka bile počinjene bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 2., 4., 8., 9. i 11 Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11, 25/13 i 89/14, dalje ZPP) na koje pazi po službenoj dužnosti prema odredbi čl. 365. st. 2 ZPP-a. Ni po tužitelju istaknut žalbeni razlog bitne povrede odredaba parničnog postupka, sadržan u tvrdnji iz njegove žalbe da je obrazloženje odluke suda prvog stupnja paušalno, nejasno i nelogično, nije ostvaren jer je sud prvog stupnja za svoju odluku dao razloge o odlučnim činjenicama koji nisu ni nejasni niti proturječni.
+
+Razlozi za prvostupanjsku presudu sadržani su u zakonito izvedenim i pravilno ocijenjenim dokazima iz kojih ne proizlazi da je kod tužitelja došlo do pogoršanja zdravstvenog stanja u odnosu na njegovo stanje kakvo je bilo pri zaključivanju nagodbe sa osiguravateljem dana 28. studenog 1991. godine, uslijed ozljeđivanja u štetnom događaju od 20. prosinca 1990. godine, a to je osnov njegove tužbe podnesene 17. prosinca 1993. godine.
+
+Tijekom postupka je utvrđeno da je tužitelj ozlijeđen u štetnom događaju od 20. prosinca 1990. godine te da je putem svoga punomoćnika pristao primiti namirenje za štetne posljedice od osiguravatelja u iznosu naknade štete koja je procijenjena na temelju tada predočene liječničke dokumentacije, potpisom Izjave o namirenju od 28. studenog 1991. godine.
+
+Iako su liječnici vještaci utvrdili da posljedice ozljeđivanja od 20. prosinca 1990. godine smanjuju opću, životnu i radnu sposobnost tužitelja u omjeru od 25%, za ovaj spor je odlučno jesu li ove posljedice ozljeđivanja postojale i u trenutku potpisivanja Izjave o namirenju 28. studenog 1991. godine. Ako jesu, tužitelj se s obzirom na sadržaj izjave o namirenju odrekao toga potraživanja, dok se potpisom Izjave o namirenju nije mogao odreći svoga prava na potraživanje naknade buduće štete.
+
+Za razjašnjenje ove odlučne činjenice (na koju je uputio i ovaj sud u svojoj odluci poslovni broj Gžn-2893/11) sud prvog stupnja dao je jasne razloge utemeljene na zaključku liječnika vještaka dr. T. B. iznesenom na ročištu od 2. travnja 2001. godine iz kojeg je utvrđeno da je trauma u štetnom događaju od 20. prosinca 1990. godine izazvala morfološku kontuziju mozga u području žuljevitog tijela sa funkcijskim ispadima sa neurološkom posljedicom smanjenja sposobnosti tužitelja u omjeru od 20 %. Ovo pogoršanje je traumatske prirode i za navedeno utvrđenje korištena je medicinska dokumentacija – konkretno nalaz CT mozga od 24. svibnja 1993 godine, koji nalaz nije bio učinjen i nije bio dostupan pri sklapanju nagodbe 28. studenog 1991. godine.
+
+U tom nalazu evidentno je ishemično kontuzijsko žarište u području žuljevitog tijela, a čemu se može pripisati i tada utvrđeni neurološki ispad, slijedom čega je zaključeno da su ove smetnje bile prisutne i u trenutku sklapanja nagodbe, ali zbog nedostatka slikovitog prikaza mozga očito nisu bile uzete u obzir jer bi vjerojatno tadašnji invaliditet bio veći. Prihvaćajući navedeno vještvo sud prvog stupnja je osnovano zaključio da pogoršanje nije nastalo nakon potpisivanja nagodbe – Izjave o namirenju, već je medicinsko stanje postojalo prije toga ali zbog nedovoljne medicinske obrade nije bilo moguće uzeti ga u obzir.
+
+Sud prvog stupnja je pravilno utvrdio da su ove traumatske promjene postojale u vrijeme potpisivanja nagodbe - Izjave o namirenju, te se stoga u odnosu na taj trenutak radi o postojećoj a ne o budućoj šteti. Pravilnost ovog zaključka tužitelj ne dovodi u sumnju svojim žalbenim navodima, budući da ističe kako postojanje post-traumatskih promjena kod tužitelja nije bilo utvrđeno i ustanovljeno prilikom potpisivanja nagodbe. Činjenica da postojeća šteta nije utvrđena ne pretvara tu postojeću štetu u buduću štetu. Razlozi zbog kojih postojeće traumatske promjene nisu bile utvrđene i ustanovljene nisu odlučni niti se na njih upire, posebice stoga što iz sadržaja priložene liječničke dokumentacije proizlazi da je tužitelj od strane neurologa dana 26. travnja 1991. godine bio zamoljen učiniti CT mozga i odmah se javiti na kontrolu sa nalazom (list 24 spisa) što nije već je, kako je navedeno, učinio nalaz CT mozga tek 24. svibnja 1993 godine.
+
+Tužiteljevo nastojanje da na temelju naknadnih liječničkih nalaza utvrdi štete koje nisu bile medicinski dijagnosticirane prilikom potpisivanja nagodbe - Izjave o namirenju (a to je i bio razlog podnošenja predmetne tužbe, kako navodi u žalbi) nije osnovano, budući da su predmetne traumatske promjene postojale u vrijeme potpisivanja nagodbe – Izjave o namirenju i bile bi utvrđene i dijagnosticirane da je tužitelj priložio odgovarajuću liječničku dokumentaciju na koju ga je ordinirajući liječnik specijalist pravodobno uputio. Ostali žalbeni navodi kojima tužitelj osporava pravilno činjenično utvrđenje suda prvog stupanja svode se na citiranje nalaza vještaka L. N. a time tužitelj nije doveo u sumnju obrazloženo neprihvaćanje navedenog dokaza zbog svoje nedosljednosti i proturječnosti kao i proturječnosti sa ostalim dokazima kojima su utvrđene za ovaj spor odlučne činjenice.
+
+Žalbeni razlog pogrešno ili nepotpuno utvrđenog činjeničnog stanja nije ostvaren ni u odnosu na oftalmološko vještačenje dr. N. S., koja na temelju priložene dokumentacije i pregleda tužitelja, sa inače teško narušenim vidom, nije mogla iznijeti decidirano očitovanje o odlučnoj činjenici nastajanja pogoršanja u odnosu na nagodbu – Izjavu o namirenju, a koje sud prvog stupnja prihvaća kao temelj za zaključak kako nije utvrđeno da je kod tužitelja, uzročno sa posljedicama štetnog događaja došlo do pogoršanja vida u omjeru od 5% nakon nagodbe - Izjave o namirenju od 28. studenog 1991. godine. Budući da tužitelj na ovu okolnost nije prilagao dokaze niti iznosio daljnje dokazne prijedloge, sud prvog stupnja je u odnosu na tu okolnost pravilno utvrdio činjenično stanje odgovarajućom primjenom odredbe članka 221.a ZPP.
+
+Sud prvog stupnja nije utvrdio osnovanim potraživanje dospjele i buduće mjesečne rente za tuđu pomoć jer tužitelj nije dokazao postojanje ovog vida štete kao posljedice ozljeđivanja u štetnom događaju te njeno nepostojanje u vrijeme zaključenja nagodbe – Izjave o namirenju da bi se mogla primijeniti mjerodavna odredba članaka 195. stavak 2 Zakona o obveznim odnosima („Službeni list SFRJ“ br. 29/1978, 39/1985, 46/1985, 57/1989 i „Narodne novine“ br. 53/1991, 73/1991, 3/1994, 111/1993, dalje ZOO/78), iako je teret dokazivanja bio na njemu sukladno odredbama članka 7. stavak 1., članka 219. st. 1. i članka 299. ZPP. Odgovarajuću primjenu odredbe članka 221.a ZPP i u odnosu na ovo potraživanje tužitelj konkretno ne osporava svojom žalbom.
+
+U tužiteljevoj žalbi nisu izneseni konkretni razlozi ni u odnosu na pravilnost utvrđenja i zakonitost odluke suda prvog stupnja o neosnovanosti potraživanja za izgubljenu zaradu jer nisu dokazane pretpostavke za primjenu odredbe članaka 195. stavak 2 ZOO/78.
+
+Slijedom navedenog sud prvog stupnja je na temelju pravilnog utvrđenja odlučnih činjenica zaključio da tužitelj neosnovano potražuje naknadu štete zbog navodnog pogoršanja svog zdravstvenog stanja u odnosu na stanje u vrijeme potpisivanja nagodbe –Izjave o namirenju 28. studenog 1991. godine budući da su tada postojale predmetne štetne posljedice i bile bi i tada utvrđene da je tužitelj za njihovo utvrđenje učinio odgovarajuću liječničku pretragu na koju je pravodobno upućen. Pravilno su utvrđeni neosnovanima i potraživanja rente za tuđu pomoć i izgubljenu zaradu – sve odgovarajućom primjenom mjerodavne odredbe članka 195. stavak 1 i 2 ZOO/78.
+
+Stoga nisu ostvareni ni žalbeni razlozi pogrešne primjene materijalnog prava iz članka 356. ZPP.
+
+O parničnom trošku odlučeno je pravilnom primjenom odredaba čl. 154. st. 1. ZPP-a i čl. 155. ZPP-a.
+
+Zakonitost i pravilnost odluke o parničnom trošku odgovarajućom primjenom odredbe članka 154. stava 1 ZPP nije dovedena u sumnju ni žalbom umješača u odnosu na taj dio odluke suda prvog stupnja. Upiranje na jednu sudsku odluku koja nije prerasla u jedinstvenu sudsku praksu hrvatskih sudova, po kojoj bi se naknada troška u slučajevima mijenjanja visine tužbenog zahtjeva tijekom postupka trebala obračunavati za svaku radnju prema onoj vrijednosti u trenutku njezina poduzimanja, ne predstavlja osnov za drugačiju odluku o trošku.
+
+U odnosu na žalbene navode umješača kojima traži obračun poreza na dodanu vrijednost na cjelokupan iznos parničnog troška po stopi od 25 % valja ukazati da prema odredbi članka 2. stavak 1 ZPP sud odlučuje u granicama zahtjeva postavljenih u postupku. S obzirom na sukcesivno isticanje zahtjeva za naknadu parničnog troška u troškovnicima od 5. studenog 1997., 4. srpnja 2001., 20. svibnja 2011. i 20. lipnja 2013. godine, sud prvog stupnja je pravilno odlučivao o stopi poreza na dodanu vrijednost prema postavljenim traženjima umješača i pri tom razdvojio postupak na dva dijela. Iz navedenog ne proizlazi da umješaču nisu priznati troškovi zastupanja za poduzete radnje prije 2002. godine, kao što umješač pogrešno zaključuje u žalbi. Sud prvog stupnja nije odlučivao o načelnom zahtjevu za pristojbe jer umješač isti nije postavio sukladno odredbi članka 164. stavak 2. ZPP. Slijedom navedenog nisu ostvareni žalbeni razlozi već je valjalo temeljem odredbe čl. 368. st. 1 ZPP-a žalbe stranaka odbiti kao neosnovane i potvrditi prvostupanjsku presudu.
+
+Primjenom odredbe čl. 166. st. 1 ZPP-a u svezi čl. 154. st. 1 ZPP-a tužitelj i umješač su odbijeni sa zahtjevom za naknadu troškova povodom žalbi, kao u izreci.
+
+U Zagrebu, 15. ožujka 2016.
+
+Predsjednica vijeća:
+
+Paula Božić, v.r.
