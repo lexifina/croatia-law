@@ -1,0 +1,12 @@
+# Revr-693/2012-5, Vrhovni sud Republike Hrvatske, 12.4.2016.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=068b663f-0030-4bc9-9596-83406118147b
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2016-04-12
+- Publication date on source: 2018-07-10
+- ECLI: ECLI:HR:VSRH:2016:7552
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revr upisnik (revizija iz radnog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
