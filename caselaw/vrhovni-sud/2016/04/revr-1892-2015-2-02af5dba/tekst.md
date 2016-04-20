@@ -1,0 +1,45 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 1892/15-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, Renate Šantek članice vijeća, Gordane Jalšovečki članice vijeća i sutkinje izvjestiteljice, dr. sc. Ante Perkušića člana vijeća i Željka Pajalića člana vijeća, u pravnoj stvari tužitelja N. L. iz Z., OIB: …, kojeg zastupa punomoćnik K. G., odvjetnik u Z., protiv tuženice F. a. iz Z., OIB: …, koju zastupaju punomoćnici odvjetnici u Odvjetničkom društvu M. & partneri u Z., radi isplate, odlučujući o reviziji tužitelja protiv presude Županijskog suda u Zagrebu poslovni broj Gž R-213/15-2 od 9. lipnja 2015., kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog radnog suda u Zagrebu poslovni broj Pr-10355/13- 8 od 27. studenoga 2014., u sjednici održanoj 20. travnja 2016.,
+
+r i j e š i o j e :
+
+Revizija se odbacuje kao nedopuštena.
+
+Odbija se zahtjev tuženice za naknadu troškova sastava odgovora na reviziju.
+
+Obrazloženje
+
+Prvostupanjskom presudom je odbijen tužbeni zahtjev da se na temelju odredbe čl. 121. Kolektivnog ugovora za radnike F. a. od 2. siječnja 2012 naloži tuženici isplatiti tužitelju na ime nagrade neto iznos 1.250,00 kn sa zateznim kamatama te zahtjev za naknadu troškova postupka (toč. I. izreke). Ujedno je naloženo tužitelju da tuženici nadoknadi troškove postupka u iznosu 625,00 kn (toč. II. izreke).
+
+Drugostupanjskom presudom je odbijena žalba tužitelja i potvrđena prvostupanjska presuda u dijelu pod točkom I. izreke i pod točkom II. u dijelu u kojem je naloženo tužitelju da tuženici nadoknadi troškove postupka u iznosu 625,00 kn te je po žalbi tuženice preinačena odluka o troškovima i naloženo tužitelju da tuženici nadoknadi daljnji trošak postupka u iznosu 156,25 kn i trošak sastava žalbe u iznosu 156,25 kn.
+
+Protiv drugostupanjske presude reviziju je podnio tužitelj pozivom na odredbu čl. 382. st. 2. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13 i 28/13 – dalje: ZPP) predloživši Vrhovnom sudu Republike Hrvatske da pobijanu presudu preinači i prihvati tužbeni zahtjev, podredno ukine i vrati predmet na ponovno suđenje.
+
+U odgovoru na reviziju tuženica osporava navode istaknute u reviziji. Potražuje trošak sastava odgovora na reviziju.
+
+Revizija nije dopuštena.
+
+Prema odredbi čl. 458. st. 1. ZPP sporovi male vrijednosti su sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi svotu od 10.000,00 kuna.
+
+Odredbom čl. 467.a st. 1. ZPP je određeno da je u sporovima male vrijednosti dopuštena samo revizija iz čl. 382. st. 2. ovoga Zakona, i to samo ako je drugostupanjski sud u izreci svoje presude odredio da je revizija protiv nje dopuštena.
+
+Budući da drugostupanjski sud u izreci svoje presude nije odredio da je protiv drugostupanjske presude dopuštena revizija, nisu ispunjene pretpostavke iz odredbe čl. 467.a st. 1. ZPP, pa je valjalo na temelju odredbe čl. 392.b st. 1. ZPP u vezi sa čl. 457. st. 1. ZPP riješiti kao u izreci.
+
+Odluka o trošku temelji se na odredbi čl. 166. ZPP u svezi s čl. 155. ZPP jer troškovi sastava odgovora na reviziju nisu bili potrebni za vođenje ovog postupka.
+
+Zagreb, 20. travnja 2016.
+
+Predsjednik vijeća:
+
+Željko Glušić, v. r.
