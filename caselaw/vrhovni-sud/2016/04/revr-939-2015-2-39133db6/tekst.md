@@ -1,0 +1,43 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 939/15-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Davorke Lukanović-Ivanišević predsjednice vijeća, dr. sc. Jadranka Juga člana vijeća, Mirjane Magud članice vijeća i sutkinje izvjestiteljice, Željka Šarića člana vijeća i Ljiljane Hrastinski Jurčec članice vijeća, u pravnoj stvari tužiteljice K. V. iz M., OIB: ..., koju zastupa punomoćnik K. G., odvjetnik u Z., protiv tužene Financijske agencije, Z., OIB: ..., koju zastupaju punomoćnici J. M., I. M., M. H., T. T., D. Z., M. K., V. V. i I. D., odvjetnici u Odvjetničkom društvu M. & p. iz Z., radi isplate, odlučujući o reviziji tužiteljice protiv presude Županijskog suda u Zagrebu poslovni broj Gžr-1867/14-2 od 24. studenoga 2014., kojom je preinačena presuda Općinskog radnog suda u Zagrebu poslovni broj Pr- 10407/13-7 od 9. srpnja 2014., u sjednici održanoj 27. travnja 2016.,
+
+r i j e š i o j e:
+
+Revizija se odbacuje kao nedopuštena.
+
+Odbija se zahtjev tuženice za naknadu troškova sastava odgovora na reviziju.
+
+Obrazloženje
+
+Prvostupanjskom presudom naloženo je tuženici isplatiti tužiteljici na ime nagrade iznos od 1.250,00 kn neto zajedno sa zakonskom zateznom kamatom od 1. siječnja 2013. do isplate, kao i naknaditi tužiteljici parnični trošak u iznosu od 1.094,07 kn. Drugostupanjskom presudom preinačena je prvostupanjska presuda i odbijen je tužbeni zahtjev kojim se nalaže tuženici isplatiti iznos od 1.250,00 kn sa zateznim kamatama tekućim od 1. siječnja 2013. do isplate, kao i zahtjev za naknadu parničnih troškova. Ujedno je naloženo tužiteljici naknaditi tuženici parnične troškove u iznosu od 1.171,87 kn. Protiv drugostupanjske presude reviziju je podnijela tužiteljica pozivom na odredbu čl. 382. st. 2. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13 i 28/13 – dalje: ZPP) s prijedlogom da ovaj sud prihvati reviziju, preinači drugostupanjsku presudu i prihvati tužbeni zahtjev u cijelosti odnosno da ukine nižestupanjske presude i predmet vrati sudu prvog stupnja na ponovni postupak.
+
+U odgovoru na reviziju tuženik ističe da revizija nije dopuštena te predlaže istu odbaciti, podredno odbiti uz naknadu troška za sastav odgovora na reviziju.
+
+Revizija nije dopuštena.
+
+Predmet spora je zahtjev za isplatu nagrade u iznosu od 1.250,00 kn na temelju odredbe čl. 121. Kolektivnog ugovora za radnike Financijske agencije od 2. siječnja 2012.
+
+Prema odredbi čl. 458. st. 1. ZPP sporovi male vrijednosti su sporovi u kojima se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi svotu od 10.000,00 kuna.
+
+Odredbom čl. 467.a st. 1. ZPP je određeno da je u sporovima male vrijednosti dopuštena samo revizija iz čl. 382. st. 2. ovoga Zakona, i to samo ako je drugostupanjski sud u izreci svoje presude odredio da je revizija protiv nje dopuštena.
+
+Budući da drugostupanjski sud u izreci svoje presude nije odredio da je protiv drugostupanjske presude dopuštena revizija, nisu ispunjene pretpostavke iz odredbe čl. 467.a st. 1. ZPP, pa je valjalo na temelju odredbe čl. 392.b st. 1. ZPP u vezi sa čl. 457. st. 1. ZPP riješiti kao u izreci.
+
+Odluka o trošku temelji se na odredbi čl. 166. ZPP u svezi s čl. 155. ZPP jer troškovi sastava odgovora na reviziju nisu bili potrebni za vođenje ovog postupka.
+
+Zagreb, 27. travnja 2016.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v.r.
