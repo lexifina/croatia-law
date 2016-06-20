@@ -1,0 +1,12 @@
+# II Kž-216/2016-4, Vrhovni sud Republike Hrvatske, 20.6.2016.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8e973ed6-8fb0-46cf-acc3-c3ca63b72226
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2016-06-20
+- Publication date on source: 2016-10-19
+- ECLI: ECLI:HR:VSRH:2016:65
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
