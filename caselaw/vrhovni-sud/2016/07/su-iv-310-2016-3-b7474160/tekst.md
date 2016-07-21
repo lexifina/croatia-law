@@ -1,0 +1,57 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Ured predsjednika
+
+Broj: Su-IV-310/2016-3
+
+Zagreb, 21. srpnja 2016.
+
+VK
+
+R J E Š E N J E
+
+Predsjednik Vrhovnog suda Republike Hrvatske Branko Hrvatin, odlučujući o zahtjevu tužitelja B. B. iz D. za izuzeće predsjednika Županijskog suda u Rijeci V. M., u predmetu Općinskog suda u Rijeci, Stalna služba u Crikvenici br. P-7504/15, u pravnoj stvari tužitelja B. B. iz D., protiv tuženika R. I. d.o.o. iz N. V. ( raniji naziv tuženika D. d.o.o.), radi utvrđenja prava vlasništva, na temelju odredbe čl. 74. st. 2. Zakona o parničnom postupku (Narodne novine br. 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/1, 148/11 pročišćeni tekst i 25/13- nadalje ZPP),
+
+r i j e š i o j e:
+
+Odbija se zahtjev tužitelja B. B. iz D. za izuzeće predsjednika Županijskog suda u Rijeci V. M., u predmetu Općinskog suda u Rijeci, Stalna služba u Crikvenici br. P-7504/15, kao neosnovan.
+
+Obrazloženje
+
+U predmetu Općinskog suda u Rijeci Stalna služba u Crikvenici P-7504/15, u pravnoj stvari tužitelja B. B. iz D., ..., protiv tuženika R. I. d.o.o. iz N. V., ... ( raniji naziv tuženika D. d.o.o.), radi utvrđenja prava vlasništva, tužitelj B. B. je 8. travnja 2016. podnio prijedlog za izuzeće uređujuće sutkinje Općinskog suda u Rijeci, Stalne službe u Crikvenici S. A., kao i svih poimenično navedenih sudaca Općinskog suda u Rijeci, Stalne službe u Crikvenici, predsjednika toga suda mr. sc. D. V., predsjednika Županijskog suda u Rijeci V. M., te predsjednika Vrhovnog suda Republike Hrvatske Branka Hrvatina.
+
+Na temelju odredbe čl. 74. st. 1. ZPP odluku o zahtjevu za izuzeće suca donosi predsjednik suda, dok prema odredbi stavka 2. istog članka, o izuzeću predsjednika suda odluku donosi predsjednik neposredno višeg suda, tako da je u konkretnom slučaju predsjednik Vrhovnog suda Republike Hrvatske nadležan odlučivati o zahtjevu za izuzeće predsjednika Županijskog suda u Rijeci.
+
+Vrhovni sud Republike Hrvatske je rješenjem br. Gr1-373/16-2 od 6. srpnja 2016. odbacio zahtjev tužitelja B. B. za izuzeće predsjednika Vrhovnog suda Republike Hrvatske Branka Hrvatina u predmetu Općinskog suda u Rijeci, Stalna služba u Crikvenici br. P- 7504/15, čime su se ostvarile pretpostavke da predsjednik Vrhovnog suda Republike Hrvatske Branko Hrvatin odluči o zahtjevu za izuzeće predsjednika Županijskog suda u Rijeci od odlučivanja u istom predmetu.
+
+Kao razloge za izuzeće drugotuženik navodi kako je „kao bivši pravosudni djelatnik, sudac Općinskog suda u Crikvenici, te bivši javni tužilac u C., kasnije i odvjetnik, svakodnevno bio u kontaktima sa kolegama sucima Općinskog suda u Crikvenici i Rijeci, i sucima Županijskog suda u Rijeci“, te „da to stranke u datim okolnostima koriste kako bi ostavili utisak uređujućem sucu i otežali njegovu procesnu poziciju, spominjući njegova poznanstva sa sucima, i njegovo sudjelovanje kao odvjetnika u određenim parničnim predmetima“. Nadalje ističe da sve navedene okolnosti mogu negativno utjecati na stav suda prilikom odlučivanja o osnovanosti tužbenog zahtjeva u ovom predmetu. Iz navedenog proizlazi da je zahtjev za izuzeće zasnovan na odredbi čl. 71. st. 1. toč. 7. ZPP.
+
+Tijekom provedenog postupka Vrhovni sud Republike Hrvatske je, sukladno odredbi čl. 74. st. 4. ZPP, izvršio uvid u izjavu predsjednika Županijskog suda u Rijeci V. M., te je pregledao spis Općinskog suda u Rijeci, Stalna služba u Crikvenici br. P-7504/15. U izjavi br. 29 Su-224/16 od 17. lipnja 2016. predsjednik Županijskog suda u Rijeci naveo je kako ni na koji način nije involviran u navedeni predmet, te smatra zahtjev za njegovim izuzećem neosnovanim.
+
+Zahtjev za izuzeće nije osnovan.
+
+Okolnosti koje navodi tužitelj B. B. nisu takve naravi da bi dovele u sumnju nepristranost i objektivnost predsjednika Županijskog suda u Rijeci prilikom odlučivanja o zahtjevu za izuzeće predsjednika Općinskog suda u Rijeci.
+
+Naime, dužnost predsjednika suda, sama za sebe ne može predstavljati razlog za njegovo izuzeće, već podnositelj zahtjeva, u smislu odredbe čl. 71. st. 1. toč 7. ZPP, treba navesti konkretne okolnosti za koje smatra da izazivaju sumnju baš u njegovu nepristranost a koje se odnose na osobu predsjednika i njegovu neposrednu zainteresiranost da se predmet riješi na određeni način, što tužitelj u prijedlogu za izuzeće nije naveo. Tvrdnja da je tužitelj kao bivši sudac, državni odvjetnik i odvjetnik u obavljanju tih svojih dužnosti bio svakodnevno u kontaktu sa kolegama sucima Općinskog suda u Rijeci i Županijskog suda u Rijeci, te da navedene okolnosti mogu negativno utjecati na stav suda prilikom odlučivanja o osnovanosti tužbenog zahtjeva u ovom predmetu, sama za sebe ne može predstavljati takvu okolnost koja izaziva sumnju u nepristranost predsjednika suda, uzimajući u obzir njegovu profesionalnost u obavljanju svoje pravosudne dužnosti.
+
+Kako u zahtjevu za izuzeće nisu navedene druge okolnosti ni dokazi koji bi upućivali u čemu bi se sastojala pristranost predsjednika Županijskog suda u Rijeci, a kako predsjednik ni na koji način ne sudjeluje u odlučivanju u predmetu Općinskog suda u Rijeci, Stalna služba u Crikvenici br. P-7504/15, zahtjev je odbijen kao neosnovan. Stoga je na temelju odredbe čl. 74. st. 2. ZPP, riješeno kao u izreci.
+
+P r e d s j e d n i k
+
+Branko Hrvatin, mag. iur.
+
+Pouka o pravnom lijeku:
+
+Protiv ovog rješenja nije dopuštena posebna žalba (čl. 74. st. 5. ZPP).
+
+Rješenje dostaviti:
+
+- Županijski sud u Rijeci na br 29 Su-224/15
+
+- Općinski sud u Rijeci, Stalna služba u Crikvenici sa spisima br. 29 Su – 572/2016 i P- 7504/15 – putem Županijskog suda u Rijeci
+
+- tužitelj B. B. iz D., ... – putem Županijskog suda u Rijeci
