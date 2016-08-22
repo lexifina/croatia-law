@@ -1,0 +1,57 @@
+REPUBLIKA HRVATSKA
+
+ŽUPANIJSKI SUD U VARAŽDINU
+
+Varaždin, Braće Radić 2
+
+Broj: 35 Gž-1446/16-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Županijski sud u Varaždinu, po sutkinji Tanji Novak-Premec, kao sucu pojedincu, na prijedlog višeg sudskog savjetnika Zvonimira Biškupa, u pravnoj stvari tužitelja RĐ, OIB: [osobni identifikacijski broj], iz [adresa], protiv tuženika INDUSTROGRADNJA GRUPA d.d., OIB: 19751350811, Zagreb, Kennedyjev trg 2, kojeg zastupa punomoćnica Mirella Paola Frlan, odvjetnica u Zagrebu, radi činidbe i naknade štete, povodom žalbe tužitelja podnesene protiv rješenja Općinskog građanskog suda u Zagrebu broj: 69 Pn-3877/13-64 od 25. svibnja 2016.g., dana 22. kolovoza 2016.g.
+
+r i j e š i o j e :
+
+Žalba tužitelja se odbija kao neosnovana te se potvrđuje rješenje Općinskog građanskog suda u Zagrebu broj: 69 Pn-3877/13-64 od 25. svibnja 2016.g.
+
+Tuženiku se ne dosuđuje trošak sastava odgovora na žalbu.
+
+Obrazloženje
+
+Pobijanim rješenjem prvostupanjski sud je u toč. I./ izreke odbacio tužbu podnesenu 13. srpnja 1999.g., dok je u toč. II./ izreke naložio tužitelju naknaditi tuženiku troškove parničnog postupka u iznosu od 6.562,50 kn u roku od 15 dana.
+
+Obrazlažući navedeno rješenje, prvostupanjski sud navodi da je tužitelj podnio tužbu radi uklanjanja nedostataka i naknade štete, nakon toga je 27. ožujka 2012.g. donesena prvostupanjska presuda broj: Pn-5267/99 kojom je u toč. I. i II. prihvaćen tužbeni zahtjev, dok je u toč. III. tužbeni zahtjev odbijen za iznos od 5.661,69 kn, no protiv te presude tuženik je podnio žalbu pa je Županijski sud u Varaždinu 07. studenog 2013.g. djelomično prihvatio žalbu i ukinuo prvostupanjsku presudu u toč. I. i II. izreke te predmet vratio na ponovno suđenje. Potom je tuženik naveo da je nad njime proveden i zaključen postupak predstečajne nagodbe te da se tužitelj nije prijavio u taj postupak u roku 30 dana od dana otvaranja 03. siječnja 2013.g. te je samim time sukladno odredbama Zakona o financijskom poslovanju i predstečajnoj nagodbi izgubio pravo daljnjeg vođenja ovog postupka, a tužitelj je naveo da nije sporno da predmetno potraživanje nije prijavio u postupku predstečajne nagodbe. Nadalje sud konstatira da je rješenjem FINA-e od 03. siječnja 2013.g. otvoren postupak predstečajne nagodbe nad dužnikom Industrogradnja grupa dioničko društvo, OIB: 19751350811, te su pozvani vjerovnici da u roku od 30 dana od isteka osmog dana od objave oglasa o pozivanju vjerovnika na stranici Financije agencije prijave svoje tražbine Nagodbenom vijeću podneskom u dva primjerka s dokazima kojima dokazuju osnovu i visinu prijavljene tražbine, isto tako pozvani su i razlučni i izlučni vjerovnici da u roku iz točke II. rješenja obavijeste nagodbeno vijeće o svim pravima, a pozvani su i dužnikovi dužnici da svoje dospjele obveze ispunjavaju dužniku bez odgode. Nakon toga je, kako proizlazi iz Zapisnika s ročišta u izvanparničnom postupku kod Trgovačkog suda u Zagrebu, 20. siječnja 2014.g. dopušteno sklapanje predstečajne nagodbe, pri čemu su nazočni upozoreni da predstečajna nagodba ima snagu ovršne isprave za sve vjerovnike čije su tražbine utvrđene, a nagodba je zaključena kad stranke nakon pročitanog zapisnika o nagodbi potpišu zapisnik. Na temelju navedenog sud prvog stupnja utvrđuje da je sklopljena predstečajna sudska nagodba nad tuženikom kao dužnikom, da nesporno tužitelj nije prijavio predmetnu tražbinu u postupku predstečajne nagodbe, iako je tražbina nastala prije otvaranja istog postupka, a ne radi se o tražbini na koju postupak predstečajne nagodbe ne utječe, pa kako nisu određeno propisani pravni učinci predstečajne nagodbe na parnice pokrenute prije otvaranja postupka predstečajne nagodbe, a za tražbine iz tih parnica vjerovnici nisu podnijeli prijavu niti ih je dužnik uvrstio u popis obveza prema vjerovnicima te nisu ispitane, sud u konačnici zaključuje da treba smatrati da nije proveden zakonom predviđen postupak ostvarivanja prava podnošenjem prijave u postupku predstečajne nagodbe nad tuženikom, pa je zbog svega izloženog odbacio tužbu.
+
+Pravodobno podnesenom žalbom navedeno rješenje pobija tužitelj zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava (odluka o troškovima parničnog postupka nije zakonom propisani žalbeni razlog), uz prijedlog drugostupanjskom sudu da isto ukine i predmet vrati prvostupanjskom sudu na daljnji postupak.
+
+Tužitelj u žalbi navodi da se u ovom slučaju ne radi o materijalnom potraživanju, već o činidbi na popravak neispravno izvršenih građevinskih radova, zbog čega smatra da ne spada u krug osoba obaveznih za prijavu u nagodbi jer nije bio u mogućnosti u istoj odrediti zahtjev. Osim toga, ističe da ni od koga nije bio obaviješten na obvezu takvog postupanja, pri čemu smatra da objave u glasilu FINA-e ne mogu imati obvezujući karakter, dok u odnosu na činjenicu da je sud nakon 17 godina odbacio njegovu tužbu, navodi da je time povrijeđen čl. 6. Konvencije za zaštitu ljudskih prava i temeljnih sloboda. Također, tužitelj ukazuje da sud nije dao razloge o tome da u ovom slučaju nije bilo prekida postupka, kao ni o tome radi li se ovdje o gubitku svih prava i radi li se o prisilnoj odredbi o nagodbi, time da on smatra da se logičkom interpretacijom može zaključiti da se, ako se u predstečajnom postupku nije uopće raspravljalo o njegovu zahtjevu, stečajni dužnik s njegovim zahtjevom za činidbu zapravo ne slaže pa bi prema tome postupak pred parničnim sudom trebalo nastaviti. U vezi navedenog tužitelj zaključno ističe da može razumjeti odredbe propisa da je zbog svega izgubio pravo na temeljni tužbeni zahtjev, međutim, osporava odluku o troškovima postupka jer se u konkretnom slučaju nije meritorno odlučivalo (time da su prije toga presude nedvojbeno utvrdile odgovornost tuženika, dok je u ponovnom postupku trebalo utvrditi novčanu protuvrijednost i pobližu specifikaciju radova), tako da smatra primjenjivom odredbu čl. 215.b st. 5. Zakona o parničnom postupku, prema kojoj u slučaju obustave postupka svaka stranka snosi svoje troškove. Neispravnim smatra i sam obračun troškova jer se u pravilu nije raspravljalo o meritumu, slijedom čega bi trebalo priznati samo 50% troškova, a ističe i da tuženik ne može imati pravo na nagradu za zastupanje na dva zadnja ročišta jer na pretposljednjem nije stavio prigovor predstečajne nagodbe.
+
+U odgovoru na tužiteljevu žalbu, tuženik istu karakterizira kao neosnovanu i pravno neutemeljenu, ističući da je prvostupanjski sud jasno objasnio zbog čega predmetnu tužbu valja odbaciti, a pritom sud nije počinio bitne povrede odredaba parničnog postupka niti je pogrešno utvrdio činjenično stanje ili primijenio materijalno pravo. Tuženik ističe da neznanje nije opravdanje, dok u odnosu na žalbene navode kojima se tužitelj referira na činjenicu da se radi o nenovčanoj tražbini, tuženik ukazuje na čl. 72. i 74. Zakona o financijskom poslovanju i predstečajnoj nagodbi, a zbog svega navedenog naposljetku predlaže odbaciti žalbu i potvrditi pobijanu presudu, uz naknadu troškova njegova odgovora na žalbu.
+
+Žalba je neosnovana.
+
+Nije, naime, sporno da tužitelj predmetnu tražbinu, čije ostvarenje zahtijeva u ovom parničnom postupku, nije prijavio u postupak predstečajne nagodbe.
+
+Prema čl. 71. st. 1. mjerodavnog Zakona o financijskom poslovanju i predstečajnoj nagodbi (Narodne novine, broj: 108/12 i 144/12 – nastavno: ZFPPN), pravne posljedice otvaranja postupka predstečajne nagodbe nastaju za sve tražbine vjerovnika prema dužniku koje su nastale do otvaranja postupka, ako tim Zakonom nije drukčije propisano. To znači da je tužitelj, kao vjerovnik tuženika, morao pravodobno prijaviti svoju tražbinu u postupku predstečajne nagodbe.
+
+Kako je, valja ponoviti, nesporno da tužitelj nije udovoljio navedenom zakonskom zahtjevu (iako je na to pozvan Oglasom 03. siječnja 2013.g.) pa njegova tražbina nije obuhvaćena predstečajnom nagodbom, a ne radi se niti o tražbini koja bi bila osporena u postupku predstečajne nagodbe, stav je ovog suda da je tužitelj izgubio procesnu legitimaciju za vođenje ovog postupka.
+
+Valja ovdje reći da je pravilan zaključak prvostupanjskog suda da ZFPPN izričito ne propisuje pravne učinke predstečajne nagodbe na parnice pokrenute prije otvaranje postupka predstečajne nagodbe koje se odnose na tražbine za koje vjerovnici nisu podnijeli prijavu niti ih je dužnik uvrstio na popis obveza te nisu ispitane, međutim, kako proizlazi i iz ranije iznesenog, stav je ovog suda da zbog propusta da svoju, u ovom postupku zahtijevanu, tražbinu ostvaruje u postupku predstečajne nagodbe, tužitelj nema pravo daljnjeg vođenja ovog parničnog postupka. Postupak predstečajne nagodbe jest, naime, u smislu citiranog čl. 71. st. 1. ZFFPN, jedini postupak u kojem je spornu tražbinu tužitelj imao pravo ostvarivati nakon njegova pokretanja, a pritom valja istaknuti da nisu osnovane žalbene tvrdnje o relevantnosti objava „u glasilu FINE“, iz razloga što se, prema čl. 52. st. 3. ZFFPN, oglas o otvaranju postupka predstečajne nagodbe objavljuje na web-stranici Financijske agencije istoga dana kad je doneseno rješenje o otvaranju postupka predstečajne nagodbe, dok se, na temelju čl. 28. st. 1. istog Zakona, pismena (odluke, pozivi, obavijesti i sl.) donesena u postupku predstečajne nagodbe koje je potrebno javno objaviti, objavljuju na web-stranici Financijske agencije, te se, prema st. 2. iste odredbe, javno priopćenje smatra dokazom da je dostava pismena uredno obavljena svim strankama.
+
+Na obrazloženi zaključak o gubitku legitimacije za daljnje vođenje ovog postupka ne utječe niti daljnja žalbena tvrdnja o tome da je predmet tužbenog zahtjeva činidba, i to zbog toga što se, sukladno čl. 74. reč. 1. ZFFPN, nenovčane tražbine ili one čiji je novčani iznos neodređen ističu u novčanoj vrijednosti na koju se mogu procijeniti u vrijeme otvaranja postupka predstečajne nagodbe, a isti Zakon, osim toga, ne oslobađa vjerovnike obveze podnošenja prijava za nenovčane tražbine.
+
+Budući da, kraj svega navedenog, ovaj sud ne nalazi ostvarenim niti koji od žalbenih razloga na koje pazi po službenoj dužnosti, valjalo je žalbu odbiti i pobijano rješenje potvrditi primjenom čl. 380. toč. 2. Zakona o parničnom postupku (Narodne novine, broj: 53/91, 91/92, 58/93, 112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 123/08, 57/11, 25/13, 89/14), i to, kako u odluci o glavnoj stvari, tako i u odluci o troškovima postupka. Naime, tužitelj je tuženiku dužan naknaditi troškove iz razloga što je parnicu u cijelosti izgubio, obračun troškova je pravilan jer se na ročištima za koje je tuženiku priznato pravo na nagradu raspravljalo o glavnoj stvari, a osim toga, rješenje kojim je odobreno sklapanje predstečajne nagodbe nad tuženikom postalo je pravomoćno 03. veljače 2015.g. (radi se o rješenju donesenom nakon što je Visoki trgovački sud Republike Hrvatske ukinuo rješenje od 20. siječnja 2014.g., kojim je prvi puta dopušteno sklapanje predstečajne nagodbe, i predmet vratio na ponovni postupak), pa je slijedom toga 12. travnja 2016.g. održano prvo ročište na kojem je nakon pravomoćnosti tuženik bio prisutan te je mogao istaknuti prigovor tužiteljeva gubitka procesne legitimacije zbog sklopljene predstečajne nagodbe.
+
+Trošak sastava odgovora na žalbu tuženiku nije dosuđen jer nije zatražen određeno, niti je odgovor bio potreban za odluku o tužiteljevoj žalbi.
+
+U Varaždinu 22. kolovoza 2016.g.
+
+S U T K I NJ A:
+
+Tanja Novak-Premec,v.r.
+
+Upraviteljica sudske pisarnice
+
+Mirjana Badanjak
