@@ -1,0 +1,51 @@
+Poslovni broj: Usž-2538/16-2
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga suda Slavice Marić-Okičić predsjednice vijeća, Biserke Kalauz i Sanje Otočan, članica vijeća, te višeg sudskog savjetnika Juraja Dujma, zapisničara, u upravnom sporu tužitelja J. B. iz Z., kojeg zastupa opunomoćenik D. K., odvjetnik iz O., protiv tuženika Ministarstva branitelja Republike Hrvatske, Z., radi prava na dodjelu osobnog automobila, odlučujući o žalbi tužitelja protiv presude Upravnog suda u Zagrebu, poslovni broj: UsI-2581/14-7 od 7. lipnja 2016. na sjednici vijeća održanoj 24. kolovoza 2016.
+
+p r e s u d i o j e
+
+Žalba se odbija i potvrđuje presuda Upravnog suda u Zagrebu, poslovni broj: UsI-2581/14-7 od 7. lipnja 2016.
+
+Obrazloženje
+
+Pobijanom presudom odbijen je tužbeni zahtjev za poništavanje rješenja tuženika, klasa: UP/II-562-02/14-0011/25, urbroj: 522-04/1-1-2-14-2 od 16. svibnja 2014. Označenim rješenjem tuženika odbijena je žalba tužitelja izjavljena protiv prvostupanjskog rješenja Grada Z., Gradskog ureda za branitelje, klasa: UP/I-564-01/14-46/4, urbroj: 251-24-02/1-14-6 od 24. travnja 2014., a kojim je odbijen zahtjev tužitelja za priznavanje prava na nabavu osobnog automobila.
+
+Tužitelj pobija prvostupanjsku presudu zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, pogrešne primjene materijalnog prava i povrede Europske konvencije o ljudskim pravima. U žalbi u bitnome navodi da je prvostupanjski sud propustio utvrditi činjenicu da je on već u dva navrata ,svakih sedam godina, ostvario pravo na osobni automobil sukladno odredbi članka 60. stavka 1. Zakona o pravima hrvatskih branitelja. Ističe da mu je hrvatska država još 1996. godine priznala prava temeljem pripadnosti obrambenim snagama Hrvatske, pa je dakle morao biti hrvatski branitelj, po kojoj osnovi je ostvario i status ratnog vojnog invalida. Smatra nepotrebnim da u ovom upravnom postupku dokazuje da se borio na strani Republike Hrvatske, koja činjenica se može nesporno utvrditi uvidom u spis Ministarstva obrane Republike Hrvatske, Uprave za obranu Centar, Referade za skrb HV Z. odnosno u rješenje toga tijela od 19. rujna 1996., kojim mu je priznat status ratnog vojnog invalida I. grupe. Drži neustavnom tvrdnju tuženika, koju je prihvatio prvostupanjski sud, da on može biti ratni vojni invalid ali da nema status hrvatskog branitelja, te da je trebalo utvrditi odlučnu činjenicu da li je on do 17. prosinca 2012., kada je na snagu stupio Zakona o izmjenama i dopunama Zakona o pravima hrvatskih branitelja iz Domovinskog rata, imao taj status i na koji način ga je izgubio. Tužitelj nadalje navodi da je nelogična i nezakonita primjena odredbi članka 33. Zakona o izmjenama i dopunama Zakona o pravima hrvatskih branitelja iz Domovinskog rata ("Narodne novine", broj: 140/12.), jer prava koja je imao do stupanja na snagu toga Zakona, ne mogu ovisiti o potvrdi koja ne može biti starija od šest mjeseci. Smatra stoga da je pogrešno primijenjena odredba članka 109. Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji, te da uskraćivanje potvrde o statusu hrvatskog branitelja očigledno predstavlja nezakonitu radnju, koja ne može biti temelj za gubitak nekog prava, pogotovo ne prava koje je stečeno i korišteno kroz period od 16 godina, pa da je stoga sud ovlašten ne primijeniti propis koji je neustavan. Nadalje tužitelj se u žalbi poziva na odredbu članka 5. Europske konvencije o ljudskim pravima kojom je zajamčeno pravo na slobodu i sigurnost, a koje prema njegovom mišljenju u sebi obuhvaća i pravo građana da vjeruju u predvidljivost ostvarivanja svojih već ranije stečenih prava i da budu zaštićeni od naknadnih odluka tijela državne vlasti. Ističe da neizdavanje potvrde o statusu hrvatskog branitelja povlači za sobom nemogućnost ostvarenja prava, a da mu je pri tome uskraćena mogućnost ulaganja djelotvornog pravnog lijeka protiv tijela koje otklanja izdati potvrdu, što znači da ne može zaštititi svoje ranije stečeno pravo, a pravo na djelotvorni pravni lijek je zajamčeno člankom 13. Konvencije. Predlaže da Sud žalbu uvaži i pobijanu presudu preinači, te udovolji tužbenom zahtjevom u cijelosti ili da pobijanu presudu ukine i predmet vrati sudu na ponovni postupak.
+
+Tuženik u odgovoru na žalbu navodi da je na temelju činjeničnog stanja utvrđenog u upravnom postupku i sporu, pravilno utvrđeno da tužitelj ne ispunjava zakonske uvjete za dodjelu osobnog automobila, jer nema status hrvatskog branitelja iz Domovinskog rata te da u upravnom postupku kao i upravnom sporu nije dostavio dokaze u tom pravcu a niti je podnio dokaze da je kod nadležnog tijela (Ministarstva obrane RH) pokrenuo odgovarajući upravni postupak radi pribavljanja dokaza o statusu hrvatskog branitelja iz Domovinskog rata. Vezano uz žalbeni navod da je tužitelj do donošenja osporavanog rješenja imao utvrđeni status hrvatskog branitelja iz Domovinskog rata ističe da u spisu ne postoje dokazi o toj činjenici niti dokaz priložen u upravnom sporu odnosno uz žalbu. Isto tako u ovoj upravnoj stvari koja se odnosi na dodjelu osobnog automobila ne utvrđuju se činjenice vezane za sudjelovanje u Domovinskom ratu i ne utvrđuje se status hrvatskog branitelja iz Domovinskog rata, a osim toga tužitelj pogrešno smatra da je tuženik nadležno tijelo za utvrđivanje tih činjenica. Vezano uz primjenu odredbe članka 109. stavka 2. Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji, poziva se na stajališta iz novih presuda Visokog upravnog suda Republike Hrvatske, te slijedom navedenog smatra da je prvostupanjska presuda pravilna i da su u istoj utvrđene sve odlučne činjenice i pravilno primijenjene odredbe materijalnog prava. Predlaže da Sud žalbu odbije.
+
+Žalba nije osnovana.
+
+Ispitujući prvostupanjsku presudu, kao i postupak koji joj je prethodio, sukladno odredbi članka 73. stavka 1. Zakona o upravnim sporovima ("Narodne novine", broj: 20/10., 143/12. i 152/14.- dalje: ZUS), ovaj Sud nalazi da ne postoje razlozi zbog kojih se presuda pobija žalbom niti razlozi na koje pazi po službenoj dužnosti.
+
+Prema stanju spisa proizlazi da je prvostupanjski sud uzimajući u obzir činjenice utvrđene u postupku donošenja osporene odluke, kao i činjenica koje je sam utvrdio uvidom u dokumentaciju priloženu uz tužbu, sukladno članku 33. stavku 2. ZUS-a, a nakon održane usmene rasprave, pravilno utvrdio činjenično stanje te je na tako utvrđeno činjenično stanje primijenio mjerodavne odredbe Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji ("Narodne novine" 174/04., 92/05., 2/07., 107/07., 65/09., 137/09., 146/10., 55/11., 140/12., 19/13. - pročišćeni tekst, 33/13., 148/13. i 92/14. – dalje: ZoPHBDR), citirane u obrazloženju presude.
+
+Budući da iz očitovanja nadležnog Ministarstva obrane Republike Hrvatske od 7. ožujka 2014., pribavljenog u postupku koji je prethodio donošenju prvostupanjskog rješenja proizlazi da tužitelj nema status hrvatskog branitelja iz Domovinskog rata, te kako tužitelj u tijeku upravnog postupka i upravnog spora nije dostavio potvrdu o statusu hrvatskog branitelja iz Domovinskog rata koja nije starija od 6 mjeseci u trenutku podnošenja zahtjeva od 23. siječnja 2014., za dodjelu osobnog automobila a kojim je pokrenut predmetni upravni postupak, pravilno utvrđeno da nisu ispunjeni uvjeti propisani odredbom članka 109. stavka 2. ZoPHBDR-a za priznavanje traženog prava iz članka 60. toga Zakona.
+
+S obzirom da važeći propis, koji se primjenjuje u konkretnom slučaju, jer je upravni postupak pokrenut na zahtjev tužitelja podnesen nakon stupanja na snagu Zakona o izmjenama i dopunama Zakona o pravima hrvatskih branitelja iz Domovinskog rata i članova njihovih obitelji ("Narodne novine" 140/12.), propisuje postojanje formalnog dokaza (potvrde) o statusu hrvatskog branitelja iz Domovinskog rata kao osnovu za priznavanje prava iz Zakona (članak 109. stavak 2. Zakona), nema zakonske mogućnosti za drugačije rješenje predmetne upravne stvari. Stoga je prvostupanjski sud pravilno utvrdio da se osporeno rješenje ne može ocijeniti nezakonitim i tužbeni zahtjev odbio.
+
+Slijedom navedenog, prigovori tužitelja izneseni u žalbi nisu osnovani, jer tužitelj pogrešno smatra da su povrijeđena njegova prava iz članka 5. Europske konvencije o ljudskim pravima, niti mu je time što je odbijen novi zahtjev za dodjelu osobnog automobila ukinuto ranije stečeno pravo, koje je konzumirao, jer se ne radi o nastavnom priznavanju toga prava već o novom pravu koje se može priznati samo pod uvjetima propisanim mjerodavnim zakonom.
+
+Napominje se da sukladno članku 109. točki 1. Zakona, potvrde o statusu hrvatskog branitelja izdaje Ministarstvo obrane odnosno Ministarstvo unutarnjih poslova, koji vode službene evidencije o priznatim statusima hrvatskog branitelja iz Domovinskog rata iz članka 2. stavka 1. toga Zakona. Postupak izdavanja potvrda o činjenicama o kojima se vodi službena evidencija i zaštita stranke odnosno mogućnost podnošenja pravnog lijeka u slučaju nepostupanja ili nepravilnog postupanja javnopravnog tijela po zahtjevu stranke za izdavanje potvrde propisani su odredbom članka 159. Zakona o općem upravnom postupku ("Narodne novine", broj: 47/09.).
+
+U odnosu na navod tužitelja da su odredbama ZID ZoPHBDR povrijeđena ustavna prava kao i pravo na slobodu i sigurnost u smislu članka 5. Europske konvencije o ljudskim pravima valja istkanuti da u upravnom sporu Visoki upravni sud nije nadležan odlučivati o povredama ustavnih odredbi dok povrede konvencijskog prava u smislu ostvarivanja već ranije stečenih prava u konkretnom slučaju Sud ne nalazi. Naime, kao što proizlazi i iz same odredbe članka 60. Zakona ne radi se o trajnom pravu, već o pravu koje se utvrđuje na određeno vrijeme i prema zakonskim odredbama koje su na snazi u vrijeme podnošenja zahtjeva.
+
+S obzirom na naprijed navedeno prigovori tužitelja ne utječu na donošenje drugačije odluke te je valjalo temeljem članka 74. stavka 1. ZUS-a odlučiti kao u izreci.
+
+U Zagrebu 24. kolovoza 2016.
+
+Predsjednica vijeća
+
+Slavica Marić-Okičić,v.r.
