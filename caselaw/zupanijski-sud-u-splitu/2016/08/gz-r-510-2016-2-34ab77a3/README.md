@@ -1,0 +1,11 @@
+# Gž R-510/2016-2, Županijski sud u Splitu, 25.8.2016.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=34ab77a3-8046-4048-88be-48aed7d99348
+- Court: Županijski sud u Splitu
+- Decision date: 2016-08-25
+- Publication date on source: 2020-06-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
