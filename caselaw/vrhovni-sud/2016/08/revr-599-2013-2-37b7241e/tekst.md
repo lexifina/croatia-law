@@ -1,0 +1,47 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 599/13-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Katarine Buljan kao predsjednice vijeća, Aleksandra Peruzovića člana vijeća, Viktorije Lovrić članice vijeća, Branka Medančića člana vijeća i Slavka Pavkovića člana vijeća i suca izvjestitelja, u pravnoj stvari tužitelja N. B. iz N. G., zastupanog po punomoćniku D. Đ., odvjetniku u B., protiv tužene Republike Hrvatske - za Ministarstvo obrane, zastupane po Općinskom državnom odvjetništvu u Karlovcu, Građansko-upravni odjel, radi isplate, odlučujući o reviziji tužene protiv presude Županijskog suda u Karlovcu poslovni broj Gž-413/2013-2 od 3. travnja 2013. kojom je potvrđena presuda Općinskog suda u Karlovcu poslovni broj P-1942/11-13 od 30. studenog 2012., u sjednici održanoj 31. kolovoza 2016.,
+
+r i j e š i o j e :
+
+Revizija tužene odbacuje se kao nedopuštena.
+
+Obrazloženje
+
+Prvostupanjskom presudom naloženo je tuženoj isplatiti tužitelju 49.044,84 kn bruto sa zakonskom zateznom kamatom tekućom na pojedine iznose pobliže označenim u izreci presude, te je naloženo tuženoj naknaditi tužitelju parnični trošak u iznosu od 9.250,00 kn, u roku od 8 dana.
+
+Drugostupanjskom presudom odbijena je kao neosnovana žalba tužene te je potvrđena prvostupanjska presuda.
+
+Protiv drugostupanjske presude tužena je izjavila reviziju pozivom na odredbu čl. 382. st. 2. Zakona o parničnom postupku, predloživši ukidanje nižestupanjskih presuda i vraćanje predmeta sudu prvog stupnja na ponovno suđenje. Tužena traži trošak podnošenja revizije.
+
+U odgovoru na reviziju tužitelj predlaže odbiti istu kao neosnovanu.
+
+Revizija tužene nije dopuštena.
+
+Prema odredbi čl. 382. st. 2. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 123/08 i 57/11 – dalje: ZPP), koji se Zakon u ovom postupku primjenjuje na temelju odredbe čl. 102. st. 1. Zakona o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", broj 25/13), u vezi sa čl. 53. st. 4. Zakona o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", broj 57/11), stranke mogu podnijeti reviziju protiv drugostupanjske presude ako odluka u sporu ovisi o rješenju nekoga materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, primjerice: 1) ako o tom pitanju revizijski sud još uvijek nije zauzeo shvaćanje odlučujući u pojedinim predmetima na odjelnoj sjednici, a riječ je o pitanju o kojemu postoji različita praksa drugostupanjskih sudova,
+
+2) ako je o tom pitanju revizijski sud već zauzeo shvaćanje, ali je odluka drugostupanjskoga suda utemeljena na shvaćanju koje nije podudarno s tim shvaćanjem, 3) ako je o tom pitanju revizijski sud već zauzeo shvaćanje i presuda se drugostupanjskoga suda temelji na tom shvaćanju, ali bi - osobito uvažavajući razloge iznesene tijekom prethodnoga prvostupanjskoga i žalbenoga postupka, zbog promjene u pravnom sustavu uvjetovane novim zakonodavstvom ili međunarodnim sporazumima te odlukom Ustavnoga suda Republike Hrvatske, Europskoga suda za ljudska prava ili Europskog suda - trebalo preispitati sudsku praksu.
+
+Prema odredbi čl. 382. st. 3. ZPP u reviziji st. 2. toga članka stranka treba određeno naznačiti pravno pitanje zbog kojeg ju je podnijela uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose te izložiti razloge zbog kojih smatra da je ono važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Predmetna revizija tužene, podnesena u smislu odredbe čl. 382. st. 2. ZPP, nema sadržaj propisan odredbom čl. 382. st. 3. ZPP, jer tužena u reviziji nije naznačila niti jedno pravno pitanje zbog kojeg bi u smislu tih odredaba reviziju mogla podnijeti - a odgovor na kojeg bi bio važan za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Ovdje je za ukazati da revizijski sud nije ovlašten sam kreirati pravna pitanja prema odredbi čl. 382. st. 2. i 3. ZPP koja bi bila važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, a postojanje kojih pitanja izvanrednu reviziju iz odredbe čl. 382. st. 2. ZPP razlikuje od redovite revizije iz odredbe čl. 382. st. 1. ZPP, a nije ovlašten niti ispitivati kriju li se takva pitanja moguće u navodima revidenta o pogrešnoj primjeni materijalnog ili postupovnog prava – budući bi se takvim ekstenzivnim pristupom tumačenju obaveze postupanja po izvanrednoj reviziji izgubila granica između nje i redovite revizije, dok bi se sud doveo u situaciju da formulira pitanja koja moguće i ne bi odgovarala shvaćanju ili težnji revidenta.
+
+S obzirom na izneseno valjalo je na temelju odredbe čl. 392.b st. 2. ZPP odlučiti kao u izreci ovog rješenja.
+
+Zagreb, 31. kolovoza 2016.
+
+Predsjednica vijeća:
+
+Katarina Buljan, v. r.
