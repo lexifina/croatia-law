@@ -1,0 +1,12 @@
+# Revr-246/2014-2, Vrhovni sud Republike Hrvatske, 31.8.2016.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1ddeadf6-9772-4c9a-8a07-a9783538b31a
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2016-08-31
+- Publication date on source: 2017-09-07
+- ECLI: ECLI:HR:VSRH:2016:4834
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revr upisnik (revizija iz radnog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
