@@ -1,0 +1,12 @@
+# Revr-402/2015-2, Vrhovni sud Republike Hrvatske, 3.11.2016.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c840adfb-adea-4aa1-a932-dae66bf23cc2
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2016-11-03
+- Publication date on source: 2018-01-09
+- ECLI: ECLI:HR:VSRH:2016:5609
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Revr upisnik (revizija iz radnog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
