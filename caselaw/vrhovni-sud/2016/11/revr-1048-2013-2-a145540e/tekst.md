@@ -1,0 +1,115 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 1048/13-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Ivana Mikšića predsjednika vijeća, Jasenke Žabčić članice vijeća, Dragana Katića člana vijeća i suca izvjestitelja, Darka Milkovića člana vijeća i Željka Pajalića člana vijeća, u pravnoj stvari tužitelja Z. J. iz P., zastupanog po punomoćnici M. L., odvjetnici u D., protiv tuženice Republike Hrvatske, za Ministarstvo obrane, zastupane po Općinskom državnom odvjetništvu u Karlovcu, Građansko-upravnom odjelu, radi isplate, odlučujući o revizijama stranaka protiv presude Županijskog suda u Karlovcu poslovni broj Gž-996/2013-2 od 8. svibnja 2013., kojom je potvrđena presuda Općinskog suda u Karlovcu poslovni broj P-2462/11-20 od 25. siječnja 2013., u sjednici održanoj 29. studenoga 2016.,
+
+p r e s u d i o j e:
+
+Revizije tužitelja i tuženice odbijaju se kao neosnovane.
+
+Obrazloženje
+
+Prvostupanjskom presudom tuženici je naloženo isplatiti tužitelju iznos od 145.997,42 kn bruto s pripadajućim zateznim kamatama kako je pobliže naznačeno u točki I izreke, kao i naknaditi trošak parničnog postupka u iznosu od 12.625,00 kn sa zateznim kamatama tekućim od 25. siječnja 2013. do isplate (točka I izreke), dok je tužbeni zahtjev odbijen u iznosu od 149.644,17 kn, kao i dio tužbenog zahtjeva koji se odnosi na zateznu kamatu za dan 15. u mjesecu na dosuđeni iznos od 145.997,42 kn te dio tužbenog zahtjeva koji se odnosi na zateznu kamatu na dosuđeni iznos parničnog troška od 12.625,00 kn za razdoblje od 7. svibnja 2010. do 24. siječnja 2013. (točka II izreke).
+
+Drugostupanjskom presudom odbijene su žalbe stranaka kao neosnovane i potvrđena presuda suda prvog stupnja.
+
+Protiv drugostupanjske presude u dijelu kojim je odbijena žalba i potvrđena prvostupanjska presuda, tužitelj je podnio reviziju pozivom na odredbu članka 382. stavak 2. točka 1. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11-pročišćeni tekst, 25/13, 28/13 i 89/14 - Odluka Ustavnog suda Republike Hrvatske, u daljnjem tekstu: ZPP). Predlaže da ovaj sud preinači pobijanu presudu u odbijajućem dijelu tužbenog zahtjeva te u odluci o trošku postupka.
+
+Tuženica je protiv dijela presude kojom je tužbeni zahtjev prihvaćen također podnijela reviziju pozivom na odredbu članka 382. stavak 2. ZPP-a. Predlaže da ovaj sud prihvati reviziju, preinači drugostupanjsku presudu ili da ukine drugostupanjsku presudu i predmet vrati sudu na ponovno suđenje.
+
+Stranke nisu odgovorile na revizije.
+
+Revizije stranaka nisu osnovane.
+
+Prema odredbi članka 382. stavak 2. ZPP-a, u slučajevima u kojima ne može reviziju podnijeti prema odredbi stavka 1. istog članka, stranka može podnijeti reviziju protiv drugostupanjske presude ako odluka o sporu ovisi o rješenju nekoga materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+U reviziji iz članka 382. stavak 2. ZPP-a stranka treba određeno naznačiti pravno pitanje zbog kojeg ju je podnijela uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose te izložiti razloge zbog kojih smatra da je ono važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni (članak 382. stavak 3. ZPP-a).
+
+Predmet spora u ovoj pravnoj stvari je zahtjev za isplatu dodataka na plaću za prekovremeni rad, za rad noću, za rad subotama, nedjeljama i blagdanom, a koji je tužitelj kao djelatna vojna osoba obavljao u razdoblju od svibnja 2007. do rujna 2009.
+
+Prvostupanjski je sud djelomično prihvatio tužbeni zahtjev, a drugostupanjski je sud potvrdio takvu presudu, utvrđujući da je kroz utuženo razdoblje tužitelj ostvario prekovremene sate rada zbog rada noću, subotom, nedjeljom i blagdanima. Utvrđeno je da je tužitelj na ime takvog rada nakon obavljene službe koristio slobodne dane, ali ne za ukupno ostvarene prekovremene sate za koje zato u postupku traži naknadu.
+
+Tužitelju je tako prema presudi suda prvog stupnja, koju je potvrdio sud drugog stupnja, dosuđen iznos od 145.997,42 kn, a tužbeni zahtjev u iznosu od 149.644,17 kn je odbijen, jer su sudovi smatrali da tužitelju pripada pravo na naknadu za prekovremeni rad osnovom odredbi propisa o državnim službenicima i namještenicima te općih propisa o radu koji su u supsidijarnoj primjeni na osnovi odredbe iz članka 14. Zakona o službi u oružanim snagama („Narodne novine“, broj 33/02, 58/02, 175/03, 136/04 i 76/07, u daljnjem tekstu: ZSOSRH/07) za odnose koji nisu regulirani tim Zakonom. Tako je osnovanost tužbenog zahtjeva prosuđivana primjenom odredbi Zakona o radu („Narodne novine“, broj 38/95, 54/95, 65/95, 102/98, 17/01, 82/01, 114/03, 123/03, 142/03, 30/04 i 68/05, u daljnjem tekstu: ZR), Zakona o državnim službenicima i namještenicima („Narodne novine“, broj 27/01) i Zakona o državnim službenicima („Narodne novine“, broj 27/05) te članka 39. stavak 1. Kolektivnog ugovora za državne službenike i namještenike sklopljenog 2. srpnja 2004. („Narodne novine“, broj 92/04, u daljnjem tekstu: KU/04) i članka 44. Kolektivnog ugovora za državne službenike i namještenike („Narodne novine“, broj 93/08, u daljnjem tekstu: KU/08).
+
+Pri tome su nižestupanjski sudovi u odnosu na dežurstvo i stražu koje je tužitelj vršio kontinuirano u trajanju od dvadeset četiri sata, rad od osam sati tretirali redovnim radom, daljnjih osam sati prekovremenim radom, a daljnjih osam sati su računali kao dnevni odmor. U dane vršenja službe vikendom nižestupanjski su sudovi tužitelju obračunali naknadu za prekovremeni rad od šesnaest sati te opet daljnjih osam sati računali kao dnevni odmor. Tužitelj, smatrajući ga važnim za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni navodi pitanje:
+
+Je li se cijelo vrijeme rada tužitelja za vrijeme dežurstva odnosno stražarske službe ima smatrati radom za koji radnik ostvaruje pravo na naknadu plaće, odnosno je li se odmor od dva sata može smatrati odmorom i prekidom rada ili se i navedeno vrijeme uračunava u ukupno radno vrijeme?
+
+Obrazlažući važnost navedenog pitanja ukazuje na odluku Županijskog suda u Bjelovaru poslovni broj Gž-32/2012-2 od 24. siječnja 2013., u kojoj je zauzeto kontradiktorno pravno shvaćanje u odnosu na pobijanu odluku obzirom je izraženo shvaćanje da se odmor od dva sata ne može smatrati odmorom i prekidom rada, nego se i to vrijeme mora uračunati u ukupno radno vrijeme.
+
+Tuženica osporavajući shvaćanja nižestupanjskih sudova, kao važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, u bitnom navodi pitanja: „narav i pravni karakter rada tužitelja van redovnog radnog vremena te koje materijalnopravne propise treba primijeniti kod određivanja visine naknade za rad van redovnog radnog vremena?
+
+Obrazlažući važnost pitanja ukazuje na odluku Europskog suda od 11. siječnja 2007. u slučaju Vorel C-437/05 u kojoj je sud zauzeo stajalište da dežurstvo u medicinskoj ustanovi ulazi u radno vrijeme, ali da Direktiva 2003/88/EZ Europskog parlamenta i Vijeća od 4.studenog 2003. o određenim vidovima organizacije radnog vremena ne onemogućuje, ni u kojem slučaju, pravo države članice da naknadu za rad koji se sastoji od aktivnog, pasivnog rada i odmora regulira na primjeren način, stoga različito utvrđivanje naknade za „redovan rad“ i onaj u dežurstvu spada u autonomno pravo poslodavca i kao takvo je zakonito. Na temelju odredbe članka 392.a stavak 2. ZPP-a ovaj sud ispitao je pobijanu presudu samo u dijelu u kojem se pobija revizijom i samo zbog pitanja koja su važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni zbog kojih pitanja je revizija podnesena i koja su u njoj određeno naznačena kao takva uz pozivanje na propise i druge izvore prava koji se na ta pitanja odnose.
+
+Potraživanje tužitelja odnosi se na razdoblje i prije i nakon stupanja na snagu Zakona o izmjenama i dopunama Zakona o službi u oružanim snagama („Narodne novine“, broj 76/07).
+
+Za razdoblje do 31. srpnja 2007., dakle prije stupanja na snagu Zakona o izmjenama i dopunama Zakona o službi u oružanim snagama („Narodne novine“, broj 76/07), odredbom članka 97. stavak 1. alineja 5. bilo je propisano da je djelatna vojna osoba obvezna obavljati rad dulji od punog radnog vremena tijekom dežurstva. Stavkom 5. istoga članka propisano je da djelatnoj vojnoj osobi pripada povećana plaća za prekovremeni rad pod uvjetima i u iznosu koji su uređeni općim propisima.
+
+Za razdoblje nakon stupanja na snagu Zakona o izmjenama i dopunama Zakona o službi u oružanim snagama („Narodne novine“, broj 76/07) članku 97. iza stavka 6. dodan je stavak 7., a koji određuje da će se dežurstvo kao rad dulji od punog radnog vremena koji se ne smatra prekovremenim radom urediti rasporedom tjednog i dnevnog radnog vremena, a dodaci za dežurstvo odredit će se posebnim propisima kojima se uređuju dodaci na plaću.
+
+Prema tome, a slijedom propisa koji uređuju rad djelatnih vojnih osoba, postoje kategorija prekovremenog rada te rada u dežurstvu i na straži.
+
+Navedeno proizlazi iz odredaba sljedećih propisa:
+
+Odredbom iz članka 97. stavak 1. ZSOSRH/07 propisano je da rad dulji od punog radnog vremena (u daljnjem tekstu: prekovremeni rad) djelatna vojna osoba službenik i namještenik obvezan je obavljati:
+
+- kad su zapovjeđene mjere pripravnosti,
+
+- u slučaju uzbune u vojnoj postrojbi,
+
+- tijekom vojne vježbe,
+
+- tijekom elementarnih nepogoda i drugih opasnosti.
+
+U stavku 2. propisano je da se na rad iz stavka 1. ne primjenjuju vremenska ograničenja propisana općim propisima.
+
+U stavku 3. propisano je da su prekovremeni rad djelatna vojna osoba službenik i namještenik obvezni obavljati i zbog drugih neodgodivih poslova čije bi prekidanje dovelo do štetnih posljedica.
+
+U stavku 4. je propisano da rad iz stavka 3. ovog članka može trajati najdulje 30 radnih dana tijekom kalendarske godine.
+
+U stavku 5. je propisano da djelatnoj vojnoj osobi službeniku i namješteniku pripada povećana plaća za prekovremeni rad pod uvjetima i u iznosu koji su uređeni općim propisima.
+
+U stavku 6. određeno je da se pravo na povećanu plaću za prekovremeni rad ne ostvaruje ako je moguće organizirati preraspodjelu radnog vremena.
+
+U stavku 7. propisano je da će se dežurstvo kao rad dulji od punog radnog vremena koji se ne smatra prekovremenim radom urediti rasporedom tjednog i dnevnog radnog vremena, a dodaci za dežurstvo uredit će se posebnim propisom kojim se uređuju dodaci na plaću.
+
+Odredbama Pravilnika o dodatku na plaću i načinu isplate plaće pripadnika Oružanih snaga Republike Hrvatske („Narodne novine“, broj 6/03, 175/03, 34/05 i 50/08) propisani su dodaci na plaću i način isplate plaće za pripadnike Oružanih snaga Republike Hrvatske.
+
+Odlukom o rasporedu tjednog i dnevnog radnog vremena djelatnih vojnih osoba, službenika i namještenika („Narodne novine“, broj 9/03) propisana je duljina tjednog radnog vremena od 40 sati tjedno koje se raspoređuje u pravilu od ponedjeljka do petka, s time da dnevno radno vrijeme u pravilu se raspoređuje od 8,00 do 16,00 sati, a u dnevno radno vrijeme uključen je i dnevni odmor od 30 minuta koji se u pravilu koristi između 11,00 do 14,00 sati. Iznimno je propisano da se djelatnim vojnim osobama raspoređenim u Ministarstvu obrane dnevno radno vrijeme traje od 8,30 do 16,30 sati za koji koriste dnevni odmor na isti način kao prije naveden.
+
+Naprijed navedenom odredbom članka 97. ZSOSRH/07 propisana su prava za djelatne vojne osobe koje oni imaju s osnove prekovremenog rada te posebno prava s osnove dežurstva. Prema tome, za zaključiti je da se radi o različitim kategorijama koje podrazumijevaju različitu regulaciju prava koja djelatnim vojnim osobama pripadaju za rad dulji od punog radnog vremena kada oni rade prekovremeno, od onih prava koje oni imaju kad rade u dežurstvu. Naime, iz odredbe članka 97. stavak 7. ZSOSRH/07 nedvojbenim proizlazi da se dežurstvo ne smatra prekovremenim radom o kojem govori ta odredba zakona, dok će se dodaci za dežurstvo odrediti posebnim propisima kojima se uređuju dodaci na plaću.
+
+Međutim, taj posebni propis nije donesen za ovdje utuženo sporno razdoblje već je donesen tek Pravilnikom o izmjenama i dopunama Pravilnika o dodatku na plaću i načinu isplate plaće („Narodne novine“, broj 118/09) koji je stupio na snagu 1. listopada 2009. Tim je Pravilnikom raniji Pravilnik izmijenjen tako da su dodane u članak 4. nove točke i to dodatak za dežurstvo i dodatak za obavljanje stražarske službe, kao što su i dodani novi članci 17.a do 17.b koji pobliže propisuju način određivanja naknade djelatnoj vojnoj osobi u stražarskoj službi.
+
+Dakle, sukladno članku 97. stavak 7. ZSOSRH/07, nije postojao posebni provedbeni propis koji bi regulirao pitanje naknade plaće za dežurstvo odnosno za obavljanje stražarske službe.
+
+Budući da se provedbeni propisi (izmjene Pravilnika) ne mogu retroaktivno primjenjivati, nižestupanjski sudovi su pravilno u spornom razdoblju primijenili odredbu članka 14. ZSOSRH/07, kao i odredbu članka 39. Kolektivnog ugovora. Naime, ne može činjenica da država nije donijela provedbeni propis ići na štetu tužitelja, već naprotiv, u takvoj situaciji se primjenjuju opći propisi na čiju supsidijarnu primjenu upućuje i članak 14. ZSOSRH/07. Tako je i Europski sud za ljudska prava u presudi Gashi protiv Republike Hrvatske od 13. prosinca 2007. (paragraf 40.) naveo da rizik svake greške što ju napravi državno tijelo trebala snositi država, a propusti države se ne smiju ispravljati na štetu građana.
+
+Tuženica je tužitelju u spornom razdoblju samo djelomično na ime prekovremenog rada pa tako i za dežurstva ili stražu, priznavala slobodne dane te nije sporno da tužitelju u navedenom razdoblju nije u cijelosti omogućeno korištenje slobodnih dana niti mu je isplaćena naknada.
+
+U odnosu na pitanja koja postavljaju u podnesenim revizijama, tužitelj i tuženica zapravo ističu da smatraju pogrešnim pravno stajalište nižestupanjskih sudova koji su tužitelju u utuženom spornom razdoblju za dežurstva i obavljanje stražarske službe kao prekovremeni rad priznali šesnaest sati rada dnevno, a ne i više od toga (tužitelj), odnosno manje od toga (tuženica).
+
+Pritom tužitelj smatra da se odmor za vrijeme obavljanja tih vrsti službi, koji je kod stražarske službe u trajanju od četiri puta po dva sata za vrijeme dvadeset četiri sata, ne može smatrati prekidom rada odnosno dnevnim odmorom, već da i to vrijeme treba uračunati u ukupno radno vrijeme jer radno vrijeme ne čini samo efektivan rad nego i vrijeme obvezne prisutnosti na radu.
+
+Prema ocjeni ovog suda, u situaciji kad je tužitelj višednevno obavljao poslove dežurstva ili straže, životno je i logično da kao djelatna vojna osoba koja zbog same činjenice izvršavanja takve vrste rada ne može napustiti mjesto rada, ima pravo na slobodno vrijeme, u kojem se odmara po osam sati dnevno. Tako provedeno vrijeme, izvan stvarno odrađenih sati rada, unatoč obveznoj prisutnosti tužiteljice na mjestu rada, ne može se smatrati prekovremenim radom te se stoga i prilikom isplate plaće ne može vrednovati kao neprekidan rad u trajanju od dvadeset četiri sata.
+
+Stoga se, uzimajući u obzir sve navedeno, rad djelatne vojne osobe za vrijeme službe dežurstva i stražarske službe dulji od punog radnog vremena, prilikom isplate plaće ne može u spornom razdoblju vrednovati kao neprekidan rad u trajanju od dvadeset četiri sata, a pod koji rad bi se računao i dnevni odmor u trajanju od osam sati. Pravno stajalište da nije fizički moguće te da nije životno da bi djelatnik obavljao rad dvadeset četiri sata dnevno i u kontinuitetu od sedam dana uzastopno, ovaj sud je već zauzeo u odluci ovoga suda broj Revr- 753/09 od 17. studenoga 2009.
+
+S obzirom na to da nižestupanjski sudovi u ovoj pravnoj stvari rad djelatne vojne osobe za vrijeme dežurstva i stražarske službe nisu vrednovali kao neprekidan rad u trajanju od dvadeset četiri sata već su od cjelodnevnog rada oduzimali po osam sati odmora i na taj način prihvatili nalaz i mišljenje financijskog vještaka, pravilno su primijenili materijalno pravo iz članka 14. i članka 97. stavak 6. ZSOSRH/07, kao i članak 39. KU/04 te članka 44. KU/08.
+
+Slijedom navedenoga revizije tužitelja i tuženice nisu osnovane pa ih je valjalo odbiti na temelju odredbe iz članka 393. ZPP-a.
+
+Zagreb, 29. studenoga 2016.
+
+Predsjednik vijeća:
+
+Ivan Mikšić, v.r.
