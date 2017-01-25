@@ -1,0 +1,12 @@
+# Rev-770/2014-2, Vrhovni sud Republike Hrvatske, 25.1.2017.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=587db785-da96-4eef-96f0-07dee4e0e7fa
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2017-01-25
+- Publication date on source: 2017-04-13
+- ECLI: ECLI:HR:VSRH:2017:207
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
