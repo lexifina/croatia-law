@@ -1,0 +1,175 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 396/13-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Renate Šantek predsjednice vijeća, Željka Glušića člana vijeća i suca izvjestitelja, Gordane Jalšovečki članice vijeća, dr. sc. Ante Perkušića člana vijeća i Željka Pajalića člana vijeća, u pravnoj stvari prvotužitelja T. B. iz V., drugotužitelja S. B. iz T., trećetužiteljice K. B. iz M., četvrtotužiteljice B. D. iz N. i petotužitelja F. F. iz L., koje zastupaju punomoćnice I. B., M. H. i M. D., diplomirane pravnice u Sindikatu u Z., protiv tuženice Republike Hrvatske, koju zastupa Općinsko državno odvjetništvo u Varaždinu, radi isplate, odlučujući o reviziji prvotužitelja do petotužitelja protiv presude Županijskog suda u Varaždinu poslovni broj Gž- 24/13-2 od 21. siječnja 2013., kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog suda u Varaždinu poslovni broj P-1340/10-20 od 20. veljače 2012., u sjednici vijeća održanoj 25. siječnja 2017.,
+
+p r e s u d i o j e :
+
+Prihvaća se revizija prvotužitelja i petotužitelja, preinačava se presuda Županijskog suda u Varaždinu poslovni broj Gž-24/13-2 od 21. siječnja 2013. i presuda Općinskog suda u Varaždinu poslovni broj P-1340/10-20 od 20. veljače 2012. i sudi:
+
+Nalaže se tuženici Republici Hrvatskoj na ime razlike plaće za razdoblje od 1. ožujka 2007. do 31. srpnja 2008. isplatiti tužiteljima kako slijedi:
+
+1. Prvotužitelju T. B. 10.387,12 kn sa zateznim kamatama po stopi od 15% sukladno Uredbi o visini stope zatezne kamate za razdoblje od 1. ožujka 2007. do 31. prosinca 2007., a od 1. siječnja 2008. do 31. srpnja 2015. po stopi koja je određena za svako polugodište uvećanjem eskontne stope HNB koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena, a od 1. kolovoza 2015. do isplate po stopi koja se određuje za svako polugodište uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godinu dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena, sve u roku od 8 dana, a koja kamata teče na pojedine mjesečne iznose i to:
+
+- na iznos 632,42 kn od 16. travnja 2007. do isplate,
+
+- na iznos 895,24 kn od 16. svibnja 2007. do isplate,
+
+- na iznos 158,95 kn od 16. lipnja 2007. do isplate,
+
+- na iznos 411,33 kn od 16. kolovoza 2007. do isplate,
+
+- na iznos 634,48 kn od 16. rujna 2007. do isplate,
+
+- na iznos 797,63 kn od 16. listopada 2007.g. do isplate,
+
+- na iznos 204,95 kn od 16. studenog 2007. do isplate,
+
+- na iznos 222,85 kn od 16. prosinca 2007. do isplate,
+
+- na iznos 1.158,27 kn od 16. siječnja 2008. do isplate,
+
+- na iznos 759,26 kn od 16. veljače 2008. do isplate,
+
+- na iznos 359,98 kn od 16. ožujka 2008. do isplate,
+
+- na iznos 1.117,61 kn od 16. travnja 2008. do isplate,
+
+- na iznos 663,32 kn od 16. svibnja 2008. do isplate,
+
+- na iznos 884,00 kn od 16. lipnja 2008. do isplate,
+
+- na iznos 741,32 kn od 16. srpnja 2008. do isplate,
+
+- na iznos 754,51 kn od 16. kolovoza 2008. do isplate,
+
+2. Petotužitelju F. F. 10.663,90 kn sa zateznim kamatama po stopi od 15% sukladno Uredbi o visini stope zatezne kamate za razdoblje od 1. ožujka 2007. do 31. prosinca 2007., a od 1. siječnja 2008. do isplate po stopi koja je određena za svako polugodište uvećanjem eskontne stope HNB koja je vrijedila zadnji dan polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena, a od 1. kolovoza 2015. do isplate po stopi koja se određuje za svako polugodište uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godinu dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena, sve u roku od 8 dana, a koja kamata teče na pojedine mjesečne iznose i to:
+
+- na iznos 208,59 od 16. travnja 2007. do isplate,
+
+- na iznos 362,02 kn od 16. svibnja 2007. do isplate,
+
+- na iznos 669,04 kn od 16. lipnja 2007. do isplate,
+
+- na iznos 1.339,80 kn od 16. srpnja 2007. do isplate,
+
+- na iznos 168,56 kn od 16. kolovoza 2007. do isplate,
+
+- na iznos 772,23 kn od 16. rujna 2007. do isplate,
+
+- na iznos 894,36 kn od 16. listopada 2007. do isplate,
+
+- na iznos 666,03 kn od 16. studenog 2007. do isplate,
+
+- na iznos 265,94 kn od 16. prosinca 2007. do isplate,
+
+- na iznos 1.292,79 kn od 16. siječnja 2008. do isplate,
+
+- na iznos 517,83 kn od 16. veljače 2008. do isplate,
+
+- na iznos 274,73 kn od 16. ožujka 2008. do isplate,
+
+- na iznos 1.041,50 kn od 16. travnja 2008. do isplate,
+
+- na iznos 768,05 kn od 16. svibnja 2008. do isplate,
+
+- na iznos 1.009,62 kn od 16. lipnja 2008. do isplate,
+
+- na iznos 276,56 kn od 16. srpnja 2008. do isplate,
+
+- na iznos 136,25 kn od 16. kolovoza 2008. do isplate.
+
+II. Odbija se zahtjev tuženice za naknadu parničnog postupka u iznosu 2.340,00 kn. r i j e š i o j e :
+
+Odbacuje se revizija drugotužitelja S. B., trećetužiteljice K. B. i četvrtotužiteljice B. D. kao nedopuštena.
+
+Obrazloženje
+
+Presudom suda prvog stupnja odbijeni su tužbeni zahtjevi svih tužitelja za isplatu dodatka na posebne uvjete rada za prekovremeni rad i to prvotužitelja za 10.387,12 kn, drugotužitelja za 9.806,79 kn, trećetužiteljice za 6.078,77 kn, četvrtotužiteljice za 3.720,99 kn i petotužitelja za 10.663,90 kn sve s pripadajućom zateznom kamatom na pojedine mjesečne iznose pobliže označene u izreci presude (toč. I. izreke) te je tužiteljima naloženo solidarno nadoknaditi tuženici parnični trošak u iznosu 4.500,00 kn (toč. II. izreke).
+
+Drugostupanjski sud je donio sljedeću presudu i rješenje:
+
+„Žalba tužitelja djelomično se odbija kao neosnovana pa se presuda Općinskog suda u Varaždinu broj P-1340/10-20 od 20. veljače 2012. djelomično potvrđuje i to u pobijanom, odbijajućem dijelu sadržanom u točki I/izreke, a djelomično usvaja u odnosu na odluku o troškovima postupka sadržanu u točki II/izreke koja se preinačava i rješava:
+
+Nalaže se tužiteljima da tuženici nadoknade prouzročeni parnični trošak i to tužitelj T. B. u iznosu 1.170,00 kn, tužitelj S. B. u iznosu 1.080,00 kn, tužiteljica K. B. u iznosu 675,00 kn, tužiteljica B. D. u iznosu 405,00 kn, a tužitelj F. F. u iznosu 1.170,00 kn, sve to u roku od 8 dana pod prijetnjom ovrhe.“
+
+Protiv drugostupanjske presude tužitelji su podnijeli reviziju pozivom na odredbu čl. 382. st. 2. t. 1. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11 i 148/11 - dalje: ZPP) navodeći da odluka u ovom sporu ovisi o rješenju materijalnopravnog pitanja, o kojem revizijski sud još uvijek nije zauzeo shvaćanje, a riječ je o pitanju o kojemu postoji različita praksa drugostupanjskih sudova.
+
+Predložili su reviziju prihvatiti, preinačiti pobijanu presudu i prihvatiti tužbene zahtjeve ili ukinuti pobijanu i prvostupanjsku presudu i predmet vratiti prvostupanjskom sudu na ponovno suđenje.
+
+U odgovoru na reviziju tuženica je predložila da se revizija tužitelja odbije kao neosnovana.
+
+Revizija prvotužitelja i petotužitelja je osnovana, a revizija drugotužitelja, trećetužiteljice i četvrtotužiteljice je nedopuštena.
+
+U odnosu na drugotužitelja, trećetužiteljicu i četvrtotužiteljicu riječ je o sporu male vrijednosti u smislu odredbe čl. 458. st. 1. ZPP. Naime, kako je u ovom postupku tužba podnesena 25. svibnja 2010., dakle, nakon 1. listopada 2008. kada je stupio na snagu Zakon o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“, broj 84/08 i 123/08) to je, u smislu odredbe čl. 41. tog Zakona, riječ o sporu male vrijednosti ako se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi svotu od 10.000,00 kn. Prema odredbi čl. 467.a ZPP koja se na temelju odredbe čl. 53. st. 4. u svezi sa odredbom čl. 47. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“, broj 57/11) primjenjuje u postupcima u kojima je drugostupanjska odluka donesena nakon 2. lipnja 2011., u sporovima male vrijednosti dopuštena je samo revizija iz čl. 382. st. 2. ZPP-a, i to samo ako je drugostupanjski sud u izreci svoje presude odredio da je revizija protiv nje dopuštena.
+
+Kako drugostupanjski sud u izreci svoje presude nije odredio da je revizija protiv nje dopuštena, to je reviziju drugotužitelja, trećetužiteljice i četvrtotužiteljice valjalo temeljem odredbe čl. 392.b st. 1. ZPP odbaciti kao nedopuštenu.
+
+Revizija prvotužitelja i petotužitelja je razmatrana na temelju odredbe čl. 382. st. 2. ZPP.
+
+Prema odredbi čl. 392.a st. 2. ZPP u povodu revizije iz čl. 382. st. 2. ZPP revizijski sud ispituje pobijanu presudu samo u dijelu u kojem se pobija revizijom i samo zbog pitanja koje je važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Predmet ovog spora je zahtjev tužitelja za isplatu dodatka na plaću za posebne uvjete rada na temelju čl. 35. i čl. 39. Kolektivnog ugovora za državne službenike i namještenike („Narodne novine“, broj 92/04, 141/04 i 150/04 – dalje: KU/04) za odrađene prekovremene sate u razdoblju od ožujka 2007. do srpnja 2008., koji rad su tužitelji obavljali na radnom mjestu službenika za poslove osiguranja u Zatvoru u V.
+
+U postupku koji je prethodio reviziji utvrđeno je:
+
+- da su tužitelji u spornom razdoblju bili zaposleni kao državni službenici u Zatvoru u V.,
+
+- da su tužiteljima isplaćeni dodaci za sate redovnog radnog vremena, što znači i dodaci i za posebne uvjete rada,
+
+- da tuženica za prekovremene sate rada koje su tužitelji ostvarili u spornom razdoblju, nije isplatila dodatke za posebne uvjete rada,
+
+- da je zahtjev tužitelja za isplatu dodataka na posebne uvjete rada za odrađene prekovremene sate postavljen na temelju obračuna tuženice.
+
+Sudovi u postupku koji je prethodio reviziji su tužbeni zahtjev ocijenili neosnovanim pozivanjem na tumačenje Zajedničke komisije na sjednici održanoj 2. ožujka 2005. odredaba čl. 35. st. 2. i čl. 39. st. 1. i st. 2. KU/04 prema kojem se pri obračunu prekovremenih sati uzima vrijednost sata (satnica) bez dodatka na osnovnu plaću za poslove s posebnim uvjetima rada navodeći da tumačenje Zajedničke komisije obvezuje ugovorne stranke zbog čega tužiteljima ne pripada dodatak na plaću za posebne uvjete rada na prekovremeni rad. Tužitelji smatraju da su sudovi u postupku koji je prethodio reviziji tužbeni zahtjev ocijenili neosnovanim pogrešnim tumačenjem odredbe čl. 39. KU/04, odnosno, pozivanjem na tumačenje te odredbe od strane Zajedničke komisije te ističu da tužiteljima kao službenicima, neovisno o ostalim dodacima na plaću, prema odredbi čl. 39. KU/04, pripada i dodatak na plaću za prekovremeni rad koji im je tuženica dužna isplatiti, jer bi se u protivnom redovni i prekovremeni rad, iako obavljeni u istim uvjetima rada, različito vrednovali na štetu tužitelja.
+
+Materijalnopravno pitanje koje tužitelji postavljaju u reviziji jest:
+
+„Imaju li tužitelji, kao državni službenici, pravo na isplatu posebnog dodatka za posebne uvjete rada i na sate prekovremenog rada koje su ostvarili u razdoblju od 1. ožujka 2007. do 31. srpnja 2008. (kada je stupio na snagu novi Kolektivni ugovor za državne službenike i namještenike)?“
+
+Obrazlažući važnost postavljenog materijalnopravnog pitanja revidenti se pozivaju na različitu praksu drugostupanjskih sudova i to presudu Županijskog suda u Puli, poslovni broj Gž-707/10 od 1. ožujka 2010., u kojoj je, u istovrsnoj pravnoj stvari, zauzeto shvaćanje da se plaća tužiteljevog radnog mjesta uvećava za dodatke na plaću bez obzira radi li se o radu u redovno radno vrijeme ili prekovremenom radu time da mu za prekovremeni rad pripada još i dodatak iz čl. 39. KU/04, neovisno o ostalim dodacima na plaću.
+
+Vrhovni sud Republike Hrvatske ocjenjuje da je u reviziji postavljeno materijalnopravno pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+U tumačenju važećih spornih odredaba KU/04 valja poći od općeg pravila iz čl. 12. Zakona o radu („Narodne novine“, broj 38/95, 54/95, 65/95, 102/98, 17/01, 82/01, 114/03, 123/03, 142/03, 30/04, 137/04 i 68/05 - dalje: ZR), koje pravilo se primjenjuje na temelju odredbe čl. 2. st. 2. Zakona o državnim službenicima („Narodne novine“, broj 92/05, 107/07 i 27/08 - dalje: ZDS) i glasi: „Ako je neko pravo iz radnog odnosa različito uređeno ugovorom o radu, pravilnikom o radu, sporazumom sklopljenim između radničkog vijeća i poslodavca, kolektivnim ugovorom ili zakonom, primjenjuje se za radnika najpovoljnije pravo, ako ovim ili drugim zakonom nije drukčije određeno.“
+
+S obzirom da su tužitelji državni službenici na njihov radnopravni status valja primijeniti odredbe čl. 108. i čl. 112. Zakona o državnim službenicima i namještenicima („Narodne novine“, broj 27/01), koje su u spornom razdoblju ostale na snazi na temelju prijelaznih i završnih odredaba čl. 144. st. 1. i st. 2. ZDS i to sve do donošenja posebnog zakona kojim će se urediti plaće i druga materijalna prava državnih službenika i do donošenja uredaba kojima će se urediti klasifikacija radnih mjesta i namještenika. Uz navedene zakonske odredbe na snazi su ostali i provedbeni propisi doneseni na temelju tih odredaba pa tako i Uredba o poslovima i posebnim uvjetima rada u državnoj službi („Narodne novine“, broj 74/02, 81/06 i 58/08 - dalje: Uredba) koja u čl. 4. poslovima u posebnim uvjetima rada smatra i „poslove ovlaštenih službenih osoba u Ministarstvu pravosuđa, uprave i lokalne samouprave, u Upravi za zatvorski sustav“.
+
+Prema odredbi čl. 35. KU/04 plaću službenika i namještenika čini osnovna plaća i dodaci na osnovnu plaću. Osnovna plaća je umnožak koeficijenta složenosti poslova radnog mjesta na koje je raspoređen službenik ili namještenik i osnovice za izračun plaće, uvećane za 0,5% za svaku navršenu godinu radnog staža. Dodaci pak na osnovnu plaću su dodaci za uspješnost na radu, dodaci za poslove s posebnim uvjetima rada i druga uvećanja plaće.
+
+Odredbom čl. 39. KU/04 propisano je da će se osnovna plaća službenika i namještenika, između ostalog, uvećati i za prekovremeni rad 50% te je izričito određeno da se dodaci iz čl. 39. st. 1. KU/04 međusobno ne isključuju.
+
+Kolektivnim ugovorom nije bilo izričito određeno na koji način će se pri izračunu plaće primijeniti odredbe Uredbe o poslovima i posebnim uvjetima rada u državnoj službi. Takva odredba unesena je tek u Kolektivni ugovor za državne službenike i namještenike („Narodne novine“, broj 93/08 - dalje: KU/08) čijom odredbom čl. 44. st. 3. je propisano da se državnim službenicima i namještenicima koji rade na poslovima s posebnim uvjetima rada uvećanje plaće za prekovremeni rad i druga uvećanja plaće iz tog članka obračunavaju za svaki sat rada na osnovnu plaću uvećanu za dodatak za posebne uvjete rada i za zvanje.
+
+Iz sadržaja citiranih odredbi Zakona i KU/04 proizlazi da su državnim službenicima i namještenicima priznata određena prava na dodatke na plaću koji jedne druge ne isključuju osim u slučaju dodatka za rad u turnusu u drugoj smjeni (čl. 39. KU/04).
+
+Dakle, ako tužitelji po KU/04 imaju pravo na određene dodatke na plaću, a prema izdanim rješenjima imaju pravo i na druge dodatke, ta se prava kumuliraju, a dodaci na plaću odnose se kako na plaću za redovno radno vrijeme tako i na plaću za prekovremeni rad. Iako je takav način obračuna proizlazio i iz propisa koji su vrijedili do stupanja na snagu KU/08, dilema oko takvog načina obračuna konačno je razriješena donošenjem novog KU/08, njime je samo izričito određen takav (već postojeći) način obračuna dodatka na plaću.
+
+Prema tome, polazeći od činjenice da je tužiteljima, osim prava na uvećanje plaće po KU/04, rješenjima o rasporedu na radno mjesto priznato pravo na dodatak na plaću u visini od 30% po osnovi rada na poslovima s posebnim uvjetima rada, proizlazi da su tužitelji kao državni službenici imali pravo na isplatu posebnog dodatka za posebne uvjete rada i za zvanje na iznos naknade za prekovremene sate rada i u vrijeme kada je odredbom čl. 35. i 39. KU/04 bilo propisano da se državnim službenicima i namještenicima koji rade na posebnim uvjetima rada uvećava osnovna plaća.
+
+Državni službenici i namještenici imaju, dakle, pravo na isplatu svih posebnih dodataka na plaću ako takvo pravo proizlazi iz pojedinačnog rješenja o rasporedu na radno mjesto službenika, pravilnika o radu, sporazuma sklopljenog između radničkog vijeća i poslodavca, kolektivnog ugovora ili zakona.
+
+S obzirom da tuženica nije vršila obračun plaće tužiteljima na opisani način, a da izračun neisplaćene plaće nije sporan, sudovi u postupku koji je prethodio reviziji ocjenjujući tužbene zahtjeve neosnovanim pogrešno su primijenili materijalno pravo.
+
+Zbog izloženog, na temelju odredbe čl. 395. st. 1. ZPP, o reviziji prvotužitelja i petotužitelja je odlučeno kao u izreci presude.
+
+Odluka o troškovima parničnog postupka tuženice donesena je na temelju odredbe čl. 154. st. 1. ZPP jer je u cijelosti izgubila parnicu.
+
+Zagreb, 25. siječnja 2017.
+
+Predsjednica vijeća:
+
+Renata Šantek, v. r.
