@@ -1,0 +1,123 @@
+Poslovni broj: UsIjn-21/15-22
+
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U SPLITU
+
+Split, Put Supavla 1
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+i
+
+R J E Š E N J E
+
+Upravni sud u Splitu, po sutkinji tog suda Mirandi Gulišija Jurišić uz sudjelovanje Zrinke Abaza, kao zapisničarke, u upravnom sporu tužitelja pod 1) Grada S., Vijeća za dodjelu koncesijskih odobrenja Grada S., S., zastupanog po punomoćnici I. D., i tužitelja pod 2) L. d.o.o., S., zastupanog po punomoćniku R. P., odvjetniku u S., protiv tuženika Ministarstva mora, prometa i infrastrukture Republike Hrvatske, Zagreb, Prisavlje 14, (ranije: Ministarstva pomorstva, prometa i infrastrukture Republike Hrvatske), uz sudjelovanje zainteresirane osobe „F. & I.“ d.o.o., S., zastupanoj po punomoćniku D. M., odvjetniku u S., radi koncesijskog odobrenja za obavljanje djelatnosti na pomorskom dobru, nakon javne rasprave održane i zaključene dana 20. siječnja 2017., objavom odluke na temelju članka 61. stavka 5. Zakona o upravnim sporovima (Narodne novine, br. 20/10, 143/12, 152/14, 94/16; dalje ZUS), dana 30. siječnja 2017.
+
+p r e s u d i o j e
+
+i
+
+r i j e š i o j e
+
+I Usvaja se tužba tužitelja pod 2) i poništava rješenje Ministarstva pomorstva, prometa i infrastrukture Republike Hrvatske KLASA: UP/II-342-22/15-02/27 URBROJ: 530-03-2-1- 1-15-3 od 21. svibnja 2015.
+
+II Odbacuje se tužba tužitelja pod 1) Grada Splita kao nedopuštena.
+
+Obrazloženje
+
+Osporenim rješenjem tuženika od 21. svibnja 2015. trgovačkom društvu F. & I. d.o.o. S., zastupanom po J. B., zainteresiranoj osobi u ovom sporu, izdano je koncesijsko odobrenje za obavljanje djelatnosti na području morske obale, unutrašnjosti morskih voda i teritorijalnog mora Republike Hrvatske za djelatnost ugostiteljstva i trgovine na mikrolokaciji uvala F. – na pripadajućoj terasi objekta caffe bara „F.“, površine 208 m[2] , na razdoblje od 21. svibnja 2015. do 31. prosinca 2015. (u daljnjem tekstu: koncesijsko odobrenje).
+
+Tužitelj pod 1) podnio je 15. lipnja 2016. tužbu kojom osporava pobijano rješenje zbog nepotpuno i pogrešno utvrđenog činjeničnog stanja, pogrešne primjene zakona i bitnih povreda odredba Zakona o općem upravnom postupku. U bitnome navodi kako je osporeno rješenje tuženik donio postupajući po žalbi zainteresirane osobe izjavljene zbog „šutnje administracije“. Žalba zainteresirane osobe tuženiku je dostavljena elektronskim putem a istom je zatražena dodjela 208 m[2] površine terase na pomorskom dobru u uvali F. 2. Tuženik žalbu nije sukladno odredbi članka 110. i 113. Zakona o općem upravnom postupku dostavio tužitelju pod 1) i tužitelju pod 2) koji imaju izravne pravne interese, s obzirom da je zatražena površina terase na pomorskom dobru znatno veća od stvarne, utvrđene mikrolokacijom u Planu upravljanja pomorskim dobrom u 2015. i obuhvaća terasu dodijeljenu trgovačkom društvu „L.“ od 60 m[2] posebnim koncesijskim odobrenjem.
+
+Po zaprimanju zahtjeva zainteresirane osobe Vijeće za dodjelu koncesijskih odobrenja Grada S. je posebnim dopisima od 3. veljače 2015., 5. ožujka 2015. te 21. travnja 2015. upoznalo stranku o mogućoj dodjeli samo jednog prostora terase od 60 m[2] površine na pomorskom dobru te tražilo prihvaćanje istog sa usklađivanjem zahtjeva za dodjelu. Pored toga, zainteresiranu osobu nekoliko puta kontaktiralo se telefonom. Sve navedeno, zainteresirana osoba je odbila i tražila isključivo korištenje ukupne površine terase na pomorskom dobru za rad svog ugostiteljskog objekta uz onemogućavanje rada susjednog ugostiteljskog objekta. Iz tog razloga, tužitelj nije u zakonom predviđenom roku pravodobno donio koncesijsko odobrenje za zainteresiranu osobu. Tuženik ne ispitujući razloge nedonošenja odluke prvostupanjskog tijela donosi koncesijsko odobrenje za površinu koja ne odgovara Planu upravljanja pomorskim dobrom za 2015.
+
+Po navedenoj tužbi u ovom sudu formiran je spis poslovni broj UsI-21/15. Tužitelj pod 2) u svojoj tužbi uvodno ističe kako je osporenim rješenjem izdano koncesijsko odobrenje zainteresiranoj osobi koja je uložila žalbu na rješenje prvostupanjskog tijela br: KLASA: UP/I 934-01/14-01/00012 Ur.br: 2181/01-02-09-14/0003 od 13. kolovoza 2014. kojim je Vijeće za dodjelu koncesijskih odobrenja Grada S. dodijelilo koncesijsko odobrenje na pomorskom dobru tužitelju pod 2). Tuženik je prihvaćajući žalbu zainteresirane osobe poništio rješenje prvostupanjskog tijela i 21. svibnja 2015. donio pobijano rješenje koje tužitelj pod 2) smatra nezakonitim. Isto je doneseno na temelju žalbe zainteresirane osobe i priloga uz žalbu. Tužitelj pod 2) ne može trpjeti štetne posljedice što tužitelj pod 1) nije na zahtjev tuženika dostavio spis predmeta. Pored činjenice da nije raspolagao prvostupanjskim spisom, tuženik zaključuje kako je prvostupanjsko tijelo donosilo kontradiktorne odluke, da je činjenično stanje nepravilno i nepotpuno utvrđeno. Ističe kako tužitelj pod 2) nije pravni sljednik UO „S. A.“ pa činjenica što isti eventualno ranije nije plaćao koncesijsku naknadu nije od utjecaja za rješavanje ove upravne stvari.
+
+Po navedenoj tužbi u ovom sudu formiran je spis poslovni broj UsI-23/15. Rješenjem od 17. studenog 2016. odlučeno je spojiti navedene ovosudne spise poslovni broj UsI-21/15 i UsI-23/15, na način da se spis poslovni broj UsI-23/15 pripaja spisu poslovni broj UsI-21/15 radi zajedničkog raspravljanja i odlučivanja, tako da se navedeni spisi nadalje vode pod gornjim poslovnim brojem.
+
+U odgovoru na tužbu tuženik navodi kako je osporeno rješenje donijeto povodom žalbe zainteresirane osobe zbog šutnje administracije Vijeća za koncesijsko odobrenje Grada S. na zahtjev za izdavanje koncesijskog odobrenja za 2015. za cijelu površinu štekata ispred caffe bara F. za 208 m[2] , kojeg je 15. prosinca 2014. podnijela zainteresirana osoba i tužitelj pod 2). Dopisom Klasa: UP/I-934-01/14-01/0137 Ur.broj: 2181/01-02-09-14-04 od 5. ožujka 2015. Vijeće za dodjelu koncesijskih odobrenja izvijestilo je zainteresiranu osobu da je umjesto grafičkog prikaza za površinu štekata od 208 m[2] , potrebno dostaviti novi grafički prikaz za površinu od 60 m[2] sukladno koncesijskom odobrenju zainteresirane osobe iz 2014., dok je tužitelju pod 2) 15. travnja 2015. izdalo koncesijsko odobrenje KLASA: UP/I-934- 01/14-01/00139 Ur.br: 2181/01-02-09-14-05 za obavljanje djelatnosti na pomorskom dobru na mikrolokaciji uvala F. na pripadajućoj terasi objekta caffe bara F. površine 60 m[2] . Prema Planu upravljanja pomorskim dobrom za 2015. KLASA: 934-01/15-01/00004 URBROJ: 2181/01-01-15-3 koji je 12. ožujka 2015. donio Gradonačelnik Grada S. za 2015. u točci 5.2 (mikrolokacije) navedeno je da se djelatnost ugostiteljstva na pripadajućim terasama objekta (štekat) može obavljati na „dijelu plaže F. po zahtjevu“. Kako su zahtjev za izdavanje koncesijskog odobrenja istodobno podnijeli tužitelj pod 2) i zainteresirana osoba, a Vijeće odlučilo samo o zahtjevu tužitelja pod 2), dok o zahtjevu zainteresirane osobe nije donijelo nikakvu odluku, zainteresirana osoba podnijela je tuženiku 24. travnja 2015. žalbu zbog šutnje administracije.
+
+Postupajući po žalbi zainteresirane osobe tuženik je utvrdio nejednako postupanje tužitelja pod 1) u odnosu na tužitelja pod 2) kojem je izdalo koncesijsko odobrenje, dok o zahtjevu zainteresirane osobe uopće nije odlučilo. Napominje kako je Vijeća za tužitelja pod 2) i zainteresiranu osobu za 2014. izdalo koncesijsko odobrenja za obavljanje iste djelatnosti na istoj mikrolokaciji, na koje odobrenje je zainteresirana osoba izjavila žalbu, koju tužitelj pod 1) nije dostavio tuženiku kao drugostupanjskom tijelu, niti je u punih osam mjeseci samo riješilo žalbu, zbog čega je sukladno odredbi članka 101. stavka 3. ZUP-a zainteresirana osoba sada žalbu dostavila direktno upravnom tijelu.
+
+Nakon što je utvrdio brojne nezakonitosti u postupku dodjele koncesije tužitelju pod 2), tuženik je rješenjem KLASA: UP/II-342-22/15-02/26 URBROJ: 530-03-2-1-1-15-2 od 20. svibnja 2015. poništio koncesijsko odobrenje Klasa: UP/I-934-01/14-01/00012 Ur.br: 2181/01-02-09-14-0003 od 13. kolovoza 2014. te rješenjem KLASA: UP/II-342-022/15-02/27 URBROJ: 530-03-2-1-1-15-2 od 20. svibnja 2015. poništio koncesijsko odobrenje Klasa: UP/I-934-01/14-01/00139 Ur.br: 2181/01-02-09-14-05 od 15. travnja 2015. kao nezakonite. Poništenjem koncesijskog odobrenja tužitelja pod 2) za 2015. postojao je samo zahtjev zainteresirane osobe za izdavanje koncesijskog odobrenja u kojem je izričito naveo da traži izdavanje istog na cijeloj površini štekata od 208 m[2] , a u Planu za 2015. nigdje nije navedeno da na mikrolokaciji plaža F. postoje dva posebna dijela mikrolokacije nego upravo suprotno da se cijeli dio plaže F. smatra jednim jedinstvenim prostorom. Priložena skica predmet mikrolokacije s dva posebna prostora (svaki sa 60 m[2] ) koju je priložio tužitelj pod 1) u predmetnoj dokumentaciji bez naziva upravnog tijela, bez službenog pečata i bez potpisa službene osobe nije sastavni dio Plana niti ima elemente javne isprave i kao takvo nema pravnu snagu. Zbog navedenog tuženik smatra kako zainteresirana osoba ispunjava sve uvjete za izdavanje traženog koncesijskog odobrenja. O svim relevantnim činjenicama tuženik je u tražio očitovanje tužitelja pod 1) u postupku donošenja rješenja KLASA: UP/II-342-2/15- 02/26 URBROJ: 530-03-2-1-1-15-2 od 20. svibnja 2015. kao i rješenja KLASA: UP/II-342- 022/15-02/27 URBROJ: 530-03-2-1-1-15-2 od 20. svibnja 2015. te stoga smatra kako nije bilo potrebno zatražiti ponovno očitovanje Vijeća.
+
+U odgovoru na tužbu zainteresirana osoba navodi kako je Vijeće za dodjelu koncesijskih odobrenja Grada S. rješenjem KLASA: UP/I 934-01/14-01/00012 URBROJ: 2181/01-02-09-14/0003 od 13. kolovoza 2014. tužitelju pod 2) dodijelilo koncesijsko odobrenje unatoč činjenici što je u 2012. i 2013. koristio pomorsko dobro bez pravne osnove, što je od strane tužitelja pod 1) bio prijavljen Državnom odvjetništvu Republike Hrvatske te zakonskoj zabrani prema Zakonu o korištenju pomorskog dobra u Republici Hrvatskoj. Tužitelj pod 1) odbija zadužiti tužitelja pod 2) zbog njegovih dugovanja prema Gradu jer je A. Č. u bliskom rođačkom srodstvu s gradonačelnikovom suprugom. Tuženik je pozvao prvostupanjsko tijelo da se očituje o razlozima nedostavljanja žalbe zainteresirane osobe, koju je tužitelj pod 1) zadržao u ladici. Nakon ignoriranja prvostupanjskog tijela, tuženik je donio osporavano rješenje. Zainteresirana osoba tuženiku je dostavila svu dokumentaciju s pečatima i potpisima Grada S. koji je 25. ožujka 2013. Državnom odvjetništvu prijavio tužitelja pod 1) a 13. kolovoza 2014. daje koncesijsko odobrenje, iako prethodno nisu podmirena dugovanja zbog korištenja pomorskog dobra bez pravne osnove od strane A. Č. tijekom 2011. (UO S. A.) pa 2012., 2013. i 2014. (L. d.o.o.). Začuđuje ga upornost kojom tužitelj pod 1) zastupa pravne interese tužitelja pod 2), u okolnostima kada je jedino zainteresirana osoba prvi put od 1998. od kada se koristi predmetni prostor u korist gradskog proračuna uplatila iznos od 114.000,00 kuna kao i nemar kojim se tužitelj pod 1) odnosi prema pomorskim dobrom nad kojim ima nadležnost. Tuženik je, nakon što tužitelj pod 1) u 15 mjeseci ne prosljeđuje žalbu zainteresirana osobe, donio koncesijsko odobrenja za zatraženu površinu terase na pomorskom od 208 m[2] prema mjerenju ovlaštenog geodetskog ureda. Plan upravljanja pomorskim dobrom za 2015. na koji se poziva tužitelj pod 1) nije donesen u zakonskom roku. Na raspravi održanoj 20. siječnja 2017. održanoj u nazočnosti punomoćnika tužitelja pod 1), punomoćnika tužitelja pod 2), punomoćnika tuženika i punomoćnika zainteresirane osobe, strankama je u skladu s odredbom članka 6. ZUS-a dana mogućnost da se izjasne o zahtjevima i navodima drugih stranaka te o svim činjeničnim i pravnim pitanjima koja su predmet ovog upravnog spora.
+
+Punomoćnik tuženika predložio je, s obzirom na činjenicu da je na ovom sudu pod poslovnim brojem UsIjn – 19/15 donesena presuda koja se odnosi na prethodno pitanje u ovom sporu, koji spis je po žalbi dostavljen Visokom upravnom sudu Republike Hrvatske, predložio prekid postupka, koji prijedlog je sud dobio. Ovo iz razloga što prema mišljenju ovog suda upravna stvar koja je predmet spora koja se vodi pod poslovnim brojem: UsIjn – 19/15 nije prethodno pitanje za rješavanje ove upravne stvari.
+
+Sud je izveo dokaze uvidom u svu dokumentaciju koja se nalazi u spisu kojeg je dostavilo upravno tijelo u kojem je doneseno osporeno rješenje te u spisu upravnog spora. Daljnjih dokaznih prijedloga stranke nisu imale.
+
+Na temelju razmatranja svih činjeničnih i pravnih pitanja te ocjene izvedenih dokaza, sud je utvrdio kako je tužbeni zahtjev tužitelja pod 2) osnovan, iz razloga koji se iznose u obrazloženju ove presude.
+
+Prema odredbama članka 38. stavak 1. i 3. Zakon o pomorskom dobru i morskim lukama (Narodne novine, br. 158/03, 100/04, 141/06, 38/09, 123/11, 56/16, u daljnjem tekstu: ZPDML) pravnim osobama i fizičkim osobama koje su registrirane za obavljanje obrta može se dati koncesijsko odobrenje za obavljanje djelatnosti na pomorskom dobru koje ne isključuje niti ograničuje opću upotrebu pomorskog dobra, na zahtjev na rok do najviše 5 godina.
+
+Prema odredbi članka 39. stavak 1. ZPDML Vlada Republike Hrvatske propisom iz članka 37. stavka 1. ovoga Zakona određuje djelatnosti za koje se može dati koncesijsko odobrenje, te propisuje postupak i naknadu za davanje koncesijskog odobrenja (stavak 1.). Prema odredbi članka 39. stavak 2. ZPDML koncesijsko odobrenje izdaje vijeće za dodjelu koncesijskih odobrenja (u daljnjem tekstu: Vijeće).
+
+Prema odredbi članka 39. stavak 5. ZPDML protiv rješenja Vijeća o izdavanju koncesijskog odobrenja može se podnijeti žalba Ministarstvu.
+
+Uredbom o postupku davanja koncesijskog odobrenja na pomorskom dobru (Narodne novine, br. 36/04, 63/08, 133/13, 63/14, u daljnjem tekstu: Uredba) propisuju se djelatnosti za koje se može dati koncesijsko odobrenje, postupak davanja koncesijskog odobrenja i visina naknade za davanje koncesijskog odobrenja.
+
+Prema odredbi članka 2. stavak 4. Uredbe odobrenje za obavljanje djelatnosti na pomorskom dobru upravni je akt na čije donošenje se primjenjuju odredbe Zakona o općem upravnom postupku, ako odredbama Zakona o pomorskom dobru i morskim lukama i odredbama ove Uredbe nije drugačije propisano.
+
+Prema odredbi članka 5. Uredbe poglavarstvo grada/općine donosi godišnji plan upravljanja pomorskim dobrom za svaku godinu i dostavlja ga nadležnom tijelu samouprave u županiji najkasnije do 1. prosinca tekuće godine (stavak 1.), koji mora biti usklađen sa županijskim godišnjim planom upravljanja pomorskim dobrom u pogledu plana koncesioniranja i davanja koncesijskih odobrenja, o čemu nadležno tijelo u županiji daje potvrdu (stavka 2.), obavezno sadrži plan redovnog upravljanja pomorskim dobrom, sredstva za redovno upravljanje, te popis djelatnosti iz Jedinstvenog popisa djelatnosti na pomorskom dobru, koje se mogu obavljati na području grada/općine koja ga donosi i mikrolokacije za obavljanje istih djelatnosti (opisno, skica, k.č.br. ili dr.) (stavak 3.), vijeće/poglavarstvo grada/općine dužno je jednom godišnje, a najkasnije do 15. siječnja tekuće godine nadležnom tijelu samouprave u županiji dostaviti pisano izvješće o izvršenju godišnjeg plana upravljanja pomorskim dobrom za predhodnu godinu, s izraženim podacima o broju datih odobrenja i uprihođenim sredstvima (stavak 4.).
+
+Prema članku 6. u svezi s člankom 8. Uredbe zahtjev za davanje odobrenja podnosi se Vijeću, putem grada/općine koje je prilikom rješavanja dužno utvrditi je li zahtjev usklađen s godišnjim planom upravljanja pomorskim dobrom iz članka 5. stavka 1. ove Uredbe. Prema odredbi članka 9. Uredbe na temelju provedenog postupka Vijeće daje Odobrenje (stavak 1.), na vremenski rok do najviše 5 (pet) godina, a rok se određuje na kalendarske (nedjeljive) godine (stavak 2.), iznimno, za obavljanje djelatnosti na pomorskom dobru navedenih u Tablici 2. Jedinstvenog popisa djelatnosti na pomorskom dobru, a koje se odnose na kulturne, zabavne, športske i komercijalne priredbe, te snimanje komercijalnog programa i reklamiranje, Odobrenje se može dati i na vremenski rok određen na dane (stavak 3.).
+
+Uvidom u tužbu, odgovor na tužbu kao i dokaze priložene uz tužbu i odgovor na tužbu tijekom upravnog spora utvrđene su činjenice odlučne za rješavanje ove upravne stvari:
+
+- Vijeće za dodjelu koncesijskih odobrenja Grada S. izdalo je 5. svibnja 2014. zainteresiranoj osobi koncesijsko odobrenje KLASA: UP/I-934-01/14-01/00053 URBROJ: 2181/01-02-09-14-0002 za obavljanje djelatnosti ugostiteljstva i trgovine na mikrolokaciji uvala F., preko puta caffe bara „F.“ za štekat površine 60 m[2] , uz naknadu u iznosu od 36.000,00 kuna;
+
+- zainteresirana osoba podnijela je prvostupanjskom tijelu 15. prosinca 2014. zahtjev za izdavanje koncesijskog odobrenja za površinu od 208 m[2] otvorenog štekata;
+
+- tužitelj pod 2) podnio je prvostupanjskom tijelu 15. prosinca 2014. zahtjev za izdavanje koncesijskog odobrenja prema kojem mu je Vijeće za dodjelu koncesijskih odobrenja 15. travnja 2015. izdalo koncesijsko odobrenje Klasa: UP/I-934-01/14-01/00139 Ur.Broj. 2181/01-02-09-14-05. za površinu od 60 m[2] , koje rješenje je tuženik po žalbi zainteresirane osobe poništio kao nezakonito.
+
+Prema sadržaju osporenog rješenja tuženik razloge za donošenje osporenog odobrenja nalazi u činjenici kako nisu postojali razlozi da tužitelj ne odluči o zahtjevu zainteresirane osobe s obzirom da je Planom upravljanja pomorskim dobrom Grada S. za 2015. KLASA: 934-01/15-01/00004 URBROJ: 2181/01-01-15-03 od 12. ožujka 2015. u točci 5. izričito navedeno da se koncesijska odobrenja za djelatnost ugostiteljstva i trgovine sa sredstvom montažni objekt do 12 m[2] i pripadajuća terasa daju na zahtjev; da u predmetnom Planu upravljanja pomorskim dobrom za 2015. postoji samo mikrolokacija „uvala F.“ bez ikakvih podataka o ukupnoj površini tog dijela pomorskog dobra, kao i bilo kojih elemenata prema kojima je moguće utvrditi na koju površinu uvale F. se Plan odnosi; da je tužitelj pod 2) ishodio ranija koncesijska odobrenja na dio plaže F. u ukupnoj površini od 60 m[2] koja su poništena i dio uvale F. u površini od 120 m[2] ; da je zainteresiranoj osobi za 2014. izdano koncesijsko odobrenje površine 60 m[2] . Iz navedenog tuženik izvlači zaključak kako ukupna površina predmetnog prostora kao dijela uvale F. na kojoj se može obavljati ugostiteljska djelatnost na terasi (platou) ispred caffe bara iznosi približno 200 m[2] odnosno sukladno zahtjevu žalitelja, ovdje zainteresirane osobe.
+
+Prema mišljenu ovog suda osporeno Odobrenje tuženik je donio uz povredu odredaba ZPDML-a i Uredbe kojom se uređuje postupak davanja koncesijskog odobrenja. Protivno mišljenju tuženika koji osnov za donošenje Odobrenja nalazi, kako to on naziva u „šutnji administracije“ zbog nepostupanja tužitelja pod 1) kao javnopravnog tijela po zahtjevu zainteresirane osobe, ovaj sud drži kako u izloženim okolnostima tuženik nije mogao primjenom odredbe članka 119. stavak 3. Zakona o općem upravnom postupku (Narodne novine, br. 47/09) sam riješiti upravnu stvar.
+
+Prema prethodno citiranim odredbama koncesijsko odobrenje izdaje Vijeće koje je dužno prilikom rješavanja zahtjeva utvrditi je li zahtjev usklađen s godišnjim planom upravljanja pomorskim dobrom kojeg je prethodno poglavarstvo grada bilo dužno dostaviti nadležnom tijelu samouprave u županiji. Iz stanja spisa ne proizlazi da je tuženik pravilno utvrdio je li zahtjev zainteresirane osobe u skladu s godišnjim planom, već do veličine površine koju dodjeljuje dolazi zbrajanjem površine koju su u prethodnoj godini koristili tužitelj pod 2) i zainteresirana soba.
+
+Pored toga, prema mišljenju suda tuženik je postupajući po žalbi zainteresirane osobe povrijedio i odredbu članka 113. stavak. 4. ZUP-a prema kojoj u slučaju da u postupku sudjeluje dvije ili više stranaka s protivnim interesima, žalbu dostavlja na odgovor svim strankama te im određuje primjeren rok za žalbu. U konkretnom slučaju tuženik je zainteresiranoj osobi dodijelio koncesijsko odobrenje za površinu za koju je tužitelj pod 2) dodijeljena prema Koncesijskom odobrenju od 15. travnja 2015. pa je donošenjem osporenog odobrenja zadirao u prava i pravne interese tužitelja pod 2), a da mu nije omogućio sudjelovati u postupku, bez obzira što je tuženik svojim rješenjem poništio koncesijsko odobrenje tužitelja pod 2) što je predmet drugog upravnog spora.
+
+Osim što je površinu za koju izdaje koncesijsko odobrenje utvrdio protivno odredbama Uredbe, tuženik je izdavanjem koncesijskog odobrenja na vremenski rok od 21. svibnja 2015. do 31. prosinca 2015. zanemario odredbu članka 9. stavka 2. i 3. Uredbe prema kojoj se rok kod dodjele koncesije određuje na kalendarske (nedjeljive) godine, a iznimno samo u slučaju održavanja kulturnih, zabavnih, športskih i komercijalnih priredbi te snimanja komercijalnog programa i reklamiranja kada se odobrenje može dati i na vremenski period određen na dane. S obzirom na navedeno, valjalo je na temelju odredbe članka 58. stavka 1. ZUS-a usvojiti tužbeni zahtjev tužitelja i osporavano rješenje poništiti kao što je to odučeno u izreci rješenja.
+
+Nadalje, ispitujući urednost tužbe sukladno članku 27. ZUS ovaj sud smatra kako nisu ispunjene pretpostavke za vođenje spora po tužbi tužitelja pod 1).
+
+Prema članku 16. ZUS-a stranke u upravnom sporu su tužitelj, tuženik i zainteresirana osoba.
+
+Prema članku 17. stavak 1. ZUS-a tužitelj je fizička ili pravna osoba koja smatra da su joj prava i pravni interesi povrijeđeni pojedinačnom odlukom, postupanjem javnopravnog tijela, odnosno propuštanjem donošenja pojedinačne odluke ili postupanja javnopravnog tijela u zakonom propisanom roku ili sklapanjem, raskidom ili izvršenjem upravnog ugovora. Prema članku 19. ZUS-a zainteresirana osoba je svaka osoba kojoj bi poništavanje, izmjena ili donošenje pojedinačne odluke, postupanje ili propuštanje postupanja javnopravnog tijela, odnosno sklapanje, raskid ili izvršavanje upravnog ugovora povrijedilo njezino pravo ili pravni interes (stavak 1.) te javnopravno tijelo kada smatra da sudska odluka može imati učinak na prava i pravne interese koje to javnopravno tijelo štiti na temelju zakona. S obzirom na navedeno, Grad S., čije je Vijeće za koncesijsko odobrenje prvostupanjsko tijelo nadležno za izdavanje Odobrenja sukladno prethodno citiranim odredbama, nije stranka u postupku u smislu članka 16. ZUS-a, s tim u vezi, ne može imati svojstvo tužitelja čija su prava ili pravni interesi povrijeđeni odnosno svojstvo zainteresirane osobe u smislu članka 19. stavka 2. ZUS-a koja se ne odnosi na javnopravno tijelo koje kao prvostupanjsko tijelo donosi pojedinačnu odluku kojom odlučuju o pravu, obvezi ili pravnom interesu stranke u upravnoj stvari, što njegovu tužbu u ovom upravnom sporu čini nedopuštenom. Prema stajalištu Visokog upravnog suda Republike Hrvatske u presudi i rješenju broj: Usž-1608/15-4 od 12. studenog 2015., koje prihvaća i ovaj sud, tužitelj u ovom upravnom sporu nema aktivnu legitimaciju za podnošenje tužbe.
+
+Prema članku 30. stavak 1. točka 2. ZUS-a sud će rješenjem odbaciti tužbu, jer ne postoje pretpostavke za vođenje spora, ako utvrdi, između ostalog, da s pojedinačnom odlukom, postupanjem ili upravnim ugovorom ne dira u pravo ili pravni interes tužitelja. Kod ovakvog stanja stvari, zaključak je suda kako ne postoje pretpostavke za vođenje upravnog spora po tužbi tužitelja pod 1) pa je na temelju odredbe članka 30. stavka 1. točke 7.
+
+ZUS-a valjalo riješiti kao u izreci.
+
+U Splitu 30. siječnja 2017.
+
+S U T K I N J A
+
+Miranda Gulišija Jurišić, v. r.
+
+UPUTA O PRAVNOM LIJEKU: Protiv ove presude i rješenja dopuštena je žalba, u roku od 15 dana od dana primitka pisanog otpravka, u dovoljnom broju primjeraka za sud i sve stranke u sporu, putem ovog suda, za Visoki upravni sud Republike Hrvatske.
+
+DNA:
+
+- tužitelju pod 1) Grad S., Vijeće za dodjelu koncesijskih odobrenja Grada S., S., zastupanog po punomoćnici I. D., uz zapisnik od 8. studenog 2016. i zapisnik o objavi - punomoćniku tužitelja pod 2) R. P., odvjetniku u S., uz zapisnik o objavi
+
+- tuženiku Ministarstvu mora, prometa i infrastrukture Republike Hrvatske, Zagreb, Prisavlje 14, uz zapisnik o objavi
+
+- punomoćniku zainteresirane D. M., odvjetniku u S., uz zapisnik o objavi
+
+- u spis
+
+Rj:
+
+I/ Na temelju članka 5. i 16. stavak 1. točka 2. Zakona o sudskim pristojbama (Narodne novine, broj 74/95, 57/96, 137/02, 26/03 – pročišćeni tekst, 125/11, 112/12, 157/13) ne plaćaju se sudske pristojbe.
+
+II/ Kal. 30 dana
+
+Za točnost otpravka – ovlašteni službenik
+
+Zrinka Abaza
