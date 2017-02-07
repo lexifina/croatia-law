@@ -1,0 +1,71 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 1117/14-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Ivana Mikšića predsjednika vijeća, dr. sc. Jadranka Juga člana vijeća, Jasenke Žabčić članice vijeća, Marine Paulić članice vijeća i Dragana Katića člana vijeća i suca izvjestitelja, u pravnoj stvari tužitelja A. A. iz Ž., zastupanog po punomoćniku H. K., odvjetniku u B., protiv tuženice Republike Hrvatske, za Ministarstvo obrane, zastupane po Općinskom državnom odvjetništvu u Splitu, radi isplate, odlučujući o reviziji tuženice protiv presude Županijskog suda u Splitu poslovni broj Gžri-20/13 od 3. travnja 2014., kojom je potvrđena presuda Općinskog suda u Splitu poslovni broj P-568/10 od 26. listopada 2012., u sjednici održanoj 7. veljače 2017.,
+
+r i j e š i o j e:
+
+Prihvaća se revizija tuženice i ukidaju se presuda Županijskog suda u Splitu poslovni broj Gžri-20/13 od 3. travnja 2014. i presuda Općinskog suda u Splitu poslovni broj P-568/10 od 26. listopada 2012. te se predmet vraća prvostupanjskom sudu na ponovno suđenje.
+
+O troškovima postupka povodom pravnog lijeka odlučit će se u konačnoj odluci.
+
+Obrazloženje
+
+Prvostupanjskom presudom tuženici je naloženo isplatiti tužitelju iznos od 88.860,52 kn bruto sa zateznim kamatama kako je pobliže naznačeno u izreci presude pod točkom I, kao i naknaditi trošak parničnog postupka u iznosu od 12.750,00 kn (točka II izreke).
+
+Drugostupanjskom presudom odbijena je žalba tuženice kao neosnovana i potvrđena presuda suda prvog stupnja.
+
+Protiv drugostupanjske presude tuženica je podnijela reviziju pozivom na odredbu članka 382. stavak 2. točka 2. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11- pročišćeni tekst, 25/13, 28/13 i 89/14 - Odluka Ustavnog suda Republike Hrvatske, u daljnjem tekstu: ZPP). Predlaže preinačenje pobijane presudu na način da odbije tužbeni zahtjev u cijelosti, podredno ukidanje nižestupanjskih presuda i vraćanje predmeta sudu prvog stupnja na ponovno suđenje. Traži trošak sastava revizije.
+
+Odgovor na reviziju nije podnesen.
+
+Revizija je osnovana.
+
+Prema odredbi članka 382. stavak 2. ZPP stranke mogu podnijeti reviziju protiv drugostupanjske presude ako odluka u sporu ovisi o rješenju nekog materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+U takvoj reviziji stranka treba određeno naznačiti pravno pitanje zbog kojeg ju je podnijela uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose te izložiti razloge zbog kojih smatra da je ono važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni (članak 382. stavak 3. ZPP).
+
+Predmet spora je zahtjev tužitelja kao djelatne vojne osobe za isplatu razlike plaće za prekovremene sate rada ostvarene na straži, dežurstvu i terenu (poslovi razminiravanja) u razdoblju od 19. veljače 2007. do listopada 2009.
+
+Nižestupanjski sudovi su ocijenili da tužitelj ima pravo na naknadu za prekovremeni rad na temelju članka 14. Zakona o službi u Oružanim snagama Republike Hrvatske („Narodne novine“, broj 33/02, 58/02, 175/03, 136/04 i 76/07, u daljnjem tekstu:
+
+ropisa o državnim službenicima i ZSOSRH/07) supsidijarnom primjenom odredbi p
+
+namještenicima, općih propisa o radu i kolektivnih ugovora sklopljenih u skladu s njima. Tako je osnovanost tužbenog zahtjeva prosuđivana primjenom Zakona o radu („Narodne novine“, broj 38/95, 54/95, 65/95, 102/98, 17/01, 82/01, 114/03, 123/03, 142/03, 30/04 i 68/05, u daljnjem tekstu: ZR) te Kolektivnog ugovora za državne službenike i namještenike („Narodne novine“, broj 92/04, 114/04 i 150/04) i Kolektivnog ugovora za državne službenike i namještenike („Narodne novine“, broj 93/08, 23/09 i 39/09).
+
+Pošavši od utvrđenja da je tužitelj u navedenom razdoblju radio prekovremeno na straži i dežurstvu te na poslovima razminiravanja 372 sata, da je na temelju rada na straži i dežurstvu koristio slobodne dane kojima je samo djelomično pokriven takav rad, sudovi su prihvatili tužbeni zahtjev za isplatu naknade za prekovremene sate rada na straži, dežurstvu i razminiranju u ukupnom iznosu od 88.860,62 kn (ne odvajajući pritom sate koji se odnose na razminiranje). Pri tome su u odnosu na stražu i dežurstvo u trajanju od sedam dana u kontinuitetu, u radne dane 16 sati rada smatrali prekovremenim radom, a u dane vršenja službe neradnim danom i blagdanom 24 sata su tretirali prekovremenim radom.
+
+Tuženica osporavajući shvaćanja nižestupanjskih sudova za sporno razdoblje kao važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, u bitnom navodi pitanje:
+
+„Treba li se rad djelatne vojne osobe za vrijeme službe straže i dežurstva, koji je organiziran na način da unutar 24 sata (koliko je tužitelj doista fizički prisutan u vojnom objektu ali ne u cijelosti i na radnom mjestu) tužitelj 8 sati provodi na straži, 8 sati u pripravnosti i 8 sati odmara, i tako više dana uzastopno, prilikom isplate plaće vrednovati kao rad u trajanju od 24 sata?“
+
+U razlozima kojima opravdava podnošenje predmetne revizije tuženica navodi da je o prekovremenom radu revizijski sud zauzeo shvaćanje u odluci broj Revr-753/09-2 od 17. studenoga 2009. no da odluka drugostupanjskog suda nije podudarna s tim shvaćanjem.
+
+Ovaj sud je ocijenio da je postavljeno pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni pa je pobijana presuda ispitana u dijelu u kojem se pobija revizijom i samo zbog navedenog pitanja, sukladno odredbi članka 392.a stavak 2. ZPP-a.
+
+Pobijana odluka drugostupanjskog suda nije u skladu s pravnim shvaćanjem koje je ovaj sud izrazio u većem broju odluka.
+
+Prema ocjeni ovog suda u situaciji višednevnog obavljanja poslova straže ili dežurstva životno je i logično da djelatna vojna osoba, koja zbog specifičnosti takve službe ne može napustiti mjesto rada, ima slobodno vrijeme u kojem se odmara. Tako provedeno vrijeme izvan stvarno odrađenih sati rada, unatoč obveznoj prisutnosti na mjestu rada, ne može se smatrati prekovremenim radom te se stoga i prilikom isplate plaće ne može vrednovati kao neprekidan rad (tako i Vrhovni sud u odlukama broj Revr-753/09 i dr.).
+
+Stoga su nižestupanjski sudovi pogrešno primijenili materijalno pravo kada su tužitelju kao prekovremene sate na straži i dežurstvu priznali više od 8 sati prekovremenog rada dnevno tijekom radnog tjedna odnosno više od 16 sati prekovremenog rada dnevno tijekom vikenda.
+
+S obzirom na pogrešan pravni pristup u primjeni materijalnog prava te da ne postoje uvjeti za preinaku presude, valjalo je, na temelju odredbe članka 395. stavak 2. ZPP-a prihvatiti reviziju, ukinuti nižestupanjske presude i predmet vratiti prvostupanjskom sudu na ponovno suđenje.
+
+U ponovljenom postupku sudovi će sukladno uputama iz ove odluke donijeti novu, zakonitu odluku.
+
+Odluka o troškovima postupka u povodu pravnog lijeka ostavljena je za konačnu odluku (članak 166. stavak 3. ZPP).
+
+Zagreb, 7. veljače 2017.
+
+Predsjednik vijeća:
+
+Ivan Mikšić, v.r.
