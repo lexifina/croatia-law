@@ -1,0 +1,12 @@
+# Revr-242/2016-3, Vrhovni sud Republike Hrvatske, 8.3.2017.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a1d670be-a554-4388-ac96-e18a03bc1c4f
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2017-03-08
+- Publication date on source: 2019-05-23
+- ECLI: ECLI:HR:VSRH:2017:6917
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Revr upisnik (revizija iz radnog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
