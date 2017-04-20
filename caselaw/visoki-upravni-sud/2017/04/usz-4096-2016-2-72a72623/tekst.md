@@ -1,0 +1,53 @@
+Poslovni broj: Usž-4096/16-2
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga suda Lidije Vukičević, predsjednice vijeća, mr. sc. Inge Vezmar Barlek i Marine Kosović Marković, članica vijeća, te više sudske savjetnice Tatjane Ilić, zapisničarke, u upravnom sporu tužiteljice Republike Hrvatske, koju zastupa Županijsko državno odvjetništvo u Rijeci, protiv tuženika Ministarstva pravosuđa, Uprave za građansko, trgovačko i upravno pravo, Z., uz sudjelovanje zainteresirane osobe R. n. B. a.d., B. i H., B., koju zastupa opunomoćenik V. Z., odvjetnik u R., radi utvrđivanja prava vlasništva, odlučujući o žalbi tužitelja protiv presude Upravnog suda u Rijeci, poslovni broj: UsI-1391/14-15 od 4. studenoga 2016., na sjednici vijeća održanoj 20. travnja 2017.
+
+p r e s u d i o j e
+
+Žalba se odbija i potvrđuje presuda Upravnog suda u Rijeci, poslovni broj: UsI-1391/14-15 od 4. studenoga 2016.
+
+Obrazloženje
+
+Pobijanom presudom odbijen je tužbeni zahtjev za poništenje rješenja tuženika, KLASA: UP/II-942-01/12-01/546, URBROJ: 514-04/01-14-02 od 18. srpnja 2014. kojim je odbijena žalba tužiteljice izjavljena protiv rješenja Ureda državne uprave u P.-g. županiji, Službe za imovinsko-pravne poslove, Ispostave M. L., KLASA: UP/I-942-05/10-02/02, URBROJ: 2170-11-01-12-31 od 9. ožujka 2012. kojim je odbijen njezin prijedlog za utvrđivanje prava vlasništva na nekretninama č.zgr. 1518 - zgrada i č.zem. 3300/2 – maslinjak, upisanim u zk. ul. broj 3434 k.o. M. L., koje su u cijelosti uknjižene kao općenarodna imovina s pravom upravljanja R. n. B. B. Upravni sud u Rijeci ocijenio je kako u konkretnom slučaju nisu ispunjeni uvjeti za stjecanje vlasništva tužiteljice na temelju odredbe članka 77. Zakona o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine (Narodne novine, broj 92/96., 39/99., 42/99., 92/99., 43/00., 131/00., 27/01., 34/91., 65/01., 118/01., 80/02. i 81/02., dalje: Zakon o naknadi) jer za to postoje zapreke propisane odredbom članka 52. istoga Zakona budući da je osoba koja je nositelj prava upravljanja na navedenoj nekretnini, njezin predmnjevani vlasnik sukladno odredbi člana 362. stavka 1. Zakona o vlasništvu i drugim stvarnim pravima (Narodne novine, broj 81/15. - pročišćeni tekst, dalje: ZoVDSP).
+
+Protiv navedene presude tužiteljica je podnijela žalbu zbog bitne povrede odredaba sudskog postupka i pogrešne primjene materijalnog prava. Smatra kako se u konkretnom slučaju ne može primijeniti predmnjeva iz članka 362. ZoVDSP-a, bez da se ta norma sagleda u kontekstu članka 356. i 359. ZOVDSP-a, odnosno da bi se strana osoba mogla smatrati vlasnikom nekretnine (što je nužno za primjenu članka 52. Zakona o naknadi) treba ishoditi suglasnost ministra pravosuđa za stjecanje prava vlasništva, koja suglasnost u konkretnom slučaju ne postoji. Napominje kako je suglasnost izričito propisana i Uredbom Vlade Republike Hrvatske o zabrani raspolaganja nekretninama na teritoriju Republike Hrvatske (Narodne novine, broj 36/91. – dalje: Uredba). Poziva se na odredbu članka 359. stavka 2. ZoVDSP-a (o pretvorbi prava korištenja u pravo vlasništva) prema kojoj je prava propisana odredbama članka 360. i dalje istoga zakona, moguće steći pod uvjetom da nisu u suprotnosti s pravima proisteklim iz denacionalizacije. Ukazuje da zainteresirana osoba nije uknjižena kao vlasnik spornih nekretnina, a vlasništvo se nesumnjivo stječe uknjižbom, niti postoji valjana pravna osnova za stjecanje prava vlasništva, jer nedostaje suglasnost ministra pravosuđa. Ističe kako procjena nekretnina u pretvorbi sukladno propisima Bosne i Hercegovine (uz izostanak suglasnosti ministra pravosuđa Republike Hrvatske) i unošenje nekretnina u kapital druge osobe (sada dioničkog društva) ima značenje zabranjenog raspolaganja u smislu članka 1. Uredbe. To znači da je takvo raspolaganje ništavo te da sudovi i drugi organi u Republici Hrvatskoj ne smiju priznati pravne učinke takvih akata odnosno pravnih poslova. Predlaže Sudu da usvoji žalbu i tužbeni zahtjev. Tuženik se u odgovoru na žalbu poziva na razloge iznesene u obrazloženju rješenja koje je bilo predmetom ocjene zakonitosti u upravnom sporu i predlaže Sudu da žalbu kao neosnovanu odbije.
+
+Zainteresirana osoba u odgovoru na žalbu ističe kako su nakon oduzimanja, tijekom 1956. godine, nekretnine bile upisane u zemljišnim knjigama na T. i. V., koja je nekretnine sukladno tada važećim propisima prodala zainteresiranoj osobi na temelju ugovora o kupoprodaji osnovnih sredstava R. o. u općini M. L. od 12. rujna 1958. Zaključuje kako je nesporno zainteresirana osoba stekla pravo upravljanja predmetnim nekretninama na temelju valjane pravne osnove zbog čega dolazi do primjene predmnjeva iz članka 362. stavka 1. ZoVDSP-a. Predlaže Sudu da žalbu kao neosnovanu odbije.
+
+Žalba nije osnovana.
+
+U ovom upravnom sporu sporno je postoji li zapreka za stjecanje prava vlasništva tužiteljice (sukladno odredbi članka 77. Zakona o naknadi jer zahtjev za naknadu za oduzetu imovinu nije podnesen) propisana odredbom članka 52. Zakona o naknadi, prema kojoj se prijašnjem vlasniku ne vraća imovina u vlasništvo i posjed na kojoj su na temelju valjanoga pravnoga osnova treće osobe stekle pravo vlasništva odnosno ako im je imovina na temelju valjanoga pravnoga osnova za stjecanje prava vlasništva predana u posjed, ukoliko ovim Zakonom nije drukčije propisano.
+
+Pravilno je prema ocjeni ovoga suda Upravni sud u Rijeci zaključio kako se zapreka propisana odredbom članka 52. Zakona o naknadi primjenjuje i u slučaju stjecanja prava vlasništva tužiteljice na temelju odredbe članka 77. Zakona o naknadi, što tužiteljica ne osporava. Tužiteljica osporava postojanje valjane pravne osnove za stjecanje prava vlasništva, djelovanje predmnjeve propisane odredbom članka 362. stavka 1. ZoVDSP-a i njezin odnos s odredbom članka 359. stavka 2. ZoVDSP-a, pri čemu utvrđeno činjenično stanje nije sporno. Iz činjeničnog stanja pravnorelevantnog za primjenu naprijed navedenih odredbi proizlazi kako je prednik zainteresirane osobe stekao pravo upravljanja spornim nekretninama konfisciranim njemačkoj državljanki, na temelju ugovora o kupoprodaji osnovnih sredstava R. o. u općini M. L. od 17. lipnja 1958., koji je sklopio s V. t. i. iz V. Iz zemljišno-knjižnog uloška broj 3434 k.o. M. L. proizlazi da su sporne nekretnine uknjižene kao općenarodna imovina, organ upravljanja: R. n. B. B.
+
+S obzirom na utvrđeno činjenično stanje Upravni sud u Rijeci je ocijenio kako se u konkretnom slučaju primjenjuje predmnjeva propisana člankom 362. stavkom 1. ZoVDSP-a prema kojoj se smatra da je vlasnik nekretnine u društvenom vlasništvu osoba koja je u zemljišnim knjigama upisana kao nositelj prava upravljanja, korištenja ili raspolaganja tom nekretninom, a tko tvrdi suprotno treba to dokazati. Radi se o pravu prednika zainteresirane osobe stečenom sukladno ranijim propisima (1958. godine) za koje se sukladno navedenoj odredbi, predmnjeva pravo vlasništva.
+
+Odredba članka 362. stavka 1. ZoVDSP-a primjenjuje se, kako to osnovano navodi žaliteljica, samo u slučaju da stečeno pravo nije u sukobu s propisima o denacionalizaciji. To propisuje odredba članka 359. stavka 2. ZoVDSP-a koja određuje da su pravo vlasništva i druga prava koja se steknu po odredbama ovoga Zakona o pretvorbi prava upravljanja, korištenja ili raspolaganja stvarima u društvenom vlasništvu te o pretvorbi prava korištenja građevinskog zemljišta u društvenom vlasništvu, stečena pod uvjetom da nisu u sukobu s pravima koja na bivšim društvenim stvarima pripadaju drugim osobama na temelju propisa o denacionalizaciji.
+
+Međutim prema ocjeni ovoga suda odredba članka 359. stavka 2. ZoVDSP-a ne uključuje prava koja na bivšim društvenim stvarima pripadaju Republici Hrvatskoj na temelju propisa o denacionalizaciji, nego su njome obuhvaćena samo prava koja na temelju tog propisa pripadaju prijašnjem vlasniku. To proizlazi iz tumačenja i međusobnog odnosa odredbi članka 362. stavka 1. ZoVDSP-a, članka 359. stavka 2. ZoVDSP-a i članka 77. Zakona o naknadi, imajući na umu kako je cilj Zakona o naknadi prije svega zaštita prava bivših vlasnika (što proizlazi iz odredbe članka 1. Zakona o naknadi), dok Republika Hrvatska svoja prava na temelju tog zakona ostvaruje podredno.
+
+I prema stajalištu Vrhovnog suda Republike Hrvatske izraženom u rješenju broj: Uzz- 3/09 od 20. travnja 2011. doseg odredbe članka 77. Zakona o naknadi treba tumačiti restriktivno tako da Republika Hrvatska može steći pravo vlasništva na temelju te odredbe samo kad ne postoje dokazi ili bar predmnijeva da ta imovina ne pripada nekoj osobi. Zbog svega navedenog, pravilno je Upravni sud u Rijeci ocijenio kako je navedena predmnjeva valjana pravna osnova za stjecanje prava vlasništva predviđena odredbom članka 52. Zakona o naknadi pa dok god predmnjeva nije oborena, tužiteljica ne može steći pravo vlasništva sukladno odredbi članka 77. Zakona o naknadi.
+
+Žalbeni prigovori prema kojima unos nekretnina u društveni kapital zainteresirane osobe ima značenje ništavog raspolaganja nekretninama sukladno Uredbi, nisu od utjecaja na rješavanje ove upravne stvari niti je Upravni sud u Rijeci našao postojanje zapreka za stjecanje prava vlasništva tužiteljice iz članka 53. Zakona o naknadi, koji onemogućuje povrat u vlasništvo nekretnina koje su sukladno Zakonu o pretvorbi društvenih poduzeća unesene u društveni kapital; nego je prvostupanjska presuda utemeljena na odredbi članka 52. Zakona o naknadi u vezi s citiranom predmjevom iz članka 362. stavka 1. ZoVDSP-a.
+
+Neosnovano je i pozivanje žaliteljice na odredbu članka 356. stavka 2. ZoVDSP-a prema kojoj strane fizičke i pravne osobe mogu, ako zakonom nije drukčije određeno, pod pretpostavkama uzajamnosti, stjecati vlasništvo nekretnina na području Republike Hrvatske, ako suglasnost za to dade ministar nadležan za poslove pravosuđa Republike Hrvatske. U konkretnom slučaju pravo upravljanja prednika zainteresirane osobe na koje se primjenjuje oboriva predmnjeva o pravu vlasništva, stečeno je prije stupanja navedene odredbe na snagu odnosno prije 1. siječnja 1997. (članak 396. ZoVDSP-a), a za djelovanje predmnjeve suglasnost nije potrebna.
+
+Slijedom izloženog, Sud je na temelju odredbe članka 74. stavka 1. Zakona o upravnim sporovima (Narodne novine, broj 20/10., 143/12., 152/14., 94/16. - odluka Ustavnog suda Republike Hrvatske i 29/17.) presudio kao u izreci.
+
+U Zagrebu 20. travnja 2017.
+
+Predsjednica vijeća
+
+Lidija Vukičević, v.r.
