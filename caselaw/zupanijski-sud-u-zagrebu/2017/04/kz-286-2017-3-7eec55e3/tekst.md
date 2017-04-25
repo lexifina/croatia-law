@@ -1,0 +1,77 @@
+REPUBLIKA HRVATSKA
+
+ŽUPANIJSKI SUD U ZAGREBU
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj: 6 Kž-286/17-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zagrebu, kao drugostupanjski sud, u vijeću sastavljenom od sudaca toga suda Lidije Vidjak kao predsjednice vijeća te Jasne Pavičić i Rajke Tomerlin-Almer kao članova vijeća, uz sudjelovanje Višnje Pikec kao zapisničarke, u kaznenom predmetu protiv I okrivljenog T. K. i dr., zbog kaznenog djela sprječavanja dokazivanja iz čl. 304 st. 2 Kaznenog zakona („Narodne novine“ br. 110/97, 27/98, 50/00, 129/00, 51/01, 111/03, 190/03
+
+– odluke Ustavnog suda, 105/04, 84/05, 71/06, 110/07, 152/08 i 57/11 , 125/11 i 143/12 – dalje u tekstu: KZ/97), rješavajući po žalbama Općinskog državnog odvjetništva u Zadru, I okrivljenog T. K. i II okrivljenog V. T., izjavljenim protiv presude Općinskog suda u Zadru, broj K-415/16 od 17. siječnja 2017. godine, na sjednici vijeća održanoj dana 25. travnja 2017. godine,
+
+p r e s u d i o j e
+
+I Prihvaća se žalba državnog odvjetnika, p r e i n a č u j e se prvostupanjska presuda u odluci o kazni na način da se I okrivljeni T. K. za kazneno djelo sprječavanja dokazivanja iz čl. 304 st. 2 KZ/97, za koje je prvostupanjskom presudom proglašen krivim,
+
+temeljem čl. 304 st. 2 KZ/97 o s u đ u j e na kaznu zatvora u trajanju od 11 (jedanaest) mjeseci, dok se II okrivljeni V. T. za kazneno djelo sprječavanja dokazivanja iz čl. 304 st. 2 KZ/97, za koje je prvostupanjskom presudom proglašen krivim, temeljem čl. 304 st. 2 KZ/97
+
+o s u đ u j e na kaznu zatvora u trajanju od 6 (šest) mjeseci.
+
+II Žalbe I okrivljenog T. K. i II okrivljenog V. T. o d b i j a j u se kao neosnovane te se u pobijanom i nepreinačenom dijelu potvrđuje prvostupanjska presuda.
+
+Obrazloženje
+
+Prvostupanjskom presudom I okrivljeni T. K. i II okrivljeni V. T. proglašeni su krivima zbog počinjenja kaznenog djela sprječavanja dokazivanja iz čl. 304 st. 2 KZ/97, činjenično opisanog u izreci te presude, te je I okrivljenik temeljem čl. 304 st. 2 KZ/97 osuđen na kaznu zatvora u trajanju od jedanaest mjeseci, s tim da je temeljem čl. 55 st. 1 Kaznenog zakona („Narodne novine“ br. 125/11, 144/12, 56/15 i 61/15 – dalje u tekstu: KZ/11) ta kazna zamijenjena radom za opće dobro, dok je II okrivljenik temeljem čl. 304 st. 2 KZ/97 osuđen na kaznu zatvora u trajanju od šest mjeseci, s tim da je temeljem čl. 55 st. 2 KZ/11 ta kazna zatvora zamijenjena radom za opće dobro.
+
+Rad za opće dobro, na temelju članka 55. st. 2. KZ/11, zamjenjuje izrečenu kaznu zatvora na način da se 1 (jedan) dan zatvora zamjenjuje s 2 (dva) sata rada.
+
+Na temelju čl. 55 st. 4 i 5 KZ/11 upozoravaju se I i II okrivljenici da će se rad za opće dobro izvršiti samo uz njihov pristanak te da će se, nakon što nadležnom tijelu za probaciju dadu pristanak, rad za opće dobro izvršiti u roku koji to tijelo odredi, vodeći računa o njihovim mogućnostima s obzirom na njihove osobne prilike i zaposlenje. Ovaj rok ne može biti kraći od jednog mjeseca niti dulji od dvije godine računajući od početka izvršavanja rada za opće dobro. Sadržaj rada za opće dobro određuje nadležno tijelo za probaciju u dogovoru s osuđenikom vodeći računa o njegovim sposobnostima.
+
+Na temelju čl. 55 st. 6 KZ/11 upozoravaju se I i II okrivljenici da ako se u roku od osam dana od dana za koji su pozvani ne jave nadležnom tijelu za probaciju ili se poziv neće moći dostaviti na adresu koju su dali sudu ili ne daju pristanak, nadležno tijelo za probaciju će o tome obavijestiti nadležnog suca izvršenja ako je kazna zatvora zamijenjena radom za opće dobro.
+
+Na temelju čl. 55 st. 7 KZ/11 upozoravaju se I i II okrivljenici da će, ako svojom krivnjom ne izvršavaju rad za opće dobro u roku iz stavka 5. ovoga članka, sud će odmah donijeti odluku kojom određuje izvršenje izrečene kazne u cijelosti ili neizvršenom dijelu. Ako osuđenici ne izvrše rad za opće dobro bez svoje krivnje, nadležno tijelo za probaciju produžit će rok iz stavka 5. ovoga članka.
+
+Na temelju odredbe čl. 148 st. 1 ZKP/08 nalaže se I i II okrivljenicima snositi troškove kaznenog postupka iz čl. 145 st. 2 toč. 6 ZKP/08 u paušalnom iznosu od po 1.000,00 (tisuću) kuna, u korist sredstava državnog proračuna, sve u roku od 15 dana od dana pravomoćnosti presude i pod prijetnjom ovrhe, te nužne izdatke oštećenika i nagradu i nužne izdatke njegova opunomoćenika, sukladno odredbi čl. 145 st. 2 toč. 8 ZKP/08.
+
+Protiv navedene presude pravodobno je žalbu podnio državni odvjetnik zbog odluke o kazni te predlaže da se pobijana presuda preinači na način da se I i II okrivljenicima izrečene kazne zatvora ne zamijene radom za opće dobro.
+
+Žalbu je podnio i I okrivljenik po svom branitelju K. D., odvjetniku iz Z., zbog povrede kaznenog zakona, pogrešno i nepotpuno utvrđenog činjeničnog stanja i zbog odluke o kazni. Predložio je da se pobijana presuda ukine i predmet vrati na ponovno suđenje odnosno podredno da se ista preinači na način da ga se oslobodi od optužbe.
+
+Žalbu je pravodobno podnio i II okrivljenik po svom branitelju J. J., odvjetniku iz Z., zbog bitne povrede odredaba kaznenog postupka, povrede kaznenog zakona, pogrešno i nepotpuno utvrđenog činjeničnog stanja i zbog odluke o kazni i troškovima kaznenog postupka. Predložio je da se pobijana presuda ukine i predmet vrati na ponovno suđenje odnosno podredno da se ista preinači na način da ga se oslobodi od optužbe.
+
+Odgovori na žalbe nisu podneseni.
+
+Županijski državni odvjetnik u Zagrebu vratio je ovome sudu spis koji mu je bio dostavljen, temeljem odredbe čl. 474 st. 1 ZKP/08.
+
+Žalba državnog odvjetnika je osnovana dok, naprotiv, žalbe I i II okrivljenika nisu osnovane.
+
+Nasuprot tvrdnjama II okrivljenika, pobijana presuda sadrži jasne i valjane razloge o svim odlučnim činjenicama. Stoga ne postoji bitna povreda odredaba kaznenog postupka iz čl. 468 st. 1 toč. 11 ZKP/08 na koju ukazuje II okrivljenik u svojoj žalbi. Također, ispitujući prvostupanjsku presudu u smislu čl. 476 st. 1 toč. 1 ZKP/08, nije utvrđeno ni postojanje drugih povreda odredaba kaznenog postupka na koje ovaj drugostupanjski sud pazi po službenoj dužnosti.
+
+Nisu u pravu I i II okrivljenici ni kad u žalbama tvrde da je prvostupanjski sud nepotpuno i pogrešno utvrdio činjenično stanje. Nasuprot tvrdnjama ovih žalitelja, prvostupanjski sud je pravilno i potpuno utvrdio činjenično stanje i na osnovi njega izveo pravilne zaključke, što je valjano u svim odlučnim činjenicama obrazložio u svojoj presudi.
+
+U pobijanoj je presudi prvostupanjski sud najprije detaljno reproducirao obrane I i II okrivljenika, i to kako one dane na raspravi, tako i one dane prilikom prvog ispitivanja, s tim da su im potom i predočene razlike u njihovim iskazima. U bitnom su u presudi reproducirani i sadržaji ostalih izvedenih, kako materijalnih tako i personalnih dokaza, a nakon toga je prvostupanjski sud ocijenio sve te izvedene dokaze, kako svaki sam za sebe tako i u međusobnoj vezi, a nakon čega je, protivno žalbenim tvrdnjama I i II okrivljenika, po stajalištu ovog drugostupanjskog suda, pravilno zaključio kako je s potpunom sigurnošću dokazano da su okrivljenici počinili inkriminirano im kazneno djelo. Naime, nakon što je pravilno utvrđeno koje su nesporne odlučne činjenice, ostalo je kao sporno jesu li upravo I i II okrivljenici s ciljem da spriječe odnosno da znatno otežaju dokazivanje u postupku pred sudom podnijeli dokaz znajući da je riječ o krivotvorini. Iako na raspravi obojica okrivljenika to poriču, nakon što su, kao što je već rečeno, u pobijanoj presudi detaljno reproducirane njihove obrane (na stranama 4 do 7), i to obrane dane prilikom prvog ispitivanja ali i na raspravi, sud je ocijenio te obrane kao i razlike i odstupanja u tim obranama, te je (na strani 13 do 14) naveo jasne i valjane te ovom drugostupanjskom sudu posve prihvatljive razloge zbog čega te obrane u dijelovima u kojima poriču počinjenje kaznenog djela ne prihvaća kao vjerodostojne. Stoga se, a radi izbjegavanja nepotrebnog ponavljanja, na te razloge upućuje žalitelje. U konačnici, dovevši međusobno u vezu obrane I okrivljenika i obranu II okrivljenika danu prilikom prvog ispitivanja, kao i dovodeći iste u vezu s iskazom svjedoka J. G., te imajući pri tome posebno u vidu da su jedino I i II okrivljenici imali razloga odnosno motiva počiniti inkriminirano im kazneno djelo, a jer doista nitko drugi nije imao razloga ni motiva krivotvorenu izjavu predati u konkretni parnični predmet (a radi se o jednom od tri parnična predmeta koje I okrivljenik vodi u vezi spora vezana za kuću koju je navodno stekao ugovorom o darovanju od strane M. P., a koju je kuću ovaj navodno kupio od D. U., a što ovaj poriče) pravilnim se, po stajalištu ovog drugostupanjskog suda, ukazuje zaključak prvostupanjskog suda da je sa sigurnošću dokazano da su I i II okrivljenici, na temelju prethodnog dogovora, u spis Općinskog suda u Zadru broj P-4337/08, putem opunomoćenika- odvjetnika predali krivotvorenu izjavu D. U. u kojoj se lažno navodi da je ugovor kojeg je sklopio M. P. istinit i pravovaljan te da povlači tužbu u parničnom predmetu P-5557/09 radi utvrđenja ništetnosti navedenog ugovora, a na kojoj izjavi se nalazi lažna ovjera u vidu pečata općine S. P. u S., a koju su izjavu prije predaje sudu, dali prethodno prevesti sa srpskog na hrvatski jezik putem ovlaštenog sudskog tumača. Kao što je već istaknuto, za sve svoje zaključke, a posebno i za ovaj da je sa sigurnošću dokazano da su upravo I i II okrivljenici počinili inkriminirano im kazneno djelo, u pobijanoj su presudi izneseni jasni i valjani razlozi koje kao pravilne u potpunosti prihvaća i ovaj drugostupanjski sud. Zbog svega navedenog, osnovano su I i II okrivljenici proglašeni krivima.
+
+Na pravilno utvrđeno činjenično stanje, prvostupanjski sud je pravilno primijenio zakon kad je djelo označio kao kazneno djelo sprječavanja dokazivanja iz čl. 304 st. 2 KZ/97. Ovdje valja posebno istaknuti da su posve neosnovani žalbeni navodi II okrivljenika koji ističe da djelo za koje se terete okrivljenici uopće nije kazneno djelo. Pri tom se neosnovano poziva na odredbe Kaznenog zakona iz 1997. godine (NN broj 110 od 21. listopada 1997. godine) ali prije kasnijih izmjena istih, a kada se u čl. 304 st. 2 KZ/97 još nije kao način počinjenja tog kaznenog djela, osim skrivanja, oštećivanja i uništenja predmeta, navodilo i podnošenje krivotvorenog dokaza za kojeg se zna da je riječ o krivotvorini. Međutim, u vrijeme počinjenja inkriminiranog kaznenog djela, dakle 16. listopada 2012. godine, vrijedio je Kazneni zakon s izmjenama objavljenim u NN - 143/12. U čl. 304. st. 2 tako izmijenjenog i tada važećeg KZ/97 navedeno je da to kazneno djelo čini onaj tko s ciljem da spriječi ili znatno oteža dokazivanje u postupku pred sudom, upravnom postupku, postupku pred javnim bilježnikom ili stegovnom postupku sakrije, ošteti ili uništi tuđi predmet ili ispravu koji služe dokazivanju, krivotvori dokaz u postupku pred sudom, ili tko podnese takav dokaz znajući da je riječ o krivotvorini te da će se počinitelj kazniti kaznom zatvora od tri mjeseca do tri godine. To kazneno djelo ima pravni kontinuitet u odredbi čl. 306 st. 2 KZ/11, no s obzirom da je za kazneno djelo opisano u toj odredbi propisana kazna zatvora od šest mjeseci do pet godina, nedvojbeno je da je KZ/97 blaži za počinitelje, pa ga u smislu odredbe čl. 3 st. 2 KZ/11 valjalo i primijeniti.
+
+S obzirom da su u pobijanoj presudi okrivljenicima kazne izrečene po KZ/97 ali su im te kazne zamijenjene radom za opće dobro primjenom odredbe čl. 55 st. 1 KZ/11, dakle s obzirom da su u izreci presude kombinirane odredbe starog i novog Kaznenog zakona, proizlazi da je počinjena povreda kaznenog zakona opisana u čl. 469 st. 1 toč. 4 ZKP/08, a jer je glede kaznenog djela koje je predmet optužbe primijenjen zakon koji se ne može primijeniti. Međutim, ta je povreda kaznenog zakona ispravljena prihvaćanjem žalbe državnog odvjetnika, a o čemu će biti riječ kasnije, prilikom obrazlaganja zbog čega je prihvaćanjem žalbe državnog odvjetnika pobijana presuda preinačena u odluci o kazni.
+
+U pravu je državni odvjetnik kad u žalbi tvrdi da je prvostupanjski sud I i II okrivljenicima izrekao preblage kazne, a kad im je izrečene kazne zatvora zamijenio radom za opće dobro, dok nisu u pravu I i II okrivljenici koji u svojim žalbama tvrde suprotno, tj. da su im izrečene prestroge kazne. Imajući u vidu po prvostupanjskom sudu utvrđene olakotne okolnosti, i to obojici okrivljenika njihovo obiteljsko stanje, tj. činjenicu da je I okrivljenik otac petero djece a II okrivljenik da je otac dvoje djece, a također cijeneći I okrivljeniku olakotnim da je sudionik Domovinskog rata, no s druge strane imajući u vidu i pravilno utvrđene otegotne okolnosti, tj. dosadašnju višestruku osuđivanost I i II okrivljenika, stajalište je ovog drugostupanjskog suda da u konkretnom slučaju nije bilo mjesta zamjeni izrečenih kazni zatvora radom za opće dobro. Prije svega, prema važećem KZ/97, a po kojemu je sud izrekao I okrivljeniku kaznu zatvora u trajanju od jedanaest mjeseci, te imajući pri tome u vidu izričitu odredbu čl. 54 KZ/97, a po kojoj kad sud odmjeri i izrekne kaznu zatvora u trajanju do šest mjeseci, može istodobno odlučiti da se ta kazna s pristankom osuđenika zamjenjuje radom za opće dobro na slobodi, prvostupanjski sud nije niti bio ovlašten kaznu zatvora zamijeniti radom za opće dobro. Nadalje, a kako to i osnovano u svojoj žalbi ukazuje državni odvjetnik, sud je propustio u dovoljnoj mjeri cijeniti činjenice da su oba okrivljenika višestruko osuđivane osobe, i to I okrivljenik 12 puta zbog različitih kaznenih djela, a II okrivljenik zbog 5 različitih kaznenih djela, te su im izricane i uvjetne osude ali i bezuvjetne kazne zatvora odnosno bezuvjetne novčane kazne, a koje očito nisu polučile svoju svrhu. Osim toga, kazneno djelo za koje im se sudi u ovom kaznenom predmetu počinili su u rokovima provjeravanja izrečenim u ranijim pravomoćnim presudama. Slijedom navedenog, stajalište je i ovog drugostupanjskog suda da su okrivljenici prvostupanjskom presudom osuđeni na adekvatne kazne zatvora ali da nije bilo mjesta zamjeni istih radom za opće dobro. Stoga je i prihvaćanjem žalbe državnog odvjetnika prvostupanjska presuda preinačena u odluci o kazni i to na način da su obojica okrivljenika osuđeni na kazne zatvora ali se te kazne neće zamijeniti radom za opće dobro. Po ocjeni ovog drugostupanjskog suda, upravo će se izrečenim bezuvjetnim kaznama zatvora u trajanju od jedanaest mjeseci kod I okrivljenika, odnosno od šest mjeseci kod II okrivljenika, u cijelosti postići svrha kažnjavanja opisana u čl. 50 KZ/97.
+
+Neosnovane su i žalbe okrivljenika zbog odluke o troškovima kaznenog postupka, a s obzirom da je prvostupanjski sud okrivljenike osnovano obvezao na plaćanje paušalne svote u primjerenom iznosu od po 1.000,00 kuna.
+
+Iz izloženih razloga, a s obzirom da nije utvrđeno postojanje drugih povreda zakona koje drugostupanjski sud povodom žalbe temeljem čl. 476 st. 1 toč. 1 i 2 ZKP/08 ispituje po službenoj dužnosti, valjalo je, prihvativši žalbu državnog odvjetnika odlučiti kao u izreci ove drugostupanjske presude pod I, dok je žalbe I i II okrivljenika valjalo odbiti kao neosnovane te u pobijanom i nepreinačenom dijelu potvrditi prvostupanjsku presudu i odlučiti kao pod II izreke ove presude.
+
+U Zagrebu, 25. travnja 2017. godine
+
+ZAPISNIČARKA:
+
+PREDSJEDNICA VIJEĆA:
+
+Višnja Pikec, v.r.
+
+Lidija Vidjak, v.r.
