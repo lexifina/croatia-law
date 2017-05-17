@@ -1,0 +1,49 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev-x 266/15-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, Renate Šantek članice vijeća, Gordane Jalšovečki, članice vijeća, dr. sc. Ante Perkušića člana vijeća i suca izvjestitelja, te Željka Pajalića člana vijeća, u pravnoj stvari tužiteljice M. L. iz H. L., koju zastupaju punomoćnici T. T. i I. U., odvjetnici u Z., protiv tuženika: 1. „C. “ d.d. Z., i 2. V. R. iz Z., kojeg zastupa punomoćnica S. S., odvjetnica u Z., radi naknade štete, odlučujući o reviziji tuženika pod 2. Velimira Ružička protiv presude Županijskog suda u Zagrebu broj Gžn - 2101/12-2 od 18. studenog 2014., kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog građanskog suda u Zagrebu broj Pn - 3385/11-120 od 30. svibnja 2012., u sjednici održanoj 17. svibnja 2017.,
+
+p r e s u d i o j e:
+
+Revizija tuženika pod 2. V. R. odbija se kao neosnovana.
+
+Obrazloženje
+
+Prvostupanjskom presudom odbijen je zahtjev tužiteljice na isplatu 71.340,00 kuna s pripadajućom zateznom kamatom na ovaj iznos. Odlukom o troškovima postupka obvezana je tužiteljica naknaditi tuženiku pod 2. V. R. 19.500,00 kuna.
+
+Drugostupanjskom presudom preinačena je prvostupanjska presuda za iznos od 51.340,00 kuna s pripadajućom zateznom kamatom na ovaj iznos od 30. svibnja 2012. do isplate, na način da je u ovom dijelu prihvaćen zahtjev tužiteljice, dok je odbijena žalba tužiteljice i potvrđena prvostupanjska presuda u dijelu kojim je odbijen zahtjev tužiteljice u više traženom od 19.000,00 kuna s pripadajućom zateznom kamatom na ovaj iznos. Preinačena je i odluka o troškovima postupka na način da su tuženici solidarno obvezani naknaditi tužiteljici 44.772,00 kuna, suviše troškove žalbe u iznosu od 1.146,25 kuna, dok je tuženik odbijen s priznatim parničnim troškom preko iznosa od 5.192,85 kuna do iznosa od 19.500,00 kuna (za iznos od 14.307,15 kuna).
+
+Protiv drugostupanjske presude u dijelu kojim je preinačena prvostupanjska presuda i tako prihvaćen zahtjev tužiteljice reviziju je podnio tuženik pod 2. V. R. zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava, ujedno ističući pravna pitanja koja su prema ocjeni revidenta važna za osiguranje jedinstvene primjene prava i ravnopravnost svih u njegovoj primjeni a o njima ovisi odluka u sporu, u smislu odredbe čl. 382. st. 2. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13 i 28/13 – dalje: ZPP). Predlaže da revizijski sud istu u pobijanom dijelu preinači shodno navodima iznijetim u reviziji, odnosno ukine i predmet vrati drugostupanjskom sudu na ponovno suđenje.
+
+Odgovor na reviziju nije podnesen.
+
+Kako je drugostupanjski sud preinačio prvostupanjsku presudu prema odredbi čl. 373.a ZPP-a, to je dopuštena revizija iz odredbe čl. 382. st. 1. t. 3. ZPP-a, temeljem koje odredbe je revizija tuženiku pod 2. ispitana (revizija prema odredbi čl. 382. st. 2. ZPP-a može se podnijeti u slučajevima u kojima se ne može podnijeti revizija prema odredbi čl. 382. st. 1. ZPP-a). Prema odredbi čl. 392.a ZPP-a, u povodu revizije iz čl. 382. st. 1 ovog Zakona revizijski sud ispituje pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i samo u granicama razloga određeno navedenih u reviziji.
+
+Revizija tuženika pod 2. nije osnovana.
+
+Nije počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP-a na koju u reviziji ukazuje tuženik pod 2.. Naime, suprotno tvrdnji tuženika pod 2. pobijana presuda sadrži razloge o odlučnim činjenicama, ti razlozi imaju podlogu u izvedenim dokazima, pa presuda nema nedostataka zbog kojih se ne bi mogla ispitati. U skladu s odredbom čl. 8. ZPP-a, izvedene dokaze sud prosuđuje prema svom uvjerenju, dok pobijana presuda sadrži uvjerljive i logične razloge kojima se može provjeriti ima li takvo uvjerenje osnovu u provedenim dokazima u postupku. Naime, sud ne čini bitnu povredu odredaba parničnog postupka iz čl. 354. st. 1. u svezi s odredbom čl. 8. ZPP-a ako ocjenjuje provedene dokaze drukčije nego što to smatra revident da bi trebalo i ako izvodi drukčije činjenične zaključke nego to čini revident. Isto tako, suprotno revizijskim navodima tuženika pod 2., u smislu odredbe čl. 373.a ZPP-a drugostupanjski sud je ovlašten preinačiti prvostupanjsku presudu ako, kao u konkretnom slučaju, prema stanju spisa nađe da je bitne činjenice moguće utvrditi i na temelju isprava i izvedenih dokaza koji se nalaze u spisu, neovisno o tome je li prvostupanjski sud prigodom donošenja svoje odluke uzeo u obzir i te isprave, odnosno izvedene dokaze. Prigodom donošenja takve odluke drugostupanjski sud ovlašten je uzeti u obzir i činjenice o postojanju kojih je prvostupanjski sud izveo nepravilan zaključak na temelju drugih činjenica koje je po njegovoj ocjeni pravilno utvrdio, dok je u naprijed navedenim pretpostavkama ovlašten donijeti takvu odluku i ako nađe da postoji bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. t. 11. ZPP-a. Daljnjim revizijskim prigovorima tuženika pod 2. istaknutim u pravcu pogrešne ocjene provedenih dokaza od strane nižestupanjskog suda faktično se prigovara pravilnosti utvrđenog činjeničnog stanja, a o čemu u smislu odredbe čl. 385. ZPP-a u revizijskom stadiju postupka nije dopušteno raspravljati.
+
+Predmet spora je zahtjev tužiteljice za naknadu štete koju trpi u uzročnoposljedičnoj vezi s štetnim događajem od 21. listopada 1988.
+
+Pobijanom presudom djelomično je prihvaćen zahtjev tužiteljice temeljem činjeničnog utvrđenja: - da je 21. listopada 1988. tuženik pod 2. upravljajući osobnim vozilom registarske oznake 20-E-735 (osigurano kod tuženika pod 1.) krećući se vozilom unatrag udario u tužiteljicu u trenutku dok se ista obilježenim pješačkim prijelazom kao pješak kretala (obilazeći sa stražnje strane vozilo tuženika pod 2.) ulicom koja je tada nosila naziv A. Ž. iz pravca sjevera prema jugu kada je za pješake bilo otvoreno zeleno svjetlo na semaforu, - da je tužiteljica od udara vozila pala, izgubila svijest, te zadobila teške tjelesne ozljede, - da je tužiteljica zbog ozljeda zadobivenih u ovoj nezgodi bolnički liječena u Klinici za traumatologiju do 29. listopada 1988. gdje joj je dijagnosticiran potres mozga, trzajna ozljeda vratne kralježnice i natučenje glave, nakon čega je liječena ambulantno, - da je posljedicom zadobivenih ozljeda u štetnom događaju kod tužiteljice zaostalo trajno umanjenje opće životne i radne aktivnosti od 17. – 18.% zbog čega tužiteljica trpi duševne boli, - da je tužiteljica u uzročnoposljedičnoj vezi s zadobivenim ozljedama u štetnom događaju trpjela fizičke bolove jačeg intenziteta 8. - 10. dana, srednjeg intenziteta - povremeni 10. - 12. dana, te slabijeg intenziteta - povremeni daljnja 3. mjeseca, - da je tužiteljica u uzročnoposljedičnoj vezi sa štetnim događajem trpjela primarni strah jačeg intenziteta i kratkog trajanja, te nastavno sekundarni strah jačeg intenziteta 3. – 4. dana, srednjeg intenziteta 8. – 10. dana, nakon čega se nastavlja razdoblje kasnog straha daljnja 3. mjeseca, te - da je tužiteljici nakon povratka s bolničkog liječenja bila potrebna tuđa pomoć i njega 13. tjedana po 12. sati dnevno po kojem osnovu tužiteljica trpi imovinsku štetu od 2.340,00 kuna.
+
+Kako revident dijelom navoda iznesenih u okviru revizijskih razloga pogrešne primjene materijalnog prava i bitne povrede odredaba parničnog postupka osporava i pravilnost utvrđenog činjeničnog stanja, valja reći da shodno odredbi čl. 385. st. 1. ZPP-a reviziju nije dopušteno podnijeti zbog pogrešno ili nepotpuno utvrđenog činjeničnog stanja. Tako se navodi revidenta kojima osporava utvrđeno činjenično stanje nisu mogli uzeti u razmatranje.
+
+Na prethodno utvrđeno činjenično stanje pravilno je primijenjeno materijalno pravo u dijelu kojim je prema tuženiku pod 2. pobijanom presudom prihvaćen zahtjev tužiteljice. Naime tuženik pod 2. za štetu koju trpi tužiteljica u uzročnoposljedičnoj vezi s štetnim događajem odgovara po objektivnom kriteriju kao imatelj opasne stvari prema odredbi čl. 173. Zakona o obveznim odnosima ("Narodne novine" broj 53/91, 73/91, 111/93, 3/94, 7/96, 91/96, 112/99 i 88/01 - dalje: ZOO) kojeg je u ovoj pravnoj stvari primijeniti temeljem odredbe čl. 1163. st. 1. Zakona o obveznim odnosima ("Narodne novine" broj 35/05, 41/08 i 125/11) jer nije dokazao da bi za štetu bila odgovorna tužiteljica ili treća osoba (čl. 177. ZOO- a). Isto tako, okolnost da je vozilo tuženika pod 2. osigurano od odgovornosti temeljem ugovora o osiguranju od automobilske odgovornosti ne oslobađa ovog tuženika od odgovornosti za štetu, jer je tužiteljica ovlaštena tužiti kako samog imatelja (vlasnika) automobila ili osiguratelja ili oboje u kojem slučaju odgovaraju solidarno za štetu oštećenici.
+
+Cijeneći sve utvrđene okolnosti slučaja, a posebno narav ozljeda, jačinu i trajanje fizičkih bolova i pretrpljenog straha, stupanj trajnog smanjenja životne aktivnosti tužiteljice, kao i dob tužiteljice (rođena 1955.), ovaj sud ocjenjuje da je pobijanom drugostupanjskom presudom visina štete s osnova fizičkih boli (15.000,00 kn.), pretrpljenog straha (14.000,00 kn.) i duševnih bolova zbog trajnog smanjenja životne aktivnosti (21.000,00 kn.) utvrđena i dosuđena u skladu s kriterijima i mjerilima propisanim odredbom čl. 200. ZOO-a. Isto tako, pravilnom primjenom materijalnog prava, priznato je tužiteljici i pravo na naknadu imovinske štete koju trpi po osnovu potrebe za tuđom pomoći i njegom (čl. 195. st. 1. ZOO-a). Shodno izloženom nisu ostvareni razlozi za reviziju, pa je temeljem odredbe čl. 393. ZPP-a reviziju tuženika pod 2. valjalo odbiti kao neosnovanu i odlučiti kao u izreci ove presude.
+
+Zagreb, 17. svibnja 2017.
+
+Predsjednik vijeća
+
+Željko Glušić, v.r.
