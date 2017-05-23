@@ -1,0 +1,115 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 961/15-4
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Ivana Mikšića, predsjednika vijeća, dr. sc. Jadranka Juga, člana vijeća, Jasenke Žabčić, članice vijeća, Marine Paulić, članice vijeća i sutkinje izvjestiteljice i Dragana Katića, člana vijeća, u pravnoj stvari tužitelja S. S. iz I., kojeg zastupa punomoćnik B. I., odvjetnik iz V., protiv prvotuženika V. d.d. V., kojeg zastupa punomoćnik I. P., odvjetnik u V., drugotuženika Republike Hrvatske, Ministarstvo, koje zastupa Općinsko državno odvjetništvo u V., Građansko-upravni odjel i trećetuženika Agencije, Z., koju zastupa Općinsko državo odvjetništvo u V., Građansko- upravni odjel, radi isplate plaće i otpremnine, odlučujući o reviziji prvo tuženika protiv presude Županijskog suda u Vukovaru poslovni broj Gž-1032/13-5 od 20. travnja 2015., kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog suda u Vinkovcima poslovni broj P-45/08-47 od 1. ožujka 2013., u sjednici vijeća održanoj 23. svibnja 2017.
+
+r i j e š i o j e :
+
+Ukida se presuda Županijskog suda u Vukovaru poslovni broj Gž-1032/13-5 od 20. travnja 2015. i presuda Općinskog suda u Vinkovcima poslovni broj P-45/08-47 od 1. ožujka 2013., u dijelu kojim je odbijena žalba prvotuženika i potvrđena prvostupanjska presuda u odnosu na tog tuženika (točka I. izreke presude) i u tim dijelovima predmet se vraća prvostupanjskom sudu na ponovno suđenje.
+
+Obrazloženje
+
+Prvostupanjskom presudom odlučeno je:
+
+"I. Nalaže se tuženicima V. d.d. i Agenciji da solidarno isplati tužitelju 73.949,96 kn i to kako slijedi:
+
+- na ime plaće za mjesec listopad 2003. bruto iznos 3.632,23 kn sa zateznim kamatama od 1. prosinca 2003.,
+
+- na ime otkaznog roka bruto iznos 21.793,38 kn sa zateznim kamatama od 1. svibnja 2004.,
+
+- na ime otpremnine neto iznos 48.524,35 kn sa zateznim kamatama od 1. svibnja 2004. do 31. prosinca 2007. u visini od 15%, a od 1. siječnja 2008. do 30. lipnja 2011. u visini 14%, a od 1. srpnja 2011. u visini od 12%, a za slučaj promjene stope sukladno čl. 29. st. 2. Zakona o obveznim odnosima uvećanjem eskontne stope HNB koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za 5% poena od plateža,
+
+- te tužitelju priznati prava iz radnog odnosa od 1. studenoga 2003. do 31. siječnja 2004., kao i da tužitelju naknade parnični trošak u iznosu 15.275,00 kn, sve u roku 8 dana.
+
+II. S preostalim dijelom tužbenog zahtjeva tužitelj se odbija kao neosnovanim."
+
+Drugostupanjskom presudom odbijena je žalba prvo tuženika kao neosnovana te je potvrđena prvostupanjska presuda u odnosu na prvo tuženika (točka I. izreke). Nadalje, žalbe drugo i treće tuženika prihvaćene su kao osnovane te je prvostupanjska presuda u odnosu na drugo i treće tuženika preinačena na način da je u odnosu na te tuženike tužbeni zahtjev odbijen te je nalaženo tužitelju da drugo i treće tuženiku naknadi parnični trošak, i to svakome u iznosu 1.250,00 kn (točka II. izreke).
+
+Protiv drugostupanjske presude prvo tuženik je podnio reviziju pozivom na odredbu čl. 382. st. 1. toč. 2. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13 i 28/13 - dalje: ZPP), a podredno i pozivom na odredbu čl. 382. st. 2. ZPP. Predlaže da se reviziju prihvati i presude sudova u postupku koji je prethodio reviziji ukinu.
+
+Tužitelj je u odgovoru na reviziju osporio sve revizijske navode te predložio istu odbaciti, a podredno odbiti.
+
+Revizija je osnovana.
+
+U prvom redu valja reći da je u revizijskom stupnju postupka trebalo odlučiti o reviziji prvo tuženika protiv pobijanog dijela drugostupanjske presude koji se odnosi na tog tuženika.
+
+Prema odredbi čl. 382. st. 1. ZPP, stranke mogu podnijeti reviziju protiv drugostupanjske presude ako vrijednost predmeta spora pobijanog dijela presude prelazi 200.000,00 kn (toč. 1.); ako je presuda donesena u sporu o postojanju ugovora o radu, odnosno prestanku radnog odnosa ili radi utvrđenja postojanja radnog odnosa (toč. 2.); odnosno ako je drugostupanjska presuda donesena prema odredbama članka 373.a i 373.b toga Zakona (toč. 3.).
+
+Predmetni spor nije radni spor kojeg ima u vidu odredba čl. 382. st. 1. toč. 2. ZPP, niti je presuda donesena prema odredbama čl. 373.a i 373.b ZPP, pa je za dopuštenost revizije iz čl. 382. st. 1. ZPP mjerodavna vrijednost predmeta spora pobijanog dijela presude u smislu odredbe čl. 382. st. 1. toč. 1. ZPP kojom je određeno da stranke mogu podnijeti reviziju protiv drugostupanjske presude ako vrijednost predmeta spora pobijanog dijela presude prelazi 200.000,00 kn.
+
+S obzirom da u ovom slučaju vrijednost predmeta spora pobijanog dijela presude ne prelazi navedenu graničnu vrijednost dopuštenosti revizije, to revizija iz čl. 382. st. 1. ZPP nije dopuštena.
+
+Prema odredbi čl. 382. st. 2. ZPP u slučajevima u kojima je ne mogu podnijeti prema odredbi st. 1. ovoga članka, stranke mogu podnijeti reviziju protiv drugostupanjske presude ako odluka u sporu ovisi o rješenju nekoga materijalnopravnog ili postupovnopravnog pitanja važnog za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+U takvoj reviziji, u smislu čl. 382. st. 3. ZPP, stranka treba određeno naznačiti pravno pitanje zbog kojega ju je podnijela uz određeno navođenje propisa i drugih važećih izvora prava koji se na njega odnose i izložiti razloge zbog kojih smatra da je postavljeno pitanje važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+U konkretnom slučaju kao važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, revident navodi više pitanja koja se u suštini svode na sljedeća pitanja:
+
+„Je li u konkretnoj situaciji došlo do prenošenja ugovora o radu na novog poslodavca u smislu čl. 129. Zakona o radu („Narodne novine“, broj 38/95, 54/95, 65/95, 17/01, 2/01, 114/03, 142/03, i 30/04 – dalje: ZR)?
+
+Nastupa li prekid zastarijevanja u smislu čl. 388. Zakona o obveznim odnosima („Narodne novine“, broj 53/91, 73/91, 113/93, 3/94, 7/96, 112/99 i 88/01 – dalje: ZOO) podnošenjem tužbe protiv prvobitnog tuženika ili danom subjektivne preinake tužbe?“
+
+Obrazlažući važnost navedenih pitanja za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, prvotuženik se poziva na različitu postojeću praksu Županijskog suda u Vukovaru o tim pitanjima.
+
+Prvo navedeno pitanje, po ocjeni ovog suda, važno je za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Predmet ovog spora je zahtjev za isplatu na ime plaće i na ime otpremnine, te zahtjev za priznanje svih prava iz radnog odnosa od 1. studenoga 2003. do 31. siječnja 2004.
+
+Sudovi u postupku koji je prethodio reviziji su tužbeni zahtjev u odnosu na revidenta ocijenili osnovanim uz obrazloženje:
+
+- da je tužitelj bio radnik E. p. d.o.o. na P. B., osnivač koje je bio R. Č., radnik u G. P.,
+
+- da je na temelju nagodbe od 11. travnja 2003. sklopljene između Ministarstva i P. t. d.d., Ministarstvo „preuzelo zemljište i svu imovinu istog na upravljanje“,
+
+- da je fond s L. d.d. 9. rujna 2003. sklopio ugovor o zakupu P. B. kojim se zakupac L. d.d. obvezao primiti u radni odnos radnike E. p. d.o.o. zaposlene na P. B. (njih 108),
+
+- da se istim ugovorom L. d.d. obvezao tim radnicima isplatiti plaću za srpanj 2003. i ostale plaće do prestanka ugovora o radu tih radnika kod E. p. d.o.o.,
+
+- da je prvotuženik pravni slijednik L. d.d.,
+
+- da je E. p. d.o.o. tužitelju otkazao ugovor o radu s ponudom izmijenjenog ugovora, koju ponudu tužitelj nije prihvatio te mu je 1. studenoga 2003. prestao ugovor o radu kod E. p. d.o.o.,
+
+- da se u konkretnoj situaciji radi o prijenosima ugovora na novog poslodavca, pa da je na temelju odredbe čl. 129. ZR prvotuženik u obvezi isplatiti tužitelju zaostalu plaću i otpremninu.
+
+Ocjenjujući prigovor zastare sudovi polaze od zaključka da u odnosu na potraživanje tužitelja na ime plaće za listopad 2003. i za isplatu otpremnine zastara nije nastupila, jer je tužba u ovom predmetu podnesena 27. listopada 2006. protiv prvotno naznačenog tuženika – P. L.
+
+Prema odredbi čl. 129. ZR ako se statusnom promjenom ili pravnim poslom na novog poslodavca prenese poduzeće ili dio poduzeća (pogon), na novog poslodavca prenose se i svi ugovori o radu radnika koji rade u poduzeću ili dijelu poduzeća koje je predmet prenošenja (st. 1.); radnik čiji je ugovor o radu prenesen na način iz st. 1. toga članka, zadržava u svezi s otkazom, otkaznim rokovima, otpremninom ili drugim pitanjima iz radnog odnosa sva prava koja je stekao do dana prijenosa ugovora o radu (st. 2.); poslodavac na kojeg se prenose ugovori o radu na način propisan st. 1. toga članka preuzima s danom prenošenja, u neizmijenjenom obliku i opsegu, sva prava i obveze iz prenesenog ugovora o radu (st. 3.).
+
+Iz stanja spisa ne proizlazi da je kod poslodavca tužitelja E. p. d.o.o. izvršena statusna promjena, a niti da bi E. p. d.o.o. bilo s kojim novim poslodavcem, pa ni s prednikom revidenta sklopio neki pravni posao kojim bi na revidenta bila prenesena P. B. kao dio poduzeća.
+
+Pogrešno je shvaćanje sudova u postupku koji je prethodio reviziji da nagodba sklopljena između Ministarstva i P. t. d.d., kad bi potonji i bio poslodavac tužitelja u vrijeme sklapanja nagodbe (a što nije bio), predstavlja pravni posao kojeg ima u vidu odredba čl. 129. ZR.
+
+Prenošenjem poduzeća ili dijela poduzeća na novog poslodavca podrazumijeva da se osoba na koju se imovina prenosi bavi gospodarskom djelatnošću i da je svrha toga prijenosa nastavljanje te djelatnosti. Samo otuđenje imovine poslodavca, bez volje ugovornih strana da se imovina kao gospodarska cjelina prenese na stjecatelja kao novog poslodavca, ne predstavlja pravni posao iz čl. 129. ZR. To stoga što pri ocjeni je li došlo do prijenosa čl. 129. ZR treba uzeti sve činjenice koje karakteriziraju transakciju odnosno treba njegova aktivnost biti faktično nastavljena ili preuzeta od novog poslodavca s tim ili sličnim aktivnostima (tako i sud Europske unije, predmet Spijkers, C-24/85).
+
+U konkretnom slučaju prijenos imovine P. t. d.d. na Republiku Hrvatsku izvršen je radi namirenja dospjelih poreznih obveza toga društva, te prijenos imovine na Republiku Hrvatsku nije na nju izvršen kao na novog poslodavca radi obavljanja gospodarske djelatnosti.
+
+Stoga po ocjeni ovog suda u konkretnoj situaciji nije došlo do prenošenja ugovora na novog poslodavca u smislu čl. 129. ZR, te za prednika tuženika nisu nastale obveze koje proizlaze iz navedene zakonske odredbe.
+
+Spisu ne prileži ugovor o zakupu od 9. rujna 2003. sklopljen između fonda i prednika tuženika.
+
+Međutim, iz obrazloženja presuda sudova u postupku koji je prethodio reviziji proizlazilo bi da je prvotuženik preuzeo obvezu isplate plaće određenim radnicima P. t. d.d. (radnicima zaposlenim na P. B.) koja bi im pripadala do prestanka ugovora o radu kod P. t. d.d.. te obvezu sklapanja ugovora o radu s tim radnicima, iz čega bi se moglo zaključiti da je u tom dijelu, u smislu odredbe čl. 149. ZOO sklopljen ugovor u korist trećih osoba.
+
+Zbog pogrešnog pravnog pristupa sudovi u postupku koji je prethodio reviziji nisu raspravili postojanje i opseg obveze prvotuženika u smislu navedene odredbe ZOO, pa je činjenično stanje bitno za pravilnu primjenu materijalnog prava ostalo nepotpuno utvrđeno, zbog čega nema mjesta preinaci presude.
+
+Slijedom iznesenog valjalo je na temelju odredbe čl. 395. st. 2. ZPP presude sudova u postupku koji je prethodio reviziji u odnosu na prvotuženika ukinuti i predmet vratiti prvostupanjskom sudu na ponovno suđenje.
+
+Prema shvaćanju ovog suda, izraženom u većem broju odluka (npr. Rev-2031/01, Rev-117/05 i dr.), osoba koja stupa u parnicu umjesto ranijeg tuženika (čl. 192. st. 4. ZPP), kao i osoba na koju se tužba proširuje (čl. 196. st. 4. ZPP) mora primiti parnicu u onom stanju u kojem se ona nalazila kada je ona u nju stupila.
+
+Stoga je za ocjenu istaknutog prigovora zastare, kao dan kojim se u smislu čl. 388. ZOO prekida zastarijevanje mjerodavan dan podnošenja tužbe protiv prvobitnog tuženika (konkretno: 27. listopada 2006.), a ne dan predaje podneska kojim je tužba subjektivno preinačena (konkretno 23. studenoga 2010.).
+
+S obzirom da pravno shvaćanje sudova u postupku koji je prethodio reviziji nije nepodudarno s navedenim shvaćanjem ovog suda, to drugo postavljeno pitanje, osim što je nakon što su presude sudova u postupku koji je prethodio reviziji u odnosu na revidenta ukinute u cijelosti postalo bespredmetno, nije ni važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni.
+
+Zagreb, 23. svibnja 2017.
+
+Predsjednik vijeća:
+
+Ivan Mikšić, v.r.
