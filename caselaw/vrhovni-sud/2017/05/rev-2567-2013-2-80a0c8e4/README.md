@@ -1,0 +1,12 @@
+# Rev-2567/2013-2, Vrhovni sud Republike Hrvatske, 30.5.2017.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=80a0c8e4-febb-4440-bfc8-d2b6cc6c7168
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2017-05-30
+- Publication date on source: 2018-02-26
+- ECLI: ECLI:HR:VSRH:2017:2250
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
