@@ -1,0 +1,1 @@
+Gž-634/2017-2, Županijski sud u Zadru, 20.6.2017.
