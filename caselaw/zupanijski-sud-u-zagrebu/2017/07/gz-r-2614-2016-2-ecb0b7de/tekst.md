@@ -1,0 +1,55 @@
+Poslovni broj: 11 Gž R-2614/16-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zagrebu kao sud drugog stupnja, u vijeću sastavljenom od sudaca toga suda Antoneta Valentić kao predsjednika vijeća, Dubravke Migotti Gajski kao suca izvjestitelja i Vlatke Fresl Tomašević kao članova vijeća, u pravnoj stvari tužitelja D. P. iz Z., zastupanog po punomoćnici J. L.-F., odvjetnici u Z., protiv tuženika S.u Z., F.e. i r., Z., zastupanog po punomoćniku M. R. i N. G. R., odvjetnicima u Odvjetničkom društvu R.&p. j.t.d. u Z., radi utvrđenja nedopuštenog otkaza, vraćanja na rad te isplate, odlučujući o žalbi tuženika protiv presude Općinskog radnog suda u Zagrebu poslovni broj Pr-141/16-175 od 30. studenog 2016., u sjednici vijeća održanoj 4. srpnja 2017. godine,
+
+p r e s u d i o j e
+
+I. Odbija se žalba tuženika kao neosnovana i potvrđuje presuda Općinskog radnog suda u Zagrebu poslovni broj Pr-141/16-175 od 30. studenog 2016. u točki I. i III. izreke.
+
+II. Odbija se zahtjev tužitelja za plaćanje troškova odgovora na žalbu kao neosnovan.
+
+Obrazloženje
+
+Prvostupanjskom presudom otkaz ugovora o radu kojeg je tuženik dao tužitelju utvrđen je nezakonitim i nedopuštenim, da radni odnos tužitelja kod tuženika nije prestao i tuženiku je naloženo vratiti tužitelja na rad na radno mjesto "voditelj laboratorija u Z.za e. s. i o.i. namještenik II. vrste zvanja" (točka I. izreke); odbijen je zahtjev tužitelja na isplatu iznosa od 374.331,91 kn s pripadajućim zateznim kamatama sve kako je pobliže navedeno u izreci presude te zahtjev za plaćanje troškova postupka u iznosu od 64.070,00 kn (točka II. izreke). Ujedno je i tuženiku naloženo tužitelju platiti s osnove troškova postupka iznos od 37.750,00 kn (točka III. izreke).
+
+Protiv presude, u točki I. i točki III. izreke, žalbu je izjavio tuženik zbog bitne povrede odredaba parničnog postupka i pogrešne primjene materijalnog prava. Predlaže preinačenje pobijane presude prema navodima žalbe.
+
+U odgovoru na žalbu tuženika tužitelj osporava navode žalbe, predlaže žalbu odbiti kao neosnovanu uz plaćanje troškova odgovora na žalbu.
+
+Žalba je neosnovana.
+
+Predmet spora zahtjev je na utvrđenje nezakonite i nedopuštene odluke o izvanrednom otkazu ugovora o radu kojeg je tuženik tužitelju dao 14. rujna 2000., da tužitelju nije prestao radni odnos kod tuženika te zahtjev za vraćanje na rad i za isplatu naknade plaće za vrijeme nezakonitog otkaza.
+
+Nakon što su odlukom Vrhovnog suda Republike Hrvatske poslovni broj Revr- 866/09-2 od 10. prosinca 2013. ukinute u ovom postupku ranije donesene prvostupanjska i drugostupanjska presuda, te ponovo odlukom ovog suda poslovni broj Gž R-1663/15-2 od 8. prosinca 2015., zbog počinjenja bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. Zakona o parničnom postupku ("Narodne novine" broj: 53/91, 91/9, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/09, 123/08, 57/11, 148/11, 25/13 i 89/14 – dalje: ZPP) ukinuta prvostupanjska odluka Pr-234/14 od 22. travnja 2015., u ponovljenom postupku prvostupanjski sud donio je pobijanu odluku kojom je tužitelju pružio zaštitu njegovih prava utvrđenjem odluke o otkazu ugovora nedopuštenom. Naime, iako je utvrdio neosnovanim prigovor tužitelja o prekluziji prava tuženika jer da je on kao poslodavac pobijanu odluku o otkazu donio u roku iz čl. 107. st. 2. Zakona o radu ("Narodne novine", broj: 38/95, 54/95 i 65/96, dalje: ZR) te utvrdio i da je postupak otkazivanja bio zakonit jer se poslodavac prethodno savjetovao sa sindikalnom podružnicom F.e. i r., obzirom na utvrđenja da tuženik u ovom postupku nije dokazao da je tužitelj počinio upravo onu tešku povredu koja se njemu u odluci o otkazu stavlja na teret, odnosno nije dokazao da bi tužitelj obavljajući poslove za Veleposlanstvo SAD u Zagrebu neovlašteno u ime tuženika izdavao i potpisivao račune s memorandumom i pečatom tuženika, zaključio je da nisu postojali opravdani razlozi za izvanredni otkaz, sud prvog stupnja prihvatio je zahtjev tužitelja i njemu pružio zaštitu utvrđenjem otkaza nedopuštenog i da radni odnos tužitelja kod tuženika nije prestao te prihvatio i osnovanim zahtjev za vraćanje na rad. Utvrdivši da je tijekom postupka tužitelju isplaćena naknada plaće koju nije primao za vrijeme nezakonitog otkaza, postupajući u okviru postavljenog zahtjeva tužitelja, sud prvog stupnja odbio je kao neosnovan njegov zahtjev za isplatu te naknade.
+
+Suprotno tvrdnji žalitelja, razlozi pobijane presude o odlučnim činjenicama, posebno u odnosu na radnju koja se tužitelju kao teška povreda obveza iz radnog odnosa stavlja na teret, jasni su i dostatni, nisu međusobno proturječni niti su u suprotnosti sa sadržajem spisa, tako ni u dijelu ocjene iskaza svjedoka S. T. i N. D. i ona nema nedostataka zbog kojih se ne može ispitati te postupanjem suda nije počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. toč. 11. ZPP na koju žalitelj određeno ukazuje.
+
+Izvedene dokaze, tako i iskaze svjedoka, S. T. i N. D., prije Predstojnika Zavoda, sadašnjeg dekana i tadašnjeg prodekana za poslovanje te svjedoka S. K., tadašnjeg dekana na F.e. i r., sud prvog stupnja cijenio je na način određen čl. 8. ZPP. Za ocjenu izvedenih dokaza, tako i ovih, posebno u odnosu na njihovu (ne)vjerodostojnost, sud prvog stupnja dao je jasne, dostatne i logične razloge koje kao takve prihvaća i ovaj sud. Navedene iskaze, suprotno tvrdnji žalitelja, sud prvo stupnja cijenio je analizirajući njihov sadržaj kako u ovom postupku tako i u kaznenom postupku te u kontekstu svih ostalih izvedenih dokaza pri tome pravilno cijeneći potrebu ocjene kao odlučne činjenice, radnje koja se u odluci o otkazu tužitelju stavlja na teret, a vezano za obavljanje poslova, određenih popravaka sustava, za Veleposlanstvo SAD u Republici Hrvatskoj.
+
+Obzirom na utvrđenje temeljeno posebno na utvrđenju iz grafološkog vještačenja potpisa na spornim računima iz kojeg proizlazi da tužitelj te račune nije potpisivao, kao i temeljem ocjene iskaza navedenih svjedoka S. T., S. K. i N. D. na okolnost neovlaštenog izdavanja računa i da je S. T. kao Predstojnika Zavoda imao saznanja da je tužitelj sporne poslove obavljao za veleposlanstvo, da je N. D., koji, kako je bilo i uobičajeno za vanjske suradnike, nesporno potpisao narudžbenicu za sporni posao što je bilo uobičajeno za takva postupanja i u odnosu na druge zaposlenike, čime da je dao odobrenje za obavljanje ovih poslova, a cijeneći navedene okolnosti posebno u kontekstu činjenice da po ovlaštenim osobama nije postojala zabrana takvog postupanja, odnosno da se navedeni poslovi tako i obavljaju, sud prvog stupnja zaključio je da tuženik u ovom postupku nije dokazao pisanje navedenih računa po tužitelju i neovlašteno izdavanje istih kako se to njemu u odluci o otkazu stavlja na teret, odnosno da nije dokazao postojanje opravdanih razloga za svoju odluku o izvanrednom otkazu ugovora o radu.
+
+U odnosu na iskaz, odnosno tvrdnju S. K. da je tužitelj indirektno priznao obavljanje navedenih poslova, odnosno počinjenje radnji koje mu se stavljaju na teret, sud prvog stupnja taj iskaz cijenio je u kontekstu činjenice da tužitelj i ne osporava obavljanje poslova ali osporava počinjenje radnji koje se njemu stavljaju na teret te zaključio da svjedok S. K. samo interpretira navode tužitelja u ovom postupku kao svjedok ali da se ne radi o priznanju krivnje na način kako to on interpretira, a koja je interpretacija i suprotna nalazu iz grafološkog vještačenja, da tužitelj navedene račune nije potpisivao.
+
+Navedena utvrđenja i zaključke prvostupanjskog suda u cijelosti prihvaća i ovaj sud. Suprotno tvrdnji žalitelja, prvostupanjski sud postupio je upravo po uputi Vrhovnog suda Republike Hrvatske, kao i ovog suda u ranijoj odluci te analizirao pojedinačno svaki od spornih iskaza svjedoka koji su u to sporno vrijeme svaki na neki način bili upoznati s obavljanjem poslova tužitelja honorarno za Veleposlanstvo SAD u Republici Hrvatskoj.
+
+Žalitelj, posebno ukazujući da je tužitelj obavljao posao bez posebnog odobrenja i naplatu vršio izvan uobičajenog postupanja preko računa, koji da mu posao i način naplate nije bio odobren, a kojima zapravo samo ponavlja navode koji su tijekom postupka kako vezano za nepotpisivanje spornih računa na memorandumu tuženika po tužitelju tako i vezano za vršenje isplate, po prvostupanjskom sudu pravilno kao neosnovani otklonjeni, ne dovodi u sumnju ranija utvrđenja i zaključke prvostupanjskog suda kako je navedeno. Očito je da se radilo o situaciji gdje su odgovorne osobe, kako u Zavodu, tako i dekan ili prodekan, znali o kakvom se obavljanju poslova radi te tužitelj nesporno zabranu takvog obavljanja poslova nije imao. Naprotiv, obzirom na potpisanu narudžbenicu po N. D., prodekanu za poslovanje u to vrijeme, prihvaćalo se takvo njegovo postupanje. Okolnost da za obavljanje spornog posla nije postojalo posebno odobrenje, ali ni zabrana postupanja tužitelja, u ovom konkretnom slučaju u kontekstu utvrđenih opisanih okolnosti, ne dovodi u sumnju pravilan zaključak prvostupanjskog suda da nije dokazana tvrdnja tuženika o teškoj povredi obveze iz radnog odnosa, odnosno opravdani razlog za izvanredni otkaz ugovora o radu.
+
+U ponovljenom postupku sud prvog stupnja cijenio je i sadržaj dopisa tuženika (list 104 spisa) te i tom dijelu u cijelosti postupio prema ranijoj uputi ovog suda, odnosno uputi Vrhovnog suda Republike Hrvatske. Neosnovano stoga i u tom dijelu žalitelj ukazuje na počinjenje bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. ZPP u vezi s odredbom čl. 377. ZPP.
+
+Slijedom navedenog, kako tužitelj tijekom postupka nije dokazao počinjenje teške povrede radne obveze po tužitelju te nije dokazao opravdanost otkaza koji je tužitelju dat 14. rujna 2000. godine, pravilno je sud prvog stupnja primijenio materijalno pravo iz čl. 107. st. 1. ZR kada je kao osnovan prihvatio zahtjev tužitelja na utvrđenje navedene odluke nezakonite i nedopuštene, zahtjev na utvrđenje da njemu radni odnos kod tuženika nije prestao i za vraćanjem tužitelja na rad na radno mjesto na kojem je bio zaposlen prije nezakonitog otkazivanja.
+
+Postupanjem suda prvog stupnja nisu počinjene ni druge bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. ZPP na koje ovaj sud pazi po službenoj dužnosti (čl. 365. st. 2. ZPP) te je u ovom pobijanom dijelu, u točki I. i III. izreke, temeljem odredbe čl. 368. st. 1. ZPP, valjalo žalbu tuženika odbiti kao neosnovanu i potvrditi prvostupanjsku presudu.
+
+I odluka o troškovima postupka pravilna je i zakonita kako obzirom na osnovu (čl. 154. st. 3. ZPP, iako se očitom pogreškom u pisanju, koja se u svako doba po čl. 432. ZPP može ispraviti, prvostupanjski sud pozvao na odredbu čl. 154. st. 1. ZPP jer je iz razloga presude jasno da je imao u vidu upravo navedenu odredbu), tako i obzirom na osnovu (čl. 155. st. 1. ZPP) troškova kako su odmjereni.
+
+Zahtjev tužitelja za plaćanje troškova odgovora na žalbu kao neosnovan je odbijen jer navedena postupovna radnja nije bila potrebna (čl. 166. st. 1. ZPP u vezi s odredbom čl. 155. st. 1. ZPP).
+
+U Zagrebu 4. srpnja 2017.
+
+Predsjednica vijeća:
+
+Antoneta Valentić
