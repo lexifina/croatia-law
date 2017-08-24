@@ -1,0 +1,11 @@
+# Gž R-972/2016-2, Županijski sud u Splitu, 24.8.2017.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=440c701e-19b6-45ac-b70c-7de1b797eac0
+- Court: Županijski sud u Splitu
+- Decision date: 2017-08-24
+- Publication date on source: 2021-10-19
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
