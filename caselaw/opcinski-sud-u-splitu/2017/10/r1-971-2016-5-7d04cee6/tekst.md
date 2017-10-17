@@ -1,0 +1,51 @@
+R 1-971/16
+
+REPUBLIKA HRVATSKA
+
+OPĆINSKI SUD U SPLITU
+
+R J E Š E N J E
+
+Općinski sud u Splitu, po sucu Bošku Jurčeviću, u izvanparničnoj pravnoj stvari predlagatelja M. R. iz S., zast. po pun. Z. R. iz S., a ovaj po pun. D. T. odvj. u S., protiv predloženika K. M. d.o.o. S., OIB:… zast. po pun. A. B. odvj. u S., radi ukidanja potvrde pravomoćnosti i ovršnosti javnog bilježnika na javnobilježničkom aktu, dana 17. listopada 2017.g. r i j e š i o j e :
+
+I Odbija se prijedlog predlagatelja, a koji glasi:
+
+"Ukida se potvrda pravomoćnosti i ovršnosti na Rješenju o ovrsi T. K.-M., javnog bilježnika u S. br. OVRV-843/16 od 29. travnja 2016.g."
+
+II Odbijaju se zahtjevi predlagatelja i predloženika za naknadu troška postupka.
+
+Obrazloženje
+
+Dana 13. listopada 2016.g. zaprimljen je prijedlog predlagatelja protiv predloženika radi ukidanja potvrde pravomoćnosti i ovršnosti Rješenja o ovrsi br. OVRV-843/16 od 29. travnja 2016.g. donesenog od javnog bilježnika T. K. M. u S..
+
+U prijedlogu je navedeno da je temeljem prijedloga za ovrhu na temelju vjerodostojne isprave javni bilježnik T. K. M. u S. donio Rješenje o ovrsi br. Ovrv-843/16 od 29. travnja 2016.g. kojim je naloženo ovršeniku, a ovdje predlagatelju da u roku od 8 dana od dana dostave tog rješenja namiri novčanu tražbinu ovrhovoditelju u iznosu od 327.932,68 kn zajedno sa zateznom kamatom koja na iznos od 146.030,18 kn teče od 11. ožujka 2016.g., te na iznos od 181.902,50 kn sa dospjećem od 11. travnja 2016.g. troškom ovršnog postupka zajedno sa zateznim kamatama koje teku od dana donošenja rješenja o ovrsi, pa do isplate, a da u slučaju nepodmirenja tražbine naknadi ovrhovoditelju i predvidive troškove ovršnog postupka sa zateznom kamatom koje teku od pravomoćnosti i ovršnosti pobijanog rješenja. Ovršenik da nikada nije zaprimio pobijano rješenje, te da je za isto doznao tek nakon što je primijetio da su mu na bankovnom računu blokirana određena novčana sredstva, pa je zatražio podatke o primatelju i razlozima prijenosa tih sredstava s njegovog bankovnog računa. Banka da je ovršenika obavijestila da su određena sredstva blokirana u korist ovrhovoditelja, a ovdje predloženika i to na temelju rješenja kojeg je pod gornjim poslovnim brojem donio navedeni javni bilježnik. Naime, isto je poslano na adresu K. S., iako je u podnesenom prijedlogu za ovrhu naznačena adresa S, a na kojoj prijavljeno prebivalište ima sin ovršenika Z. R. koji je ujedno i njegov punomoćnik. Upravo zbog toga da je ovrhovoditelj u prijedlogu za ovrhu naveo adresu njegovog punomoćnika budući mu je bilo poznato kako isti ne prebiva na adresi K. S.. To da je razvidno iz dokumentacije i isprava koje su dostavljene uz prijedlog za ovrhu i to Situacija broj 04-10/12/15, Situacija broj 05-10/12/15, te Ugovor broj 20/10/15-MR-KM od 12. listopada 2015.g. Iz citiranih isprava da proizlazi kako su se ovrhovoditelj i ovršenik sporazumijeli oko adrese ovršenika jer je i u ugovoru kojim je definiran njihov poslovni odnos, a isto tako i u Situacijama je naznačena adresa S., a ne ona na koju je javni bilježnik poslao pobijano rješenje. Nadalje, da je razvidno kako je naslovni javni bilježnik uvidom u dokumentaciju koja je dostavljena uz prijedlog za ovrhu mogao zaključiti da je adresa ovršenika S., jer bi inače ovrhovoditelj adresu u prijedlogu za ovrhu označio s K. S.. Ovršenik da je pomorac, te je vrlo često izvan zemlje, pa i u vrijeme dostave pobijanog rješenja nije bio u Republici Hrvatskoj. Iz pomorske knjižice da proizlazi kako se ovršenik ukrcao na brod 22. travnja 2016.g., dok je dolazak u RH, Lučka kapetanija svojim pečatom, potvrdila dana 11. kolovoza 2016.g. Nadalje, da iz dokumentacije iz spisa proizlazi kako je dostava vršena u svibnju i lipnju 2016.g., te da je jasno kako ovršenik nije mogao preuzeti pismeno na adresi K. S.. Stoga, kada je već iz samog prijedloga za ovrhu naznačena adresa različita od one evidentirane u MUP-u, kada je u dokumentaciji temeljem koje je doneseno pobijano Rješenje kao adresa naznačena druga adresa, i to punomoćnika ovršenika, tada je posve jasno da se radi o adresi koju je zakonodavac predvidio u ovakvim slučajevima, a posebno imajući u vidu kako je ovršenik u vrijeme pokušane dostave radi izvan RH i na prijavljenoj adresi nije bilo nikoga tko bi mogao preuzeti pismeno. Nadalje, da je predmetni spis kod javnog bilježnika preuzeo punomoćnik Z. R. i to temeljem punomoći kojom ovršenika zastupa u svezi poslovnog odnosa s ovrhovoditeljem što dodatno ukazuje na okolnost da je dostava morala biti izvršena na adresu naznačenu u prijedlogu za ovrhu. No, u svakom slučaju ovršenik da nije bio u RH u vrijeme vršenja obiju dostava, a što je razvidno iz dostavljene Pomorske knjižice. Ne podnošenjem prigovora od strane ovršenika, pobijano rješenje je postalo pravomoćno, pa je ovrhovoditelj temeljem pravomoćnog pobijanog rješenja podnio financijskoj agenciji zahtjev za izravnom naplatom na račune ovršenika, pa je ukupno stanje blokade na dan 1. rujna 2016.g. iznos od 353.431,99 kn. Međutim, prijedlog za ovrhu da nije uredan, a niti osnovan, te je naslovni javni bilježnik sukladno čl. 281. st. 2. Ovršnog zakona predmet morao proslijediti nadležnom sudu, to stoga što dokumentacija temeljem koje je podnesen prijedlog za ovrhu nije vjerodostojna isprava u smislu čl. 31. Ovršnog zakona. Također da sadržaj dokumentacije nije u skladu sa sadržajem prijedloga za ovrhu temeljem kojeg je doneseno pobijano rješenje. Također da je u prijedlogu za ovrhu zatražen znatno veći iznos od onog koji je naveden u ispravama kao iznos koji bi ovršenik prema toj ispravi bio u obvezi podmiriti ovrhovoditelja. Naime, pobijanim rješenjem da je usvojen prijedlog za ovrhu kojim ovršenik mora podmiriti iznos veći za čak 159.830,35 kn nego li bi to proizlazilo iz dokumentacije koja je dostavljena uz taj prijedlog. Također da ovršenik ne duguje ovrhovoditelju iznos od 132.230,00 kn i iznos od 35.872,33 kn, a kako bi to proizlazilo iz Situacija koje su dostavljene uz prijedlog za ovrhu. Naime, unatoč plaćanjima usluge ovrhovoditelj da nije uredno izvršavao svoje obveze određene Ugovorom o izvođenju radova, radi čega je ovršenik raskinuo spomenuti Ugovor. Navedeno je kako se odnos ovrhovoditelja i ovršenika ne može rješavati u ovršnom postupku, te da je ovršenik imao interes podnijeti prigovor protiv pobijanog rješenja u tom bi slučaju nadležni sud stavio isto izvan snage i proveo redovne postupke. Stoga da je nepravilnom dostavom ovršenik grubo oštećen, te mu je neosnovano blokiran račun za iznos od preko 350.000,00 kn, pa je stoga predloženo da sud donese rješenje kojim će ukinuti potvrdu pravomoćnosti i ovršnosti na rješenju o ovrsi javnog bilježnika T. K. M. iz S. br. Ovrv-843/16 od 29. travnja 2016.g.
+
+U odgovoru na prijedlog predloženik je naveo kako se protivi svim navodima iz prijedloga ističući da je predlagatelj promašio smisao ovog postupka u dijelu gdje ozbiljno ulazi u meritum spora i raspravlja o osnovanosti i visini potraživanja ovrhovoditelja tj. protustranke u ovom postupku. U dijelu gdje predlagatelj navodi o nezakonitoj dostavi rješenja o ovrsi, isti navodi kako su neosnovani i nisu na zakonu utemeljeni. Naime, javni bilježnik da je dva puta pokušao izvršiti dostavu kako mu Zakon i nalaže, dakle na prebivališnu adresu predlagatelja i to baš pozivom na odredbu čl. 8. Ovršnog zakona. Javni bilježnik sukladno zakonu uopće ne ulazi u to koja je adresa označena na ovršnom prijedlogu, već prilikom dostave postupa sukladno cit. odredbi Ovršnog zakona, te dostavu vrši na prijavljenoj prebivališnoj adresi koju u slučaju neuspjeha ponavlja dva puta. Upravo da je to bio slučaj u predmetnoj pravnoj stvari. Nadalje, da predlagatelj nije ispoštovao odredbe Zakona o prebivalištu, posebno one propisane čl. 14. Zakona o prebivalištu u kojem stoji da je svaki pojedinac dužan u zbirci podataka o prebivalištu i boravištu kojeg vodi MUP, evidentirati podatak o adresi za dostavu u sudskim postupcima, a koji podatak za predlagatelja nije evidentiran. Dakle, razvidno je da nije bilo postupkovnih pogrešaka prilikom dostave rješenja o ovrsi, pa tako ni osnove za ukidanjem klauzule pravomoćnosti i ovršnosti istog, pa se predlaže ovom sudu odbiti predlagatelja s njegovim zahtjevom.
+
+Punomoćnik predlagatelja je naveo kako Ovršni zakon predviđa i iznimke kod odredbi da se pismena dostavljaju isključivo na adresu prebivališta koja je navedena u podacima MUP-a, pa već iz te Odredbe proizlazi da se pismena mogu dostaviti i na drugu adresu, te da je očito iz cjelokupne dokazne građe da i predloženiku nije bilo sporno da predlagatelj ima drugu adresu za dostavljanje ne samo pismena, nego i za međusobnu korespondenciju. Također da predlagatelj u vrijeme kada mu je pokušana dostava uopće nije bio u RH, što znači da nije bio u mogućnosti primiti pismeno na adresi na koju je pismeno poslao javni bilježnik.
+
+Prijedlog predlagatelja nije osnovan.
+
+Tijekom postupka sud je izveo dokaz pregledom spisa javnog bilježnika T. K. M. iz S. br. O.-843/16 i rješenja o ovrsi na temelju vjerodostojne isprave br. Ovrv-843/16 od 29. travnja 2016.g., a koje je postalo pravomoćno i ovršno dana 3. kolovoza 2016.g.
+
+Pregledom gore navedenog spisa utvrđeno je da je javni bilježnik dva puta pokušao izvršiti dostavu na prebivališnu adresu predlagatelja sukladno čl. 8. Ovršnog zakona.
+
+S obzirom na prethodno utvrđeno i navedeno, ovaj sud smatra kako su se u konkretnom slučaju ispunili zakonski uvjeti za izdavanje potvrde pravomoćnosti i ovršnosti rješenja o ovrsi br. Ovrv-843/16 od 29. travnja 2016.g. donesenog po javnom bilježniku T. K. M. iz S.. Stoga je temeljem čl. 36. st. 6. Ovršnog zakona, (NN 55/16) odlučeno kao u izreci ovog rješenja.
+
+Sud je odbio zahtjev predlagatelja i predloženika za naknadom troška postupka s obzirom da se u izvanparničnom postupku priznaju samo efektivni troškovi (trošak očevida, vještačenja i sl.), a sukladno pravnom Pravilu iz paragrafa 20 VP-a, pa je i odlučeno kao pod točkom II izreke rješenja.
+
+U Splitu, 17. listopada 2017.g.
+
+S u d a c
+
+Boško Jurčević ,v.r.
+
+PRAVNA POUKA: Protiv ovog rješenja dopuštena je žalba na Županijski sud u Splitu, preko ovog suda, u roku od 15 dana od dana dostave, u 3 primjerka.
+
+Dna:
+
+- predlagatelju po pun.
+
+- predloženiku po pun.
+
+- u spis
