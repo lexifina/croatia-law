@@ -1,0 +1,1 @@
+Rev-587/2012-3, Vrhovni sud Republike Hrvatske, 14.11.2017.
