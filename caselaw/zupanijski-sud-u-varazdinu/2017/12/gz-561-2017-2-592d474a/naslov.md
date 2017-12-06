@@ -1,0 +1,1 @@
+Gž-561/2017-2, Županijski sud u Varaždinu, 6.12.2017.
