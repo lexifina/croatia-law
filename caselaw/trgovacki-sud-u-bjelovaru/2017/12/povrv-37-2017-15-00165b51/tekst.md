@@ -1,0 +1,67 @@
+Republika Hrvatska
+
+Trgovački sud u Bjelovaru
+
+Bjelovar, Šet. dr. Ivše Lebovića 42
+
+Poslovni broj: 2 Povrv-37/2017-15
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Trgovački sud u Bjelovaru, po sucu Tomislavu Mrazoviću, kao sucu pojedincu, na prijedlog sudskog savjetnika Miroslava Lovrekovića, u pravnoj stvari tužitelja B.P. d.o.o. N., OIB …, koga zastupa punomoćnik Z.B., odvjetnik u Z., protiv tuženika S. K. iz R., OIB …, ranije vl. obrta B., koga zastupa punomoćnik M.B., odvjetnik u Đ., radi … kuna, nakon zaključene glavne i javne rasprave dana 20. prosinca 2017. godine, u nazočnosti punomoćnika tužitelja i zamjenika punomoćnika tuženika, 20. prosinca 2017.
+
+p r e s u d i o j e
+
+1. Održava se na snazi platni nalog sadržan u rješenju o ovrsi J.B. N.K. iz P. poslovni broj Ovrv-65/09 od 18. veljače 2009. godine kojim se nalaže tuženiku S.K. iz R., OIB …, ranije vl. obrta B., da plati tužitelju B.P. d.o.o. N., OIB …, iznos od …. kuna zajedno sa zakonskom zateznom kamatom od 19. ožujka 2008. godine prema stopi koja se određuje za svako polugodište, uvećanjem iz eskontne stope Narodne banke Hrvatske koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za osam postotnih poena tekućom do 31. srpnja 2015. godine, a od 1. kolovoza 2015. godine pa do isplate prema stopi koja se određuje za svako polugodište, uvećanjem prosječne kamatne stope na stanje kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za pet postotnih poena, kao i da mu naknadi troškove ovršnog postupka u iznosu od … kuna zajedno sa zakonskom zateznom kamatom tekućom od 18. veljače 2009. godine prema stopi koja se određuje za svako polugodište, uvećanjem iz eskontne stope Narodne banke Hrvatske koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena do 31. srpnja 2015. godine, a od 1. kolovoza 2015. godine pa do isplate prema stopi koja se određuje za svako polugodište, uvećanjem prosječne kamatne stope na stanje kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena, a sve u roku od 8 dana.
+
+2. Tuženik je dužan tužitelju naknaditi parnični trošak u iznosu od 6.870,00 kuna, u roku od 8 dana.
+
+Obrazloženje
+
+Tužitelj kao ovrhovoditelj je protiv tuženika kao ovršenika javnom bilježniku podnio prijedlog za ovrhu na temelju vjerodostojne isprave. U prijedlogu navodi da mu je tuženik dužan platiti na temelju vjerodostojne isprave kartice konta iznos od 27.540,05 kuna, zajedno sa pripadajućom zakonskom zateznom kamatom i troškovima postupka na ime isporučene robe.
+
+J.B. N.K. iz P., je po prijedlogu donijela rješenje o ovrsi na temelju vjerodostojne isprave poslovni broj Ovrv-65/09 od 18. veljače 2009. godine.
+
+Protiv navedenog rješenja tuženik je pravovremeno uložio prigovor kojim pobija predmetno rješenje o ovrsi u cijelosti, te navodi da prema evidenciji tuženika dugovanje prema tužitelju u ovom iznosu ne postoji. Ističe da je tuženik 25. rujna 2007. godine avansno uplatio za plin iznos od 16.000,00 kuna, odnosno po zaključenju ugovora o dugoročnoj poslovnoj suradnji na operativnom programu jagoda sa „D.“ PUBZ iz O., po kojem je tuženik bio u obvezi avansno uplatiti plin tužitelju. Također ističe da je tek 24. veljače 2009. godine dobio na uvid Krovni ugovor o najmu spremnika i isporuci plina za operativni program jagoda koji su zaključili tužitelj i „.“ PUBZ iz O., te se tim ugovorom organizator obvezao plaćati plin tužitelju, a na temelju otpremnica plina potpisanih od strane krajnjih korisnika. Prema navedenom ugovoru korisnici o operativnom programu jagoda nemaju obvezu plaćanja plina tužitelju, već je to dužna „D.“ PUBZ iz O. Ističe prigovor promašene pasivne legitimacije jer tuženik nije bio u nikakvom ugovornom odnosu sa tužiteljem, koje eventualna potraživanja po tom osnovu može potraživati od „D.“ PUBZ iz O.
+
+U nastavku postupka, u podnesku od 3. svibnja 2017. godine tužitelj navodi da iz prigovora tuženika proizlazi da isti ne osporava poslovni odnos između tužitelja i tuženog. Tužitelj ne spori da je sa PUBZ „D.“ iz O. zaključio ugovor o dugoročnoj poslovnoj suradnji za operativni program jagoda, međutim s obzirom da je tuženi primio isporuku plina od strane tužitelja smatra da je prihvatio ponudu tužitelja, te samim time stupio u poslovni odnos sa tužiteljem. Također navodi da temeljem Ugovora br. 504/2007 o iznajmljivanju spremnika za UNP i opskrbi UNP, koji je sa tuženikom sklopio 3. listopada 2007. godine, tužitelj tuženiku dostavljao plin, a koji nije plaćen. Ističe da je isporučio plin u utuženoj količini, a tuženik je potpisao dostavnice za isporučenu robu. Navodi da se čl. 8. Ugovora tuženik obvezao podmiriti sve financijske obveze koje nastanu opskrbom UNP-om u roku od 7 dana u korist prodavatelja. Navodi da je predmetni spremnik vraćen tužitelju 13. svibnja 2016. godine, dok utuženo potraživanje nije podmireno.
+
+U svom podnesku predanom na ročištu od 23. svibnja 2017. godine tuženik ističe da osobno nije nikada naručivao sporni plin niti kontaktirao tužitelja za isporuku plina, jer je naručitelj, kao i obveznik plaćanja isporučenog plina bila PUBZ „D.“ iz O., što proizlazi iz Krovnog ugovora kojeg je zaključio tužitelj sa PUBZ „D.“ iz O. i to iz čl. 13. gdje se PUBZ „D.“ kao organizator obvezuje platiti plin u roku od 15 dana po izdavanju računa, time što se obračun plina vrši na osnovu otpremnica potpisanih od strane krajnjih korisnika. Tuženik ne osporava da bi potpisao ugovor broj 504/2007 o iznajmljivanju spremnika za UNP, ali ističe da ga je potpisao upravo po zahtjevu B.S. predstavnika PUBZ „D.“ iz O. sa ciljem da izbjegne bilo kakovu odgovornost, koja bi mogla nastati PUBZ „D.“. Također ističe da iz izvoda otvorenih stavaka tužitelja kao vjerodostojne isprave nije jasno da li se račun odnosi na isporučeni plin ili najam spremnika, odnosno kombinirano, a u svakom slučaju bi faktura i terećenje trebala glasiti na PUBZ „D.“ iz O., što proizlazi i iz stajališta tužitelja Butan plina od 22. prosinca 2008. godine. Kako se tužitelj očigledno nije mogao naplatiti od PUBZ „D.“ iz O., usmjerio je svoje potraživanje prema tuženiku, koji nije sa njim u poslovnom odnosu niti u obvezi plaćanja spornog iznosa, zbog čega i ističe prigovor promašene pasivne legitimacije. Predlaže odbiti tužbu. Potražuje troškove.
+
+Podneskom od 18. listopada 2017. godine tuženik je obavijestio sud da ne osporava visinu utuženog potraživanja te nije nužan dokaz knjigovodstveno-financijskim vještačenjem, jer se radi o pravnom pitanju.
+
+Radi utvrđenja spornih činjenica sud je proveo dokaz uvidom u karticu konta tužitelja (list 3 spisa), Krovni ugovor o najmu spremnika i isporuci plina za operativni program jagoda (list 7-9 i 39-40 spisa), potvrdu o isplati kredita (list 10 spisa), Ugovor broj 504/2007 o iznajmljivanju spremnika za UNP i opskrbi UNP-om (list 25 spisa), račune i otpremnice (list 26-33 spisa), te je proveden dokaz saslušanjem svjedoka S.T.
+
+Temeljem tako provedenog dokaznog postupka, a cijeneći svaki dokaz zasebno i sve dokaze zajedno, sukladno čl. 8. Zakona o parničnom postupku (NN br. 53/91, 91/92, 58/93, 112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 123/08, 57/11, 148/11, 25/13 i 89/14, dalje ZPP) sud je utvrdio da je tužbeni zahtjev tužitelja osnovan.
+
+U ovom postupku tužitelj od tuženika potražuje utuženi iznos od 27.540,05 kuna i to po računima broj: 001562 od 12. ožujka 2008. godine na iznos od 8.497,30 kuna, 000922 od 13. veljače 2008. godine na iznos od 7.768,96 kuna, 506082 od 29. studenoga 2007. godine na iznos od 7.768,96 kuna i 505926 od 20. studenoga 2007. godine na iznos od 9.711,20 kuna, koji je ostao neplaćen za iznos od 3.504,83 kune na ime isporučenog plina, po ugovoru broj 504/2007 o iznajmljivanju spremnika za UNP i opskrbi UNP-om od 3. listopada 2007. godine (list 25 spisa), koji je potpisan od strane odgovorne osobe tužitelja i tuženika osobno. Tuženik u svom prigovoru ne osporava da bi mu tužitelj isporučio utuženi plin, ali ističe da nije bio u poslovnom odnosu sa tužiteljem, već da je predmetni plin tužitelj isporučio PUBZ „D.“ iz O., po Krovnom ugovoru o najmu spremnika i isporuci plina za operativni program jagoda (list 7-9 i 39-40 spisa), kojim se navedena zadruga kao organizator obvezao plaćati plin tužitelju, a na temelju otpremnica za plin potpisanih od strane krajnjih korisnika. Ističe prigovor promašene pasivne legitimacije te smatra da tužitelj svoju tražbinu za isporučeni plin može potraživati isključivo od PUBZ „D.“ iz O. i odgovorne osobe B.S..
+
+Sud je temeljem uvida u Krovni ugovor o najmu spremnika plina i isporuci plina za operativni program jagoda koji su dana 1. rujna 2007. godine sklopili tužitelj putem B.P. d.o.o. N. kao isporučitelj i PUBZ „D." iz O. (list 7-9 i 39-40 spisa), utvrdio da je čl. 1. navedenog ugovora ugovoreno da su sastavni dio ovog ugovora su i ugovori sa krajnjim korisnicima koji kroz anekse ugovora definira organizator i odobrava isporučitelj. Člankom 13. navedenog ugovora je propisano da se organizator obvezuje plin platiti u roku od 15 dana od dana izdavanja računa. Obračun plina će se vršiti na osnovu otpremnice potpisane od strane krajnjih korisnika koji će biti priloženi ovom ugovoru i biti sastavni dio ovog ugovora. U slučaju zakašnjenja plaćanja isporučitelj ima pravo zaračunati propisanu zateznu kamatu. Organizator se obvezuje kao garanciju plaćanja priložiti bianco zadužnicu ovjerenu kod javnog bilježnika u visini dvomjesečne potrošnje shodno čl. 10. ugovora. Sud je uvidom u ugovor broj 504/2007 o iznajmljivanju spremnika za UNP i opskrbi UNP-om koji su dana 3. listopada 2007. godine sklopili tužitelj B.P. d.o.o. N. kao najmodavac i tuženik S.K. kao najmoprimac (list 25 spisa) utvrdio da se čl. 8. navedenog ugovora najmoprimac obvezuje podmiriti sve financijske obveze koje nastanu opskrbom UNP-a u roku od 7 dana u korist prodavatelja poslovnog računa broj 2340009-110248578.
+
+Iako su tužitelj B.P. d.o.o. N. kao isporučitelj i PUBZ „D.“ iz O. kao organizator Krovnim ugovorom o najmu spremnika i isporuke plina za Operativni program Jagoda, od dana 1. rujna 2007. godine, čl. 13. ugovorili da se organizator obvezuje plin platiti u roku od 15 dana po izdavanju računa, na osnovu otpremnica potpisanih od strane krajnjih korisnika koji će biti priloženi ovom ugovoru i biti sastavni dio ovog ugovora, sud smatra da tuženikov prigovor promašene pasivne legitimacije nije osnovan.
+
+Naime, budući su dana 3. listopada 2007. godine, dakle, nakon sklapanja navedenog Krovnog ugovora, tužitelj B.P. d.o.o. N. kao najmodavac i tuženik S.K. kao najmoprimac sklopili ugovor broj 504/2007 o iznajmljivanju spremnika za UNP i opskrbi UNP-om, kojim je propisano da se najmoprimac obvezuje podmiriti sve financijske obveze koje nastanu opskrbom UNP u roku od 7 dana, te temeljem činjenice da tuženik tijekom ovog postupka ne osporava da bi tužitelj isporučio utuženi plin, prema mišljenju ovog suda temeljem odredbe čl. 373. Zakona o obveznim odnosima (NN br. 35/05, 41/08 i 125/11, dalje ZOO) tuženik je obvezan tužitelju platiti utuženi iznos od 27.540,05 kuna na ime isporučenog plina.
+
+Temeljem odredbe čl. 29. st. 1. ZOO-a tužitelj od tuženika osnovano potražuje i zakonske zatezne kamate tekuće na iznos od 27.540,05 kuna od 19. ožujka 2008. godine do namirenja.
+
+Iz navedenih je razloga sud usvojio tužbeni zahtjev i temeljem odredbe čl. 451. st. 3. ZPP-a održao u cijelosti na snazi platni nalog sadržan u rješenju o ovrsi javnog bilježnika Nansi Kopić iz Pule, poslovni broj Ovrv-65/09 od 18. veljače 2009. godine, te riješio kao u točki 1. izreke.
+
+Temeljem odredbe čl. 154. st. 1. ZPP-a tuženik je dužan tužitelju naknaditi trošak pokretanja ovršnog postupka određen u rješenju o ovrsi u iznosu od 848,39 kuna. Nadalje je tuženik dužan tužitelju naknaditi i trošak parničnog postupka koji se sukladno Tarifi o nagradama i naknadi troškova za rad odvjetnika (NN br. 142/12, 103/14 i 118/14, dalje OT) i Zakonu o sudskim pristojbama (NN br. 26/03 (pročišćeni tekst), 125/11, 112/12 i 157/13, dalje ZSP) odnosi na trošak sastava žalbe od 18. ožujka 2009. godine u iznosu od 1.000,00 kuna (Tbr.13. t.1. OT), trošak sastava podneska od 2. svibnja 2017. godine u iznosu od 1.000,00 kuna (Tbr.8. t.1. OT), trošak zastupanja po punomoćniku na ročištu od 23. svibnja 2017. godine u iznosu od 1.000,00 kuna (Tbr.9. t.1. OT), na ročištu od 4. listopada 2017. godine u iznosu od 1.000,00 kuna (Tbr.9. t.1. OT), na ročištu od 20. prosinca 2017. godine u iznosu od 1.000,00 kuna (Tbr.9. t.1. OT), trošak PDV-a u iznosu od 1.250,00 kuna (Tbr.42. OT) i trošak sudske pristojbe na presudu iznosu od 620,00 kuna, tako da ukupan parnični trošak tužitelja iznosi 6.870,00 kuna (točka 2. izreke).
+
+Iz navedenih razloga odlučeno je kao u izreci.
+
+U Bjelovaru 20. prosinca 2017.
+
+S U D A C
+
+TOMISLAV MRAZOVIĆ,v.r.
+
+Za točnost otpravka – ovlašteni službenik
+
+Romana Tremski
+
+POUKA O PRAVNOM LIJEKU: Protiv ove presude može se podnijeti žalba u roku od 8 dana računajući od primitka pisanog otpravka ili od dana objave presude na e-Oglasnoj ploči suda, na Visoki trgovački sud RH u Zagrebu, a putem ovog suda. Žalba se podnosi u 3 primjerka.
+
+Nacrt odluke izradio sudski savjetnik Miroslav Lovreković.
