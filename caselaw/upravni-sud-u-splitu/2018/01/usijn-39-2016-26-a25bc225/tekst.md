@@ -1,0 +1,129 @@
+Poslovni broj: 16 Usljn-39/16-26
+
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U SPLITU
+
+Split, Put Supavla 1
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+i
+
+R J E Š E N J E
+
+Upravni sud u Splitu, po sutkinji tog suda Mirandi Gulišija Jurišić uz sudjelovanje Ivane Milardović kao zapisničarke, u upravnom sporu tužitelja T. l. S. d. d., sa sjedištem u S., zastupane po opunomoćeniku, prokuristu D. L., protiv tuženika Ministarstva mora, prometa i infrastrukture (ranije: pomorstva, prometa i infrastrukture) Republike Hrvatske, zastupanog po opunomoćeniku S. P. (opća punomoć pohranjena u uredu predsjednika suda pod poslovnim brojem 39 Su-592/15), radi davanja koncesije na pomorskom dobru, na temelju odredbe članka 36. stavak 4. Zakona o upravnim sporovima (Narodne novine, br. 20/10, 143/12, 152/14, 94/16, 29/17; u daljnjem tekstu: ZUP), dana 19. siječnja 2018.
+
+p r e s u d i o j e
+
+Odbija se tužbeni zahtjev kojim se traži poništenje rješenja Ministarstva pomorstva, prometa i infrastrukture Republike Hrvatske KLASA: UP/II-342-22/16-01/07 URBROJ: 530- 03-2-1-16-10 od 9. rujna 2016.
+
+r i j e š i o j e
+
+Odbija se tužiteljev prijedlog za određivanjem odgodnog učinka tužbe.
+
+Obrazloženje
+
+Tužbom od 12. listopada 2016. povodom koje je, nakon rješenja ovog suda broj 16 UsIjn-39/16-19 od 1. ožujka 2017. o razdvajanju upravnih sporova, u ovom sudu formiran spis pod gornjim poslovnim brojem, tužitelj traži poništenje rješenja tuženika KLASA: UP/II-
+
+- - 342-22/16-01/07 URBROJ: 530-03-2-1-16-10 od 9. rujna 2016. (u daljnjem tekstu: drugostupanjsko rješenje) kojim se odbacuje žalba tužitelja izjavljena na Otvoreni poziv L. u. S. na dostavu zahtjeva za davanje koncesije za obavljanje određenih lučkih djelatnosti u splitskoj luci objavljen na web stranici Lučke uprave 24. kolovoza 2016. (točka 1.) te se odbacuje zahtjev za određivanjem privremene mjere kojom se prekida postupak davanja koncesije na temelju Otvorenog poziva do donošenje odluke tuženika o tužiteljevoj žalbi u svezi zahtjeva za produljenje prvenstvene koncesije (točka 2.).
+
+U opširnoj tužbi u odnosu na osporeni akt tužitelj navodi kako je prema odredbama članka 48. stavak 1. i 2. Zakona o koncesijama, članka 138. do 170. Zakona o javnoj nabavi i Zakona o pomorskom dobru i morskim lukama u postupcima davanja koncesije na pomorskom dobru utvrđena isključiva nadležnost Državne komisije za kontrolu postupaka javne nabave. Uporište u tavom stajalištu nalazi u odredbi članka 1. stavka 7. Zakona o koncesijama prema kojem se na pitanja koja nisu uređena ovim zakonom odgovarajuće primjenjuju posebni zakoni te propisi kojima se uređuje javna nabava te odredbi članka 27. Zakona o pomorskom dobru i morskim lukama koja ne pruža zaštitu u postupku davanja koncesije.
+
+Smatra kako u konkretnom slučaju nisu bili ispunjeni uvjeti za objavu otvorenog poziva i donošenje Odluke o davanju koncesije za navedene lučke djelatnosti jer je između L. u. S. i tužitelja zaključen Ugovor o prvenstvenoj koncesiji br. 698/06 od 8. ožujka 2006. temeljem kojeg koncesija traje do 8. ožujka 2018. Ovdje osporenim aktom kao i Odlukom o davanju koncesije braniteljskoj zadruzi L. Q. povrijeđeno je tužiteljevo pravo na konzumiranje prvenstvene koncesije stečeno Ugovorom o prvenstvenoj koncesiji od 8. ožujka 2006. i primopredajnim zapisnicima od 21. travnja 2006. Ovome dodaje kako je tužitelj 2. rujna 2016. L. u. S. podnio zahtjev za produženje prvenstvene koncesije te izjavio žalbu na Odluku o odbijanju zahtjeva za produženje prvenstvene koncesije o kojoj tuženik još nije donio konačnu odluku.
+
+Protivno odredbama članka 54. Zakona o pomorskom dobu i morskim lukama te članku 14. i 31. Uredbe o davanju koncesije na pomorskom dobru te točci V. 1. točka 3. i 4. Odluke o osnivanju L. u. S. (Narodne novine, br. 45/97), davatelj koncesije nije donio odluku o davanju koncesije na zahtjev, nije osporenu odluku javno objavio niti dostavio tužitelju kao prvenstvenom koncesionaru niti je donio odluku o imenovanju Stručnog povjerenstva za koncesije. Davatelj koncesije temeljem spornog poziva od 24. kolovoza 2016. za davanje koncesije obavljanja osnovnih lučkih djelatnosti velike vrijednosti, koje su od iznimne gospodarskog interesa za Republiku Hrvatsku, provodi tajni postupak, dok je istodobno Obavijest o namjeri davanja koncesije za sporedne lučke djelatnosti (davanje vode i struje plinovima) objavio u e-oglasniku javne nabave. Kako L. u. kao davatelj koncesije nije obavila ni jednu pripremnu radnju nije se mogao objaviti Otvoreni poziv niti se na temelju njega mogla izraditi odgovarajuća i realna ponuda koncesijske naknade i studija gospodarske opravdanosti obavljanja navedenih lučkih djelatnosti za razdoblje od pet godina na koji se te koncesije daju. Pored toga, otvoreni poziv ne sadrži vrstu i opseg gospodarskog korištenja pomorskog dobra za koje se daje koncesija niti podatke o tome što treba sadržavati studija o gospodarskoj opravdanosti koja sadrži visinu ulaganja i način amortizacije.
+
+Prema osporenoj odluci predmet nadmetanja je davanje koncesije za obavljanje lučkih djelatnosti priveza i odvoza brodova, kao i prihvata i usmjeravanja vozila u svrhu ukrcaja ili iskrcaja vozila s uređenih lučkih područja u luci otvorenoj za javni promet, čije obavljanje zahtijeva korištenje postojećih građevina (prostora za smještaj rukovodećeg osoblja, radnika, radne opreme i alata) i drugih objekata podgradnje i nadgradnje na lučkom području (bitvi, lukobrana, operativnih dijelova obale, gatova, parkirališta, lučkih prometnica i infrastruktura), dok iz točke V. stavak 1. točka 3. i 4. Odluke o osnivanju L. u. S. proizlazi obveza isključenja opisanih objekta podgradnje i nadgradnje iz opće uporabe i davanje na korištenje budućem
+
+- -
+
+koncesionaru. Tumačenje prema kojem se u konkretnom slučaju radi o lučkim djelatnostima koje ne zahtijevaju isključivo korištenje postojećih objekata podgradnje i nadgradnje na lučkom području nije održivo pravno, stvarno ni tehnološki jer obavljanje tih djelatnosti nesporno zahtijeva davanje na korištenje objekata podgradnje i nadgradnje na lučkom području (lukobrana, operativnih dijelova obale, gatova, bitvi za privez i odvoz, sidrišta, parkirališta, prometnica…). Iz navedenog proizlazi da je otvoreni poziv objavljen i koncesija na zahtjev dana s namjerom neopravdanog izbjegavanja primjene i postupka javnog davanja koncesija po mjerodavnim odredbama zakona.
+
+Kao razloge nezakonitosti otvorenog poziva navodi kako isti nije sadržavao nikakve kriterije za odabir ponude; rok za dostavu zahtjeva za dodjelu koncesije odnosno rok trajanja javnog prikupljanja ponuda; podatke o vremenu i mjestu javnog otvaranja ponuda; nije bila dostupna nikakva dokumentacija za nadmetanje iz kojih bi bili razvidni kriteriji za odabir ponude; Odluka o koncesiji, zapisnik o pregledu i ocjeni zahtjeva za dodjelu koncesija tužitelju nisu dostavljeni niti mu je omogućen uvid u iste; ne sadrži podatke o procijenjenoj vrijednosti koncesije, o lučkim naknadama za obavljanje lučkih djelatnosti. Bez podataka o načinu određivanja, uvjetima propisivanja, zakonskim okvirima i visini lučkih naknada, koje budući koncesionar može naplaćivati od korisnika usluga priveza i odveza plovila i prihvata i usmjeravanja vozila, nije moguće utvrditi ekonomski isplative visine ponude za davanje koncesije.
+
+Ovome dodaje kako je jedino tužitelj ispunjavao natječajni uvjet iz točke VI i VIII. otvorenog poziva (minimalno 39 stalno zaposlenih radnika na poslovima priveza i odvoza plovila težih od 500 BT i prihvata i usmjeravanja vozila s minimalno dvije godine radnog iskustva). Nakon objave otvorenog poziva 40 radnika tužitelja nezakonito je dalo izvanredni otkaz ugovora o radu, a iste radnike braniteljska zadruga L. Q. je prijavila kao svoje, iako njima nije prestao radni odnos kod tužitelja niti su bili odjavljeni sa HZMO i HZZO. Zadruga je priložila nepotpune zahtjeve bez ugovora o radu, obrazaca JOPDD, bez dokaza o prestanku ranijeg radnog odnosa.
+
+Nadalje, tužitelj navodi kako je koncesija za obavljanje glavnih lučkih djelatnosti u luci od osobitog gospodarskog interesa za Republiku Hrvatsku dodijeljena pravnoj osobi koja uopće ne zadovoljava uvjete organizacijske, kadrovske i financijske sposobnosti te opširno ističe okolnosti zbog kojih drži kako tužiteljev Ugovor o prvenstvenoj koncesiji nije istekao, da je naručitelj postupao protivno odredbama sklopljenog Ugovora i tako tužitelja onemogućavao u konzumiranju prvenstvene koncesije. Ustraje u stajalištu kako je otvoreni poziv upravni akt kojim započinje upravni postupak dodjele koncesije koji tužitelj ima pravo osporavati. Smatra kako davatelj koncesije nije mogao objaviti otvoreni poziv i donijeti odluku o davanju koncesije sve dok odluka davatelja koncesije o odbijanju tužiteljevog zahtjeva za produženje prvenstvene koncesije ne postane konačna.
+
+Tvrdi kako prema stanju spisa postoji proturječnost o odlučnim činjenicama između onog što je javnopravno tijelo u otvorenom pozivu navelo o sadržaju isprava i prava tužitelja i stvarnog sadržaja zaključenog Ugovora o prvenstvenoj koncesiji od 8. ožujka 2006. te zapisnika o primopredaji. U postupku povodom žalbe tuženik nije sankcionirao nezakonito postupanje prvostupanjskog tijela, već se, bez da je prethodno omogućio tužitelju sudjelovati i očitovati se na novoutvrđene činjenice u postupku, upustio u utvrđivanje činjenica i izvođenje dokaza koji nisu utvrđeni i izvedeni u prvostupanjskom postupku. Štoviše, tuženik je utvrdio činjenice koje su proturječne u postupku izvedenim dokazima (da tužitelj nije podnio zahtjev za davanje koncesije odnosno da je njegov zahtjev za davanje koncesije konačno riješen). U tužbi tužitelj ističe i razloge zbog kojih drži da je Odluka o davanju koncesije kojom je koncesija nasilno dana drugom koncesionaru donesena na temelju pogrešno utvrđenog činjeničnog stanja uz brojne povrede materijalnih i postupovnih propisa. S obzirom na činjenicu da mu je objavom otvorenog poziva i donošenjem odluka o davanju koncesija
+
+- -
+
+nastala nenadoknadiva šteta, da je tužitelju od 13. rujna 2016. onemogućeno obavljanje lučkih djelatnosti, čime tužitelj potpuno gubi svaku mogućnost ostvarivanja prihoda i nastavka poslovanja, mogućnost plaćanja dobavljača i poslovnih partnera, gubitka uplata u proračun, što bi konačno dovelo i do njegovog stečaja, predlaže da sud odgodi izvršenje osporenog poziva odnosno odredi privremenu mjeru kojom se odgađa bilo koji daljnji postupak raspisivanja i dodjele koncesije na pomorskom dobru za obavljanje lučkih djelatnosti do pravomoćnog okončanja upravnog spora.
+
+Podnescima od 14. listopada 2016., 19. listopada 2016., 3. studenog 2016., 9. ožujka 2017., 17. svibnja 2017. i 1. kolovoza 2017., tužitelj u bitnome požuruje postupanje suda te ponavlja tužbene navode ističući kako je postupanjem javnopravnih tijela onemogućen u ostvarivanju legitimnog prava konzumiranja prvenstvene koncesije po zaključenom Ugovoru o prvenstvenoj koncesiji od 8. ožujka 2006. i stjecanju jedinog prihoda njegovog redovnog poslovanja. Istodobno tužitelj je priložio rješenje U. s. u S. br. UsIjn-36/16 od 25. listopada 2016. kojim je, između ostalog, odgođena provedba postupka dodjele koncesije na temelju otvorenog poziva od 24. kolovoza 2016. i obavijesti o namjeri davanja koncesije od 25. kolovoza 2016. (broj objave 2016/S 01K-0018655) do pravomoćnog okončanja upravnog spora.
+
+U odgovoru na tužbu u odnosu na tužbene navode koji su predmet ovog upravnog spora tuženik u bitnome navodi kako je Zakonom o pomorskom dobru i morskim lukama (Narodne novine, br. 150/03, 100/04, 141/06, 38/09, 123/11, 56/56) kao i Uredbom o postupku davanja koncesije na pomorskom dobru (Narodne novine, br. 23/04, 101/04, 39/06, 63/08, 125/10, 102/11, 83/12) propisan pravni status pomorskog dobra i način gospodarskog korištenje te se isti propisi smatraju lex specialis u pogledu uvjeta za donošenje Odluke o koncesiji na lučkom području luka otvorenih za javni promet u odnosu na odredbe Zakona o koncesijama kao i Zakona o javnoj nabavi koji se kao lex generali primjenjuju samo supsidijarno. U prilog svojom tvrdnjama poziva se na stajališta Visokog upravnog suda Republike Hrvatske u presudama Usž-462/16-2 od 21. travnja 2016. i Usž-2425/15-2 od 18. veljače 2016.
+
+U odnosu na tužbene navode o nezakonitosti otvorenog poziva na dostavu zahtjeva za davanje koncesije za obavljanje određenih lučkih djelatnosti (da nije proveden sukladno odredbama Zakona o pomorskom dobru i morskim lukama, Zakona o koncesijama, Zakona o javnoj nabavi, da tužitelju nije dostavljena Odluka o davanju koncesije braniteljskoj zadruzi) tuženik se poziva na obrazloženje osporenog rješenja u kojem je navedeno kako je donošenje koncesije na zahtjev propisano člankom 67. stavka 2. Zakona o pomorskom dobru i morskim lukama te se na radi o postupku koji se provodi temeljem javnog nadmetanja. Koncesije koje ne iziskuju isključivo korištenje ili izgradnju lučkih objekata dodjeljuju se na zahtjev bez javnog natječaja. Djelatnost priveza i odvoza plovila na zahtijeva isključivo korištenje objekata lučke podgradnje ili nadgradnje, jer isključivo korištenje podrazumijeva da neki objekt tijekom razdoblja može koristiti samo jedan koncesionar, uz isključenje drugih, što kod priveznih bitvi nije slučaj, jer njih za privez i odvez jednog broda može koristiti jedan, a za privez i odvez drugog broda drugi koncesionar. Slično je i s koncesijom za djelatnost prihvata i usmjeravanja vozila u svrhu njihova ukrcaja odnosno iskrcaja s broda.
+
+Netočne su tužiteljeve tvrdnje kako je davatelj koncesije na temelju otvorenog poziva od 24. kolovoza 2016. proveo tajni postupak, jer je upravo i sam tužitelj podnio zahtjev za dodjelu koncesije za obavljanje lučke djelatnosti prihvata i usmjeravanja vozila u svrhu ukrcaja ili iskrcaja vozila s uređenih lučkih površina na bazenu G. l., kao i zahtjev za davanje koncesije za obavljanje lučke djelatnosti priveza i odveza brodova, jahti, ribarskih, sportskih i drugih brodica i plutajućih objekta na lučkom području t. l. S., koji su mu odbijeni zbog nepodmirenih obveza prema davatelju koncesije odlukama Upravnog vijeća L. u. S. od 12. rujna 2016. te drugostupanjskim rješenjima tuženika od 13. listopada 2016. Kako se radi o
+
+- -
+
+postupku koji se daje na zahtjev tako se i Odluka koja se donosi na temelju zahtjeva kao upravni akt dostavlja samo podnositelju zahtjeva.
+
+Suprotno žalbenim, a sada i tužbenim navodima, pri određivanju koncesijske naknade u ovom postupku ne primjenjuje se članak 39. Uredbe, koji se odnosi na koncesije koje se dodjeljuju u postupku javnog prikupljanja ponuda, već odredba članka 43. Uredbe. U otvorenom pozivu taksativno su navedene lučke djelatnosti za koje se daje koncesija, uvjeti koje mora ispunjavati podnositelj, razdoblje za koje se daje koncesija, dokumentacija koja se podnosi uz zahtjev, tehničke, stručne i organizacijske sposobnosti podnositelja zahtjeva, visina koncesijske naknade. Otvoreni poziv kao obavijest i javna informacija upućena svim osobama potencijalno zainteresiranim za podnošenje zahtjeva ne sadrži rok za dostavu zahtjeva, jer u ovim postupcima postupak ne započinje objavom otvorenog poziva, već podnošenjem zahtjeva.
+
+Zaključuje kako upravni postupak za dodjelu koncesije temeljem zahtjeva započinje podnošenjem zahtjeva, a završava dodjelom koncesije podnositelju koji ispunjava uvjete, u kojem se žalba može podnijeti samo protiv upravnog akta kojim je javnopravno tijelo odlučilo o pojedinačnom zahtjevu. To nije upravni postupak u kojem se stranke trebaju pozvati na davanje iskaza, iznošenje činjenica i predlaganje dokaza izvan onog što je navela i dostavila uz ponudu. Slijedom iznijetog, predlaže tužbu kao i prijedlog za određivanjem odgodnog učinka i privremene mjere kao neosnovane odbiti.
+
+Kako iz sadržaja tužbe proizlazi da tužitelj osporava samo primjenu prava, a stranke nisu izričito zahtijevale održavanje rasprave, na temelju odredbe članka 36. točka 4. ZUS-a odlučeno je spor riješiti bez rasprave.
+
+Predmet ovoga spora je ocjena zakonitosti odluke tuženika kojom je odbačena, kao nedopuštena, tužiteljeva žalba, izjavljena protiv otvorenog poziva L. u. S. na dostavu zahtjeva za davanje koncesije za obavljanje određenih lučkih djelatnosti u splitskoj luci objavljenog na web stranici L. u. 24. kolovoza 2016. te odbačen zahtjev za određivanjem privremene mjere kojom se prekida postupak davanja koncesije na temelju otvorenog poziva do donošenje odluke tuženika o tužiteljevoj žalbi u svezi zahtjeva za produljenje prvenstvene koncesije. Među strankama je sporno pravo tužitelja da samostalnim redovnim pravnim lijekom osporava zakonitost navedenog poziva, u stadiju otvorenog poziva za dostavu zahtjeva za davanje koncesije za obavljanje određenih lučkih djelatnosti prije donošenja odluke o dodjeli koncesije odnosno je li tužitelju osigurana upravnopravna zaštita od otvorenog poziva davatelja koncesije na dostavu zahtjeva za davanje koncesije, a s tim u vezi i stvarna (ne)nadležnost tuženika za donošenje odluke o tužiteljevoj žalbi.
+
+Na temelju razmatranja svih činjeničnih i pravnih pitanja te ocjene izvedenih dokaza, sud je utvrdio kako tužbeni zahtjev nije osnovan.
+
+Prema odredbi članka 1. stavka 7. Zakon o koncesijama (Narodne novine, broj: 143/12, u daljnjem tekstu: ZK) na pitanja koja nisu uređena tim zakonom odgovarajuće se primjenjuju posebni zakoni te propis kojima se uređuje javna nabava.
+
+Pravni status pomorskog dobra, utvrđivanje njegovih granica, upravljanje i zaštita pomorskog dobra, upotreba i korištenje, razvrstaj morskih luka, lučko područje, osnivanje lučkih uprava, lučke djelatnosti i njihovo obavljanje, gradnja i korištenje lučke nadgradnje i podgradnje te bitna pitanja o redu u morskim lukama regulirani su Zakonom o pomorskom dobru i morskim lukama (Narodne novine, broj: 158/13, 100/04, 141/06, 38/09 i 123/11, u daljnjem tekstu: ZPDML).
+
+Pravni režim koncesija na pomorskom dobru u hrvatskom pravnom sustavu, na zakonskoj razini, uređen je dvojako ZK, kao općim normativnim zakonom (lex generalis), koji uređuje područje koncesija, te ZPDML, kao specijalnim propisom (lex specialis), koji regulira davanje koncesija na pomorskom dobru. Kako je postupak davanja koncesija na
+
+- -
+
+pomorskom dobru upravni postupak, u njemu se supsidijarno primjenjuje Zakon o općem upravnom postupku (Narodne novine, broj: 47/09, u daljnjem tekstu: ZUP).
+
+Pored toga, postupak davanja koncesija na pomorskom dobru, kriteriji za određivanje visine koncesijske naknade i kriteriji za ocjenu ponuda, regulirani su, u prvom redu, podzakonskim aktom Uredbom o postupku davanja koncesije na pomorskom dobru (Narodne novine, broj: 23/04, 101/04, 39/06, 63/08, 125/10, 102/11 i 83/12, u daljnjem tekstu: Uredba). Iz navedenog proizlazi kako se na postupak davanja koncesija na pomorskom dobru, primjenom općih načela prava lex specialis derogat legi generali te lex superior derogat legi inferior, prvenstveno primjenjuju odredbe ZPDML-a kao specijalnoga zakonskog propisa u pogledu koncesija na pomorskom dobru, a podredno odredbe ZK-a kao općega zakonskog propisa koji uređuje područje koncesija, zatim odredbe ZUP-a kao još općenitijeg zakonskog propisa koji uređuje upravni postupak općenito, a posljednje Uredbe, budući da je riječ o propisu niže pravne snage.
+
+Člankom 27. stavkom 1. ZPDML-a propisano je da je za raspravljanje svih pitanja i rješavanje svih sporova u svezi s davanjem, izvršavanjem, opozivom ili izmjenom odluka o koncesiji na pomorskom dobru nadležno ministarstvo nadležno za poslove pomorstva, protiv čijih se rješenja sukladno stavku 2. toga članka, ne može se izjaviti žalba, ali se može pokrenuti upravni spor.
+
+Prema ustaljenoj sudskoj praksi izraženoj u presudi Visokog upravnog suda Republike Hrvatske br. Us-3796/2007-5 od 11. studenog 2010. te pravnom shvaćanju Ustavnog suda Republike Hrvatske iz odluke poslovni broj U-IIIA-4885/2005 od 20. lipnja 2007. (dostupna za odlučivanje o žalbi protiv odluka odnosno akata donesenih u na: www.usud.hr),
+
+postupcima davanja koncesije na pomorskom dobru stvarno je nadležno ministarstvo mjerodavno za poslove pomorstva, a ne Državna komisija za kontrolu postupaka javne nabave. Pritom pod izrazom „spor“ koji je sadržan u članku 27. stavku 1. ZPDML-a valja razumjeti ne samo upravni spor, već i postupak koji je pokrenut po žalbi stranke u upravnom postupku.
+
+U odnosu na (ne)dopustivost izjavljivanja samostalne žalbe protiv otvorenog poziva na dostavu zahtjeva za davanje koncesije za obavljanje određenih lučkih djelatnosti, iznosi se kako slijedi.
+
+Prema članku 2. stavku 1. ZUS cilj toga zakona je osigurati zakonitost i sudsku zaštitu prava i pravnih interesa fizičkih i pravnih osoba i drugih stranaka povrijeđenih pojedinačnom odlukom ili postupanjem javnopravnog tijela, dok prema stavku 2. toga članka javnopravnim tijelom se smatra tijelo državne uprave i drugo državno tijelo, tijelo jedinice lokalne i područne (regionalne) samouprave, pravna osoba koja ima javnu ovlast i pravna osoba koja obavlja javnu službu (pružatelj javnih usluga).
+
+Na temelju odredbe članka 3. stavka 1. točke 1. ZUS-a predmet upravnog spora je ocjena zakonitosti pojedinačne odluke kojom je javnopravno tijelo odlučilo o pravu, obvezi ili pravnom interesu stranke u upravnoj stvari (upravni akt) protiv koje nije dopušteno izjaviti redovni pravni lijek. S tim u vezi, elementi pojma pojedinačne odluke pretpostavljaju određenog nosioca, autoritativnost, pravno djelovanje, konkretnost i da se takva odluka donosi u nekoj upravnoj stvari.
+
+Upravnom stvari smatra se svaka stvar u kojoj javnopravno tijelo u upravnom postupku rješava o pravima, obvezama ili pravnim interesima fizičke ili pravne osobe ili drugih stranaka (u daljnjem tekstu: stranke) neposredno primjenjujući zakone, druge propise i opće akte kojima se uređuje odgovarajuće upravno područje (čl. 2. st. 1. ZUP-a). Tumačeći navedene zakonske norme, valja zaključiti da kumulativne pretpostavke da bi se pojedini predmet smatrao upravnom stvari podrazumijevaju: 1. odlučivanje od javnopravnog tijela, 2. odlučivanje u upravnom postupku, 3. odlučivanje o pravima,
+
+- -
+
+obvezama ili pravnim interesima fizičkih ili pravnih osoba ili drugih stranaka i 4. neposredna primjena zakona, drugih propisa ili općih akata kojima je uređeno pojedino upravno područje. Koncesija u sadržajnom smislu tvori posebni pravni institut pomoću kojega javna vlast (država, jedinice lokalne samouprave) dozvoljava određenom subjektu da iskorištava određeno dobro, izvodi određene radove ili obavlja kakvu djelatnost. Po svojoj prirodi odluka o dodjeli koncesije ima javnopravni značaj jednostranoga akta javne vlasti, dok je na ovoj odluci zasnovani ugovor o koncesiji s koncesionarom privatno pravne (građanskopravne) prirode. Pritom prava i obveze stranaka na temelju koncesije nastaju sklapanjem ugovora o koncesiji (čl. 2. toč. 5. i čl. 16. st. 1. i 2. ZPDML-a).
+
+Kod navedenog, kako kod pojma pojedinačne odluke elementi njezinog pojma moraju biti kumulativno ispunjeni (u pogledu nosioca, autoritativnosti, pravnog djelovanja, konkretnosti te da se takva odluka donosi, odnosno postupanje provodi u nekoj upravnoj stvari), sud smatra da se otvorenim pozivom na dostavu zahtjeva za davanje koncesije za obavljanje određenih lučkih djelatnosti ne odlučuje o kakvom pravu, obvezi ili pravnom interesu stranke u postupku davanja koncesije na pomorskom dobru. Dakle, ti akti davatelja koncesije, u formalnom i sadržajnom smislu, ne mogu se podvesti pod pojedinačnu odluku ili postupanje javnopravnog tijela, kojima bi se odlučilo, odnosno kojim bi bilo povrijeđeno neko pravo, obveza ili pravni interes stranke.
+
+Stoga, prema shvaćanju ovoga suda, tužitelj može osporavati zakonitost postupanja davatelja koncesije, pa i u stadiju objavljivanja obavijesti o namjeri davanja koncesije na pomorskom dobru, samo žalbom protiv „konačne“ odluke o dodjeli koncesije. Drukčije izneseno, ZPDML ne predviđa samostalnu upravnopravnu zaštitu u odnosu na pojedine stadije postupka davanja koncesije na pomorskom dobru prije donošenja odluke o dodjeli koncesije.
+
+Kod navedenog, pri odlučivanju o osnovanosti tužbenoga zahtjeva, sud nije uzeo u obzir tužiteljeve navode koji se odnose na meritum stvari, odnosno (ne)zakonitost samog postupanja davatelja koncesije u tzv. početnim stadijima postupka dodjele koncesije na pomorskom dobru, budući da to nije predmet ocjene u ovom sporu te budući da upravnosudski nadzor zakonitosti pobijane odluke javnopravnog tijela polazi odnosno izvire iz tuženikove stvarne nadležnosti i od predmeta upravne stvari u kojoj je ona donesena. Stoga, a kako je pobijana odluka zakonita i kako nisu ostvareni ni razlozi ništavosti pojedinačne odluke iz članka 128. stavka 1. ZUP-a na koje se pazi po službenoj dužnosti, valjalo je, odlučujući u granicama tužbenog zahtjeva, na temelju odredbe članka 57. stavka 1., u vezi s člankom 31. stavkom 1. ZUS-a, odbiti tužbeni zahtjev kao neosnovan. Prijedlog za određivanjem odgodnog učinka je neosnovan, jer se odgodni učinak tužbe odnosi na otvoreni poziv za dostavu zahtjeva za davanje koncesije za obavljanje određenih lučkih djelatnosti koja, kako je to naprijed izloženo, ne predstavlja upravni akt kojim je odlučeno o pravu ili pravnom interesu tužitelja.
+
+Stoga je na temelju odredbe članka 65. stavka 1. i 5. ZUS-a riješeno kao u izreci.
+
+U Splitu 19. siječnja 2018.
+
+S U T K I N J A
+
+Miranda Gulišija Jurišić, v. r.
+
+- -
+
+UPUTA O PRAVNOM LIJEKU: Protiv ove presude i rješenja dopuštena je žalba, u roku 15 dana od dana primitka njezina pisanog otpravka, u dovoljnom broju primjeraka za sud i sve stranke u sporu, putem ovog suda, pisano, za Visoki upravni sud Republike Hrvatske, a žalba odgađa izvršenje pobijane presude (čl. 66. st. 1. i 5., čl. 66.a st. 1. i čl. 79. st. 7. ZUS-a).
+
+Za točnost otpravka – ovlašteni službenik
+
+Ivana Milardović
