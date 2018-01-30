@@ -1,0 +1,47 @@
+Poslovni broj Gž-2468/2017.-
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Rijeci, OIB: 22883124500, po sucu Vesni Rist, u pravnoj stvari tužitelja HRT, javna ustanova, OIB: …, Z., zastupanog po Odvjetničkom društvu H. & P. d.o.o., Z., protiv tuženika T. K., OIB: …, Z., zastupanog po punomoćniku V. V., odvjetniku iz Z., radi isplate, odlučujući o žalbi tuženika podnesenoj protiv presude Općinskog suda u Novom Zagrebu posl.br. 5 Povrv-94/2017-6 od 7. kolovoza 2017., dana 30. siječnja 2018.,
+
+p r e s u d i o j e
+
+Odbija se žalba tuženika kao neosnovana te se potvrđuje presuda Općinskog suda u Novom Zagrebu posl.br. 5 Povrv-94/2017-6 od 7. kolovoza 2017. u točki I i III izreke.
+
+Obrazloženje
+
+Prvostupanjskom presudom djelomično je prihvaćen tužbeni zahtjev tužitelja odnosno djelomično je održan na snazi platni nalog iz rješenja o ovrsi javnog bilježnika J. R. iz Z., posl.br. Ovr-12097/16 od 16. prosinca 2016., kojim je tuženik obvezan tužitelju isplatiti 480,00 kn uz zateznu kamatu i nadoknaditi troškove ovršnog postupka od 262,50 kn uz zateznu kamatu (točka I izreke), dok je djelomično ukinut platni nalog iz citiranog rješenja o ovrsi javnog bilježnika koji se je odnosio na troškove ovršnog postupka od 37,50 kn i 506,25 kn uz zateznu kamatu (točka II izreke). Istom presudom tuženik je obvezan tužitelju nadoknaditi troškove predmetnog parničnog postupka od 725,00 kn (točka III izreke).
+
+Tuženik je podnio žalbu protiv prvostupanjske presude (točka I i III izreke) iz žalbenih razloga čl. 353. st. 1. t. 1. i 3. Zakona o parničnom postupku („Narodne novine“ br. 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11, 25/13, 28/13 i 89/14; ZPP) i predložio da se prvostupanjska presuda preinači odbijanjem tužbenog zahtjeva tužitelja ili da se prvostupanjska presuda ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+Žalba tuženika je neosnovana.
+
+Predmet spora stranaka odnosi se na novčanu tražbinu tužitelja odnosno televizijsku pristojbu za razdoblje od mjeseca siječnja do lipnja 2016. (480,00 kn uz zateznu kamatu) isplata koje novčane tražbine je uređena odredbom čl. 34. Zakona o Hrvatskoj radioteleviziji ("Narodne novine" 137/10 i 76/12; ZHRT).
+
+Prvostupanjski je sud nakon provedenog dokaznog postupka utvrdio da je tuženik obveznik plaćanja pristojbe za televizijski prijamnik prema pisanoj prijavi od 10. rujna 2015. (šifra obveznika 4785888) koji prijamnik je tuženik odjavio 1. veljače 2017. Budući da prema čl. 34. st. 1. ZHRT postoji obveza plaćanja pristojbe vlasnika ili posjednika televizijskog i radijskog prijamnika te budući da se prema odredbi čl. 36. st. 1. ZHRT navedena pristojba ne plaća kada se prijamnik odjavi prvostupanjski je sud slijedom opisanih utvrđenja prihvatio tužbeni zahtjev tužitelja te obvezao tuženika da tužitelju isplati pristojbu za televizijski prijamnik za navedeno razdoblje (480,00 kn) uz zateznu kamatu prema čl. 29. st. 1. i 2. Zakona o obveznim odnosima („Narodne novine“ br. 35/05, 41/08, 125/11 i 78/15; ZOO). Odluku o troškovima ovršnog postupka koji su se odnosili na postupak javnog bilježnika prvostupanjski je sud donio primjenom čl. 14. st. 4. Ovršnog zakona („Narodne novine“ br. 112/12, 25/13 i 93/14; OZ), dok je odluku o troškovima predmetnog parničnog postupka donio primjenom čl. 154. st. 1. i čl. 155. ZPP-a uključujući primjenu Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ br. 142/12, 103/14 i 118/14; Tarifa).
+
+Neosnovan je žalbeni razlog tuženika u kojem je naveo da je prvostupanjski sud donošenjem pobijane presude počinio bitnu povredu parničnog postupka iz čl. 354. st. 2. t. 11. ZPP-a jer sadržaj obrazloženja prvostupanjske presude ne potvrđuje ispunjenost potrebnih pretpostavki iz citirane zakonske odredbe.
+
+Tuženik je u daljnjem sadržaju žalbe naveo da je nejasno kako je prvostupanjski sud zaključio o irelevantnosti prethodnog ovršnog postupka koji se je vodio protiv tuženika (kao ovršenika) povodom donesenog rješenja o ovrsi javnog bilježnika L. Š. S. iz Z., posl.br. Ovrv- 12998/16 od 17. lipnja 2016., u vrijeme kojeg donošenja rješenja je ovrhovoditelj već tada mogao utvrditi i zahtijevati spornu novčanu tražbinu iz razdoblja od mjeseca siječnja do lipnja 2016. Opisani žalbeni razlog je neosnovan jer svaka stranka disponira svojim pravima i zahtjevima pa time što je ovrhovoditelj spornu novčanu tražbinu iz mjeseca siječnja do mjeseca lipnja 2016. obuhvatio posebnim prijedlogom za ovrhu, povodom kojeg je doneseno rješenje o ovrsi javnog bilježnika J. R. iz Z., posl.br. Ovrv-12097/16 od 16. prosinca 2016., a koje rješenje se odnosi na spornu novčanu tražbinu iz predmetnog parničnog postupka, nije dovedena u pitanje pravilnost primjene materijalnog prava budući da se radi o novčanim tražbinama za različita razdoblja, odnosno za razdoblje od mjeseca siječnja – lipnja 2016. te mjeseca listopada do prosinca 2015.
+
+Osporavajući pravilnost primjene materijalnog prava prvostupanjskog suda tuženik je u žalbi naveo i da tužitelj nije dokazao da je postupio sukladno čl. 3. st. 5. Odluke o načinu kontrole plaćanja mjesečne pristojbe od 24. siječnja 2012. pa da je tužbu tužitelja trebalo odbaciti. Vezano za opisani žalbeni razlog tuženik je citirao samo dio navedene odredbe odnosno čl. 3. st. 5. kojom je propisano da će prije pokretanja ovršnog postupka HRT obveznika dva puta pozvati na plaćanje opomenom, a nakon toga da će pozvati obveznika na plaćanje putem odvjetnika. Iz cjelokupnog sadržaja čl. 3. navedene odluke proizlazi da je obveznik plaćanja pristojbe dužan istu platiti najkasnije do 25.-og u mjesecu te da je u slučaju dospjele neplaćene mjesečne pristojbe HRT ovlašten takvu pristojbu naplaćivati odnosno ostvarivati u ovršnom postupku putem nadležnih javnih bilježnika odnosno nadležnih sudova. Zakonom o Hrvatskoj radioteleviziji, između ostalog, uređena su prava i obveze vlasnika ili posjednika radijskih i televizijskih prijamnika, koje obveze se odnose na plaćanje mjesečne pristojbe (čl. 34.- čl. 36.). Međutim, citiranim zakonskim propisom nije propisano da postoji obveza tužitelja prije podnošenja tužbe (prijedloga za ovrhu) da provede određeni postupak mirnog ili drugačijeg ostvarivanja prava, zbog čega sadržaj čl. 3. citirane odluke tužitelja ne može isključiti pravo tužitelja na ostvarenje novčane tražbine, koja je propisana odredbom čl. 34. st. 1. ZHRT, posljedično čemu je tuženik neosnovano osporio pravilnost primjene materijalnog prava prvostupanjskog suda budući da opisana činjenična i pravna situacija ne potvrđuje ispunjenost potrebnih pretpostavki iz čl. 282. st. 1. ZPP-a.
+
+Tuženik je u žalbi naveo da osporava vjerodostojnost dokaza tužitelja, odnosno presliku naloga za plaćanje, podatke iz evidencije obveznika plaćanja pristojbe te prijavu TV prijamnika jer da na navedenoj dokumentaciji nedostaje pečat i potpis ovlaštene osobe HRT-a (tužitelj). Opisani žalbeni razlog predstavlja žalbeni razlog koji se odnosi na pogrešno i nepotpuno utvrđeno činjenično stanje, a koji žalbeni razlog je nedopušten jer se prema čl. 467. st. 1. ZPP-a presuda kojom se završava spor u postupku u sporovima male vrijednosti, kao što je predmetni spor (čl. 458. st. 1. ZPP), ne može pobijati zbog pogrešno ili nepotpuno utvrđenoga činjeničnog stanja.
+
+Osporavajući pravilnost odluke o troškovima ovršnog i parničnog postupka tuženik je u žalbi naveo da tužitelju pripada jednokratna naknada u odnosu na predmetni parnični postupak (500,00 kn) budući da je vrijednost predmeta spora manja od 1.000,00 kn, a što se tiče dosuđenih troškova ovršnog postupka (troškova javnobilježničkog postupka) tuženik je naveo da je prvostupanjski sud trebao odbiti iste budući da je rješenje javnog bilježnika stavljeno izvan snage. Iz spisa predmetnog postupka proizlazi da je prethodno predmetnom parničnom postupku vođen ovršni postupak kod javnog bilježnika u kojem postupku je javni bilježnik J. R. iz Z. donio rješenje o ovrsi posl.br. Ovrv-12097/16 od 16. prosinca 2016., koje rješenje je povodom podnesenog prigovora tuženika rješenjem prvostupanjskog suda posl.br. 5 Povrv-94/17-2 od 1. ožujka 2017. stavljeno izvan snage i postupak nastavljen kao u povodu prigovora protiv platnog naloga. Time što je citirano rješenje o ovrsi javnog bilježnika stavljeno izvan snage nije isključena obveza tuženika da tužitelju nadoknadi troškove ovršnog postupka (troškove javnog bilježnika) koje troškove je prvostupanjski sud pravilno dosudio primjenom čl. 14. st. 4. OZ-a, zbog čega je neosnovan opisani žalbeni razlog tuženika. Isto tako neosnovan je i žalbeni razlog tuženika o pogrešnoj primjeni materijalnog prava u odnosu na dosuđenu naknadu troškova predmetnog parničnog postupka jer je prvostupanjski sud odlučujući o navedenim troškovima pravilno primijenio Tbr. 7/8. Tarife, odnosno tužitelju dosudio jednokratnu naknadu za zastupanje od 500,00 kn uz pripadajući PDV (25%) 125,00 kn (Tbr. 42.) te uz trošak sudske pristojbe 100,00 kn (Tbr. 44/2.) , pa je slijedom toga pravilnom primjenom citiranih odredbi Tarife i čl. 154. st. 1. ZPP-a tužitelju dosudio troškove parničnog postupka od 725,00 kn.
+
+Slijedom obrazloženog odlučeno je kao u izreci ove presude primjenom čl. 368. st. 1. ZPP-a.
+
+Prvostupanjska presuda u točki II izreke, kao nepobijana, ostaje neizmijenjena.
+
+U Rijeci 30. siječnja 2018.
+
+Sudac
+
+Vesna Rist
+
+Općinskom sudu u Novom Zagrebu
+
+Vraćamo vam spis sa pet (5) istovjetnih primjeraka odluku suda drugog stupnja.
