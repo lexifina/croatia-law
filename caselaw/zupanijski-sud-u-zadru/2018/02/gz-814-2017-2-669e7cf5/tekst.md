@@ -1,0 +1,105 @@
+Poslovni broj: 7 Gž-814/17-2
+
+Republika Hrvatska
+
+Županijski sud u Zadru
+
+Zadar, Ulica plemića Borelli 9
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E N J E
+
+Županijski sud u Zadru, u vijeću sastavljenom od sutkinja Sanje Prosenice, predsjednice vijeća, Mirjane Macure, članice vijeća i sutkinje izvjestiteljice, te Sanje Dujmović, članice vijeća, u pravnoj stvari tužiteljice S. F. iz N., OIB: …, zastupane po punomoćniku D. B., odvjetniku iz O. D. B. i suradnici d.o.o., Z., protiv tuženica: 1) A. F. iz G. (s boravištem u L.), OIB: …, i 2) L. F. iz G., OIB: …, uz sudjelovanje umješača na strani tuženica pod 1) i 2) A. F. iz G., OIB: …, zastupanog po punomoćnicima-odvjetnicima iz Z. O. U. K. H. i dr. iz V., . radi poništenja ugovora o darovanju, odlučujući o žalbi umješača A. F. na strani tuženica pod 1) i 2) protiv presude na temelju priznanja Općinskog suda u Čakovcu poslovni broj P-51/17 od 26. svibnja 2017., u sjednici vijeća održanoj dana 7. veljače 2018.,
+
+p r e s u d i o j e
+
+1) Odbija se djelomično žalba umješača na strani tuženica pod 1) i 2) A. F. kao neosnovana i potvrđuje presuda na temelju priznanja Općinskog suda u Čakovcu poslovni broj P-51/17 od 26. svibnja 2017. u dijelu pod toč. I izreke koji se odnosi na tuženicu pod 1) A. F. te u dijelu pod toč. II izreke kojim je naloženo toj tuženici nadoknaditi tužiteljici S. F. trošak parničnog postupka u iznosu do 625,00 kn sa tamo navedenom zakonskom zateznom kamatom počev od 26. svibnja 2017. pa do isplate u roku od 15 dana.
+
+2) Odbija se zahtjev umješača na strani tuženice pod 1) A. F. za naknadu troška sastava žalbe u iznosu od 1.300,00 kn sa zakonskom zateznom kamatom.
+
+r i j e š i o j e
+
+Ukida se presuda na temelju priznanja Općinskog suda u Čakovcu poslovni broj P- 51/17 od 26. svibnja 2017. u dijelu pod toč. I izreke koji se odnosi na tuženicu pod 2) L. F. te u dijelu pod toč. II izreke kojim je naloženo toj tuženici nadoknaditi tužiteljici S. F. trošak parničnog postupka u iznosu od 625,00 kn sa tamo navedenom zakonskom zateznom kamatom počev od 26. svibnja 2017. pa do isplate u roku od 15 dana i predmet u tom dijelu vraća sudu prvog stupnja radi održavanja glavne rasprave, s tim što će se o troškovima u povodu žalbe umješača na strani tuženice pod 2) u iznosu od 1.300,00 kn sa zakonskom zateznom kamatom odlučiti u konačnoj odluci.
+
+Obrazloženje
+
+Presudom na temelju priznanja suda prvog stupnja suđeno je:
+
+„I Poništava se Ugovor o darovanju od dana 19. veljače 2016. godine zaključen između stranaka kojim je tužiteljica S. F., P., OIB: … darovala I-tuženici A. F., B., OIB: … i II-tuženici L. F., B., . OIB: … svakome po ½ dijela nekretnine upisane u z.k. uložak br. 2361 k.o. N., čest. br. 241, u naravi dvorište površine 192 čhv, čest. br. 242/B u naravi dvorište od 254 čhv, čest. br. 1166/A/1/1/1/14 pašnjak od 15 čhv.
+
+II Nalaže se I-tuženici A. F., B., OIB: … i II-tuženici L. F., B., OIB: … naknaditi tužiteljici S. F., P., OIB: … trošak ovog postupka u iznosu do 1250,00 kn uvećan za zakonsku zateznu kamatu koja na dosuđeni iznos teče od donošenja presude pred sudom prvog stupnja tj. od 26.5.2017.g. pa do isplate u cijelosti po prosječnoj kamatnoj stopi na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za tri postotna poena, a sve to u roku od 15 dana.”
+
+Protiv gornje presude žalbu je izjavio umješač A. F. iz svih zakonom propisanih razloga. U žalbi ističe da je prvostupanjski sud u konkretnom predmetu pristupio formalistički, ustrajući na primjeni čl. 331. st. 1. Zakona o parničnom postupku, te propuštajući ocijeniti tj. utvrditi je li priznanje tužbenog zahtjeva nedopušteno raspolaganje u smislu čl. 3. st. 3. istog Zakona, kojim propustom je došlo do povrede odredaba čl. 354. st. 1. toč. 4. i toč. 5. Zakona o parničnom postupku. Neistiniti su i životno nelogični navodi tužiteljice iznijeti u historijatu tužbe, a kojima ista nastoji svoju situaciju podvesti pod relevantne odredbe Zakona o obveznim odnosima kojima je uređen institut pobojnosti pravnog posla. Naime, tužiteljica navodi kako je ista „zbog straha da ne mora napustiti kućuˮ sklopila pravni posao poništenje kojeg je predmet tužbenog zahtjeva u konkretnom slučaju. U svezi nekretnine navedene u darovnom ugovoru nije pokrenut nikakav postupak, a i da jest, tada bi se u parničnom postupku, sukladno pravilima mjerodavnog materijalnog prava odlučivalo o pravima i obvezama sudionika. Stoga je nejasno, kako bi u takvoj situaciji i kakve navodne tvrdnje treće osobe da će se „u povodu njegove tužbe nekretnina prodati na javnoj dražbi ili u istu useliti nepoznate osobeˮ mogli izazvati ikakav strah kod tužiteljice. U svakom slučaju, tako opisana situacija kako to navodi tužiteljica, zasigurno nije mogla izazvati takav strah, koji bi se imao smatrati opravdanim da bi utjecao na valjanost sklopljenog pravnog posla.
+
+Isto tako, odlučujuća pobuda kako to navodi tužiteljica predstavlja unutarnji motiv iste, usmjeren na sprečavanje eventualnih budućih zahtjeva umješača A. F. što nije pobuda koja bi u obveznopravnom smislu bila relevantna za prosudbu valjanosti pravnog posla pa prema tome, nisu ispunjene materijalnopravne pretpostavke za poništenje pravnog posla, već je naprijed navedeno jasni pokazatelj postupanja protivno prisilnim propisima i javnom moralu. Tužiteljica, kao majka, podnijela je tužbu protiv tuženica, svojih kćeri, iz čega proizlazi kako je u konkretnom slučaju priznanje dano u bitnoj zabludi, odnosno pod utjecajem prisile ili prijevare, ili pak i tuženice, ničim opravdano, upravo iz obijesti, postupaju suprotno pravilima javnog morala i pravnim propisima. Tuženice su kćeri tužiteljice pa kao takve su podložne pritisku svoje majke, te je jasna činjenica da kod istih nije postojala prava volja za razrješavanjem navedene situacije, budući da u iste mogle i izvansudskim putem riješiti pravnu stvar. Dispozicija tužiteljice te ujedno i tuženica usmjerena je na onemogućavanje umješaču prava na plodouživanje, uporabe i stanovanja pa, s obzirom na okolnosti slučaja prvostupanjski sud je bio dužan, postupajući po pravilima o otvorenom pravosuđenju, provjeriti navedene okolnosti. Umješaču nije dana mogućnost da iskaže o svim okolnostima konkretnog slučaja niti pak da poduzme pravne radnje u cilju utvrđivanja valjanosti pravih volja parničnih stranaka, budući da nije istome niti omogućeno sudjelovanje na ročištu održanom dana 24. travnja 2017. Poziv na ročište koje se imalo održati navedenog dana zaprimljen je 20. travnja 2017. i to putem elektronske pošte, što se ne smatra urednim i pravovremenim pozivom na ročište. Isto tako, punomoćnici umješača su opravdali svoj nedolazak i o navedenome dostavili odgovarajuće dokaze, međutim ročište je provedeno u odsutnosti istih, a sve protivno odredbama Zakona o parničnom postupku, a posebice odredbi čl. 5. istog Zakona kojom je propisano da će sud svakoj stranci dati mogućnost da se izjasni o zahtjevima i navodima protivne stranke, čime je došlo do apsolutno bitne povrede odredaba parničnog postupka propisane odredbom čl. 354. st. 2. toč. 6. Zakona o parničnom postupku, jer propuštanjem pravovremene dostave poziva umješaču nije dana mogućnost da raspravlja pred sudom. Iz odredbe čl. 3. Zakona o parničnom postupku proizlazi da tuženik može priznati tužbeni zahtjev, međutim, istim pravom sukladno čl. 9. istog Zakona treba se koristiti savjesno, odnosno ne smije zloupotrebljavati prava u postupku, dok je sukladno čl. 10. st. 1. Zakona o parničnom postupku sud dužan onemogućiti svaku zlouporabu tog prava. Propust prvostupanjskog suda u smislu nerazmatranja priznanja tužbenog zahtjeva u svjetlu čl. 3. st. 3. i čl. 9. Zakona o parničnom postupku, bez navođenja razloga koji bi opravdali takvo postupanje suda, predstavlja arbitrarno postupanje koje je u suprotnosti s odredbama istog Zakona i ne udovoljava zahtjevima pravičnog suđenja sadržanih u čl. 29. st. 1. Ustava Republike Hrvatske. Navodi i to da je, sukladno odredbi čl. 335. Zakona o obveznim odnosima prestalo pravo tražiti poništaj pravnog posla, sklopljenog dana 19. veljače 2016. Predlaže da se pobijana presuda na temelju priznanja preinači na način da se u cijelosti odbije tužbeni zahtjev tužiteljica te obveže istu na naknadu parničnih troškova, uključujući i trošak žalbe, zajedno sa zakonskom zateznom kamatom, odnosno da se ista presuda ukine i predmet vrati sudu prvog stupnja na ponovan postupak.
+
+Na žalbu nije odgovoreno.
+
+Žalba umješača je djelomično osnovana.
+
+Prije svega, treba kazati da je u izreci rješenja prvostupanjskog suda poslovni broj P- 51/17 od 18. svibnja 2017. dozvoljeno A. F. sudjelovanje u ovom parničnom postupku u svojstvu umješača, ali bez navođenja na strani koje od tuženica, pa kako u izreci istog rješenja nije navedeno na strani koje tuženice je umješaču dopušteno sudjelovanje u postupku te kako je navedeno rješenje postalo pravomoćno, ima se uzeti da se radi o miješanju na strani obiju tuženica.
+
+U konkretnom slučaju, kako to proizlazi iz spisa predmeta, tuženice pod 1) i 2) nisu izjavile žalbu protiv presude na temelju priznanja, već je to učinio umješač pobijajući je u cijelosti, pa kako se radnje koje je on poduzeo tretiraju kao procesne radnje stranke na čijoj strani mu je dopušteno miješanje te kako navedenu radnju (podnošenje žalbe) tuženice pod 1) i 2) izričito nisu otklonile (v. Rev x-227/09), žalba umješača protiv prvostupanjske presude na temelju priznanja je dopuštena.
+
+Prema odredbi čl. 353. st. 3. Zakona o parničnom postupku („Narodne novine”, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11 – pročišćeni tekst, 25/13, 28/13 i 89/14 – Odluka Ustavnog suda Republike Hrvatske, dalje ZPP), presuda na temelju priznanja može se pobijati zbog bitnih povreda odredaba parničnog postupka iz čl. 354. st. 2. istog Zakona ili zbog toga što je izjava o priznanju dana u bitnoj zabludi ili pod utjecajem prisile ili prijevare.
+
+Prema tome, presuda na temelju priznanja se ne može pobijati zbog relativno bitne povreda odredaba parničnog postupka iz čl. 354. st. 1. ZPP, pogrešno i nepotpuno utvrđenog činjeničnog stanja kao ni zbog pogrešne primjene materijalnog prava.
+
+Prvostupanjski sud je donio pobijanu presudu na temelju priznanja uz obrazloženje da su tuženice priznale tužbeni zahtjev pa da je stoga temeljem odredbe čl. 331. st. 1. ZPP isti zahtjev bez daljnjeg raspravljanja prihvaćen.
+
+Umješač u žalbi ističe da su okolnosti konkretnog slučaja zahtijevale razmatranje priznanja tužbenog zahtjeva u svjetlu čl. 3. st. 3. ZPP. Također ističe da mu nije dana mogućnost da iskaže o svim okolnostima konkretnog slučaja.
+
+Odredbom čl. 331. st. 2. ZPP propisano je da sud neće donijeti presudu na temelju priznanja ako nađe da je riječ o zahtjevu kojim stranke ne mogu raspolagati. U te zahtjeve prema odredbi čl. 3. st. 3. ZPP spadaju oni zahtjevi koji su u suprotnosti s prisilnim propisima i koji su u suprotnosti s pravilima morala.
+
+U konkretnom slučaju, predmet spora je zahtjev tužiteljice za poništenje ugovora o darovanju od 19. veljače 2016. sklopljen između S. F. (tužiteljice) kao darovateljice i A. i L. F. (tuženica pod 1) i 2)) kao daroprimateljica, predmet kojih su nekretnine upisane u zk. ul. 2361 k.o. N.darovane im na jednake dijelove, svakoj po ½ dijela.
+
+Iz spisa predmeta proizlazi da su tuženice na temelju pobijanog ugovora ishodile uknjižbu prava suvlasništva na navedenim nekretninama u svoju korist za po ½ dijela te da su nakon sklapanja darovnog ugovora, umješač i tuženica pod 2) sklopili sporazumna temelju kojeg je izvršena uknjižba osobne služnosti - pravo plodouživanja, uporabe i stanovanja u korist umješača a na teret suvlasničkog dijela tuženice pod 2).
+
+Prema tome, pravni učinak rješenja ove pravne stvari, dakle, presude na poništenje navedenog ugovora o darovanju, u dijelu koji se odnosi na tuženicu pod 2) izravno se reflektira i na imovinska prava umješača, a to znači da umješač na strani tuženice pod 2) ima pravni položaj jedinstvenog suparničara (čl. 209. u svezi čl. 201. ZPP), dakle položaj stranke, a što je u skladu s pravnim stajalištem izraženim u odluci Ustavnog suda RH, broj: U-III-2677/2007. Jedinstveni suparničari se smatraju kao jedna parnična stranka (čl. 201. ZPP), dakle umješač s položajem jedinstvenog suparničara i stranka kojoj se pridružio predstavljaju jednu parničnu stranku u postupku. Stoga se takvom umješaču priznaju ovlaštenja koja se priznaju i strankama u jedinstvenom suparničarstvu pa mu se trebaju dostavljati svi pozivi i pismena; može ga se saslušati samo po pravilima o izvođenju dokaza saslušanjem stranka.
+
+Iz spisa predmeta proizlazi da je pripremno ročište u ovoj pravnoj stvari bilo zakazano za dan 26. travnja 2017. Međutim, rješenjem od 13. travnja 2017. isto ročište je, na prijedlog punomoćnika tužiteljice, određeno za dan 24. travnja 2017.
+
+Također iz spisa slijedi da punomoćnici umješača nisu pristupili na navedeno ročište, s tim da im dostava poziva putem pošte nije iskazana. Prvostupanjski sud je na zapisniku s ročišta od 24. travnja 2017. na koje je pristupio punomoćnik tužiteljice i tuženica pod 2) konstatirao kako su punomoćnici umješača obaviješteni o ročištu putem e-mail (20. travnja 2017.).
+
+Nadalje, iz spisa predmeta proizlazi da je umješač podneskom predanim na poštu kao preporučena pošiljka dana 20. travnja 2017., a zaprimljenim u sudu prvog stupnja 24. travnja 2017., zamolio odgodu pripremnog ročišta navodeći da niti jedan punomoćnik iz odvjetničkog ureda nije u mogućnosti pristupiti na ročište iz objektivnih razloga s obzirom da imaju od ranije zakazana ročišta, te su u tom pravcu dostavljene odgovarajuće isprave. Na istom podnesku prostoručno je napisan tekst „u 12:56 sati u P. KANCEL”. Navedeno ročište, na kojem je konstatirano da dostava poziva nije izvršena već da je samo putem e-maila obaviješten punomoćnik umješača, je održano te na istom tuženica pod 2) je priznala tužbeni zahtjev tužiteljice.
+
+Dakle, u okolnostima konkretnog slučaja, kada je tuženica pod 2) priznala tužbeni zahtjev na ročištu na koje nije uredno pozvan umješač s položajem jedinstvenog suparničara, tj. umješač na čije se imovinsko pravo izravno reflektira pravni učinak presude na poništenje pobijanog ugovora o darovanju u dijelu koji se odnosi tuženicu pod 2), te kod činjenice da je umješač u podnesku za miješanje naveo da ga je tužiteljica svjesno i namjerno izostavila obuhvatiti tužbenim zahtjevom, kako bi ga stavila u nepovoljan položaj, prvostupanjski sud je trebao u obrazloženju pobijane presude navesti zbog čega smatra da izvršena dispozicija tuženice pod 2) nije u suprotnosti s prisilnim propisima ili moralom, dakle, da nije riječ o zahtjevu kojim stranka ne može raspolagati (čl. 3. st. 3. ZPP), pa da posljedično tome, postoje razlozi koji opravdavaju donošenje presude na temelju priznanja u odnosu na tuženicu pod 2).
+
+Kako to sud nije učinio, proizlazi da ista presuda u dijelu koji se odnosi na tuženicu pod 2) ima nedostataka zbog kojih se ne može ispitati pa je na taj način u tom dijelu počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP, na koju ovaj drugostupanjski sud pazi po službenoj dužnost (čl. 365. st. 2. ZPP).
+
+Što se tiče pravnog položaja umješača u odnosu na tuženicu pod 1) navesti je da na njenom suvlasničkom dijelu nakon sklapanja pobijanog ugovora o darovanju, kako to proizlazi iz spisa predmeta, nije ustanovljena stvarna služnost u korist umješača već u korist tužiteljice i to temeljem sporazuma od 6. travnja 2016., koji je proveden kroz zemljišne knjige, pa prema tome, u odnosu na ovu tuženicu umješač nije u pravnom položaju jedinstvenog suparničara već je, s obzirom da mu je pravomoćnim rješenjem od 18. svibnja 2017. dopušteno miješanje na njezinoj strani, u položaju običnog umješača.
+
+Kako se dakle, raspolaganje tužiteljice i tuženice pod 1) u ovom postupku ni na koji način ne reflektira na pravni položaj umješača A. F. već se tiče samo ugovornog odnosa tužiteljice i tuženice pod 1), a taj odnos nije relevantan da bi utjecao na umješačevo imovinsko pravo, proizlazi da su u konkretnom slučaju bile ispunjene pretpostavke iz čl. 331. ZPP za donošenje presude na temelju priznanja u odnosu na tuženicu pod 1) pa u tom dijelu ista presuda nije ostvarila bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 5. istog Zakona, kao ni onu iz čl. 354. st. 2. toč. 11. istog Zakona.
+
+U odnosu na žalbene navode da je pred sudom prvog stupnja počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 6. ZPP istaći je kako navedena bitna povreda odredaba parničnog postupka uvijek postoji ako kojoj stranci nezakonitim postupanjem, a osobito propuštanjem dostave, nije dana mogućnost da raspravlja pred sudom, pa kako umješač na strani tuženice pod 1) u ovom postupku nije stranka, to u odnosu na istog sud prvog stupnja nije mogao ni počiniti navedenu bitnu povredu odredaba postupka, a niti je nakon priznanja tužbenog zahtjeva sud bio dužan raspravljati sa strankama.
+
+Također je neutemeljena žalbena tvrdnja umješača da je tuženica pod 1) priznanje tužbenog zahtjeva dala u bitnoj zabludi, odnosno pod utjecajem prisile ili prijevare jer to ne proizlazi iz spisa predmeta.
+
+Što se, pak, tiče žalbenih navoda umješača u dijelu u koji se svode na tvrdnju da su počinjene bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. u svezi čl. 5., čl. 9. i čl. 10. ZPP te navoda da je nastupila prekluzija prava na zahtijevanje poništenja ugovora istaći je da se presuda na temelju priznanja, kako je to navedeno, ne može pobijati zbog relativno bitnih povreda odredaba parničnog postupka iz čl. 354. st. 1. ZPP, pogrešno i nepotpuno utvrđenog činjeničnog stanja kao ni zbog pogrešne primjene materijalnog prava pa takve navode ovaj drugostupanjski sud nije mogao uzeti u razmatranje.
+
+Slijedom iznesenog, a kako ista presuda u dijelu koji se odnosi na tuženicu pod 1) nije ostvarila ni bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 2., 4., 8., 9., 13. i 14. ZPP, na koje ovaj drugostupanjski sud pazi po službenoj dužnosti(čl. 365. st. 2. ZPP), valjalo je djelomično odbiti žalbu umješača kao neosnovanu i potvrditi pobijanu presudu na temelju priznanja u dijelu pod toč. I izreke koji se odnosi na tuženicu pod 1).
+
+S obzirom da su tuženice pod 1) i 2) u ovoj pravnoj stvari obični suparničari te kako po čl. 161. st. 1. ZPP suparničari podmiruju troškove na jednake dijelove, to je tuženica pod 1) u obvezi naknaditi tužiteljici 50% obistinjenog parničnog troška odnosno 625,00 kn (1.250,00 kn:2), a koji trošak se odnosi na sastav tužbe s PDV.
+
+Stoga je valjalo potvrditi pobijanu prvostupanjsku presudu na temelju priznanja u dijelu pod toč. II. izreke kojim joj je naloženo tuženicu pod 1) naknaditi tužiteljici parnični trošak u iznosu od 625,00 kn sa tamo navedenom zakonskom zateznom kamatom počev od 26. svibnja 2017. pa do isplate u roku od 15 dana.
+
+Iz navedenih razloga je temeljem odredbe čl. 368. st. 1. ZPP odlučeno kao pod toč. 1) izreke ove drugostupanjske presude.
+
+Što se, pak, tiče zahtjeva umješača za naknadu troška žalbe u iznosu od 2.600,00 kn navesti je da u pogledu dijela presude koji se odnosi na tuženicu pod 1) isti sa žalbom nije uspio, dakle, tuženica pod 1) na čijoj je strani u položaju umješača nije uspjela u sporu. Stoga umješač na strani tuženice pod 1) nema pravo na naknadu parničnog troška (čl. 154. st. 1. ZPP) pa kako su tuženice pod 1) i 2) obični suparničari, to je trebalo odbiti zahtjev za naknadu troška žalbe preko iznosa od 1.300,00 kn do iznosa od 2.600,00 kn, odnosno za iznos od 1.300,00 kn (2.600,00 kn: 2), tj. odlučiti kao pod toč. 2) izreke ove drugostupanjske presude.
+
+Nadalje, kako je pobijana presuda na temelju priznanja u dijelu koji se odnosi na tuženicu pod 2) ostvarila bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 6. ZPP, valjalo je po čl. 369. st. 1. istog Zakona istu ukinuti u dijelu pod toč. I izreke koji se odnosi na tuženicu pod 2) i predmet u tom dijelu vratiti sudu prvog stupnja radi održavanja glavne rasprave.
+
+Posljedično tome, trebalo je u odnosu na istu tuženicu ukinuti i odluku o troškovima postupka i u tom dijelu predmet vratiti sudu prvog stupnja na ponovan postupak. U nastavku postupka prvostupanjski sud će otkloniti naprijed iznesenu bitnu povredu odredaba parničnog postupka te će utvrditi jesu li u konkretnom slučaju ispunjene pretpostavke za donošenje presude na temelju priznanja u odnosu na tuženicu pod 2), a ako nisu, meritorno odlučiti o tužbenom zahtjevu u odnosu na ovu tuženicu. Također je potrebno odlučiti i o zahtjevu tužiteljice za naknadom parničnog troška u odnosu na tuženicu pod 2) kao i o zahtjevu umješača na strani iste.
+
+Odluka o parničnim troškovima u povodu žalbe umješača na strani tuženice pod 2) temelji se na odredbi čl. 166. st. 3. ZPP.
+
+Zadar, 7. veljače 2018.
+
+PREDSJEDNICA VIJEĆA
+
+Sanja Prosenica, v. r.
