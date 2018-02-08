@@ -1,0 +1,11 @@
+# Gž R-1068/2017-3, Županijski sud u Splitu, 8.2.2018.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b3493114-dfc1-4bd6-8249-b79bdf680b62
+- Court: Županijski sud u Splitu
+- Decision date: 2018-02-08
+- Publication date on source: 2021-07-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
