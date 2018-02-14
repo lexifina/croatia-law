@@ -1,0 +1,59 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Gr1 74/18-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Davorke Lukanović-Ivanišević predsjednice vijeća, Mirjane Magud članice vijeća i sutkinje izvjestiteljice, Željka Šarića člana vijeća, Željka Pajalića člana vijeća i Branka Medančića člana vijeća, u pravnoj stvari tužitelja J. V. iz Z., protiv I-tuženika Odvjetničkog društva V. & P. iz Z., II-tuženice V. V. iz Z., koju zastupa punomoćnica Z. Ž., odvjetnica u Z. i III-tuženika H. o. d.d., Z., kojeg zastupa punomoćnik Ž. O., odvjetnik u Z., radi naknade štete, odlučujući o tužiteljevom zahtjevu za ponavljanje postupka u povodu konačne odluke Europskog suda za ljudska prava od 12. kolovoza 2015., u sjednici održanoj 14. veljače 2018.,
+
+r i j e š i o j e:
+
+Zahtjev tužitelja za ponavljanje postupka u povodu konačne odluke Europskog suda za ljudska prava od 12. kolovoza 2015. odbacuje se kao nedopušten.
+
+Obrazloženje
+
+Općinskom sudu u Zagrebu tužitelj J. V. 1. srpnja 2003. podnio je tužbu protiv prvotuženika Odvjetničkog društva V. & P. iz Z., drugotuženice V. V. iz Z. i trećetuženika H. o. d.d. iz Z., radi naknade štete, a koji spor se vodi pod brojem P-1726/13 i još uvijek pred prvostupanjskim sudom nije okončan. Tijekom postupka pred prvostupanjskim sudom tužitelj je podnio prijedlog da se od Vrhovnog suda Republike Hrvatske zatraži određivanje drugog stvarno nadležnog suda smatrajući da će se pred drugim sudom lakše provesti postupak te je Općinski građanski sud u Zagrebu rješenjem broj P-1726/13-109 od 18. veljače 2015. prijedlog tužitelja prihvatio. Vrhovni sud Republike Hrvatske je rješenjem broj Gr1 161/15-2 od 14. travnja 2015. zahtjev za delegaciju odbio kao neosnovan (list 596 spisa).
+
+Dana 12. kolovoza 2015. tužitelj je podnio zahtjev za ponavljanje postupka pred Vrhovnim sudom Republike Hrvatske koji je naprijed navedenim rješenjem zahtjev za delegaciju odbio, a u povodu konačne odluke Europskog suda za ljudska prava u predmetu Josip Vujčić protiv Hrvatske broj zahtjeva 22830/14 od 16. srpnja 2015. U zahtjevu u bitnom navodi da mu je 1. lipnja 2015. dostavljeno rješenje Vrhovnog suda Republike Hrvatske broj Gr1 161/15-2 od 14. travnja 2015., a kojim se zahtjev za delegaciju nadležnosti odbija kao neosnovan, da je navedeno rješenje bez argumentiranog obrazloženja, čime je Vrhovni sud Republike Hrvatske protupravno i nezakonito dopustio Općinskom građanskom sudu u Zagrebu da mu i nakon 12 godina eklatantno nepoštenog i nerazumno dugog suđenja i dalje kontinuirano krši njegovo osnovno ljudsko pravo na pošteno suđenje u razumnom roku zajamčeno odredbama čl. 6. st. 1. europske Konvencije. Nadalje, navodi da je 24. srpnja 2015. zaprimio poštansku pošiljku Europskog suda za ljudska prava (dalje: ESLJP) od 18. srpnja 2015. s konačnom odlukom ESLJP-a u predmetu Josip Vujčić protiv Hrvatske broj: 22830/14 od 16. srpnja 2015., a kojom je temeljem jednostrane deklaracije/priznanja Vlade Republike Hrvatske dokazano kršenje njegovog osnovnog ljudskog prava na pošteno suđenje u razumnom roku (zajamčenog odredbama čl. 6. st. 1. europske Konvencije) i u njegovom domaćem parničnom postupku za naknadu štete broj P-1726/13 (raniji brojevi P-7686/03 i P- 1508/09).
+
+Ujedno navodi da je odluka ESLJP-a konačna na temelju odredbe čl. 28. st. 2. europske Konvencije za zaštitu ljudskih prava i temeljnih sloboda. Pritom se poziva i na već raniju donesenu konačnu presudu Europskog suda za ljudska prava u predmetu Josip Vujčić protiv Hrvatske broj: 33867/06 od 25. lipnja 2009. (vezana za njegov radni spor broj Pr- 2359/00), što sve (kako tvrdi) dokazuje da mu je njegovo osnovno ljudsko pravo na pošteno suđenje u razumnom roku prekršeno u čak dva različita domaća postupka.
+
+Konačno, tužitelj navodi da mu je Vrhovni sud Republike Hrvatske donošenjem rješenja broj Gr1 161/15-2 od 14. travnja 2015., a kojim je odbijen zahtjev za delegaciju nadležnosti, protupravno i nezakonito dopustio da mu Općinski građanski sud u Zagrebu i dalje sudi i grubo krši njegovo osnovno ljudsko pravo na pošteno suđenje u razumnom roku, pa slijedom izloženog predlaže da sukladno odredbi čl. 428.a Zakona o parničnom postupku, ali i čl. 6. st. 1. europske Konvencije donese rješenje kojim se dopušta ponavljanje postupka, time da se izmjeni rješenje Vrhovnog suda Republike Hrvatske broj Gr1 161/15-2 od 14. travnja 2015. i to na način da se usvoji zahtjev za delegaciju nadležnosti kao osnovan te da se zbog ekonomičnosti postupka odredi da u ovom predmetu broj P-1726/13, u ponovljenom postupku postupa Općinski sud u Velikoj Gorici, kao drugi stvarno nadležni sud, koji će održati novu glavnu raspravu pred novim sucem, jer je očito da će se tako lakše, a time i napokon brže, provesti postupak pod brojem P-1726/13 (bivši brojevi: P-7686/03 i P- 1508/09).
+
+Prvostupanjski sud je zahtjev tužitelja za ponavljanje postupka od 12. kolovoza 2015. dostavio na odgovor punomoćnicima tuženika od I. do III., te je nakon održanog ročišta u povodu zahtjeva za ponavljanje postupka 18. studenoga 2015. uz dopis dostavio ovom sudu zahtjev tužitelja za ponavljanje postupka u povodu konačne odluke Europskog suda za ljudska prava, nalazeći da se razlog za ponavljanje postupka odnosi isključivo na postupak pred Vrhovnim sudom Republike Hrvatske.
+
+Tuženici nisu dostavili odgovor na zahtjev tužitelja za ponavljanje postupka.
+
+Zahtjev tužitelja za ponavljanje postupka od 12. kolovoza 2015. je nedopušten. Iz sadržaja zahtjeva za ponavljanje postupka pred Vrhovnim sudom Republike Hrvatske koji je rješenjem broj Gr1 161/15-2 zahtjev za delegaciju nadležnosti odbio, proizlazi da tužitelj isti temelji na konačnoj odluci Europskog suda za ljudska prava broj 22830/14 od 16. srpnja 2015. (Vujčić protiv Hrvatske), ukazujući pritom i na rješenje Vrhovnog suda Republike Hrvatske broj Gzp-1990/12-5 od 15. ožujka 2013. (kojim je već bila potvrđena povreda njegova prava na suđenje u razumnom roku i određen rok od šest mjeseci prvostupanjskom sudu za donošenje presude u predmetu koji se tada vodio pod brojem P-1508/09, sada P-1726/13 – list 456-462 spisa), te konačnu presudu Europskog suda za ljudska prava broj 33867/06 od 25. lipnja 2009. (Vujčić protiv Hrvatske), a što sve prema tvrdnji tužitelja dokazuje da je rješenje Vrhovnog suda Republike Hrvatske broj Gr1 161/15-2 od 14. travnja 2015. protupravno, nezakonito i necivilizirano.
+
+Odredbom čl. 428.a ZPP propisano je:
+
+1. Kada Europski sud za ljudska prava utvrdi povredu kojeg ljudskog prava ili temeljne slobode zajamčene Konvencijom za zaštitu ljudskih prava i temeljnih sloboda i dodatnih Protokola uz tu Konvenciju koju je Republika Hrvatska ratificirala, stranka može, u roku od 30 dana od konačnosti presude Europskog suda za ljudska prava, podnijeti zahtjev sudu u Republici Hrvatskoj koji je sudio u prvom stupnju u postupku u kojem je donesena odluka kojom je povrijeđeno ljudsko pravo ili temeljna sloboda, za izmjenu odluke kojom je to pravo ili temeljna sloboda povrijeđeno.
+
+2. Postupak iz stavka 1. ovog članka provodi se uz odgovarajuću primjenu odredaba o ponavljanju postupka.
+
+3. U ponovljenom postupku sudovi su dužni poštivati pravna stajališta izražena u konačnoj presudi Europskog suda za ljudska prava kojom je utvrđena povreda temeljnog ljudskog prava ili slobode.
+
+Iz navedene zakonske odredbe proizlazi da je presuda Europskog suda za ljudska prava samostalan razlog za ponavljanje postupka. Utvrđena povreda ne mora imati nikakve veze s razlozima za ponavljanje postupka koji su navedeni u ZPP-u. U biti, odredbe o ponavljanju postupka relevantne su samo u odnosu na postupanje suda sa zahtjevom, time da je stavkom 2. čl. 428. ZPP propisano da se postupak iz stavka 1. tog članka provodi uz odgovarajuću primjenu odredaba o ponavljanju postupka.
+
+Radi se dakle, o posebnom postupku koji se na temelju odredbe čl. 428.a st. 1. ZPP provodi pod uvjetima navedenim u tom članku, a radi izmjene odluke (domaćeg) suda kojom je to pravo ili temeljna sloboda povrijeđeno.
+
+U konkretnom slučaju tužitelj je 17. ožujka 2014. podnio zahtjev ESLJP-u radi zaštite prava na suđenje u razumnom roku, broj zahtjeva 22830/14, dakle prije nego li je odlučeno o zahtjevu za delegaciju nadležnosti po Vrhovnom sudu Republike Hrvatske (rješenje od 14. travnja 2015.). U odnosu na zahtjev tužitelja podnesen ESLJP- u 17. ožujka 2014. radi zaštite prava na suđenje u razumnom roku (u odnosu na postupak pred prvostupanjskim sudom pod brojem P-1726/13), broj zahtjeva 22830/14 (Vujčić protiv Hrvatske) Republika Hrvatska je priznala povredu prava na suđenje u razumnom roku iz čl. 6. Konvencije za zaštitu ljudskih prava i temeljnih sloboda (Međunarodni ugovori – "Narodne novine", broj 18/97, 6/99, 14/02, 13/03, 9/05, 1/06 i 2/10 – dalje: Konvencija) i ponudila naknadu neimovinske štete tužitelju u iznosu od 1.485,00 EUR-a u kunskoj protuvrijednosti uvećano za kamate i troškove. Premda tužitelj Josip Vujčić nije prihvatio nagodbeni prijedlog države, pa prijateljsko rješenje spora nije postignuto, ESLJP je ocijenio da su priznanje povrede od strane Hrvatske i ponuđeni iznos, koji odgovora iznosima koji se dosuđuju u sličnim slučajevima (tzv. jednostrana deklaracija), dostatni da se ne nastavi s ispitivanjem slučaja te da se predmet briše s liste. U tom smislu ESLJP u predmetu Vujčić protiv Hrvatske, broj zahtjeva 22830/14 od 14. travnja 2015.) je 26. lipnja 2015. donio odluku da prima na znanje jednostranu deklaraciju Vlade Republike Hrvatske u odnosu na čl. 6. Konvencije i predmet briše s liste. Iz navedene odluke ESLJP razvidno je da je sud istu donio u smislu čl. 37. st. 1. toč. c Konvencije prema kojoj odredbi sud može u svakom stadiju postupka odlučiti da briše neki zahtjev s liste slučajeva kad okolnosti dovode do zaključka da iz nekog drugog razloga koji utvrdi sud, više nije opravdano nastaviti s daljnjim ispitivanjem zahtjeva.
+
+Tužitelj svoj zahtjev za ponavljanje postupka pred Vrhovnim sudom Republike Hrvatske temelji upravo na navedenoj odluci ESLJP-a od 26. lipnja 2015. (broj zahtjeva 22830/14 od 14. travnja 2015).
+
+Stoga, imajući na umu da odluka ESLJP-a u predmetu Vujčić protiv Hrvatske broj zahtjeva 22830/14 od 16. srpnja 2015. sadrži kratku izjavu o činjenicama i postignutom rješenju (da je Hrvatska priznala povredu prava na suđenje u razumnom roku i ponudila isplatu) te se odnosi isključivo na trajanje postupka koji se vodi pred Općinskim građanskim sudom u Zagrebu broj P-1726/13, a ne i na "usklađenost" rješenja Vrhovnog suda Republike Hrvatske broj Gr1 161/15-2 s konvencijskim pravom, a koje rješenje nije još niti bilo doneseno u vrijeme kada je tužitelj Josip Vujčić 17. ožujka 2014. podnio zahtjev ESLJP radi zaštite prava na suđenje u razumnom roku, za zaključiti je da nisu ispunjene zakonske pretpostavke iz čl. 428.a ZPP na temelju kojih bi bilo moguće izmijeniti rješenje Vrhovnog suda Republike Hrvatske broj Gr1 161/15-2 od 14. travnja 2015. Naime, odlukom ESLJP-a na kojoj tužitelj temelji svoj zahtjev za ponavljanje postupka pred Vrhovnim sudom Republike Hrvatske pozivom na čl. 428.a ZPP, nije utvrđeno da je Vrhovni sud Republike Hrvatske učinio povredu bilo kojeg tužiteljevog ljudskog prava, niti temeljne slobode zajamčene Konvencijom i dodatnih Protokola uz tu Konvenciju, koje je Republika Hrvatska ratificirala, odlučivši o zahtjevu za delegaciju nadležnosti rješenjem broj Gr1 161/15-2 od 14. travnja 2015.
+
+Budući nisu ostvarene zakonske pretpostavke iz čl. 428.a ZPP, za izmjenu rješenja ovoga suda broj Gr1 161/15-2 od 14. travnja 2015., to je zahtjev tužitelja za ponavljanje postupka u povodu konačne odluke Europskog suda za ljudska prava od 12. kolovoza 2015. valjalo odbaciti kao nedopušten i riješiti kao u izreci (čl. 428.a st. 2. u vezi čl. 425. ZPP).
+
+Zagreb, 14. veljače 2018.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v.r.
