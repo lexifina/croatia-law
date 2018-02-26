@@ -1,0 +1,51 @@
+REPUBLIKA HRVATSKA
+
+ŽUPANIJSKI SUD U SLAVONSKOM BRODU
+
+SLAVONSKI BROD
+
+Poslovni broj 20 Kž-35/2018-4
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Slavonskom Brodu, u vijeću sastavljenom od sudaca toga suda, Jadranke Đaković, kao predsjednika vijeća, Mile Soldo kao suca izvjestitelja i Marije Balenović, kao člana vijeća, uz sudjelovanje Sandre Ešegović, kao zapisničara, u kaznenom predmetu protiv optuženika S. R., zbog kaznenog djela iz članka 227. stavak 6. Kaznenog zakona („Narodne novine“ broj 125/11 i 144/12, 56/15, 61/15 i 101/17 dalje u tekstu KZ/11), odlučujući o žalbi Općinskog državnog odvjetništva u Novom Zagrebu. protiv presude Općinskog suda u Novom Zagrebu broj K-44/2017-14 od 13. prosinca 2017. godine, u sjednici vijeća održanoj dana 26. veljače 2018.,
+
+p r e s u d i o j e
+
+Odbija se žalba ODO u Novom Zagrebu kao neosnovana i potvrđuje se prvostupanjska presuda.
+
+Obrazloženje
+
+Pobijanom presudom Općinski sud u Novom Zagrebu temeljem članka 453. točka 3. Zakona o kaznenom postupku („Narodne novine“ broj 152/08, 76/09, 80/11, 91/12 - odluka Ustavnog suda, 143/12, 56/13, 145/13, 152/14 i 70/17 - dalje u tekstu ZKP/08) oslobodio je optužbe okrivljenika S. R. da bi iz nehaja kao sudionik u cestovnom prometu kršenjem propisa o sigurnosti prometa izazvao opasnost za život i tijelo ljudi a kaznenim djelom prouzročena je smrt jedne osobe, te da bi time počinio kazneno djelo protiv sigurnosti prometa, izazivanje prometne nesreće u cestovnom prometu, opisano u članku 227 stavak 1, 2 i 6. KZ/11 a kažnjivo po članku 227. stavak 6. KZ/11. Po članku 149. stavak 1. ZKP/08 troškovi kaznenog postupka padaju na teret proračunskih sredstava.
+
+Protiv prvostupanjske presude žali se tužitelj ODO u Novom Zagrebu zbog pogrešno utvrđenog činjeničnog stanja. U žalbi navodi da je pogrešan zaključak prvostupanjskog suda da se okrivljenik kritične zgode kretao prilagođenom brzinom osobinama i stanju ceste, vidljivosti, preglednosti te atmosferskim prilikama odnosno da je brzinu svog kretanja prilagodio do te mjere da svoje vozilo može pravodobno zaustaviti pred svakom zaprekom koju u konkretnim uvjetima može predvidjeti. Tužitelj smatra da iz same obrane okrivljenika proizlazi naprijed navedeni zaključak jer okrivljenik u svojoj obrani iskazuje da je u jednom trenutku osjetio siluetu s bočne strane te je „cimnuo“ i pokušao zaobići, no osjetio je i čuo da je okrznuo tu siluetu odnosno tu ženu. Iz takve obrane okrivljenika žalitelj zaključuje da bez obzira što provedenim kombiniranim prometnim i sudsko-medicinskim vještačenjem nije bilo moguće utvrditi točnu brzinu naleta vozila okrivljenika na oštećenu, iz same obrane okrivljenika jasno proizlazi da se on kritične zgode po kolniku u naseljenom mjestu svojim vozilom kretao neprimjerenom brzinom uvjetima u prometu (gusta magla, neosvijetljen kolnik), a zbog čega unatoč njegovoj promptnoj reakciji i pokušaju zaobilaženja odmah nakon što je učinio oštećenicu na kolniku, okrivljenik ipak nije uspio izbjeći nalet prednjim desnim vrhom svog vozila na desnu bočnu stranu tijela oštećene, a po žalitelju razlog tome je upravo neprilagođena brzina naprijed navedenim uvjetima. Suprotno od zaključka prvostupanjskog suda žalitelj navodi da je okrivljenik u kritičnim trenutcima mogao očekivati pješake na kolniku a pogotovo što u blizini nesreće nema pješačkog prijelaza pa pješaci mogu prelaziti cestu na bilo kojem mjestu u naselju. Pogotovo stoga što prema kombiniranom prometnom i sudsko-medicinskom vještačenju proizlazi da oštećena nije bila u bočnom kretanju a što znači da ona nije naglo i iznenada stupila u položaj na kolniku ispred vozila okrivljenika, već se tamo već određeno vrijeme nalazila.
+
+ODO u Novom Zagrebu predlaže da nadležni županijski sud ukine prvostupanjsku presudu i vrati predmet na ponovno odlučivanje.
+
+Odgovor na žalbu okrivljenika podnio je okrivljenik po branitelju odvjetniku E. S.-Korenu te u istoj predlaže da nadležni županijski sud odbije žalbu ODO kao neosnovanu.
+
+Žalba ODO u Novom Zagrebu nije osnovana.
+
+Po ocjeni ovoga suda, pravilan je zaključak prvostupanjskog suda da nema dokaza da je okrivljenik kritične zgode kršio odredbu članka 51 stav 1 Zakona o sigurnosti prometa na cestama odnosno da brzinu kretanja vozila kojim je upravljao nije prilagodio stanju i uvjetima na cesti i da je to bio razlog zbog kojeg je došlo do prometne nesreće u kojoj je prouzročena smrt pješakinje A. R..
+
+Žalbenim navodima nije dovedena u pitanje ispravnost zaključka prvostupanjskog suda da pješakinja, sada pokojna A. R., u konkretnom vremenu i konkretnim atmosferskim prilikama te na mjestu na kojem se prometna nesreća dogodila,nije bila predvidiva prepreka na cesti koju ima u vidu članak 51. stav 1. Zakona o sigurnosti prometa na cestama (NN 67/05, 47/10, 74/11, 80/13, 158/13, 92/14 i 64/15 dalje u tekstu: ZSPC). Kako je to propisano u citiranom članku 51. stav 1. ZSPC) vozač je dužan prilagoditi brzinu kretanja vozila kojim upravlja do te mjere da svoje vozilo može na vrijeme zaustaviti pred svakom zaprekom koju u konkretnim uvjetima može predvidjeti, a optužbom je okrivljeniku stavljeno na teret da to nije učinio te da je uslijed toga vozilom udario u tijelo pješakinje A. R. te iz toga proizlazi da je bitno utvrditi da li je pokojna pješakinja A. R. u konkretnim uvjetima bila predvidiva prepreka na cesti, odnosno da li je okrivljenik imao razloga smatrati da se na cesti nalazi pješakinja. Po ocjeni ovoga drugostupanjskog suda, a imajući u vidu sve one konkretne uvjete i okolnosti koji su bili na mjestu i u trenutku prometne nesreće okrivljenik kao vozač nije imao razloga smatrati da se na cesti ispred njega nalazi pješakinja. Predvidivost prepreke na cesti u smislu članka 51. stav 1 ZSPC-a mora se posebno ocjenjivati u svakom konkretnom slučaju te pritom uzeti u obzir sve okolnosti. Kao što je ispravno elaborirao prvostupanjski sud kritične zgode bila je izuzetno gusta magla, bila je noć a cesta neosvijetljena tako da je vidljivost i preglednost ceste bila izuzetno mala, a što je iziskivalo pojačanu pažnju svih sudionika u prometu i to ne samo vozača automobila već i ostalih sudionika u prometu pa i pješaka. Postavlja se pitanje koji su to razlozi zbog kojih bi okrivljenik trebao očekivati da na desnoj prometnoj traci ispred njega stoji ili se njome kreće pješak. Kada bi se radilo o cesti uz koju ne postoji staza namijenjena za kretanje pješaka, onda bi se moglo i trebalo zaključiti da bi vozač automobila u naseljenom mjestu mogao očekivati da se cestom uz njezin desni rub kreće pješak, no kako se u konkretnom slučaju upravo na dijelu ceste gdje je došlo do naleta vozila okrivljenika na pok. A. R. s desne strane ceste, neposredno uz cestu nalazi pješački prijelaz, ne stoji zaključak da bi vozač trebao očekivati da se pješak umjesto pješačkom stazom kreće desnom stranom ceste. Žalitelj navodi da je okrivljenik trebao predvidjeti da mu neki od pješaka mogu prelaziti cestu a pogotovo stoga što na tom dijelu ceste nema pješačkog prijelaza pa pješaci mogu prelaziti cestu na bilo kojem dijelu, a što da je okrivljenik znao jer da svakodnevno prolazi tom cestom. Niti ovaj žalbeni navod tužitelja ne stoji. Naime, uvidom u fotoelaborat koji se nalazi na strani 6-16 prvostupanjskog spisa, na fotografijama F1, F2, F3, F5 i F6 prikazano je mjesto prometne nesreće odnosno mjesto gdje je došlo do naleta vozila okrivljenika na oštećenu A. R.. Pogledom na navedene fotografije vidljivo je da sa druge strane ceste, dakle sa suprotne strane od mjesta gdje se nalazila A. R. nema nogostupa uz cestu, da nema kuća niti kakvih drugih objekata, štoviše uz lijevi rub ceste gledano u smjeru kretanja vozila okrivljenika nema niti zemljane površine prikladne za stajanje uz cestu ili hodanje uz cestu, već se odmah uz rub ceste pruža putni kanal a dalje se vidi šumarak ili livada uz dosta veliki pad u odnosu na razinu ceste te se postavlja pitanje zašto bi netko na tom dijelu ceste prelazio preko nje jer s druge strane ceste nema ničega zbog čega bi bilo tko trebao prelaziti cestu. S obzirom na naprijed navedeno, niti okrivljenik nije imao razloga očekivati da će netko baš na tom dijelu prelaziti preko ceste.
+
+Zbog naprijed navedenog, po ocjeni ovog drugostupanjskog suda ne stoji žalbeni navod da bi pok. A. R. bila zapreka na cesti koju bi okrivljenik u danim okolnostima trebao predvidjeti. Naime,od svakog sudionika u prometu očekuje se da vodi računa o sigurnosti prometa ,o svojoj sigurnosti i sigurnosti drugih te po načelu povjerenja svaki sudionik ima pravo očekivati da se i svi drugi sudionici pridržavaju prometnih propisa i izlažu se pogibeljnim ponašanjima kako za sebe osobno tako i za druge. Ne može se zahtijevati niti očekivati od vozača automobila da u uvjetima noći i guste magle te stoga izuzetno slabe vidljivosti predvidi da na cesti stoji ili se njome kreće pješak kada za kretanje pješaka postoji nogostup uz cestu. Isto tako se ne može zahtijevati da vozač predviđa da će netko u takvim uvjetima prelaziti preko ceste na stranu na kojom nema ničega.
+
+S obzirom na naprijed navedeno te činjenicu da se kombiniranim prometno medicinskim vještačenjem nije mogla utvrditi brzina kretanja vozila okrivljenika, a da okrivljenik ne zna kojom se točno brzinom kretao ali tvrdi da je ona bila manja od 50 km/h te se primjenom načela „in dubio pro reo“ u tom dijelu njegova obrana mora prihvatiti, ne može se zaključiti da je okrivljenik kritične zgode kršio odredbu članka 51. stav 1. ZSPC i da je to dovelo do prometne nesreće u kojoj je prouzročena smrt jedne osobe, a kako je to pravilno zaključio i prvostupanjski sud. Zbog naprijed navedenog, žalba ODO u Novom Zagebu nije osnovana.
+
+Ispitujući presudu po službenoj dužnosti sukladno članku 476. stavak 1. ZKP/08 sud nije našao povreda odredaba kaznenog postupka ili povreda kaznenog zakona na štetu optuženika na koje pazi po službenoj dužnosti.
+
+Kako je sud našao da ne postoje razlozi zbog kojih se presuda pobija a da nema niti povreda zakona na koje sud pazi po službenoj dužnosti, temeljem članka 482. ZKP/08 ovom presudom je odbio žalbu kao neosnovanu i potvrdio prvostupanjsku presudu.
+
+Slavonski Brod, 26. veljače 2018.
+
+Zapisničar:
+
+Predsjednik vijeća:
+
+Sandra Ešegović,v.r.
+
+Jadranka Đaković,v.r.
