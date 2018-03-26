@@ -1,0 +1,113 @@
+Republika Hrvatska
+
+Županijski sud u Zadru
+
+Zadar, Borelli 9
+
+Poslovni broj: 19 Gž-3181/15-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zadru, u vijeću sastavljenom od sudaca Marina Grbića, kao predsjednika vijeća, Blanke Pervan, sutkinje izvjestiteljice i članice vijeća i Ante Milovca, člana vijeća, u pravnoj stvari tužiteljice V. D. iz R., OIB: …, zastupane po punomoćnicima, odvjetnicima iz Zajedničkog odvjetničkog ureda V. K. E. B., M. N., I. R. i B. P." iz R., protiv tuženika A. D. iz N., OIB: …, zastupanog po punomoćnici K. J. odvjetnici iz R., radi utvrđenja prava vlasništva i isplate, odlučujući o žalbi tuženika protiv presude Općinskog suda u Zadru, Stalne službe u Pagu, poslovni broj P-1419/2015-97 od 28. rujna 2015., u sjednici vijeća održanoj 26. ožujka 2018.,
+
+p r e s u d i o j e
+
+1. Odbija se djelomično žalba tuženika A. D. kao neosnovana i potvrđuje presuda Općinskog suda u Zadru, Stalne službe u Pagu, poslovni broj P-1419/2015-97 od 28. rujna 2015. u toč. I. izreke, osim u dijelu odluke kojom je određena visina stope zatezne kamate.
+
+2. Djelomično se preinačuje presuda Općinskog suda u Zadru, Stalne službe u Pagu, poslovni broj P-1419/2015-97 od 28. rujna 2015. u toč. I. izreke u dijelu kojim je na novčanu tražbinu od 14.269,91 EUR određena visina stope zatezne kamate, tako da presuda u toč. I. izreke u tom dijelu glasi:
+
+Visina stope zatezne kamate na iznos od 14.269,91 EUR za razdoblje od dana podnošenja tužbe (24. listopada 2011.) do 31. srpnja 2015. određuje se za svako polugodište uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za 5 %-ih poena, a za razdoblje od 1. kolovoza 2015. do isplate stopa zatezne kamate se određuje, za svako polugodište, uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za 3 %-tna poena, sve u roku od 15 dana, pod prijetnjom ovrhe.
+
+Obrazloženje
+
+Uvodno označenom presudom suda prvog stupnja suđeno je:
+
+„Usvaja se dio eventualnog tužbenog zahtjeva:
+
+I. Nalaže se tuženiku A. D. da tužiteljici V. D. isplati iznos od 14.269,91 EUR-a u protuvrijednosti kuna, što prema srednjem tečaju HNB-a na dan 13. listopada 2011. godine iznosi 106.590,25 kn, sa pripadajućim zakonskim zateznim kamatama računajući od dana podnošenja tužbe pa do isplate prema eskontnoj stopi HNB-a koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećano za pet postotnih poena, sve u roku od 15 dana, pod prijetnjom ovrhe.
+
+II. Odbija se preostali dio eventualnog tužbenog zahtjeva u iznosu od 15.930,09 EUR- a protuvrijednost u kunama što iznosi prema srednjem tečaju HNB-a 118.991,09 kn i toč.2 eventualnog tužbenog zahtjeva.
+
+III. Odbija se tužbeni zahtjev koji glasi:
+
+«1.Utvrđuje se da je tužiteljica V. D., N., suvlasnik nekretnine, označene kao k.č.br. 82/1.ZGR. kuća u Novalji, površine 26 m2, upisane u z.k.ul. 1115 k.o. Novalja-I, u 1/4 dijela, te se ovlašćuje tužiteljica da temeljem ove presude ishodi uknjižbu prava vlasništva u zemljišnim knjigama u svoju korist.
+
+2. Nalaže se tuženiku da isplati tužiteljici iznos od 12.307,00 EUR-a u kunskoj protuvrijednosti prema srednjem tečaju HNB-a na dan isplate sa pripadajućom zakonskom zateznom kamatom koja teče od 18. listopada 2011. godine pa do isplate prema eskontnoj stopi HNB-a koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećano za pet postotnih poena, sve u roku od 15 dana pod prijetnjom ovrhe.
+
+3. Nalaže se tuženiku da tužiteljici naknadi parnične troškove ovog postupka zajedno sa pripadajućim zakonskim zateznim kamatama od dana presuđenja pa nadalje prema eskontnoj stopi HNB-a koja je vrijedila zadnjeg dana polugodišta koje je prethodi polugodištu za koje se određuje stopa uvećanoj za pet postotnih poena, u roku od 15 dana, a pod prijetnjom ovrhe.»
+
+IV. Svaka stranka snosi svoje troškove."
+
+Protiv citirane presude u toč. I. izreke žalbu je izjavio tuženik pobijajući je zbog bitne povrede odredaba parničnog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava s prijedlogom da se žalba uvaži, pobijana presuda preinači i odbije tužbeni zahtjev, odnosno, ista presuda ukine i predmet vrati sudu prvog stupnja na ponovno suđenje. Tvrdi da je prvostupanjski sud prilikom donošenja pobijane presude počinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. Zakona o parničnom postupku ("Narodne novine", broj 48/11 – pročišćeni tekst, 25/13 i 89/14 - dalje ZPP), jer je izreka nerazumljiva. Smatra da iz formulacije suda prvog stupnja kojom se tuženiku nalaže isplata nije jasno da li je naložena isplata iznosa EUR-a po srednjem tečaju Hrvatske narodne banke, ili iznos kuna. Ukoliko se isplata sastoji u EUR-ima u kunskoj protuvrijednosti, nije navedeno od kojeg dana, kao dana isplate. Ističe da, ukoliko bi se uzelo da se tuženika obvezuje na isplatu iznosa od 14.269,91 EUR-a, po srednjem tečaju HNB, na dan 13. listopada 2011., što čini iznos od 106.590,25 kuna, postavlja se pitanje zašto se u presudi, pa i u tužbi, taj iznos navodi u EUR-ima. Prvostupanjski je sud utvrdio da bračnu stečevinu čini polovina procijenjenog iznosa, odnosno, 106.590,25 kuna, pa je taj iznos pretvarao u EUR-e. U obrazloženju pobijane odluke prvostupanjski sud navodi da je tužiteljica potraživala isplatu iznosa od 30.000,00 EUR-a, prema srednjem tečaju HNB na dan 13. listopada 2011., što nije točno. Izneseni razlog suda prvog stupnja kontradiktoran je s dispozitivom, pa je presuda nerazumljiva. Osim toga, prvostupanjski je sud pogrešno primijenio materijalno pravo glede odluke o zakonskim zateznim kamatama, jer je sukladno odredbi čl. 3. Zakona o izmjenama i dopunama ZOO ("Narodne novine" 78/15), stopa zakonskih zateznih kamata za potraživanja izvan trgovačkih odnosa, određena za svako polugodište "uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za 3%-tna poena", koji se zakon primjenjuje u konkretnom slučaju.
+
+Na ročištu od 13. srpnja 2015. prvostupanjski je sud riješio da se podnesak tuženika u kojem se traži dopuna nalaza i mišljenja vještaka M. Č. dostavi vještaku G. L., na koji se vještak L. očitovao i odgovorio da nema nikakvih saznanja o tome što je vještak Č. pisao u svom nalazu. Očito je prvostupanjski sud podnesak tuženika poslao pogrešnom vještaku. Obje su parnične stranke reagirale, ali je prvostupanjski sud prigovore stranaka odbio i zaključio raspravu, pa prigovori i podnesak stranke nisu dostavljeni vještaku, niti je vještak pozvan na dopunu nalaza i mišljenja. Ističe da je u svojim podnescima od 9. srpnja i 3. rujna 2015. isticao da niti jedan vještak, a posebno vještak Č., nije izvršio svoj zadatak i nije razgraničio ulaganja izvršena prije 2008., od onih izvršenih nakon toga. Ističe da je navodio da se ulaganje učinjeno prije 2008. eventualno i može smatrati bračnom stečevinom, ali se ulaganje učinjeno nakon toga ne može tako kvalificirati, jer su obje stranke tvrdile da se ovo potonje vršilo iz posebne imovine tuženika, stečene prodajom njegove kuće u P., što predstavlja njegovu vlastitu imovinu. Prvostupanjski sud ističe da je tuženik na nalaz i mišljenje vještaka Č. imao primjedbi, ali da je naveo i kako se vještak ogradio od davanja pravne kvalifikacije pojedinog ulaganja kao bračne stečevine, jer nije ovlašten davati takvu kvalifikaciju, s kojim vještakovim stavom se (tuženik) slaže. Međutim, to ne znači da vještak nije mogao i morao izvršiti svoj zadatak, utvrditi vrijednost ulaganja prije 2008. i odvojiti ih od onih učinjenih nakon toga, na čemu je tuženik ustrajao. Navode pobijane presude, da stranke nisu uspjele dokazati koliko su pojedinačno ulagali u predmetnu kuću, tuženik ne može, nego cijeniti paušalnim i nezakonitim. Sud prvog stupnja je to dokazivanje nezakonito onemogućio, pa se pobijana presuda ne može provjeriti i ostvaren je razlog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP. U konkretnome, ne može se primijeniti ni odredba čl. 221.a ZPP, jer dokaz vještačenjem po građevinskom vještaku nije izveden do kraja i tuženik je onemogućen dobiti očitovanje vještaka. Prvostupanjski sud nije naveo niti na temelju koje odredbe zakona je odlučio kao u dispozitivu, jer se i ne poziva na odredbe čl. 248. i čl. 249. st. 1. Obiteljskog zakona, što je bio dužan učiniti. Ukoliko je sud utvrdio da je ulaganje stranaka bilo jednako, postavlja se pitanje zašto onda navodi da stranke nisu uspjele dokazati koliko je koja uložila zasebno. Brak stranaka zaključen je 14. travnja 1995., od koje godine stranke žive u predmetnoj kući i od kojeg vremena tužiteljica tvrdi da je počelo njihovo zajedničko ulaganje, pa imajući to u vidu, u razdoblju od 14. travnja 1995. pa do 1. srpnja 1999. na odnos stranaka primjenjivao se Zakona o braku i porodičnim odnosima ("Narodne novine" , broj 11/78, 59/90 i 45/98 - dalje ZBPO), koji je u odredbi čl. 287. st. 1. i 2. propisao da imovina bračnih drugova predstavlja zajedničko vlasništvo, te da se kod utvrđivanja suvlasničkih dijelova udio bračnog druga određuje prema njegovu doprinosu u stjecanju te imovine. Taj zakon ne poznaje presumpciju jednakog ulaganja, već sud mora utvrditi koliko je koja stranka doprinijela u nastanku ili povećanju imovine. Ocjenjujući iskaze svjedoka prvostupanjski sud nije jasno naveo svoj stav glede njihove objektivnosti i istinitosti, pogotovo glede iskaza svjedoka K. koji tvrdi da mu je tužiteljica prijetila i nudila novac da kaže kako je upravo ona financirala radove koje je vršio na predmetnoj kući. Osim toga, ovaj svjedok ističe da je radove u kuhinji i kupaoni izveo 2-3 godine prije ročišta na kojem je saslušan, pa se sud ne očituje o tome da li je to učinjeno prije ili poslije 2008. Prvostupanjski sud i vještaci imali su dovoljno podataka iz kojih se može utvrditi koji su radovi izvedeni nakon 2008.: keramika u kuhinji i kupaonici, sanitarije, fasada s termoizolacijom, vanjska stolarija, ograda na balkonu, pa je stoga činjenično stanje pogrešno utvrđeno. Samim čitanjem spisa vještak Č. je mogao utvrditi kada su koji radovi izvršeni.
+
+Na žalbu nije odgovoreno.
+
+Žalba nije osnovana.
+
+Ispitujući pobijanu presudu ovaj drugostupanjski sud nalazi da prvostupanjski sud nije počinio bitnu povredu odredaba postupka iz čl. 354. st. 2. toč. 11. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 123/08, 57/11 i 148/11 - pročišćeni tekst, 25/13 i 89/14 - dalje: ZPP) a na koju ukazuje žalba, jer je sud u obrazloženju pobijane presude dao razloge o odlučnim činjenicama koji su jasni i neproturječni te se ista presuda može ispitati.
+
+Nisu počinjene ni druge bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 2., 4., 8., 9., 13. i 14. ZPP, na koje ovaj drugostupanjski sud pazi po službenoj dužnosti po čl. 365. st. 2. ZPP.
+
+Predmet spora je zahtjev tužiteljice radi utvrđenja suvlasništva nekretnine oznake čest.zgr. 82/1 k.o. N. za ¼ dijela, te eventualni zahtjev za isplatom novčanog iznosa od 30.000,00 EUR-a u protuvrijednosti kuna na ime obveznopravnog zahtjeva nastalog ulaganjem za ulaganje u ovu nekretninu, te zahtjev za isplatom novčanog iznosa od 12.307,00 EUR-a na ime vrijednosti osobnog vozila.
+
+U postupku pred sudom prvog stupnja utvrđeno je slijedeće:
+
+- da su stranke 15. travnja 1995. zaključile brak u M. uredu R. koji se za godinu 1995. vodi pod rednim brojem 261., a razvele se u rujnu 2011. (l.s. 6), te da se u braku stranaka 26. listopada 1996. rodilo zajedničko dijete M. D. (l.s. 7);
+
+- da je nekretninu oznake čest.zgr. 82/1 k.o. Novalja u površini od 26 m² tuženik naslijedio iza smrti oca, pok. M., te je u zemljišnoj knjizi prvostupanjskog suda upisan kao vlasnik za cijelo (l.s. 8);
+
+- da je kuća izgrađena na čest.zgr. 82/1 k.o. N., stambena građevina u nizu, dvokatnica, na adresi u N., na otoku P., na udaljenosti 170 metara od mora, neto površine 82,57 m² (l.s. 178);
+
+- da su parnične stranke prijepornu građevinu koja je u vrijeme zaključenja braka stranaka bila neuvjetna za stanovanje, tijekom trajanja bračne zajednice adaptirale i privele namjeni, odnosno, zajednički ulagale u njezinu adaptaciju;
+
+- da je Nagodbom o razrješenju međusobnih sudskih postupaka od 25. kolovoza 2008., ovjerene pred Javnim bilježnikom D. G. - R. iz Z., broj OV-8994/08, sačinjenoj povodom utvrđenja i diobe bračne stečevine tuženika i trećih osoba (Z. R. i D. V.) ugovoreno da je treća osoba kao sudionik tog pravnog posla dužna tuženiku "na ime njegovog udjela u bračnoj stečevini njega i sudionika 2. kao bivših bračnih drugova" isplatiti sveukupni novčani iznos od 115.000,00 EUR-a (l.s. 19).
+
+Prvostupanjski je sud pobijanom presudom odbio kao neosnovan tužbeni zahtjev tužiteljice radi utvrđenja suvlasništva na nekretnini čest.zgr. 82/1 k.o. N. za ¼ dijela i uknjižbu njezinog prava (su)vlasništva, kao i njezin zahtjev za isplatom novčanog iznosa na ime vrijednosti osobnog vozila, dok je u toč. I. izreke djelomično usvojio eventualni tužbeni zahtjev, te obvezao tuženika da joj isplati 14.269,91 EUR-a u protuvrijednosti kuna, dok je njezin zahtjev za preostalim dijelom do zatraženog, odbio kao neosnovan. Sud prvog stupnja zaključuje da su stranke tijekom bračne zajednice adaptirale prijepornu kuću, te da su jednako ulagale u adaptaciju kuće i "nisu uspjele dokazati koliko je koja pojedinačno ulagala u predmetnu kuću", slijedom čega smatra da su ulaganja tužiteljice u prijepor iznosila ½ dijela od sveukupno uloženih 213.180,50 kuna, sukladno nalazu i mišljenju vještaka građevinske struke M. Č. od 3. lipnja 2015. sačinjenom prema kazivanju parničnih stranaka, odnosno, novčani iznos od 106.590,25 kuna.
+
+Prvostupanjski je sud, i po ocjeni ovog drugostupanjskog suda, osnovano zaključio da su parnične stranke tijekom bračne zajednice jednako ulagale u adaptaciju prijeporne kuće, te je, s obzirom na utvrđeno sveukupno ulaganje od 213.180,50 kuna, sukladno nalazu sudskog vještaka M. Č., utemeljeno obvezao tuženika da tužiteljici isplati ½ dijela tog iznosa.
+
+U konkretnom su slučaju, s obzirom da je bračna zajednica stranaka trajala od 15. travnja 1995. do rujna 2011. mjerodavni propisi koji su bili na snazi u vrijeme stjecanja bračne stečevine. S obzirom da su stranke zaključile brak 1995., na njihove se imovinske odnose glede stjecanja bračne imovine ima primijeniti Zakon o braku i porodičnim odnosima ("Narodne novine", broj 11/78, 59/90 i 45/98 - dalje: ZBPO), prema kojem se veličina suvlasničkih dijelova bračnih drugova u bračnoj imovini utvrđivala prema njihovim pojedinačnim doprinosima (radom i sredstvima) u stjecanju te imovine. ZBPO je na snazi bio sve do 1. srpnja 1999. kada je stupio na snagu Obiteljski zakon („Narodne novine“, broj 162/98), prema kojem je, sukladno odredbi čl. 253. st. 1. bila propisana zakonska presumpcija da su bračni drugovi suvlasnici bračne stečevine na jednake dijelove, ako nisu drugačije ugovorili. Naime, odredbom čl. 361. st. 2. ObZ koji je bio u primjeni od 1. srpnja 1999. propisano je da se danom primjene ObZ ne mijenjaju prava i dužnosti stečena po prijašnjim propisima. Stoga se ta odredba odnosi na imovinu stečenu do dana primjene ObZ, što je u skladu s temeljnim načelom pravnog poretka o zaštiti stečenih prava.
+
+Na imovinu koju su parnične stranke stekle za vrijeme trajanja bračne zajednice od vremena zaključenja braka 15. travnja 1995. do 1. srpnja 1999., kao dana početka primjene ObZ, primjenjuju se odredbe ranijeg ZBPO, kojim se u čl. 277. određuje da je imovina koju su bračni drugovi stekli radom za vrijeme trajanja bračne zajednice ili potječe od te imovine, njihova zajednička imovina u kojoj se suvlasnički udio svakog od bračnih drugova utvrđuje prema njegovom doprinosu u stjecanju te imovine (čl. 287. st. 1. ZBPO).
+
+Međutim, stjecanje radom ne znači da oba bračna druga moraju biti zaposlena i stjecati dohodak, već se pod radom podrazumijeva i rad u korist bračnog ili obiteljskog života, briga oko zajedničkog domaćinstva i odgoja djece.
+
+Činjenica je da su obje stranke u prijepornu kuću, tada neuvjetnu za stanovanje, zajednički započele ulagati još 1997./1998., kada su zajedno živjeli u Njemačkoj, iz zarade tuženika (njegove mirovine i radom "s metalom") te iz novčanih sredstava koja je tužiteljica stekla iznajmljivanjem prizemlja roditeljske kuće u Novalji, te se tužiteljici kao njezin doprinos zajedničkom ulaganju uračunava i briga o domaćinstvu i zajedničkom djetetu, rođenom 1996. Iz dokaza izvedenih u postupku proizlazi da su sobe prijeporne kuće bile derutne, da je "trebalo promijeniti podove", da se radila fasada, izrađivalo stepenište te terasa na prvom katu, o čemu je svjedočila V. Z. (l. s. 216.) te da su, kako svjedokinja navodi "svi radovi i njihovo ulaganje bili tijekom bračne zajednice".
+
+Na predmetnoj je kući, i to na njezinom proširenju, radio zidar Ž. D., koji je o tome svjedočio i naveo da je u prizemlju porušen vanjski nosivi zid, unutar kuće, ispod zida kata napravljena nosiva deka, te je objekt produžen za 2 m, po cijeloj širini kuće. Isto su tako izvedeni završni radovi, te je postavljena stolarija (l.s. 76).
+
+O izvođenju radova na prijeporu iskazivao je i svjedok B. Z., te naveo da je u prijepornoj kući obavljao "keramičke poslove", odnosno, postavljao pločice u kuhinji, kupaoni i hodniku, prije "15-tak godina", u vrijeme kada stranke u kući nisu živjele, jer "nije bilo uvjeta za stanovanje, nije bilo kupaonice, nije bilo kuhanja" (l.s. 61).
+
+Svjedok Z. D. je posvjedočio da su stranke renovirale kuću, a on im je osobno pomagao nositi i montirati stvari, koje su (namještaj i bijelu tehniku) stranke donijele iz N. (l.s. 62).
+
+Osim iskaza svjedoka koji su neposredno sudjelovali u radovima adaptacije (Ž. D. i B. Z.), iz iskaza svjedoka J. T. proizlazi da je na prijepornoj kući, osim izvedenih radova postavljena još i aluminijska stolarija, prije 2007./2006./2005., te da je fasada na kući postavljena 2005./2006. a u to se vrijeme i "popločavalo dvorište" (l.s. 38).
+
+Svjedok V. Z. u svom je iskazu navela da radovi na prijeporu nisu izvršeni u roku od mjesec dana, da bi se znao izvor financiranja, "već su se vršili kontinuirano 6 - 7, odnosno 10 godina" (l.s. 217.), kao i to da su svi radovi izvedeni tijekom bračne zajednice te da je "… sve bilo gotovo do trenutka razvoda braka". Svjedok I. Š. tako potvrđuje da ga je tuženik tijekom 2010. godine pozvao da mu promijeni parkete u dvije sobe, te da je iste prigode vidio da se radilo na fasadi kuće i postavljanju pločica (l.s. 41.).
+
+Glede žalbenog prigovora tuženika da vještaku nisu dostavljeni njegovi prigovori na nalaz i mišljenje od 8. srpnja 2015. i da je vještak imao podatke o tome kada je koje ulaganje učinjeno, te da je bio dužan odvojiti, odnosno, razlučiti ulaganja učinjena prije zaključenja braka, od onih nakon 2008., kada je sam tuženik ulagao u adaptaciju novcem stečenim raspolaganjem nekretninom koja je bila njegova posebna imovina, te da je tim propustom suda prvog stupnja onemogućen u raspravljanju i počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 6. ZPP, za kazati je da stranke u postupku izvođenja dokaza doista mogu stavljati prigovore na postupak vještačenja, te na sam nalaz i mišljenje, posebno ako je nalaz nepotpun, nejasan, proturječan i neodređen.
+
+Međutim, u situaciji kada primjedbe tuženika na nalaz vještaku Č. nisu dostavljene, a odnose se na to da vještak nije razlučio ulaganja stranaka izvršena do 2008., a od onih izvedenih nakon tog vremena, te njihovu vrijednost, za istaći je da je vještak Č. u nalazu i mišljenju utvrdio visinu ulaganja stranaka u prijepornu kuću, tijekom trajanja bračne zajednice, sve prema njihovom kazivanju. Od suda nije dobio zadatak procjene vrijednosti taksativnih ulaganja u prijepor financiranih iz posebne imovine tuženika, jer je upravo na tuženiku bio teret dokaza da određeno navede koji su to točno radovi izvedeni nakon 2008. i uz to kumulativno dokaže i da su plaćeni novcem koji je njegova posebna imovina. To nije bio zadatak vještaka, već obveza tuženika, u smislu odredbe čl. 219. u svezi čl. 7. st. 1. ZPP.
+
+Stoga propust suda prvog stupnja da prigovore tuženika dostavi vještaku Č., u konkretnom slučaju, nema značenje bitne povrede odredaba parničnog postupka iz čl. 354. st.
+
+2. toč. 6. ZPP, a na koju povredu sadržajno ukazuje tuženik, odnosno, takvim propuštanjem dostave prigovora vještaku tuženik nije onemogućen u raspravljanju.
+
+Stoga žalba tuženika nije osnovana u odnosu na novčanu tražbinu tužiteljice u dosuđenom iznosu.
+
+Na osnovi iznesenog valjalo je, temeljem čl. 368. st. 1. ZPP odbiti žalbu tuženika i potvrditi pobijanu presudu suda prvog stupnja u toč. I. izreke, osim u dijelu odluke kojom je određena visina stope zakonske zatezne kamate.
+
+Odluka o zakonskoj zateznoj kamati u ovom predmetu temelji se na odredbi čl. 29. st. 1. ZOO, jer dužnik koji zakasni s ispunjenjem novčane obveze duguje, osim glavnice i zateznu kamatu po stopi propisanoj odredbom čl. 29. st. 2. ZOO i to do 31. srpnja 2015. po odredbi čl. 29. st. 2. ZOO ("Narodne novine" broj 35/05, 41/08 i 125/11), a od 1. kolovoza 2015. do isplate po odredbi čl. 3. st. 2. Zakona o izmjenama i dopunama ZOO, imajući u vidu da predmetna novčana tražbina ne proizlazi iz trgovačkog ugovora. Naime, 1. kolovoza 2015. stupio je na snagu Zakon o izmjenama i dopunama ZOO, kojim je, izmijenjen stavak 2. članka 29. ZOO na način da je zatezna kamata od 1. kolovoza 2015. smanjena, a ista se na odnose iz trgovačkih ugovora i ugovora između trgovca i osobe javnog prava određuje za svako polugodište uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za 5 %-ih poena, a u ostalim odnosima za 3 %- tna poena, jer tražbina tužiteljice ne proizlazi iz trgovačkog ugovora i na takvu se tražbinu primjenjuje manja stopa zakonskih zateznih kamata.
+
+Stoga je pobijanu presudu u toč. I. izreke u odnosu na visinu stope zatezne kamate trebalo preinačiti, po čl. 373. toč. 3. ZPP i odlučiti kao toč. 2. izreke ove drugostupanjske presude.
+
+U nepobijanom dijelu u toč. II., III. i IV. izreke, prvostupanjska presuda ostaje neizmijenjena.
+
+U Zadru 26. ožujka 2018.
+
+Predsjednik vijeća
+
+Marin Grbić
