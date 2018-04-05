@@ -1,0 +1,69 @@
+Poslovni broj Gž-2271/2017-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Rijeci, OIB 22883124500, u vijeću sastavljenom od sudaca, Milene Vukelić-Margan, predsjednice vijeća, Ingrid Bučković, sutkinje izvjestiteljice i Helene Vlahov Kozomara, članice vijeća, u građansko pravnoj stvari tužitelja I. G., OIB: …, iz S., protiv tuženice G. P., OIB: …, iz R. S., G., B., zastupane po punomoćniku I. B., odvjetniku iz P., radi utvrđenja, odlučujući o žalbi tužitelja podnesenoj protiv presude Općinskog suda u Puli-Pola, poslovni broj P-8/17 od 25. srpnja 2017., u sjednici vijeća održanoj 5. travnja 2018.,
+
+p r e s u d i o j e
+
+Odbija se žalba tužitelja kao neosnovana i potvrđuje presuda Općinskog suda u Puli-Pola, poslovni broj P-8/17 od 25. srpnja 2017.
+
+Obrazloženje
+
+Presudom prvostupanjskog suda odbijen je tužbeni zahtjev za utvrđenje da je tužitelj dosjelošću stekao pravo vlasništva nekretnine k.č.br. 890/33 stambena zgrada, dvorište sa 240 m2, upisane u zk.ul. br. 2213 K.O. 324191 M., na suvlasničkom dijelu tuženice od 12/19, uz utvrđenje da je prestalo prijašnje vlasništvo tuženice te zahtjev da se naloži brisanje prijašnjeg vlasništva uz istodobnu uknjižbu prava vlasništva tužitelja, kao i tužbeni zahtjev za utvrđenje ništavosti Ugovora o poklonu zaključenog između M. L.. i N., kao poklonodavaca i tuženice, kao poklonoprimca, ovjeren kod Prvog Opštinskog suda u Beogradu pod brojem Ov-br. II 1 6207/97, 2. rujna 1997. godine. Točkom II. izreke naloženo je tužitelju da naknadi tuženici parnični trošak u iznosu od 17.231,25 kn.
+
+Protiv navedene presude žalbu podnosi tužitelj iz svih žalbenih razloga propisanih odredbom čl. 353. st 1. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 11/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11, 25/13 i 89/14 - dalje: ZPP), sa prijedlogom da se pobijana presuda preinači i prihvati tužbeni zahtjev, uz naknadu troškova postupka tužitelju.
+
+Žalbom osporava utvrđenje prvostupanjskog suda o nepoštenju posjeda tužitelja jer da poštenje posjeda proizlazi iz pravomoćne presude kojom je odbijen tužbeni zahtjev L. i N. M. za utvrđenje da je kupoprodajni ugovor od 20. listopada 2005. bez učinka odnosno ništetan, a izrekom koje presude d je sud vezan, dok nije vezan obrazloženjem presude pa da je pogrešno utvrđenje suda kako imenovani nisu potpisali navedeni ugovor. Također, osporava utvrđenje suda o potajnom stjecanju posjeda predmetne nekretnine jer da je u samostalan i pošten posjed nekretnine stupio na temelju valjanog kupoprodajnog ugovora, kao i stav suda da se tužitelju u rok dosjelosti ne uračunava vrijeme posjedovanja L. i N. M., jer da su oni posjedovali predmetnu nekretninu koju su prodali i predali u posjed tužitelju. Daljnjim sadržajem žalbe osporava zaključak prvostupanjskog suda da Ugovor o poklonu ne predstavlja ugovor o darovanju za slučaj smrti jer da je takav zaključak u suprotnosti sa čl. 5. tog ugovora kojim je ugovorena clausula intabulandi nakon smrti darovatelja, a iz čl. 3. ugovora kojim je ugovoreno pravo doživotnog uživanja darovatelja da je razvidno da se radi o ugovoru o darovanju bez prave predaje pa da je isti ništav zbog nedostatka zakonom propisane forme. Nadalje, ističe da je tužbeni zahtjev bio usmjeren i na brisanje prijašnjeg prava vlasništva i upis prava vlasništva tužitelja, a da iz provedenih dokaza proizlazi pravno nevaljana i neistinita uknjižba L. i N. M. na temelju presude posl. br. P-651/10, budući da su već bili pokojni pa nisu mogli izdati valjanu punomoć za provedbu presude, pa tako i uknjižba u korist tuženice koja je morala znati za taj spor, a na koje okolnosti sud nije proveo dokaze, čime da je tužitelju onemogućeno raspravljanje pred sudom.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba nije osnovana.
+
+Prvostupanjski sud nije počinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 6. ZPP-a na koju se sadržajem žalbe poziva tužitelj, jer je sud pravilnom primjenom odredbe čl. 220. st. 2. ZPP-a odbio dokazne prijedloge tužitelja saslušanjem svjedoka I. B. i N. B. kao suvišne, slijedom čega tužitelju nije nezakonito onemogućeno raspravljanje pred sudom.
+
+Pazeći po službenoj dužnosti na temelju odredbe čl. 365. st. 2. ZPP-a na postojanje bitnih procesnih povreda iz čl. 354. st. 2. toč. 2., 4., 8., 9., 11., 13. i 14. ZPP-a, ovaj sud je utvrdio da u postupku pred prvostupanjskim sudom i donošenjem pobijane presude nije počinjena ni jedna od tih povreda.
+
+Predmet spora je zahtjev tužitelja za utvrđenje prava vlasništva na k.č. 890/33 K.O. M. na suvlasničkom dijelu tuženice uz brisanje prijašnjeg vlasništva i upis prava vlasništva tužitelja, kao i tužbeni zahtjev za utvrđenje ništavim Ugovora o poklonu od 2. rujna 1997.
+
+Prvostupanjski sud na temelju provedenih dokaza utvrđuje da je pravomoćnom presudom poslovni broj P-651/10 prihvaćen tužbeni zahtjev N. i L. M. za brisanje zemljišnoknjižnog upisa provedenog temeljem ugovora o prodaji nekretnina od 20. listopada 2005. zaključenog između imenovanih, kao prodavatelja i I. G., kao kupca, uz obrazloženje da je provedenim dokazima utvrđeno da N. i L. M. taj ugovor nisu potpisali niti su ovjereni njihovi potpisi pa da stoga ugovor nije niti sklopljen, slijedom čega cijeneći takvo utvrđenje prvostupanjski sud zaključuje da se tuženik ne može smatrati zakonitim posjednikom predmetne nekretnine budući da nema valjani pravni temelj posjedovanja.
+
+Također, prvostupanjski sud utvrđuje da sve i kada bi tuženik bio pošteni posjednik, njegov posjed da ne traje 20 godina, pri čemu je stava da se posjed N. i L. M. ne uračunava u vrijeme posjedovanja tužitelju s obzirom da isti nisu njegovi pravni prednici, budući da s njime nisu sklopili kupoprodajni ugovor, već je posjed predmetne nekretnine stekao potajno, slijedom čega pozivom na odredbu čl. 159. Zakona o vlasništvu i drugim stvarnim pravima (“Narodne novine” broj 91/96, 68/98, 137/99, 22/00, 73/00, 129/00, 114/01, 79/06, 141/06, 148/06, 38/09, 153/09, 90/10, 143/12 i 152/14 - dalje: ZV) zauzima stav da nisu ispunjene pretpostavke za stjecanje prava vlasništva tužitelja dosjelošću.
+
+Nadalje, prvostupanjski sud utvrđuje da je u predmetu poslovni broj Z-3434/13 dopušten upis prava vlasništva N. i L. M. na predmetnoj nekretnini na temelju pravomoćne presude i rješenja poslovni broj P-651/10, a da je tuženica upisana kao vlasnica na temelju ugovora o darovanju od 2. rujna 1997..
+
+Imajući u vidu utvrđenje da tužitelj nije zakoniti, istiniti niti pošteni posjednik predmetne nekretnine, prvostupanjski sud zauzima stav da tužitelj nema pravnog interesa za utvrđenje ništavim Ugovora o poklonu. Također, zaključak je prvostupanjskog suda da nisu ostvareni razlozi ništavosti na koje se poziva tužitelj, s obzirom da izostanak potpisa ima za posljedicu da ugovor nije niti nastao pa ne može niti biti ništav, a izostanak ovjere potpisa nema za posljedicu ništavost ugovora, dok cijeneći sadržaj ugovora zaključuje da tužitelj nije dokazao da se radi o ugovoru za slučaj smrti, a na njemu je teret dokaza pa zaključuje da nisu ispunjene pretpostavke iz odredbe čl. 290. u svezi sa čl. 491. Zakona o obveznim odnosima za utvrđenje ništavim predmetnog ugovora.
+
+Odluku o troškovima postupka prvostupanjski sud temelji na odredbi čl. 154. st. 1. ZPP-a.
+
+Neosnovan je žalbeni razlog pogrešno i nepotpuno utvrđenog činjeničnog stanja, budući da je prvostupanjski sud pravilno i potpuno utvrdio odlučne činjenice, koja utvrđenje prihvaća i ovaj sud, s obzirom da svoju osnovu ima u sadržaju provedenih dokaza u postupku koje je prvostupanjski sud pravilno ocijenio u skladu sa odredbom čl. 8. ZPP-a.
+
+Naime, pravilan je zaključak prvostupanjskog suda o nezakonitom i neistinitom posjedu tužitelja, budući da je pravilno utvrđenje kako tužitelj nema valjanu pravnu osnovu za posjedovanje predmetne nekretnine i da je posjed stekao potajno. Tužitelj žalbenim navodima neosnovano dovodi u pitanje takvo utvrđenje, budući da je pravomoćnom presudom poslovni broj P-651/10 određeno brisanje zemljišnoknjižnog upisa prava vlasništva tužitelja provedenog na temelju ugovora o prodaji zaključenog između prednika tuženice, kao prodavatelj i tužitelja, kao kupca te uspostava ranijeg zemljišno knjižnog stanja u korist prednika tuženice, a iz razloga što ugovor o prodaji zaključen između pravnih prednika tuženice i tuženika nije niti nastao. Pri tome, suprotno žalbenim navodima, okolnost da je odbijen tužbeni zahtjev prednika tuženice za utvrđenje da taj ugovor ne proizvodi pravni učinak, odnosno da je ništav, nije od utjecaja na pravilnost zaključka prvostupanjskog suda o nepostojanju valjane pravne osnove za posjedovanje predmetne nekretnine od strane tuženika i stjecanje posjeda potajno, budući da je navedenom presudom određeno brisanje prava vlasništva tužitelja upisano upravo na temelju ugovora o prodaji na koji se poziva tužitelj kao pravnu osnovu svoga posjeda, dakle na činjenici da tužitelj nije raspolagao valjanom pravnom osnovnom za upis prava vlasništva pa se u ovom postupku ne može s uspjehom pozivati na taj ugovor kao valjanu pravnu osnovu posjedovanja predmetne nekretnine.
+
+Također, suprotno žalbenim navodima, pravilan je zaključak prvostupanjskog suda kako posjed tužitelja nije pošten, s obzirom da je u nedostatku valjane pravne osnove za posjedovanje predmetne nekretnine, odnosno u nedostatku predaje posjeda od strane prednika tuženice, tužitelj imao odnosno mogao imati saznanja da mu ne pripada pravo na posjed, slijedom čega se njegov posjed u smislu odredbe čl. 18. st. 3. i 5. ZV-a ukazuje nepoštenim.
+
+S obzirom na utvrđenje da tužiteljev posjed nije bio zakonit niti istinit, niti pošten, pravilno je prvostupanjski sud pozivom na odredbu čl. 159. st. 1., 2. i 3. ZV-a odbio tužbeni zahtjev za utvrđenje prava vlasništva dosjelošću.
+
+U odnosu na žalbene navode glede tužbenog zahtjeva za brisanje prijašnjeg vlasništva i upis prava vlasništva tužitelja, prvenstveno valja napomenuti da taj dio tužbenog zahtjeva prema činjeničnim navodima tužbe ne predstavlja brisovnu tužbu, već zahtjev za upis stečenog prava vlasništva tužitelja na temelju zakona (dosjelosti). Podredno, sve i kada bi se imalo smatrati da se radi o brisovnoj tužbi, nisu ispunjene pretpostavke za osnovanost takve tužbe iz odredbe čl. 129. Zakon o zemljišnim knjigama („Narodne novine“ broj 91/96, 137/99, 73/00, 114/01, 100/04, 107/07 ,152/08, 126/10, 55/13, 60/13 i 108/17 - dalje: ZZK) u svezi sa čl. 168. ZV-a, budući da je brisovnu tužbu ovlaštena podnijeti samo osoba koja je u zemljišnoj knjizi upisana kao nositelj povrijeđenog knjižnog prava, a tužitelj nije bio upisani vlasnik predmetne nekretnine neposredno prije osporavanog upisa prava vlasništva tuženice u zemljišnim knjigama pa nema aktivnu legitimaciju za podnošenje brisovne tužbe, dok valjanost upisa prava vlasništva prednika tuženice ne može s uspjehom pobijati brisovnom tužbom s obzirom da se ne radi o upisu na temelju pravnog posla već na temelju pravomoćne presude.
+
+Vezano za tužbeni zahtjev za utvrđenje ništavosti Ugovora o poklonu, neosnovani su žalbeni razlozi pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava.
+
+Naime, tužitelj u žalbi tvrdi da je sporni ugovor ništav zbog nedostatka propisanog oblika s obzirom da se radi o ugovoru o darovanju za slučaj smrti odnosno ugovoru o darovanju bez prave predaje stvari. Ugovor o darovanju za slučaj smrti postoji kada je ispunjenje ugovora odgođeno do trenutka smrti darovatelja. Dakle, da bi se radilo o ugovoru o darovanju za slučaj smrti nije dostatno da je ugovoren samo prijenos prava vlasništva na daroprimatelja nakon smrti darovatelja, već je potrebno da je ugovorena i predaja u posjed darovane stvari nakon smrti darovatelja. U konkretnom slučaju iz sadržaja spornog ugovora proizlazilo bi da je prijenos prava vlasništva na predmetnoj nekretnini odgođen do smrti darovatelja, međutim ne proizlazi da je predaja nekretnine u posjed tuženici kao darovateljici ugovorena nakon smrti darovatelja, jer činjenica da su darovatelji zadržali pravo doživotnog uživanja nužno ne znači da nekretnina nije predana u posjed tuženici, a tužitelj u tom pravcu pružio nijednog drugog dokaza. Stoga je prvostupanjski sud pozivom na pravilo o teretu dokazivanja pravilno zaključio da sporni ugovor ne predstavlja ugovor o darovanju za slučaj smrti te odbio tužbeni zahtjev za utvrđenje ništavosti tog ugovora zbog nedostatka propisane forme, a činjenica da bi se radilo o ugovoru bez prave predaje predstavlja novu činjenicu u smislu odredbe čl. 352. st. 1. ZPP-a koja se s uspjehom ne može isticati tek u žalbi, s time da se podredno napominje da tužitelj takvu činjenicu nije niti dokazao.
+
+Također se podredno napominje da je pravilan zaključak prvostupanjskog suda o nedostatku pravnog interesa na strani tužitelja za utvrđenje ništavosti spornog ugovora. To iz razloga jer bi se tužiteljev pravni interes ogledao u tome da bi tužitelj u situaciji osnovanosti takvog zahtjeva ostvario određenu pravnu korist u vidu upisa svoga prava vlasništva na predmetnoj nekretnini, međutim sve i kada bi sporni ugovor bio ništav, kao posljedica ništavosti ne bi došlo do upisa prava vlasništva tužitelja, već prava vlasništva N. i L. M..
+
+Odluka o troškovima postupka donesena je uz pravilnu primjenu materijalnog prava iz odredbe čl. 154. st. 1. u svezi sa čl. 155. ZPP-a i Tarifa o nagradama i naknadi troškova za rad odvjetnika (“Narodne novine” broj 142/12, 103/14, 118/14 i 107/15).
+
+Iz navedenih razloga, valjalo je odbiti žalbu tužitelja kao neosnovanu i pozivom na odredbu čl. 368. st. 1. ZPP-a potvrditi prvostupanjsku presudu kao u izreci.
+
+U Rijeci 5. travnja 2018.
+
+Predsjednica vijeća
+
+Milena Vukelić-Margan
+
+Općinskom sudu u Puli – Pola
+
+Vraćamo vam spis s pet (5) istovjetnih primjeraka odluke suda drugog stupnja
