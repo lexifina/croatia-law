@@ -1,0 +1,83 @@
+Republika Hrvatska
+
+Županijski sud u Varaždinu
+
+Varaždin, Braće Radić 2
+
+Poslovni broj: 25 Gž-1003/18-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Varaždinu, u vijeću sastavljenom od sudaca Dubravke Bosilj, kao predsjednice vijeća, Dražena Munđara, kao suca izvjestitelja i člana vijeća i Milka Samboleka, kao člana vijeća, u pravnoj stvari tužitelja M. S. (OIB: ...), V., zastupanog po punomoćniku T. R., odvjetniku u V., protiv tuženika V. d.d. V., (OIB: ...), zastupanog po punomoćniku F. Š., odvjetniku u V., radi naknade štete, a povodom žalbi tužitelja i tuženika izjavljenih protiv presude Općinskog suda u Varaždinu broj Pn-106/16-23 od 13.ožujka 2018., u sjednici vijeća održanoj 4. listopada 2018.
+
+p r e s u d i o j e
+
+Žalbe se djelomično odbijaju kao neosnovane, a djelomično se prihvaćaju, te se presuda Općinskog suda u Varaždinu broj Pn-106/16-23 od 18.ožujka 2018. djelomično potvrđuje, a djelomično preinačuje tako da izreka sada u cijelosti glasi:
+
+1. Nalaže se tuženiku V. d.d. da tužitelju M. S. (pored već dosuđenih 10.465,00 kn sa zateznim kamatama presudom Općinskog suda u Varaždinu broj P-397/13-67 od 9.lipnja 2014.) naknadi štetu u iznosu od 253.220,51 kn sa zateznim kamatama u visini prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu uvećane za tri postotna poena računatim od 13.ožujka 2018. do isplate u roku od 15 dana.
+
+2. S preostalim dijelom tužbenog zahtjeva u iznosu od 78.183,09 kn tužitelj se odbija.
+
+3. Nalaže se tuženiku V. d.d. da tužitelju M. S. naknadi troškove parničnog postupka u iznosu od 45.822,81 kn u roku od 15 dana.
+
+Obrazloženje
+
+Presudom Općinskog suda u Varaždinu broj Pn-106/16-23 od 13.ožujka 2018. u točki I. izreke tuženiku je naloženo da tužitelju naknadi štetu u iznosu od 215.755,38 kn sa zakonskim zateznim kamatama računatim od 13.ožujka 2018. do isplate u roku od 15 dana.
+
+Točkom II. izreke citirane presude tužitelj je odbijen sa preostalim dijelom tužbenog zahtjeva iznad dosuđenih 215.755,38 kn.
+
+Točkom III. izreke citirane presude tužitelju je naloženo da tuženiku naknadi troškove parničnog postupka u iznosu od 58.158,89 kn u roku od 15 dana.
+
+U ovoj pravnoj stvari tužitelj traži naknadu imovinske štete s osnova umanjene vrijednosti nekretnine zbog toga što je na njoj izgrađen kanalizacijski kolektor Grada V. (list broj 92 spisa). Tužitelj traži naknadu štete u iznosu od 341.868,68 kn (list 92).
+
+Obrazlažući pobijanu presudu prvostupanjski sud navodi da je između parničnih stranaka nesporno da je tuženik na nekretnini tužitelja čkbr. 20/1 (sada 11207) upisanoj u z.k. ul.broj 14736 k.o. V. tijekom 2005. izgradio kanalizacijski kolektor, kao i to da stranke nisu postigle sporazum o visini naknade štete. Nesporno je da nekretnina tužitelja predstavlja građevinsko zemljište, kao i to da nije izvršeno izvlaštenje koridora na kojem je izgrađen kanalizacijski kolektor Grada V.. Nadalje, nesporno je da iznad kanalizacijskog kolektora nije dozvoljena izgradnja zgrada (očitovanje tuženika od 29.listopada 2013. sa lista broj 137 spisa).
+
+Kao sporno navedeno je pitanje visine štete, koja se manifestira u umanjenoj vrijednosti nekretnine tužitelja zbog izgrađenog kanalizacijskog kolektora.
+
+Vještačenjem po vještakinji M. C.-K. utvrđeno je da je zbog izgrađenog kanalizacijskog kolektora vrijednost nekretnine tužitelja umanjena za 55%. Vještakinja je navela da se nekretnina tužitelja nalazi u zoni gospodarske namjene. Zbog postavljenog kolektora nekretnina se može koristiti kao asfaltirano parkiralište, uređena površina za prilazne puteve, otvoreno skladište i manipulativni prostor, a iznad samog kolektora nije moguće graditi zgrade. Da na nekretnini tužitelja nije postavljen kolektor njezina vrijednost iznosila bi 188,90 kn/m2 (što znači 479.428,20 kn, a s obzirom na površinu od 2538 m2). Kako je vrijednost nekretnine umanjena za 55%, zaključak je prvostupanjskog suda da je tužitelj oštećen za 215.755,38 kn. Slijedom navedenog tužitelju je dosuđen iznos od 215.755,38 kn i to sa zakonskim zateznim kamatama računatim od presuđenja, jer je visina štete određena prema cijenama u vrijeme presuđenja.
+
+Tužitelj je odbijen sa tužbenim zahtjevom do utuženog iznosa od 341.868,60 kn. Prvostupanjski sud navodi da nije u pravu tužitelj kada tvrdi da je visinu štete trebalo procijeniti prema stanju u vrijeme nastanka štete, dakle u vrijeme kada je napravljen kanalizacijski kolektor, već se visina nastale štete ocjenjuje prema cijenama u vrijeme presuđenja i ta šteta dospijeva danom donošenja prvostupanjske presude. U konkretnom slučaju nije bilo mjesta određivanju naknade štete za zemljište primjenom odredaba Zakona o izvlaštenju, budući nije ni vođen postupak za izvlaštenje toga zemljišta, već je mjerodavno mišljenje građevinskog vještaka, a na temelju propisa na koje se vještak poziva prilikom procjene vrijednosti nekretnine.
+
+Slijedom svega navedenog odlučeno je kao u izreci presude prvostupanjskog suda.
+
+Protiv presude prvostupanjskog suda žalbe su pravovremeno izjavili i tužitelj i tuženik. Tužitelj pobija presudu prvostupanjskog suda u odbijajućem dijelu zbog svih žalbenih razloga iz čl. 353. st. 1. Zakona o parničnom postupku (Narodne novine Republike Hrvatske broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11- pročišćeni tekst, 25/13 i 89/14). U žalbi navodi da je prvostupanjski sud počinio apsolutno bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. Zakona o parničnom postupku, pozivajući se na njezinu zakonsku formulaciju. Ističe da je prvostupanjski sud pravilno zaključio da je tržišna vrijednost njegove nekretnine umanjena za 55%. Međutim, smatra da je štetu trebalo utvrditi prema trenutku njezinog nastanka, a ne u vrijeme presuđenja i na taj iznos dosuditi zatezne kamate od izmicanja koristi. Ukazuje na činjenicu da je na dan 9.studeni 2009. tržišna vrijednost njegove nekretnine bez kolektora iznosila 759.712,23 kn. Predlaže da se pobijana presuda preinači.
+
+Tuženik pobija dosuđujući dio presude prvostupanjskog suda zbog svih žalbenih razloga iz čl. 353. st. 1. Zakona o parničnom postupku. U žalbi navodi da vještakinja nije dala cjelovit odgovor na njegove primjedbe i pitanja. Tako je predlagao da se vještakinja očituje koja je točno namjena predmetne nekretnine, da li je ista uopće iskoristiva za gradnju, da li je potrebna eventualna parcelacija, spajanje i sl. te od kakvog je to utjecaja na umanjenu vrijednost nekretnine, da li se predmetna nekretnina nalazi u koridoru za infrastrukturu, o kojoj se to infrastrukturi radi, te kakve naknade može ostvariti tužitelj s tog osnova, koji su konkretni parametri temeljem kojih je određena vrijednost nekretnine i od kakvog je utjecaja na umanjenje vrijednosti nekretnine činjenica da tužitelj nije zatražio nikakav pojedinačni upravni akt vezano uz mogućnost gradnje na njegovoj nekretnini. Ističe da vještakinja nije dala niti jedan cjeloviti odgovor na postavljena pitanja. Navodi da je predlagao da vještakinja dopuni nalaz i mišljenje, uzimajući u obzir mogućnost pripajanja predmetne nekretnine susjednim nekretninama, kao i da se zatraži podatak o tome da li je na nekretnini tužitelja predviđen koridor infrastrukture. Prvostupanjski sud je odbio dokazne prijedloge tuženika, smatrajući da je vještakinja odgovorila na zadana pitanja. Međutim, vještakinja nije odgovorila na postavljena pitanja, a iz njezinog nalaza su izvedeni pogrešni zaključci. Tuženik navodi da vještakinja nije navela gdje je koridor infrastrukture. Ukoliko je kolektor lociran u koridoru infrastrukture, tada je i naknada manja, budući da u koridoru infrastrukture, bio kolektor izgrađen ili ne, gradnja nije moguća. Tuženik smatra da je trebalo uzeti u obzir i činjenicu da li će se na nekretnini tužitelja graditi lokalna cesta (u kojem slučaju će tužitelj moći ostvariti određenu daljnju naknadu). Tvrdi da je u ovom slučaju trebalo simulirati mogućnost gradnje (prema uvjetima iz tekstualnog opisa Prostornog plana) na postojećoj parceli tužitelja, uvjetno i proširenoj ili spojenoj sa susjednim nekretninama. Primjećuje i to da prvostupanjski sud nije vodio računa o tome da je u jednom dijelu presuda u ovom slučaju postala pravomoćna, kao i o tome da je tužitelj postavio tužbeni zahtjev za isplatu 1.200.000,00 kn, a ne 341.868,60 kn. Predlaže da se pobijana presuda preinači ili ukine.
+
+Odgovor na žalbu tuženika nije podnesen.
+
+U odgovoru na žalbu tužitelja tuženik poriče njezine navode, tvrdeći da je neosnovana.
+
+Žalbe su djelomično osnovane, a djelomično neosnovane.
+
+Ispitujući pobijanu presudu sukladno čl. 365. st. 2. Zakona o parničnom postupku, a vodeći računa i o žalbenim navodima žalitelja, ovaj sud zaključuje da prvostupanjski sud nije počinio neku od apsolutno bitnih povreda odredaba parničnog postupka iz čl. 354. st. 2. Zakona o parničnom postupku, a na koje se pazi po službenoj dužnosti.
+
+U ovoj fazi postupka između parničnih stranaka nije sporno da je tuženik tijekom 2005. na nekretnini tužitelja i to čkbr. 20/1 (stara oznaka), odnosno čkbr. 11207 (nova oznaka), upisanoj u z.k. ul.broj 14736 k.o. V. površine 2538 m2 izgradio kanalizacijski kolektor. Osim toga, na nekretnini tužitelja tuženik je izgradio i dva revizijska okna. Kanalizacijski kolektor nalazi se otprilike na sredini tužiteljeve nekretnine i to paralelno sa dužom stranom nekretnine. Revizijska okna su prosječnih dimenzija 140x140 cm, a gornje ploče su uzdignute iznad nivoa zemlje za oko 20 cm. Navedeno proizlazi iz nalaza i mišljenje vještakinje za graditeljstvo M. C.-K. (list broj 33 spisa). Položaj kolektora vidljiv je iz snimke izvedenog stanja sa lista broj 46 spisa.
+
+Nadalje, nesporno je da nije proveden postupka izvlaštenja.
+
+Parnične stranke su sklopile Sporazum o pravu prolaza i gradnje 27.veljače 2004. (list broj 6 spisa). Međutim, nisu se sporazumjele o visini naknade štete. Sve navedene činjenice ne osporavaju se sa žalbama.
+
+Kao što je već navedeno, tužitelj traži naknadu imovinske štete i to zbog umanjene vrijednosti njegove nekretnine zbog izgrađenog kanalizacijskog kolektora Grada V.. Prvostupanjski sud je utvrdio da bi tržišna vrijednost nekretnine tužitelja u slučaju da nije izgrađen kanalizacijski kolektor iznosila 479.428,20 kn. Zbog izgrađenog kolektora vrijednost nekretnine umanjena je za 55%. Utvrđenje o umanjenoj vrijednosti nekretnine prvostupanjski sud temelji na nalazu i mišljenju vještakinje za graditeljstvo M. C.-K. (listovi 201-209 i 230- 231 spisa).
+
+Ovaj sud prihvaća utvrđenja i razloge prvostupanjskog suda, te smatra da su prigovori parničnih stranaka neosnovani. Tuženik u žalbi navodi da vještakinja nije odgovorila na njegove prigovore. Ovaj sud zaključuje da su žalbeni navodi tuženika neosnovani. Naime, vještakinja M. C.-K. odgovorila je na pitanja tuženika i to na ročištu 26.siječnja 2018. Ona je u svojem nalazu navela što se može graditi na nekretnini tužitelja. Nadalje, vještakinja je navela da je prema grafičkim prikazima iz GUP-a razvidno da kroz parcelu tužitelja nisu predviđeni drugi vodovi (osim odvodnje, koja je izvedena). Navela je i to da ukoliko bi bilo planirano polaganje drugih komunalnih vodova, oni bi bili položeni uz sad postojeći kolektor. Što se tiče proširenja lokalne prometnice vještakinja je navela da u ovom trenutku nisu poznati elementi eventualnog budućeg proširenja ceste. Ovaj sud primjećuje da u lokacijskoj dozvoli sa listova 53-56 spisa nije navedena nekretnina tužitelja. Glede navoda tuženika da postoji mogućnost spajanja nekretnina radi povećanja površine za gradnju, ovaj sud zaključuje da se radi o pretpostavci o kojoj s pravom nije vođeno računa kod utvrđivanja štete. Što pak se tiče nalaza i mišljenja vještaka Z. O., on se odnosi na drugi parnični postupak, te ne predstavlja dokaz u ovom parničnom predmetu.
+
+Što pak se tiče žalbe tužitelja, ona je osnovana samo utoliko što je prvostupanjski sud izvršio pogrešan izračun štete na temelju nalaza i mišljenja vještakinje. Kao što je već navedeno, ovaj sud prihvaća utvrđenje prvostupanjskog suda da je vrijednost nekretnine tužitelja umanjena za 55%. Vrijednost nekretnine da na njoj nije izgrađen kanalizacijski kolektor iznosila bi 479.428,20 kn (188,90 kn/m2x2538 m2). Kako je vrijednost nekretnine umanjena za 55% tužitelj je oštećen za 263.685,51 kn (što je 55% od 479.428,20 kn). Tuženik pak u žalbi s pravom prigovara da je dio štete već dosuđen. Naime, presudom Općinskog suda u Varaždinu broj P-397/13-67 od 9.lipnja 2014. tužitelju je već pravomoćno dosuđeno 10.465,00 kn. Dakle, prvostupanjski sud je tužitelju trebao dosuditi još 253.220,51 kn (a ne 215.755,38 kn). Glede zateznih kamata na nastalu štetu ovaj sud zaključuje da su zakonito dosuđene od dana presuđenja, jer je šteta dosuđena prema cijenama u vrijeme donošenja sudske odluke sukladno čl. 189. st. 2. Zakona o obveznim odnosima (Narodne novine Republike Hrvatske broj 53/91, 73/91, 111/93, 3/94, 7/96, 91/96, 112/99 i 88/01), a isto je propisano i čl. 1089. st. 2. sada važećeg Zakona o obveznim odnosima (Narodne novine Republike Hrvatske broj 35/05, 41/08, 125/11 i 78/15). Kod toga se primjećuje da prvostupanjska odluka ne sadrži odbijajući dio glede zateznih kamata. Međutim, tužitelj ne predlaže donošenje dopunske odluke o kamatama, niti se žali samo zbog toga što nije odlučeno o odbijajućem dijelu zateznih kamata. Zbog toga se u tom dijelu tužba tužitelja smatra povučenom sukladno čl. 339. st. 1. i 2. Zakona o parničnom postupku.
+
+Slijedom svega navedenog ovaj sud temeljem čl. 368. st. 1. i čl. 373. toč. 3. Zakona o parničnom postupku odlučuje kao u izreci ove odluke (s time da je radi jasnoće navedeno kako sada u cijelosti glasi izreka presude).
+
+S obzirom na ishod parnice tuženik je u obvezi naknaditi tužitelju troškove parničnog postupka u iznosu od 45.822,81 kn. Naime, od 18.listopada 2011. vrijednost predmeta spora iznosi 341.868,60 kn. U odnosu na tu vrijednost predmeta spora uspjeh tuženika u sporu (uzimajući u obzir osnov i visinu tužbenog zahtjeva) je neznatan. Od podnošenja tužbe pa do 18.listopada 2011. tužitelj je uspio sa približno 61% tužbenog zahtjeva (vrijednost predmeta spora iznosila je 1.200.000,00 kn, a tužitelj je uspio 100% glede osnova i 22% glede visine tužbenog zahtjeva).
+
+Opravdani troškovi tužitelja iznose 78.972,81 kn, a odnose se na sastav tužbe s PDV- om u iznosu od 9.150,00 kn (Tbr. 7. toč. 1. Tarife o nagradama i naknadi troškova za rad odvjetnika-uspjeh 61%), zastupanje na ročištima 8.travnja 2009., 18.veljače 2010. i 8.veljače 2011. s PDV-om u iznosu od po 4.575,00 kn (Tbr. 9. toč. 2. citirane Tarife-uspjeh 61%), zastupanje na ročištima 9.lipnja 2011. i 12.srpnja 2012. s PDV-om u iznosu od po 9.150,00 kn (Tbr. 9. toč. 1. citirane Tarife-uspjeh 61%), zastupanje na ročištima 4.srpnja 2013., 20.svibnja 2014. i 26.siječnja 2018. s PDV-om u iznosu od po 6.250,00 kn (Tbr. 9. toč. 1. citirane Tarife), zastupanje na ročištima 17.travnja 2014. i 31.siječnja 2017. s PDV-om u iznosu od po 3.125,00 kn (Tbr. 9. toč. 2. citirane Tarife), sastav žalbe od 16.lipnja 2014. s PDV-om u iznosu od 7.812,50 kn (Tbr. 10. toč. 1. citirane Tarife), predujam za sudsku komisiju u iznosu od 386,76 kn, te trošak vještačenja u iznosu od 2.460,00 kn, te sastav žalbe od 16.ožujka 2018. s PDV-om u iznosu od 2.138,55 kn (vrijednost predmeta spora žalbe 126.113,22 kn, uspjeh žalbe 30%-Tbr. 10. toč. 1. citirane Tarife). Kao što je već navedeno, u odnosu na radnje od 18.listopada 2011. neuspjeh tužitelja je neznatan, pa mu se priznaju troškovi u cijelosti.
+
+Opravdani troškovi tuženika iznose ukupno 33.150,00 kn, a odnose se na trošak odgovora na tužbu s PDV-om u iznosu od 5.850,00 kn (Tbr. 8. toč. 1. citirane Tarife-uspjeh 39%), trošak očevida od 14.srpnja 2009. s PDV-om u iznosu od 5.850,00 kn (Tbr. 9. toč. 1. citirane Tarife – uspjeh 39%), trošak ročišta 8.travnja 2009., 18.veljače 2010. i 8.veljače 2011. s PDV-om u iznosu od po 2.925,00 kn (Tbr. 9. toč. 2. citirane Tarife – uspjeh 39%), trošak ročišta 12.srpnja 2011. i 9.lipnja 2011. s PDV-om u iznosu od po 5.850,00 kn (Tbr. 9. toč. 1. citirane Tarife – uspjeh 39%) i trošak sudske pristojbe na odgovor na tužbu u iznosu od 975,00 kn (Tar. broj 1. st. 2. Tarife sudskih pristojbi – uspjeh 39%).
+
+Kada se iznosi od 78.972,81 kn i 33.150,00 kn međusobno prebiju proizlazi da je tuženik u obvezi naknaditi tužitelju parnični trošak u iznosu od 45.822,81 kn. Slijedom navedenog odlučeno je kao u izreci ove odluke.
+
+U Varaždinu 4. listopada 2018.
+
+Predsjednica vijeća
+
+Dubravka Bosilj
