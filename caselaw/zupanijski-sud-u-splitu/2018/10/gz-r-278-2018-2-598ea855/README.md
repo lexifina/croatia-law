@@ -1,0 +1,11 @@
+# Gž R-278/2018-2, Županijski sud u Splitu, 25.10.2018.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=598ea855-6b84-49ec-a5c3-85e62eba566e
+- Court: Županijski sud u Splitu
+- Decision date: 2018-10-25
+- Publication date on source: 2023-04-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
