@@ -1,0 +1,11 @@
+# Us I-300/2018-8, Upravni sud u Splitu, 26.10.2018.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0ebd2dbe-2d33-4535-ac9e-63980fbbfd3f
+- Court: Upravni sud u Splitu
+- Decision date: 2018-10-26
+- Publication date on source: 2020-12-16
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
