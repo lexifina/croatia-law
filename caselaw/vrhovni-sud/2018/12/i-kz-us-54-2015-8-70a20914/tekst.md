@@ -1,0 +1,111 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: I Kž-Us 54/2015-8
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Vrhovnog suda Vesne Vrbetić kao predsjednice vijeća te Dražena Tripala i Žarka Dundovića, kao članova vijeća, uz sudjelovanje više sudske savjetnice Marijane Kutnjak Ćaleta kao zapisničara, u kaznenom predmetu protiv optuženog I. K. zbog kaznenih djela iz članka 293. stavka 1. i članka 291. stavka 1. Kaznenog zakona („Narodne novine“ 125/11. i 144/12.; dalje: KZ/11.), odlučujući o žalbama Ureda za suzbijanje korupcije i organiziranog kriminaliteta (dalje: USKOK) i optuženika podnesenim protiv presude Županijskog suda u Splitu od 27. siječnja 2015. broj K-Us-14/14, u sjednici održanoj 19. prosinca 2018. u prisutnosti optuženog I. K. i branitelja optuženika, odvjetnika Ž. O., u javnom dijelu sjednice,
+
+r i j e š i o j e:
+
+I. Prihvaća se žalba optuženog I. K., ukida se pobijana presuda i predmet upućuje prvostupanjskom sudu na ponovno suđenje i odluku.
+
+II. Uslijed odluke pod točkom I., žalba USKOK-a je bespredmetna.
+
+Obrazloženje
+
+Pobijanom presudom optuženi I. K. proglašen je krivim zbog počinjenja dva kaznena djela primanja mita iz članka 293. stavka 1. KZ/11., činjenično opisana u točkama 1. i 2. izreke, za koja su mu, na temelju tog zakonskog propisa, utvrđene kazne zatvora u trajanju od po jedne godine za svako djelo te kaznenog djela zlouporabe položaja i ovlasti iz članka 291. stavka 1. KZ/11., opisano u točki 3. izreke, za koje mu je, na temelju tog zakonskog propisa, utvrđena kazna zatvora u trajanju od osam mjeseci. Potom je, na temelju članka 293. stavka 1. i članka 291. stavka 1. i uz primjenu članka 51. KZ/11., optuženi I. K. osuđen na jedinstvenu kaznu zatvora u trajanju od dvije godine i šest mjeseci, u koju jedinstvenu kaznu zatvora mu je, na temelju članka 54. KZ/11., uračunato vrijeme provedeno u istražnom zatvoru od 4. lipnja do 30. lipnja 2014.
+
+Na temelju članka 77. stavka 1. KZ/11., odlučeno je da se od optuženog I. K. oduzima imovinska korist ostvarena kaznenim djelima iz članka 293. stavka 1. KZ/11. opisanima u točkama 1. i 2. izreke te presude, i to u iznosima od 4.670,00 kuna i 200,00 eura u kunskoj protuvrijednosti na dan isplate.
+
+I Kž-Us 54/2015-8
+
+Na temelju članka 148. stavka 1. u vezi s člankom 145. stavkom 1. točkama 1. i 6. Zakona o kaznenom postupku (,,Narodne novine“ broj 152/08., 76/09., 80/11., 121/11. – pročišćeni tekst, 91/12. – Odluka Ustavnog suda, 143/12, 56/13., 145/13. i 152/14., - dalje: ZKP/08.) naloženo je optuženom I. K. naknaditi troškove kaznenog postupka u ukupnom iznosu od 5.000,00 kuna.
+
+Protiv te presude žale se USKOK i optuženi I. K..
+
+USKOK se žali zbog odluke o kazni, s prijedlogom Vrhovnom sudu Republike Hrvatske da "preinači pobijanu presudu i optuženom utvrdi kazne zatvora za svako pojedino kazneno djelo u duljem trajanju, te izrekne jedinstvenu kaznu zatvora u duljem trajanju."
+
+Optuženi I. K. žali se po branitelju, odvjetniku Ž. O., zbog bitne povrede odredaba kaznenog postupka, povrede kaznenog zakona, pogrešno i nepotpuno utvrđenog činjeničnog stanja, odluke o kaznenoj sankciji, oduzimanju imovinske koristi i troškovi postupka, predlažući drugostupanjskom sudu „prihvatiti žalbu, ukinuti prvostupanjsku presudu i predmet vratiti na ponovno suđenje. Podredno, preinačiti pobijanu presudu i sam odlučiti u predmetnoj pravnoj stvari.“
+
+Odgovori na žalbe nisu podneseni.
+
+Spis je, u skladu s odredbom članka 474. stavka 1. ZKP/08., bio dostavljen Državnom odvjetništvu Republike Hrvatske.
+
+Sjednica vijeće održana je u prisutnosti optuženog I. K. i njegovog branitelja, odvjetnika Ž. O. te, u skladu s odredbom članka 475. stavka 4. Zakona o kaznenom postupku (,,Narodne novine“ broj 152/08., 76/09., 80/11., 121/11. – pročišćeni tekst, 91/12. – Odluka Ustavnog suda, 143/12., 56/13., 145/13., 152/14. i 70/17. – dalje: ZKP/08.-17.) koji se sada primjenjuje, u odsutnosti glavnog državnog odvjetnika Republike Hrvatske koji je o sjednici uredno obaviješten.
+
+Žalba optuženog I. K. je osnovana, zbog čega je žalba USKOK-a bespredmetna.
+
+Djelomično je u pravu optuženi I. K. kada, tvrdeći da je iz pobijane presude nejasno koje je to službene radnje poduzeo pri počinjenju kaznenih djela primanja mita iz članka 293. stavka 1. KZ/11., ukazuje na bitnu povredu odredaba kaznenog postupka iz članka 468. stavka 1. točke 11. ZKP/08., koja se ogleda u nedostatku razloga o odlučnim činjenicama.
+
+Naime, prvostupanjski je sud, ocjenjujući da su provedenim dokazima nedvojbeno utvrđena sva bitna obilježja kaznenih djela primanja mita iz članka 293. stavka 1. KZ/11. činjenično opisana u točkama 1. i 2. izreke pobijane presude, utvrdio da je optuženi I. K., u dva inkriminirana slučaja, kao policijski službenik, znajući da je S. K. i F. F. otkazan boravak u Republici Hrvatskoj, imenovanim državljankama Bosne i Hercegovine obećao, odnosno uputio ih, da će ih za određeni novčani iznos vratiti u Republiku Hrvatsku te potom, kada su pristale platiti mu traženi iznos, u svom osobnom vozilu prevezao ih u Hrvatsku, kao i da su mu one predale traženi novčani iznos, pa da je time kao službena osoba zahtijevao i primio mito da izvan granica svoje ovlasti obavi službenu radnju koju ne bio smio obaviti.
+
+I Kž-Us 54/2015-8
+
+U činjeničnom opisu kaznenog djela primanja mita iz točke 1. izreke pobijane presude navedeno je da se optuženi I. K., prevozeći svojim osobnim vozilom S. K. iz Bosne i Hercegovine u Republiku Hrvatsku, na graničnom prijelazu Aržano predstavio službenom iskaznicom, prikazujući kao da obavlja službenu radnju i da je S. K. iz tog razloga s njim u vozilu. S obzirom na takav opis radnje počinjenja kaznenog djela, kada predstavljanje optuženog I. K. službenom iskaznicom policijskog službenika, koja okolnost je navedena u činjeničnom opisu kaznenog djela iz točke 1., ukazuje na službeni karakter njegovog postupanja, jasan je, u odnosu na to kazneno djelo, zaključak prvostupanjskog suda iznesen u obrazloženju pobijane presude da je optuženi I. K., „u poduzimanju tih operativnih radnji izvršavao (...) službu policijskog službenika, tj, postupao kao službena osoba“ (4. odlomak na stranici 16.), odnosno da je inkriminirane radnje „učinio koristeći se položajem policijskog službenika“ (5. odlomak na stranici 16.) i da je predmetno kazneno djelo iz točke 1. izreke pobijane presude „počinio u izvršavanju službe policijskog službenika“ (3. odlomak na stranici 17.). Time je prvostupanjski sud, protivno istaknutoj žalbenoj tvrdnji optuženika, iznio dostatne razloge zbog kojih nalazi da je optuženi I. K., u odnosu na kazneno djelo iz točke 1., postupao kao službena osoba te zahtijevao i primio mito da izvan granica svoje ovlasti obavi službenu radnju koji ne bi smio obaviti.
+
+Međutim, prema činjeničnom opisu kaznenog djela primanja mita iz članka 293. stavka 1. KZ/11. iz točke 2. izreke pobijane presude, radnja za koju je optuženik zahtijevao i primio mito opisana je kao prevoženje u svom osobnom vozilu F. F. u Republiku Hrvatsku i omogućavanje time istoj nezakonit boravak u Hrvatskoj. Dakle, u činjeničnom opisu ovog kaznenog djela nije navedena okolnost zbog koje bi ta radnja, za čije poduzimanje je, prema shvaćanju optužbe, optuženi I. K. zahtijevao i primio mito, predstavljala službenu radnju poduzetu izvan granica ovlasti policijskog službenika.
+
+Iako prvostupanjski sud i u odnosu na kazneno djelo primanja mita iz članka 293. stavka 1. KZ/11. iz točke 2. izreke nalazi utvrđenim da je optuženi I. K. predmetne radnje poduzeo kao policijski službenik i da je, kao i u odnosu na kazneno djelo iz točke 1., postupao kao službena osoba, koristeći se položajem policijskog službenika, nejasno je, jer prvostupanjski sud u odnosu na ovu odlučnu činjenicu u odnosu na kazneno djelo iz točke 2. ne iznosi razloge, na temelju kojih okolnosti zaključuje da opisano postupanje optuženog I. K. ima službeni karakter, odnosno zbog čega nalazi da je optuženi I. K., prevozeći F. F. u svom osobnom vozilu u Hrvatsku, postupao kao službena osoba i za koju je službenu radnju, poduzetu izvan granica svoje ovlasti, optuženik zahtijevao i primio mito. Pritom pravilno prvostupanjski sud nalazi da je kazneno djelo primanja mita iz članka 293. stavka 1. KZ/11. dovršeno već kad počinitelj zahtijeva mito. Međutim, radnja radi čijeg poduzimanja počinitelj zahtijeva mito mora imati karakter službene radnje, u konkretnom slučaju radnje poduzete, prema zakonskom opisu tog djela iz optužnice i presude, izvan granica ovlasti optuženika. U protivnom, ako inkriminirano postupanje optuženog I. K. – prevoženje u osobnom vozilu u Republiku Hrvatsku osobe za koju zna da joj je otkazan boravak (pa joj time omogući nedozvoljeni ulazak i boravak u Republici Hrvatskoj) – nema karakter službene radnje koja bi bila poduzeta izvan granica ovlasti koje optuženi I. K. ima kao policijski službenik Policijske postaje S., tada njegovo protupravno postupanje nema obilježja terećenog kaznenog djela protiv službene dužnosti, primanja mita iz članka 293. stavka 1. KZ/11.
+
+I Kž-Us 54/2015-8
+
+Prema tome, pravna priroda radnje za koju je optuženi I. K., prema navodima optužnice, zahtijevao i primio mito, odlučna je činjenica za ocjenu kaznenopravne odgovornosti optuženog I. K. pa je, s obzirom na to da prvostupanjski sud nije iznio razloge zbog kojih nalazi da je optuženi I. K., prevozeći F. F. u svom osobnom vozilu u Republiku Hrvatsku, postupao kao službena osoba i da je time poduzeo izvan svojih ovlasti službenu radnju koju ne bi smio obaviti, u odnosu na kazneno djelo iz točke 2. izreke, na što s pravom ukazuje žalba optuženika, ostvarena bitna povreda odredaba kaznenog postupka iz članka 468. stavka 1. točke 11. ZKP/08., jer se u tom dijelu, zbog nedostatka razloga o odlučnim činjenicama, pobijana presuda ne može ispitati.
+
+Nadalje, optuženi I. K. u žalbi tvrdi da je prvostupanjski sud, čitanjem iskaza svjedokinja S. K. i F. F., nepravilno primijenio odredbu članka 431. stavka 1. točke 2. ZKP/08., jer za čitanje iskaza imenovanih svjedokinja, u odnosu na koje prvostupanjski sud nije uložio dostatne napore da bi osigurao njihovu prisutnost na raspravi, nisu postojali valjani razlozi. Tvrdi ujedno da mu je, zbog činjenice što nije imao priliku ispitati svjedokinje S. K. i F. F., povrijeđeno pravo na pravično suđenje propisano odredbama članka 29. Ustava Republike Hrvatske („Narodne novine“ 56/90., 135/97., 113/00, 28/01., 76/10. i 5/14. – dalje: Ustav) i članka 6. Konvencije za zaštitu ljudskih prava i temeljnih sloboda („Narodne novine – Međunarodni ugovori“, broj 18/97., 6/99. – pročišćeni tekst, 8/99. – ispravak, 14/02., 13/03., 9/05., 1/06., 2/10. i 13/17. - dalje: Konvencija), čime optuženi I. K. ukazuje na bitnu povredu odredaba kaznenog postupka iz članka 468. stavka 2. ZKP/08.
+
+Prije svega, iz sadržaja obrazloženja pobijane presude proizlazi da se zaključak prvostupanjskog suda o kaznenoj odgovornosti optuženog I. K. za počinjenje kaznenih djela primanja mita iz članka 293. stavka 1. KZ/11. u odlučujućoj mjeri temelji na iskazima svjedokinja S. K. i F. F., čije ispitivanje tijekom istrage nije provedeno na način propisan člankom 234. i 235. ZKP/08.
+
+Naime, iz sadržaja zapisnika od 1. srpnja 2014. o ispitivanju svjedokinja F. F. (listovi 219 do 222 spisa) i S. K. (listovi 223 do 225 spisa) proizlazi da njihovom ispitivanju, koje je proveo USKOK, nisu bili prisutni optuženi I. K. ni njegov branitelj, koji očito o mjestu i vremenu održavanja dokazne radnje ispitivanja svjedokinja K. i F. nisu bili ni obaviješteni. Budući da je optuženi I. K. na raspravi predložio i ustrajao kod prijedloga da se svjedokinje S. K. i F. F. pozovu i neposredno ispitaju na raspravi ili da se njihovo ispitivanje provede u Bosni i Hercegovini u okviru međunarodne pravne pomoći, proizlazi da se optuženik nije odrekao jednog od temeljnih prava obrane – prava da ispita ili dade ispitati svjedoke optužbe.
+
+Iz dostavnica koje prileže u spisu razvidno je da je svjedokinja S. K. u tri navrata uredno pozvana na raspravu i to za 24. listopada 2014. (time da je pogrešna konstatacija iz pobijane presude da dostava poziva za S. K. nije bila uredna), 4. prosinca 2014. i 22. siječnja 2015., ali se pozivima suda nije odazvala, a nedolazak na raspravu 4. prosinca 2014. ispričala je zdravstvenim, financijskim i osobnim razlozima. Svjedokinji F. F. su u tri navrata poslani pozivi za raspravu na istu adresu u Bosni i Hercegovini, iako je već pri prvom pokušaju dostava vraćena sudu uz napomenu da je ta adresa nepotpuna, dok su ostale dostave vraćene uz napomenu da je primateljica otputovala u Hrvatsku, odnosno da je na naznačenoj adresi u Bosni i Hercegovini nepoznata.
+
+I Kž-Us 54/2015-8
+
+Na temelju naprijed iznijetih okolnosti, polazeći od činjenice da se svjedokinja K. pozivima suda nije odazvala, a svjedokinja F. ih nije ni primila, prvostupanjski je sud ocijenio da su ispunjene pretpostavke iz članka 431. stavka 1. točke 2. ZKP/08. da se iskazi imenovanih svjedokinja pročitaju na raspravi jer da je riječ o državljankama Bosne i Hercegovine u odnosu na koje „sud nema posebnih ovlasti da na prisilan način osigura njihovo dovođenje na raspravu.“
+
+Međutim, s obzirom na to da nije izvršena provjera adrese boravišta svjedokinje F. F. u Bosni i Hercegovini, a ni u Hrvatskoj (poziv upućen ovoj svjedokinji vraćen je uz napomenu da je otputovala u Hrvatsku), a svjedokinji S. K. nije ponuđena mogućnost da joj se, u skladu s odredbom članka 30. Pravilnika o naknadi troškova u kaznenom postupku („Narodne novine“ broj 58/12.), unaprijed isplati potreban iznos sredstava za putne troškove, niti je prvostupanjski sud pokušao svjedokinje K. i F. ispitati preko nadležnih tijela Bosne i Hercegovine, kako je to i predlagao optuženik, primjerice uz pomoć zatvorenog tehničkog uređaja za vezu na daljinu, proizlazi da je, barem za sada, preuranjen zaključak prvostupanjskog suda da je dolazak svjedokinja S. K. i F. F. pred sud nemoguć ili znatno otežan, jer prvostupanjski sud nije poduzeo sve razumne mjere i uložio dostatne napore kako bi osigurao prisutnost svjedokinja na raspravi.
+
+Nadalje, nakon što je u pobijanoj presudi izložio sadržaj iskaza svjedokinja S. K. i F. F., prvostupanjski je sud ocijenio da su iskazi imenovanih svjedokinja međusobno suglasni i potvrđeni materijalnim dokazima - podacima iz nacionalnog sustava za upravljanje državnom granicom, sadržajem njihovih razgovora s optuženim I. K., snimljenim provođenjem posebnih dokaznih radnji, a i sadržajem zapisnika o primopredaji novca od 28. svibnja i 2. lipnja 2014., pa je, prihvaćajući njihove iskaze, prvostupanjski sud zaključio da su se u ponašanju optuženog I. K. ostvarila bitna obilježja kaznenih djela primanja mita iz članka 293. stavka 1. KZ/11. Međutim, sadržaj snimljenih telefonskih razgovora optuženika sa svjedokinjama S. K. i F. F. prvostupanjski sud u pobijanoj presudi nije izložio niti ga je posebno analizirao, pa proizlazi da se utvrđenje prvostupanjskog suda da je optuženi I. K. počinio kaznena djela primanja mita iz članka 293. stavka 1. KZ/11. opisana u točkama 1. i 2. izreke pobijane presude u odlučujućoj mjeri temelji upravo na nekonfrontiranim iskazima svjedokinja S. K. i F. F., koje je prvostupanjski sud pročitao na raspravi. P. je sud, doduše, iznio svoju ocjenu da je iz tih razgovora „nesporno da je I. K. tražio i dobio od S. K. novac, a od F. F. prije nego ju je preveo, a potom inzistirao da mu plati i preostali dio traženog iznosa novca“ (5. odlomak na 16. stranici). Međutim, sama činjenica da je za prijevoz u Republiku Hrvatsku od S. K. i F. F. tražio i primio novac ne isključuje tvrdnje optuženog I. K. da je S. K. prevezao u Republiku Hrvatsku ne znajući da joj je otkazan boravak i da je od nje dobio novac za gorivo te da je pristao prevesti F. F. u Hrvatsku jer mu je poslala poruku da je zapela u Livnu, u uvjerenju da se imenovana vraća da bi vratila stvari za koje je prijavljena da ih je ukrala. Razgovori optuženog I. K. sa S. K., odnosno F. F., za koje prvostupanjski sud nalazi da potvrđuju činjenicu da je optuženik za njihov prijevoz tražio i primio novac, vođeni su u razdoblju od 26. svibnja do 2. lipnja 2014., dakle u vrijeme nakon što je optuženik, kako se tvrdi u optužnici, prevezao S. K. i F. F. u Republiku Hrvatsku. Budući da su, prema iskazu optuženika, imenovane svjedokinje očekivale da će ih optuženi I. K. ponovno prevesti u Bosnu i Hercegovinu, zbog opravdane mogućnosti da se snimljeni razgovori, čiji sadržaj prvostupanjski sud nije izložio u presudi, odnose na dogovore oko njihovog povratka u Bosnu i Hercegovinu, proizlazi da razgovori snimljeni provođenjem posebnih dokaznih radnji sami za sebe nisu dostatni temelj za osudu optuženog I. K. za kaznena djela primanja mita,
+
+I Kž-Us 54/2015-8
+
+odnosno da se osuđujuća presuda za kaznena djela iz točke 1. i 2. izreke pobijane presude u odlučujućoj mjeri temelji na nekonfrontiranim iskazima svjedokinja S. K. i F. F., koje optuženik nije imao prilike ispitati.
+
+Stoga s pravom optuženi I. K. u žalbi ističe da je prvostupanjski sud čitanjem nekonfrontiranih iskaza svjedokinja K. i F., koje optuženik nije imao prilike ispitati, a na kojima se u odlučujućoj mjeri temelji osuđujuća presuda za kaznena djela primanja mita iz članka 293. stavka 1. KZ/11., povrijedio odredbu članka 431. stavka 2. ZKP/08. te ujedno povrijedio ustavno i konvencijsko pravo optuženika da ispituje ili dade ispitati svjedoke optužbe, čime je, u odnosu na kaznena djela iz točki 1. i 2. izreke pobijane presude, ostvarena bitna povreda odredaba kaznenog postupka iz članka 468. stavka 2. ZKP/08.
+
+Nadalje, u pravu je optuženi I. K. kada, pobijajući pravilnost činjeničnih utvrđenja prvostupanjskog suda u odnosu na kazneno djelo zlouporabe položaja i ovlasti iz članka 291. stavka 1. KZ/11., opisano u točki 3. izreke, ukazuje na dokaze koje je prvostupanjski sud propustio analizirati, a koji, barem za sad, dovode u sumnju zaključak prvostupanjskog suda da su se u ugostiteljskom objekti D. Ć. nalazila dva aparata za igre na sreću, koje bi imenovani, nakon što ga je telefonom nazvao optuženi I. K. i sastao se s njim, uklonio iz ugostiteljskog objekta.
+
+Naime, prvostupanjski sud nalazi nesporno utvrđenim (4. odlomak na stranici 17. pobijane presude) da je D. Ć. u svom ugostiteljskom objektu Q. držao aparate za igre na sreću za koje nije imao odobrenje nadležnog tijela jer tako proizlazi iz službene zabilješke policijskog službenika I. G. od 11. ožujka 2014., iz izvješća načelnika Policijske postaje S. L. Z., kao i iz činjenice što je sam optuženik, tri ili četiri mjeseca prije provođenja operativne akcije kodnog naziva „J.“, napravio sigurnosnu procjenu i na popis objekata u kojima se nalaze aparati za igre na sreću uvrstio i caffe bar Q., vlasništvo D. Ć..
+
+Prema sadržaju službene zabilješke od 11. ožujka 2014. (list 94 spisa), policijski službenik Policijske postaje S. I. G. je zaključio da se u ugostiteljskom objektu Q. nalaze aparati za igre na sreću za koje vlasnik nema odobrenje nadležnog tijela zbog činjenice što su navedeni aparati bili smješteni u zasebnoj prostoriji. I svjedok L. Z. je, kako je naveo u svom iskazu, zbog činjenice što su dva aparata bila locirana u zasebnoj prostoriji, a i po njihovom izgledu (jer su imali lokote, pa pretpostavlja da su u aparate ugrađeni uređaji za prihvat novčanica), pretpostavio da je riječ o aparatima za igre na sreću.
+
+Međutim, iz izvješća zamjenika načelnika Policijske postaje S. A. M. od 16. svibnja 2014. (list 102 spisa) proizlazi da je prilikom obilaska caffe bara Q., zajedno s načelnikom L. Z., u prostoru koji se nalazi s lijeve strane šanka, uočio malu prostoriju u kojoj su se nalazila dva aparata za zabavu, koji su i fotografirani mobitelom.
+
+Kraj takvog stanja stvari, kada se utvrđenje ove odlučne činjenice temelji na pretpostavkama svjedoka, koji o vrsti postavljenih aparata zaključuju na temelju mjesta na kojem su smješteni i njihovog izgleda, a pri tom čak dolaze do različitih zaključaka je li riječ o aparatima za igre na sreću ili za zabavu, žalbene tvrdnje kojima optuženik ukazuje na iskaz svjedoka D. Ć., ističući da je njegova tvrdnja da su u pitanju aparati za zabavu potvrđena sadržajem ugovora o zakupu koji je priložen uz zapisnik s rasprave od 24. listopada 2014., za
+
+I Kž-Us 54/2015-8
+
+sada, dovode u sumnju utvrđenje prvostupanjskog suda da su se u ugostiteljskom objektu Q., vlasništvo D. Ć. nalazili nelegalni aparati za igre na sreću.
+
+Stoga je, u odnosu na kazneno djelo zlouporabe položaja i ovlasti iz članka 291. stavka 1. KZ/11. opisano u točki 3., osnovana žalba optuženog I. K. podnesena iz osnove u članku 470. stavku 1. ZKP/08.
+
+Na opisane načine prvostupanjski je sud u odnosu na kazneno djelo primanja mita iz članka 293. stavka 1. KZ/11. iz točke 2. izreke prvostupanjske presude počinio bitnu povredu odredaba kaznenog postupka iz članka 468. stavka 1. točke 11. ZKP/08., a u odnosu na kaznena djela iz točke 1. i 2. i bitnu povredu odredaba kaznenog postupka iz članka 468. stavka 2. ZKP/08., na koje povrede ukazuje žalba optuženika, dok je u donosu na kazneno djelo zlouporabe položaja i ovlasti iz članka 291. stavka 1. KZ/11. iz točke 3. činjenično stanje, za sada, pogrešno utvrdio, na što ukazuje žalba optuženog I. K., zbog čega je trebalo prihvatiti žalbu optuženika te, na temelju članka 483. stavka 1. ZKP/08.-17., pobijanu presudu ukinuti i uputiti predmet prvostupanjskom sudu na ponovno suđenje i odluku, i to pred potpuno izmijenjenim vijećem, u skladu s člankom 484. stavkom 1. ZKP/08.-17., uslijed čega je žalba USKOK-a bespredmetna.
+
+U ponovljenom će postupku prvostupanjski sud iznova provesti sve do sada pribavljene dokaze, a po potrebi će izvesti i nove dokaze koje eventualno predlože stranke, koji se ukažu potrebnima za pravilno utvrđenje svih odlučnih činjenica, nakon čega će sve te dokaze, imajući na umu nedostatke na koje je ukazano ovim rješenjem, pomno ocijeniti, svakoga pojedinačno i u vezi s ostalima te će donijeti novu, na zakonu osnovanu odluku, koju će i valjano obrazložiti.
+
+Zagreb, 19. prosinca 2018.
+
+Zapisničarka
+
+Predsjednica vijeća
+
+Marijana Kutnjak Ćaleta,v.r.
+
+Vesna Vrbetić, v. r.
