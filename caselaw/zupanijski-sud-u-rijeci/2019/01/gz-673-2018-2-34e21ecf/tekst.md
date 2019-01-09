@@ -1,0 +1,79 @@
+Republika Hrvatska
+
+Županijski sud u Rijeci
+
+Žrtava fašizma 7
+
+Poslovni broj Gž-673/2018-2
+
+R E P U B L I KA H R V A T S K A
+
+R J E Š E N J E
+
+Županijski sud u Rijeci u vijeću sastavljenom od sutkinja Helene Randić, predsjednice vijeća, Brankice Malnar sutkinje izvjestiteljice i suca Alena Perhata člana vijeća, u pravnoj stvari tužitelja I. B. Ž. iz L., OIB: ..., protiv tuženice Republike Hrvatske, zastupane po Općinskom državnom odvjetništvu u Z., Građansko-upravnom odjelu, P-DO-106/17, radi utvrđenja prava vlasništva, rješavajući žalbu tuženika, izjavljenu protiv presude Općinskog suda u Zadru, Stalna služba u Pagu poslovni broj 1 P-1140/2017 od 30. siječnja 2018., 9. siječnja 2019.
+
+r i j e š i o j e
+
+Uvaženjem žalbe tuženika ukida se presuda Općinskog suda u Zadru, Stalna služba u Pagu poslovni broj 1 P-1140/2017 od 30. siječnja 2018. te se predmet vraća sudu prvog stupnja na ponovno suđenje.
+
+Obrazloženje
+
+Presudom suda prvog stupnja, točkom I. izreke, tužitelj je utvrđen vlasnikom za cijelo kat. čest. br. 529/42 upisane u z.k.ukl. 5995 k.o. N.. Točkom II. izreke ovlašten je na temelju presude zatraži i izvršiti uknjižbu prava vlasništva na svoje ime i za cijelo na čest. br. 529/42, upisanoj u z. k. ul. 5995 k.o. N., uz istovremeno brisanje postojećeg upisa suvlasničkog dijela od 15/45 sa imena Republika Hrvatska. Točkom III. izreke naloženo je tuženiku nadoknaditi tužitelju troškove postupka u iznosu od 3.612,50 kn.
+
+Protiv te presude žali se tuženik zbog svih žalbenih razloga iz članka 353. stavak 1. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 58/93, 112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 123/08,57/11, 148/11, 25/13 i 89/14: dalje- ZPP).
+
+U podnesenoj žalbi u bitnome tvrdi da je presuda nerazumljiva i proturječi. Tužitelj da se pozivao na stjecanje prava vlasništva temeljem agrarne odluke dok sud prvog stupnja utvrđuje da je stekao pravo vlasništva dosjedanjem. Tvrdi i da u spisu nije priložen povijesni posjedovni list za predmetnu nekretninu i da tužitelj nije predlagao taj dokaz dok sud prvog stupnja pogrešno utvrđuje da je izvršio uvid u tu ispravu. Tužitelj da se poziva na stjecanje vlasništva na temelju agrarnih odnosa dok iz sadržaja zemljišnoknjižnog izvatka proizlazi da je uknjiženo pravo vlasništva na spornoj nekretnini u korist ONI, raznih fizičkih osoba te da je u korist tužitelja uknjiženo tek pravo suvlasničkom na 1/5 dijelova iz čega bi proizlazilo da je bio nepošteni posjednik na suvlasničkom dijelu preko 1/5 dijelova. Osporava utvrđenje suda prvog stupnja o poštenom posjedu tužitelja od 1958., tvrdnjom da je upisani posjednik tek od 1999. Zaključno navodi i da sud prvog stupnja nije mogao temeljiti utvrđenje o posjedu tužitelja na iskazima saslušanih svjedoka jer da se iz sadržaja tih iskaza ne može utvrditi govore li o spornoj nekretnini i njihovim iskazima da se ne potvrđuju posjed od prije 40 godina.
+
+Predlaže uvaženje žalbe.
+
+Odgovorom na žalbu osporavaju se svi žalbeni navodi.
+
+Žalba je osnovana.
+
+Prvostupanjski sud je utvrdio da je tuženik uknjiženi vlasnik sporne nekretnine u 15/45 dijelova te da na tom suvlasničkom dijelu tužitelj nije mogao steći pravo vlasništva temeljem agrarnih odnosa ali da je stekao pravo vlasništva dosjelošću. Utvrdio je da je od 1958. (znači preko 60 godina) osobno posjedovao predmetnu nekretninu u cjelini, a da je posjed njegovih prednika trajao i duže te da je osobnim posjedom stekao pravo vlasništva dosjelošću. Utvrdio je da se na sporni pravni odnos primjenjuju odredbe Zakona o osnovnim vlasničko pravnim odnosima („Narodne novine“ broj 53/91:dalje-ZOVO) za razdoblje nakon 1. rujna 1980., a na ranije razdoblje da se primjenjuju pravna pravila Općeg građanskog Zakonika (dalje-OGZ), a sve u smislu odredbe članka 388. Zakona o vlasništvu i drugim stvarnim pravima („ Narodne novine“ broj 91/96, 68/98, 137/99, 22/00, 73/00, 114/01, 79/06, 141/06, 146/08, 38/09, 153/09, 143/12, 152/14: dalje-ZV). Prvostupanjski sud je zaključak o postojanju potrebnog vremena dosjedanja za stjecanje prava vlasništva temeljio na utvrđenju iz presude Europskog suda za ljudska prava (dalje: ESLJP) u predmetu Trgo protiv Republike Hrvatske. Stoga iako se prema odredbama ZOVO-a na nekretninama u društvenom vlasništvu, pravo vlasništva nije moglo steći dosjelošću u razdoblju do 1991. primjenjujući pravni stav sadržan u spomenutoj odluci ESLJP-a utvrdio je da se u smislu odredbe članka 388. stavka 4. ZV-a tužitelju u rok za stjecanje nekretnine dosjelošću računa se i vrijeme posjedovanja prije 1991. dok je nekretnina bila u režimu društvenog vlasništva i temeljem tog utvrđenja zaključio da je tužitelj posjedovanjem od 1958. do 17. studenog 1999., u trajanju preko 40 godina, stekao pravo vlasništva dosjelošću.
+
+U ovoj žalbenoj fazi postupka nije sporno da je tužitelj uknjiženi vlasnik kat. čestice 529/42 upisane u z.k.ul. br. 5995 k.o. N. u 30/45 dijelova, a da je 15/45 dijelova uknjiženo u zemljišnim knjigama na ime tuženika. Nije sporno ni da je tužitelj presudom i presudom zbog ogluhe suda prvog stupnja u predmetu poslovni broj P- 66/07 od 20. svibnja 2008. utvrđen vlasnikom te nekretnine te da je prije uknjižbe prava vlasništva predmetne nekretnine na ovdje tužitelja izvršena promjena suvlasništva tako da je u zemljišnim knjigama na spornoj nekretnini umjesto dotadašnjeg suvlasnika Grada N. na suvlasničkom dijelu od 15/45 upisan novi suvlasnik Republika Hrvatska. Sporno je je li tužitelj stekao pravo vlasništva i na suvlasničkom dijelu RH.
+
+Tužitelj svoj zahtjev za utvrđenjem prava vlasništva na suvlasničkom dijelu tuženika temelji na tvrdnji da su njegovi prednici bili u posjedu te nekretnine i da su je stekli odlukom tijela državne vlasti-agrarnom odlukom na temelju Zakona o ukidanju agrarnih odnosa na području Dalmacije i Hrvatskog primorja („Narodne novine“ broj 148/46 od 22. studenog 1946) i da je on stekao pravo vlasništva na toj nekretnini kao njihov nasljednik. Kroz tvrdnju o posjedu prednika od 40 godina prije 1941. te svom osobnom posjedu nakon 1958., protivno navodima žalitelja, pozvao se i na stjecanje prava vlasništva dosjedanjem putem prednika, odnosno osobnim posjedom od 1958.
+
+Međutim, za sada ne bi bilo prihvatljivo utvrđenje suda prvog stupnja da je tužitelj dosjedanjem stekao pravo vlasništva na spornom suvlasničkom dijelu nekretnine, osobnim posjedom u trajanju od preko četrdeset godina u razdoblju od 1958. do 1999. jer je suvlasnički dio te nekretnine, a kako bi proizlazilo iz do sada utvrđenih činjenica, do 1991. bio u društvenom vlasništvu te se u smislu odredbe članka 29. ZOVO-a na nekretninama u društvenom vlasništvu nije moglo dosjelošću steći pravo vlasništva. Zakonom o preuzimanju Zakona o osnovnim vlasničkopravnim odnosima ("Narodne novine" broj 53/91, dalje: ZOVO) koji je stupio na snagu 08. listopada 1991., stavljena je izvan snage spomenuta odredba članka 29. ZOVO-a. Odredbom članka 388. stavka 4. ZV-a koji je stupio na snagu 28. listopada 1996. bilo je propisano da se u rok stjecanja dosjelošću nekretnina koje su na dan 8. listopada 1991. bile u društvenom vlasništvu računa i vrijeme posjedovanja proteklo prije tog dana, ali je odlukom Ustavnog suda RH broj U-I-58/97 od 17. studenog 1999. objavljenom u „Narodnim novinama broj 137/99 od 14. prosinca 1999., ukinuta odredba članka 388. stavka 4. ZV-a te je ista prestala važiti danom objave 14. prosinca 1999., a kasnije donesenim izmjenama i dopunama ZV-a ("Narodne novine" broj 114/01) koji je stupio na snagu danom objave 20. prosinca 2000., određeno je da se na nekretninama koje su na dan 8. listopada 1991. bile u društvenom vlasništvu i za utvrđenje stvarnih prava na tim nekretninama dosjelošću ne računa i vrijeme posjedovanja proteklo prije tog dana. Presudom ESLJP od 11. lipnja 2009. u predmetu Trgo protiv RH, zauzet je stav da bi se podnositelju zahtjeva za zaštitu ljudskih prava i sloboda u rok za stjecanje prava vlasništva dosjelošću računalo i vrijeme posjedovanja u kojemu su te nekretnine prema važećim zakonskim propisima RH bile u društvenom vlasništvu. U toj presudi ESLJP na odluku Ustavnog suda RH gleda kao na ispravak nepoštenih učinaka članka 388. stavka 4. ZV-a 1996. i na takav zaključak ESLJP utjecale su konkretne činjenice iz predmeta, da je vlasnik predmetnog zemljišta bio pok. ujak podnositelja zahtjeva, da je zemljište bilo konfiscirano 1949. od socijalističkih vlasti i da je od tada kao vlasnik upisana država, da je majka podnositelja zahtjeva bila u posjedu zemljišta od 1953., kao što je to nastavio biti i podnositelj zahtjeva nakon njezine smrti 16. veljače 1992, da se podnositelj zahtjeva razumno oslonio na zakonodavstvo koje je kasnije ukinuto kao neustavno zbog čega da ne bi trebao s obzirom na izostanak bilo kakve štete u odnosu na prava drugih osoba, snositi posljedice greške koju je počinila sama država donijevši takav neustavan propis.
+
+Analizom presude ESLJP-a Trgo protiv RH može se zaključiti da je za ocjenu osnovanosti tužbenog zahtjeva u tom predmetu prije svega odlučno pitanje vremena podnošenja tužbe u kojoj se okolnosti upravo ovaj predmet spora u bitnome razlikuje od predmeta Trgo protiv RH. Naime, tužitelj u predmetu Trgo protiv RH je podnio tužbu u vrijeme važenja odredbe članka 388. stavka 4. ZV-a, dakle između 28. listopada 1996. i 13. prosinca 1999., kada se temeljem te zakonske odredbe moglo stjecati prava vlasništva dosjelošću i u rok za stjecanje prava vlasništva dosjelošću računalo mu se i vrijeme posjedovanja prije 1991., zbog čega je sud u tom predmetu zaključio da se podnositelj zahtjeva razumno oslonio na zakonodavstvo koje je kasnije ukinuto kao neustavno i u bitnome na tom zaključku, uzimajući u obzir i druge okolnosti (izostanak štete u odnosu na prava trećih osoba) je temeljio utvrđenje da ne smije snositi posljedice greške koju je počinila država donijevši neustavan propis, dok u konkretnom predmetu ta pretpostavka ne bi bila ispunjena.
+
+Tužitelj je u ovom predmetu podnio tužbu 2017. kada je na snazi zabrana uračunavanja vremena posjedovanja nekretnine u društvenom vlasništvu u rok za stjecanje prava vlasništva dosjelošću i u tim okolnostima ovdje tužitelj nije se mogao razumno osloniti na zakonodavstvo koje bi bilo kasnije ukinuto kao neustavno dok bi prihvaćanje tužbenog zahtjeva protivno važećim propisima omogućava daljnja primjena ukinute neustavne odredbe iz članka 388. stavak 4. ZV-a.
+
+Treba kazati i da sud prvog stupnja nije mogao tek pozivom na presudu ESLJP utvrditi da se tužitelju u rok za stjecanje dosjelošću računa i posjedovanje predmetne nekretnine u razdoblju od 1958. do 1999. kada je ta nekretnina bila u društvenom vlasništvu, već bi prema testu razmjernosti, a u okviru činjeničnih navoda tužbe eventualno mogao utvrđivati bi li ne priznavanje tog prava predstavljalo povredu prava tužitelja na mirno uživanje vlasništva u smislu članka 1. Protokol br. 1 uz Europsku konvenciju za zaštitu ljudskih prava i temeljnih sloboda („Narodne novine“ MU broj 18/97,6/99,14/02,13/03,9/05,1/06 i 2/10: dalje- Konvencija) kojom je određeno da svatko ima pravo na mirno uživanje vlasništva i da se nitko ne smije lišiti vlasništva osim u javnom interesu uz uvjete predviđene zakonom i općim načelima međunarodnog prava.
+
+Kako je za stjecanje prava vlasništva dosjelošću na nekretninama u vlasništvu Republike, županija i jedinica lokalne samouprave i područne samouprave temeljem odredbe članka 159. stavak 4. ZV-a potreban rok poštenog posjedovanja nekretnina u trajanju od 40 godina i da taj rok od 1991. do podnošenja tužbe 2017. nije protekao za sada ne bi bilo prihvatljivo utvrđenje suda prvog stupnja o stjecanju vlasništva dosjelošću na suvlasničkom dijelu nekretnine tuženika.
+
+Osim toga pogrešna je i tvrdnja suda prvog stupnja da bi rok dosjedanja propisan pravnim pravilom paragrafa 1472. Općeg građanskog zakonika, Načelnim mišljenjem proširene opće sjednice Saveznog Vrhovnog suda br. 3/60 od 4. travnja 1960. bio skraćen sa 40 na 20 godina jer se to mišljenje ne odnosi na stjecanje prava vlasništva dosjelošću na nekretninama koje su na dan 8. listopada 1991. bile u društvenom vlasništvu, a prije 6. travnja 1941. u vlasništvu države, crkve, općina i dr. "dopuštenih zborova".
+
+Za sad ne bi bila prihvatljiva ni tvrdnja prvostupanjskog suda o nemogućnosti stjecanja vlasništva na suvlasničkom dijelu predmetne nekretnine temeljem Zakona o ukidanju agrarnih odnosa feudalnog karaktera na području Dalmacije i Hrvatskog primorja jer sud prvog stupnja nije ni naveo odlučne razloge na kojima temelji takvo utvrđenje. Tužitelj u tužbi tvrdi da je sporna nekretnina nastala iz matične nekretnine kat. čest. 529/6 k.o. N. koja da je podijeljena tako da su agrarnom odlukom korisnici agrara dobili svaki svoju nekretninu, a radi utvrđenja osnovanosti tih činjeničnih navoda valjalo bi prije svega izvršiti uvid u povijesni posjedovni list na okolnosti utvrđenja statusa predmetne nekretnine u relevantnom razdoblju dok iz stanja spisa proizlazi da mu nije priložen povijesni vlasnički list za utuženu nekretninu.
+
+Prema odredbama iz članka 1. i 3. Zakona o ukidanju agrarnih odnosa feudalnog karaktera na području Dalmacije i Hrvatskog Primorja („Narodne novine“, broj 138/46 i 111/47:dalje Zakona o ukidanju), ukidaju se svi agrarni odnosi feudalnog karaktera na području Dalmacije i Hrvatskog Primorja i zemlja prelazi u slobodno vlasništvo obrađivača, s tim da pod udar tog zakona dolaze i livade, pašnjaci i strane, koje su bile date na uživanje povodom osnivanja navedenih odnosa (kmetski, težački) i s posjedom obrađivača čine jednu gospodarsku cjelinu te bi tužitelj trebao dokazati da je njegov prednik u svojstvu obrađivača temeljem tog zakona stekao pravo vlasništva spornog suvlasničkog dijela nekretnine.
+
+Kako sud prvog stupnja, a zbog pogrešnog pravnog pristupa nije utvrđivao stjecanje prava vlasništva po svim pravnim osnovama na koje se tužitelj činjenično poziva presuda ne sadrži razloge o svim odlučnim činjenicama (članak 354. stavak 2. točka 11. ZPP-a) iz kojeg razloga je ukinuta i predmet vraćen sudu prvog stupnja na ponovno suđenje kako bi sud prvog stupnja prije svega otklonio bitnu povredu procesnog prava i donio novu zakonitu presudu.
+
+Kod ponovnog suđenja sud prvog stupnja trebao bi analizom svih provedenih dokaza, odnosno primjenom pravila o teretu dokazivanja (članak 7. i 221. a ZPP-a) u okviru činjeničnih navoda tužbe te dokaznih prijedloga stranaka utvrditi je su li prednici tužitelja stekli pravo vlasništva na suvlasničkom dijelu tuženika temeljem Zakona o ukidanju agrarnih odnosa ili eventualno dosjelošću, odnosno je li tužitelj stekao predmetnu nekretninu kao njihov nasljednik.
+
+Tužitelj se ne bi mogao pozivati na provedene dokaze u predmetu prvostupanjskog suda poslovni broj P-66/07 jer bi se ti dokazi eventualno mogli koristiti tek da se stranke postupka o tome suglasile. Treba kazati i da utvrđenje iz tog predmeta ne obvezuje sud kod odlučivanja o osnovanosti zahtjeva u ovom predmetu, odnosno da presuda tom predmetu ne obvezuje ovdje tuženika koji nije bio stranka tog postupka ni sukcesor. Kod ponovnog odlučivanja o osnovanosti tužbenog zahtjeva sud prvog stupnja treba voditi računa i o činjenici da je tužitelj uknjiženi vlasnik predmetne kat. čest. na suvlasničkom omjeru od 30/45 dijelova.
+
+Zbog ukidanja presude u dijelu glavne tražbine ukinuta je i u dijelu troškova postupka kako bi sud prvog stupnja ovisno o osnovanosti glavnog zahtjeva ponovno odlučio i o osnovanosti troškova postupka (članak 166. stavak 3. ZPP-a).
+
+Slijedom navedenog primjenom odredbe članka 369. stavak 1. ZPP-a odlučeno je kao u izreci.
+
+U Rijeci 9. siječnja 2019.
+
+Predsjednica vijeća
+
+Helena Randić v.r.
+
+Za točnost otpravka – ovlašteni službenik
+
+Ivana Štimac
+
+Općinskom sudu u Zadru
+
+Stalnoj službi u Pagu
+
+Vraćamo vam spis s pet (5) istovjetnih primjeraka odluke suda drugog stupnja
