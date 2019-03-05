@@ -1,0 +1,153 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: I Kž 60/2014-11
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Ane Garačić kao predsjednice vijeća te Miroslava Šovanja, Damira Kosa, dr. sc. Zdenka Konjića i Perice Rosandića kao članova vijeća, uz sudjelovanje više sudske savjetnice Martine Setnik kao zapisničarke, u kaznenom predmetu protiv optuženog H. V. i drugih, zbog kaznenog djela iz članka 90. u vezi članka 33. Kaznenog zakona ("Narodne novine", broj 110/97., 27/98., 50/00., 129/00., 51/01., 111/03., 190/03. – Odluka Ustavnog suda, 105/04., 84/05., 71/06., 110/07., 152/08. - dalje u tekstu: KZ/97.) i drugih, odlučujući o žalbi optuženog H. V. podnesenoj protiv presude Županijskog suda u Puli - Pola od 1. listopada 2013. broj K-30/11, u sjednici održanoj 5. ožujka 2019., u prisutnosti u javnom dijelu sjednice odvjetnika T. K., u zamjenu za braniteljicu optuženog H. V., odvjetnicu J. N.
+
+p r e s u d i o j e :
+
+Žalba optuženog H. V. odbija se kao neosnovana te se potvrđuje prvostupanjska presuda.
+
+Obrazloženje
+
+Pobijanom presudom Županijski sud u Puli – Pola proglasio je krivim optuženog H.
+
+V. za kazneno djela ubojstva u pokušaju iz članka 90. u vezi članka 33. stavka 1. KZ/97. na štetu optuženog S. H. za koje mu je, na temelju članka 90. KZ/97. uz primjenu članka 33. stavka 2. i članka 57. stavka 1. i 4. točke d) KZ/97. utvrdio kaznu zatvora u trajanju dvije godine i tri mjeseca. Također ga je proglasio krivim za istovrsno kazneno djelo na štetu optuženog R. H. za koje mu je, na temelju članka 90. KZ/97. uz primjenu članka 33. stavka 2. i članka 57. stavka 1. i 4. točke d) KZ/97., utvrdio kaznu zatvora u trajanju dvije godine nakon čega je optuženog H. V., na temelju članka 60. stavka 2. točke c/ KZ/97., osudio na jedinstvenu kaznu zatvora u trajanju tri godine. Na temelju članka 80. stavka 1. KZ/97. optuženiku je izrečena sigurnosna mjera oduzimanja predmeta, i to noža duljine oštrice 9,1 cm te širine u središnjem dijelu 17 mm, privremeno oduzetog potvrdom broj 0524312 od 10. travnja 2011. te je dalje određeno da će se taj nož, na temelju članka 159. stavka 3. ZKP/97., uništiti.
+
+I Kž 60/2014-11
+
+Nadalje je optuženi S. H. proglašen krivim za kazneno djelo teške tjelesne ozljede iz članka 99. stavka 1. KZ/97. te mu je, na temelju te zakonske odredbe, utvrđena kazna zatvora u trajanju šest mjeseci. Na temelju članka 62. stavka 1. KZ/97. optuženiku je uzeta kao utvrđena jedinstvena kazna zatvora u trajanju jedne godine i tri mjeseca na koju je osuđen presudom Općinskog suda u Puli – Pola broj K-183/12 od 28. svibnja 2012. koja je postala pravomoćna 13. lipnja 2012. nakon čega je, na temelju članka 60. stavka 2.a KZ/97., optuženi S. H. osuđen na jedinstvenu kaznu zatvora u trajanju jedne godine i šest mjeseci u koju kaznu mu je, na temelju članka 63. stavka 1. KZ/97. uračunato vrijeme lišenja slobode i izdržavanja kazne iz predmeta Općinskog suda u Puli – Pola od 15. ožujka 2012. pa nadalje. Na temelju članka 76. stavka 1. KZ/97. optuženiku je izrečena sigurnosna mjera obveznog liječenja od ovisnosti koja traje do prestanka razloga zbog kojih se primjenjuje, a u svakom slučaju do prestanka izvršenja kazne zatvora.
+
+Istom presudom je optuženi R. H. proglašen krivim za kazneno djelo teške tjelesne ozljede iz članka 99. stavka 1. KZ/97. te mu je, na temelju tog zakonskog propisa, utvrđena kazna zatvora u trajanju šest mjeseci. Potom mu je uzeta kao utvrđena jedinstvena kazna zatvora u trajanju tri godine na koju je osuđen presudom Županijskog suda u Puli – Pola broj K-38/11 od 19. ožujka 2012. koja je postala pravomoćna 19. ožujka 2012. pa je, na temelju članka 60. stavka 2.a KZ/97., osuđen na jedinstvenu kaznu zatvora u trajanju tri godine i tri mjeseca u koju kaznu mu je, na temelju članka 63. stavka 1. KZ/97., uračunato vrijeme lišenja slobode i izdržavanja kazne iz predmeta Županijskog suda u Puli – Pola od 17. svibnja do 13. lipnja 2011. i od 4. studenog 2011. pa nadalje.
+
+Na temelju članka 122. stavka 1. i 3. ZKP/97. odlučeno je da je optuženi H. V. dužan podmiriti dio troška vještaka psihijatra u iznosu 1.333,00 kn, dio troška svjedoka u iznosu 249,00 kn i dio troška vještaka sudske medicine čija visina će se naknadno odrediti posebnim rješenjem te paušalnu svotu od 5.000,00 kn, dok su, na temelju članka 122. stavka 4. ZKP/97., optuženi S. H. i optuženi R. H. u cijelosti oslobođeni naknade ostalog dijela troškova kaznenog postupka.
+
+Protiv ove presude žalbu je podnio optuženi H. V. po branitelju, odvjetniku T. P., navodeći da se žali zbog bitne povrede odredaba kaznenog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja, povrede kaznenog zakona i odluke o kaznenim sankcijama. Žalbu je podnio i putem braniteljice, odvjetnice J. N., zbog bitne povrede odredaba kaznenog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja te odluke o kazni i troškovima postupka, a zatražena je i obavijest o sjednici vijeća. U obje žalbe je predloženo da se pobijana presuda ukine i predmet uputi prvostupanjskom sudu na ponovno suđenje, a budući da se žalbe međusobno podudaraju i nadopunjuju ovdje će biti razmatrane kao jedna žalba.
+
+Državni odvjetnik je podnio odgovor na žalbu optuženog H. V. u kojem predlaže žalbu optuženika odbiti kao neosnovanu.
+
+Zamjenik Glavnog državnog odvjetnika Republike Hrvatske je, u skladu s odredbom članka 373. stavka 1. ZKP/97., nakon dužnog razgledanja vratio spise na daljnji postupak podneskom od 14. veljače 2014. broj KŽ-DO-216/2014.
+
+I Kž 60/2014-11
+
+Javni dio sjednice vijeća održan je u prisutnosti zamjenika braniteljice optuženog H.
+
+V., odvjetnika T. K. te, na temelju članka 374. stavka 4. ZKP/97., u odsutnosti optuženog H.
+
+V. i državnog odvjetnika, koji su o sjednici uredno izvješteni.
+
+Žalba nije osnovana.
+
+Prema žalbi optuženika, bitna povreda odredaba kaznenog postupka (očito podrazumijevajući povredu iz članka 367. stavka 1. točke 11. ZKP/97.) se sastoji u proturječnosti navoda presude na stranici 25 koji glasi: „te s obzirom da je bio oboren na tlo i kada je evidentno dobio brojne udarce po tijelu“ i navoda na ranijoj stranici presude da nije pao na tlo. Suprotno ovom žalbenom navodu, ne postoji istaknuta proturječnost jer među stavovima suda o tijeku događaja, pa tako niti na stranici 24 presude, nigdje nije navedeno da optuženi H. V. ne bi pao na tlo u prvom dijelu sukoba kod vrta.
+
+Žalba također navodi da je počinjena ista bitna povreda tako da je u činjeničnom opisu navedeno „...dok je I opt. H. V. htijući se s njima fizički sukobiti obojici uzvraćao šakom...“, a da u razlozima presude nema obrazloženja za ovu okolnost, osim navoda na strani 18 presude gdje se interpretira obrana optuženog R. H. koji je rekao da ga je optuženi H. V. udario šakom. Nasuprot istaknutom, ne može se raditi o istaknutoj povredi jer je u presudi, kako i žalba navodi, spomenut izvor saznanja za ovu činjenicu, time da se isto tako u 3. odjeljku 21. stranice navodi da je svjedok B. B. naveo da su optuženici u inicijalnom fizičkom sukobu izmijenili par udaraca pa ovaj žalbeni navod ne odgovara niti sadržaju presude.
+
+Ističući da postoje proturječnosti na strani 16 presude vezano uz pitanje značaja događaja na klupi između optuženog H. V. i optuženog R. H., žalba netočno interpretira presudu jer navod presude da taj dio događaja „sa stajališta inkriminacije i nema neko posebno značenje“ tumači na način da postupanje optuženog H. V. u blizini klupe „u činjeničnom opisu nije inkriminirano“. Ovo žalbeno rezoniranje je neprihvatljivo jer pitanje značaja neke okolnosti iz činjeničnog supstrata sa stanovišta utvrđenja bitnih obilježja kaznenog djela nije identično pitanju je li ta okolnost obuhvaćena činjeničnim opisom. Naime, navedeni dio događaja doista nije sa stajališta utvrđenja tijeka fizičkog sukoba u okviru kojeg su počinjena kaznena djela od presudnog značenja, već je bitan prilikom utvrđivanja prethodnih zbivanja i motivacije optuženika za fizički sukob koji je uslijedio. Kao daljnju bitnu povredu odredaba kaznenog postupka u obliku nepostojanja razloga o odlučnim činjenicama žalba ističe da ne postoje razlozi zašto sud prihvaća ili ne prihvaća i kako ocjenjuje iskaz svjedoka B. B. u cjelini. Suprotno ovim žalbenim navodima presuda na više mjesta, odnosno prilikom obrazlaganja pojedinih od činjenica koje su sporne, daje ocjenu relevantnih dijelova iskaza ovog svjedoka. Okolnost što se sud nije posebice izjasnio o navodima ovog svjedoka koji su apostrofirani u žalbi ne predstavlja nepostojanje razloga o odlučnim činjenicama u smislu apsolutno bitne povrede odredaba kaznenog postupka iz članka 367. stavka 1. točke 11. ZKP/97. jer je analiza iskaza ovog svjedoka koja je izložena u presudi, dostatna kao argument koji dijelovi iskaza o odlučnim činjenicama su prihvaćeni i zbog čega. Stoga nije ostvaren istaknuti oblik bitne povrede odredaba kaznenog postupka iz članka 367. stavka 1. točke 11. ZKP/97. za koji žalba dalje smatra da ograničava pravo obrane i pravo na odgovarajući pravni lijek. Slijedom ovdje navedenog i nasuprot žalbi, nije povrijeđeno pravo na pravično suđenje zajamčeno člankom 29. stavkom 1. Ustava Republike Hrvatske ("Narodne novine", broj 56/90., 135/97., 8/98., 113/00., 124/00., 28/01., 41/01.,
+
+I Kž 60/2014-11
+
+55/01.,76/10., 85/10. i 5/14.) i člankom 6. stavkom 1. Konvencije za zaštitu ljudskih prava i temeljnih sloboda ("Narodne novine, Međunarodni ugovori" broj 18/97., 6/99., 14/02., 13/03., 9/05., 1/06. i 2/10.).
+
+Ostali žalbeni navodi istaknuti u okviru žalbene osnove bitnih povreda odredaba kaznenog postupka po svom sadržaju predstavljaju prigovore činjeničnog karaktera o kojima će biti riječi u daljnjem dijelu ove odluke.
+
+Prema tome, u pobijanoj presudi nisu počinjene bitne postupovne povrede na koje ukazuje žalitelj, a ni njezinim ispitivanjem, sukladno odredbi članka 379. stavka 1. ZKP/97., nisu nađene povrede iz članka 379. stavka 1. točke 1. ZKP/97. na koje ovaj drugostupanjski sud pazi po službenoj dužnosti.
+
+Žalitelj je kao žalbenu osnovu naveo i povredu kaznenog zakona, no niti jedna od tvrdnji žalbe se po svom sadržaju ne odnosi na tu povredu, nego se i ovdje radi o osporavanju utvrđenih činjenica pa je ovaj sud, sukladno odredbi članka 379. stavka 1. točke 2. ZKP/97. ispitao presudu i u tom dijelu te nije našao da bi na štetu optuženika bio povrijeđen kazneni zakon.
+
+U odnosu na pogrešno utvrđeno činjenično stanje žalba smatra da je prvostupanjski sud pogrešno zaključio da je sva krivnja u ponašanju optuženog H. V. i da je činjenice prikazao na njegovu štetu, a da je pogrešno stavio u drugi plan ponašanje optuženog S. H. i optuženog R. H. nakon čega žalitelj nudi svoju vrlo opširnu verziju dinamike događaja te svoje viđenje postupanja optuženih S. H. i R. H. koje smatra odgovornim za cijeli događaj što temelji na pojedinim navodima iz obrane optuženog H. V. i onim dokazima koji podupiru takvo viđenje stvari. Međutim, prema stavu ovog suda žalbena interpretacija zbivanja koja su predmet kaznenog postupka nije prihvatljiva jer polazi tek od dijelova obrane optuženog H.
+
+V. koju je iznio na raspravi te od dokaza izdvojenih iz konteksta, a koju obranu i dokaze je prvostupanjski sud s pravom otklonio kao neprihvatljive te donio ispravne zaključke o svim odlučnim činjenicama.
+
+Znatan dio žalbenih navoda optuženog H. V. svodi se na tvrdnju da je on kritične zgode postupao u nužnoj obrani te na osporavanje utvrđenja suda prvog stupnja o postojanju namjere na lišenje života, smatrajući da bi se eventualno radilo o namjeri nanošenja teških tjelesnih ozljeda.
+
+U odnosu na tvrdnju da je postupao u nužnoj obrani optuženi H. V. u žalbi elaborira da je za njega sukob bio gotov kod vrta i da je njegovo daljnje postupanje bilo u nužnoj obrani jer je bio napadnut od strane optuženog S. H. i optuženog R. H. koji su bili naoružani palicama, da je djelovao u afektu i životnom strahu pa nije mogao sistemski birati mjesto uboda već je do uboda nanesenog R. H. došlo obrambenom radnjom bez biranja uboda, slično kao i s optuženim S. H., a da bi on sam teško nastradao pod pretpostavkom da se nije branio, pri čemu je ozljede nanio braneći se tako da je izvadio nož i mahao njime jer se našao u bezizlaznoj situaciji opasnoj po život.
+
+Nije u pravu optuženik kada tvrdi da je u konkretnoj situaciji postupao u nužnoj obrani.
+
+I Kž 60/2014-11
+
+Naime, nužna obrana je ona obrana koja je prijeko potrebna da počinitelj od sebe ili drugoga odbije istodobni ili izravno predstojeći protupravni napad (članak 29. KZ/97.). Prema navodima obrane optuženika iz istrage (drugi odjeljak lista 67 spisa) proizlazi da on iz vrta izlazi u namjeri fizičkog obračuna, a nakon što su optuženi S. H. i optuženi R. H. poslije napada u blizini vrta počeli odmicati, optuženi H. V. s nožem u ruci kreće za njima, koju okolnost još dva puta spominje u svojoj obrani (treći odjeljak poleđine lista 67 i treći odjeljak lista 68 spisa). Vezano za odluku o nastavku sukoba kod garaže, optuženik je rekao da je taj sukob s njima htio riješiti (treći odjeljak na poleđini lista 67 spisa), dakle uopće ne govori da bi se branio.
+
+Ovakav opis događaja, iznesen u obrani optuženika, prema kojem su optuženi H. V. te optuženi S. H. i R. H. pristali na fizički obračun te započeli konkretni sukob, već sam za sebe, ukazuje na činjenicu da nema elemenata za primjenu instituta nužne obrane. Naime, kod takvog stanja stvari, kada se svi uključeni u sukob imaju smatrati napadačima, nema uvjeta za isključenje protupravnosti na temelju instituta nužne obrane, jer u situaciji kada istovremeno s napadom pristaje na fizički obračun, optuženi H. V. nema pravo na nužnu obranu, niti je učinjena vjerojatnom time što se tijekom sukoba izmjenjivala dominacija sudionika ovisno o korištenju oruđa na napad.
+
+Stoga je nužna obrana isključena samom obranom optuženika iz istrage, koja provedenim dokaznim postupkom nije dovedena u pitanje pa je neosnovano pozivanje u žalbi na ovaj institut.
+
+Žalba na više mjesta osporava istinitost iskaza svjedoka B. B. navodeći da taj svjedok štiti optuženog S. H. i optuženog R. H. koji su njegovi prijatelji iz zatvora, da je tijekom postupka mijenjao svoje navode, da je bio upletan u sukob i da uživa u takvim situacijama. No, takvim tvrdnjama nije doveden u pitanje stav prvostupanjskog suda o svjedoku B. B. kao načelno vjerodostojnom svjedoku budući da su njegovi navodi u pogledu bitnih činjenica dosljedni tijekom cijelog postupka. Nadalje, radi se o osobi koja je smirivala sukob jer su o takvom njegovom postupanju inkriminirane zgode iskazivali svjedoci N. J. i I. Č. koji su suglasno naveli da četvrta osoba nije sudjelovala u sukobu, već da je svu trojicu optuženika nastojala smiriti. Ničim nije potkrijepljena niti žalbena tvrdnja da bi isti štitio optuženog S. H. i optuženog R. H., a njegovo nastojanje da se svi optuženici smire je spomenuo i optuženi H.
+
+V. u obrani kod istražnog suca i na glavnoj raspravi pa nije jasno zbog čega u žalbi opovrgava svoje navode u tom dijelu.
+
+Žalbeni navodi da je sud prilikom analize obrane optuženog H. V. i utvrđivanja elemenata kaznenog djela propustio uzeti u obzir da optuženi H. V. u džepu nosi nož za rad u vrtu, koji se nalazi cca 100 metara udaljen od njegove kuće i da nikada nije prekršajno niti kazneno kažnjavan za djelo koje sadrži elemente nasilja ne dovode u pitanje zaključke suda o krivnji optuženog H. V. Žalba također tvrdi da su stavovi suda da je optuženi H. V. „vješto djelovao inkriminiranim nožem“ i da mu je „uz neznatni poticaj imanentna uporaba noža“ paušalni i ničim dokazani jer da bi u takvoj situaciji optuženi S. H. i optuženi R. H. pretrpjeli daleko teže ozljede. Međutim, istaknuto je u suprotnosti s prethodnim žalbenim navodom da je optuženik svakodnevno koristio nož za rad u vrtu, a broj i narav ozljeda su takvi da su ugrozile život optuženog S. H. i optuženog R. H. što opravdava zaključak suda o vještini optuženog H. V. u baratanju nožem.
+
+I Kž 60/2014-11
+
+Daljnja tvrdnja žalbe da optuženi H. V. nikada nije koristio nož prije ovog događaja i da ne bi nikada izvadio nož, niti ga upotrijebio za svoju zaštitu pod pretpostavkom da nije bio doveden u nemoguć položaj i fizički sukob u kojem mu je bio ugrožen život je u suprotnosti s prethodnim žalbenim navodom da se optuženi H. V. uvijek kreće istim putem i u džepu nosi nož koji mu služi za rad u vrtu i oko barke.
+
+Žalba dalje ističe da optuženi H. V. nije mogao spriječiti sukob, niti pobjeći jer je vrt ograđen, no ispušta iz vida da se niti jedan dio sukoba nije odvijao u ograđenom prostoru vrta.
+
+Žalba netočno tumači da se tvrdnja suda „nepristojnom i drskom ponašanju“ odnosi na stavljanje noža pod vrat od strane optuženog H. V., iako se ta tvrdnja suda odnosi na ponašanje optuženog R. H. prema optuženom H. V. u dva navrata nekoliko dana prije inkriminiranog događaja pa se daljnji žalbeni navodi utemeljeni na toj pogrešnoj pretpostavci ukazuju neosnovanima.
+
+Žalbeni navodi da je za naoružavanje optuženih S. H. i R. H. bilo potrebno barem nekoliko minuta zbog čega „presuda ima fatalni nelogični kontinuitet“ nemaju uporište u iskazu svjedoka I. Č. iz kojeg proizlazi da je događaj promatrao iz svog vozila i da su se sva trojica optuženika natjeravali, a da su u jednom trenutku (dakle, kratkom odsječku vremena) optuženi S. H. i optuženi R. H. uzeli metalnu šipku, odnosno drveni kolac.
+
+Žalba dalje tvrdi da je sukob imao prekid nakon događaja pored vrta, no da su optuženi S. H. i optuženi R. H. imali želju i volju za produbljivanjem sukoba i daljnjeg napadanja optuženog H. V., no navedeno je u suprotnosti s obranom optuženog H. V. iz istrage (list 67 spisa) kada je naveo da je tijekom sukoba kod vrta uspio ponovno dobaviti nož, otklopio ga nakon čega su se optuženi S. H. i optuženi R. H. počeli odmicati prema ..., a da je optuženik krenuo s nožem za njima.
+
+Žalba ističe da je netočna tvrdnja suda da je najkraći put od vrta povratak na ... ulicu pored brojeva ... i prolazak pored klupica, a da je kretanje optuženog H. V. najkraći put do njegove kuće. Ovdje se pogrešno interpretira sadržaj pobijane presude u kojoj je utvrđeno da put kojim se optuženi H. V. kretao od svoje kuće prema vrtu nije najkraći put, za razliku od puta kojim se kretao od vrta za optuženima S. H. i optuženim R. H. u pravcu kuće koji jest najkraći na liniji vrt-kuća.
+
+Žalba smatra da je navod pobijane presude da je za optuženog S. H. i optuženog R. H. izbjegnuta opasnost za život liječničkom intervencijom u suprotnosti s rezultatima sudskomedicinskog vještačenja prema kojem su zadobili teške tjelesne ozljede i došlo je do apstraktne opasnosti za život jer je vještak naveo da nisu ozlijeđeni unutarnji organi i da optuženici nisu bili vitalno ugroženi. Međutim, žalba propušta uzeti u obzir dio nalaza vještaka koji se odnosi na pitanje životne ugroženosti i apstraktne opasnosti za život optuženoga S. H., a prema kojem je bez liječničke intervencije moglo doći do upale same rane i rasapa - širenja same upale, odnosno infekcije sistemskog karaktera. Slično je vještak naveo i za ozljedu optuženog R. H. u vidu penetrantne ubodne rane lijeve strane prsnog koša s posljedičnim pneumotoraksom i likvidotoraksom kod koje je, bez poduzimanja pravovremene i adekvatne liječničke intervencije, na apstraktnom nivou, moglo doći do razvoja infekcije s obzirom da prodor nekog mehaničkog sredstva u neku od tjelesnih šupljina ostavlja mogućnost i prodora mikroorganizama u istu, a samim time i apstraktnu mogućnost razvoja
+
+I Kž 60/2014-11
+
+infekcije, pri čemu se teoretski i uopćeno ne može isključiti mogućnost protrahiranog (produljenog) krvarenja slabijeg stupnja iz oštećenih krvnih žila između rebara pod pretpostavkom da optuženom R. H. nije pružena adekvatna liječnička pomoć. Prema tome, žalba ovdje neopravdano relativizira značenje apstraktne opasnost za život o kojoj govori vještak.
+
+Tu još valja napomenuti da za procjenu kaznene odgovornosti kod kaznenih djela ubojstva u pokušaju nije nužno utvrđivanje konkretnosti životne opasnosti kako bi proizlazilo iz žalbenog razmatranja, već je potrebno utvrditi stvarnu namjeru optuženika koja se ocjenjuje vodeći računa o svim okolnostima događaja pa je tako prvostupanjski sud pravilno zaključio da je, prema izvedenim dokazima, utvrđeno da je optuženi H. V. nožem zadao ubode u vitalne dijelove tijela optuženog S. H. i optuženog R. H., posljedica kojih su gore precizirane ozljede nakon čega je sud ispravno smatrao da je, s obzirom na sredstvo, lokacije i intenzitet uboda na tijelima optuženog S. H. i optuženog R. H., namjera optuženog H. V. bila usmjerena na usmrćenje. Stoga je neutemeljen žalbeni navod da foto elaborat isključuje zaključak suda na 34. stranici 2. odjeljku presude da je optuženi R. H. mogao biti usmrćen.
+
+Žalba dalje tvrdi da je navod obrazloženja kako se optuženi H. V. nakon događaja ispred vrta s otklopljenim nožem upućuje za optuženim S. H. i optuženim R. H. predstavlja pretpostavku koja nije utemeljena na dokazima jer svjedok I. Č. nije vidio nož, svjedok B. B. nije spominjao da bi nož bio otvorene oštrice, dok svjedok N. J. niti ga je on vidio. Ovdje žalba ispušta iz vida da je optuženi H. V. u svojoj obrani iz istrage (list 67 spisa) izričito potvrdio tu okolnost kada je naveo da je tijekom sukoba u blizini vrta uspio dobaviti nož i potom ga otklopio, nakon čega su druga dvojica optuženika počeli odmicati prema ..., a on se podigao i s nožem u ruci krenuo za njima.
+
+Žalba ističe da je sud pogrešno utvrdio činjenično stanje tako što je zaključio da je žalitelj počinio dva kaznena djela ubojstva u pokušaju s izravnom namjerom; da nije postupao u nužnoj obrani; da je pristao na fizički sukob s optuženima S. H. i optuženim R. H.; da isti nije napadnut već da se među svim optuženicima radilo o dogovorenom fizičkom obračunu; da nije bio iznenađen dolaskom druge dvojice optuženika u vrt i da je postupio protupravno zato što nije odlučio bježati. Žalba i ovdje pogrešno interpretira presudu jer u presudi nigdje nije navedeno da se protupravnost žaliteljevih postupaka sastoji u propustu da bježi, već u njegovom nastavljanju fizičkog sukoba pa se svi žalbeni navodi utemeljeni na toj netočnoj pretpostavci ukazuju neosnovanima.
+
+Žalba daje svoju interpretaciju tijeka događaja umanjujući udio i inicijativu optuženog H. V. u sukobu opisanom u činjeničnom supstratu, a stavljajući težište na vodeću ulogu i agresivnost optuženih S. H. i R. H., no pri tome zanemaruje navod optuženog H. V. iz istrage (drugi odjeljak lista 67 spisa) da je on, nakon što su optuženi S. H. i optuženi R. H. poslije sukoba u blizini vrta počeli odmicati, s nožem u ruci krenuo za njima, koju okolnost još dva puta spominje u svojoj obrani (treći odjeljak poleđine lista 67 i treći odjeljak lista 68 spisa). Kod takvog stanja stvari, neosnovani su žalbeni navodi da optuženi H. V. niti u jednom trenutku nije pristao na fizički obračun s obojicom optuženika, koji su obojica fizički jači od njega, da je prevarom naveden na napuštanje vrta i da je nož upotrijebio u obrani. Na isti neobjektivan način žalba tumači iskaze svjedoka I. Č. i N. J. navodeći da su svjedoci rekli da su optuženog H. V. tukla dvojica muškaraca, „cipelarili“ ga i naganjali, nasrnuli na njega palicom i drvetom, oborili ga na travu i dok je ležao na podu, nastavili ga udarati spomenutim
+
+I Kž 60/2014-11
+
+predmetima i nogama. Međutim, ovakav tijek događaja nije vjerna reprodukcija iskaza tih svjedoka prema kojoj se dominacija između sudionika u sukobu, odnosno optuženog H. V. s jedne strane, te optuženih S. H. i R. H. s druge strane, izmjenjivala tijekom događaja. Osim toga, da je u sukobu optuženi H. V. bio doista tako inferioran kako žalba ističe, tada isti ne bi mogao optuženom S. H. nanijeti četiri ubodne rane od kojih su tri uboda (u prsa, leđa i lijevu nadlakticu) bili slabijeg intenziteta, a ubod u trbušnu stjenku jakog intenziteta, niti bi mogao optuženom R. H. zadati ubod silom slabijeg do srednjeg intenziteta u lijevu stranu prsnog koša, a iz čega proizlazi da je optuženi H. V. očito bio u mogućnosti drugim optuženicima nanijeti brojne ozljede.
+
+Sud je detaljnom i pažljivom analizom dokaza izveo pravilne činjenične zaključke o tijeku događaja koji je predmet ovog postupka te udio svakog od sudionika. Stoga nije točno da sud nije utvrdio koja je bila uloga optuženog S. H. i što je inkriminiranog dana optuženi R. H. želio od optuženog H. V. pa da je tako ostao skriveni motiv zbog čega je optuženi R. H. pozvao optuženog S. H., koji olako i nepromišljeno stupa u sukob s optuženim H. V. kojeg ne poznaje od ranije.
+
+Žalba smatra da je činjenično stanje nepotpuno utvrđeno tako što prilikom psihijatrijskog vještačenja nije uzet u obzir medicinski karton optuženog H. V., nisu provedena psihologijska testiranja, nije izvršen uvid u medicinsku dokumentaciju dostavljenu uz žalbu (Pismo liječniku Klinike S. m. od 6. studenog 2013. na listu 570 spisa) iz koje je vidljivo da je optuženi H. V. prije osam godina imao stresogen katastrofalnog intenziteta kada mu je sadistički ubijen brat, koji stres je pridonio remećenju razumske i voljne sposobnosti zbog čega nije potpuno i pravilno utvrđeno činjenično stanje u cilju utvrđivanja psihičkog stanja optuženog H. V., mogućnosti upravljanja vlastitim postupcima i pravilnosti predodžbi o ugroženosti. Na iste okolnosti je, prema žalbi, trebalo ispitati i oca optuženika, A. V. koji je imao saznanja o činjenicama vezanim uz događaj koji je predmet ovog postupka jer je neposredno nakon događaja razgovarao sa svjedokom B. B.
+
+Vezano za žalbene navode o manjkavom psihijatrijskom vještačenju optuženog H. V. napominje se da je vještak V. D. izradio pisani nalaz i mišljenje (list 337-339 spisa) u kojem se spominje ubojstvo brata što znači da je vještaku taj događaj iz života optuženog H. V. bio poznat i da ga je prilikom izrade pisanog nalaza imao u vidu, iako mu nije dao onaj značaj koji mu pripisuje žalba. Vještak je potom na glavnoj raspravi 13. ožujka 2013. (list 391-393 spisa) iznio svoj nalaz i mišljenje te ga dopunio i pojasnio odgovarajući na pitanja branitelja optuženika i suda. Obrana tada nije imala niti jedno pitanje koje bi se odnosilo na činjenicu da bi nasilna smrt brata imala onaj utjecaj koji se navodi u žalbi, već se obrana u svojim pitanjima koncentrirala na optuženikovu raniju ovisnost o heroinu i aktualnu apstinenciju. Iz raspravnog zapisnika od 13. ožujka 2013. također je vidljivo da na nalaz i mišljenje vještaka psihijatra nije bilo nikakvih primjedbi, niti prijedloga za njegovu dopunu. Pored toga, u priloženom Pismu liječniku na koje se žalba poziva piše: “moguće je da je i navedeni stres te sve ono što je navedeno (misli se na ovisnost) može voditi nemilim reakcijama u stanjima vrlo visoke osobne ugroženosti, te mu remetiti i razumske i voljne sposobnosti s impulzivnim, nedostatno samokontrolirajućim reakcijama.“ Ovakva daleka mogućnost („...moguće je da .....može voditi...“) o utjecaju nasilne smrti njegovog brata na ponašanje optuženog H. V. kakva se navodi u liječničkom nalazu ne dovodi u pitanje zaključke nalaza i mišljenja vještaka V. D. zbog svoje neodređenosti.
+
+I Kž 60/2014-11
+
+Dalje je uz žalbu priložena javnobilježnički izjava N. P., susjeda optuženog H. V. koji navodi da se 10. travnja 2011. u popodnevnim satima odmarao u svom dnevnom boravku i da ga iz mirovanja prenuli šumovi pa da je čuo H. V. kako ulazi vrt nakon čega je nastavio s odmorom te je potom čuo zapomaganje u pomoć optuženog H. V. koje je dolazilo iz vrta. Žalitelj smatra da bi ovu osobu trebalo ispitati kao svjedoka. Ovaj žalbeni prijedlog je neprihvatljiv jer su tvrdnje N. P. da se odmarao kod kuće kada su ga prenuli zvukovi ulaska H. V. u vrt u suprotnosti s obranom optuženog H. V. s rasprave od 30. rujna 2013. (prvi odjeljak lista 470 spisa) koji je rekao da je prije odlaska u vrt svratio do N. P. kojeg tada nije bio kod kuće.
+
+Prema tome, žalitelj nije u pravu kada osporava pravilnost i potpunost utvrđenja činjeničnog stanja.
+
+U odnosu na odluku o kazni žalba smatra da u postupku nije dokazana otegotna okolnost navedena u presudi da bi optuženi H. V. išao s rasklopljenom nožem nakon sukoba kod vrta, niti je utvrđeno da se isti neko vrijeme s nožem u ruci „naganjao“ s optuženim S. H. i optuženim R. H. jer nož nisu potvrdili niti svjedok I. Č., niti svjedok N. J. Ovdje treba primijetiti da ove okolnosti nisu optuženiku posebno uzete kao otegotne, već su argument za zaključak o upornosti optuženika u namjeri da naudi oštećenicima kao otegotnoj okolnosti. Osporavajući činjenicu da bi optuženi H. V. s rasklopljenim nožem natjeravao druge optuženike, žalba propušta imati u vidu da je sam optuženi H. V. slično opisao svoje ponašanje u obrani iznesenoj pred istražnim sucem.
+
+Žalba također ističe da nisu u dostatnoj mjeri cijenjene olakotne okolnosti i činjenica da je optuženi H. V. zadobio čitav niz ozljeda koje su većinom obrambene naravi, a da je precijenjena generalna prevencija i ranija osuđivanost jer optuženi H. V. nije specijalni povratnik za kazneno djelo iz članka 90. KZ/97, niti je utvrđena njegova sklonost vršenju takvih djela. Istaknute činjenice u kontekstu svih okolnosti relevantnih za kažnjavanje nemaju takav značaj da bi dovele do blažeg kažnjavanja, a odmjerene pojedinačne kazne, kao i jedinstvena kazna zatvora su primjerene okolnostima počinjenog kaznenog djela i osobi optuženika, dakle poštivana su pravila o izboru vrste i mjere kazne iz članka 56. KZ/97. te je za očekivati da će se odmjerenom kaznom ostvariti svrha kažnjavanja iz članka 50. KZ/97.
+
+Prigovara se i visini troškova postupka koje je dužan platiti optuženi H. V. s tvrdnjom da se time ozbiljno dovodi u pitanje egzistencija osoba o kojima je dužan brinuti se jer su ti troškovi tri puta veći od njegove plaće koja iznosi 2.000,00 kn pa da je takvim troškom ozbiljno dovedena u pitanje uzdržavanje dvoje maloljetne djece o kojima je dužan brinuti se optuženi H. V. Takvi prigovori su neprihvatljivi jer su u suprotnosti s žalbenim navodima (prvi odjeljak na listu 5 žalbenog podneska podnesenog po branitelju T. P.) da je optuženi H.
+
+V. „iz vrlo radišne i dobro stojeće obitelji“.
+
+Stoga, budući da ne postoje razlozi zbog kojih se pobija prvostupanjska presuda, niti povrede na koje ovaj sud pazi po službenoj dužnosti u smislu članka 379. stavka 1. ZKP/97., trebalo je, na temelju članka 387. ZKP/97. žalbu optuženog H. V. odbiti kao neosnovanu i potvrditi prvostupanjsku presudu, kako je i odlučeno u izreci.
+
+Zagreb, 5. ožujka 2019.
+
+I Kž 60/2014-11
+
+Zapisničarka:
+
+Predsjednica vijeća:
+
+Martina Setnik, v.r.
+
+Ana Garačić, v.r.
