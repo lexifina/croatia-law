@@ -1,0 +1,63 @@
+P-11483/15
+
+REPUBLIKA HRVATSKA
+
+OPĆINSKI SUD U SPLITU
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Općinski sud u Splitu po sudcu ovog suda Branku Malenici, u pravnoj stvari tužitelja M. J., O.…, iz V., kojeg zastupaju punomoćnici iz O. J. i partneri u S., protiv tuženika pod 1 M. B., O. …, iz S., . pod 2 S. B., O. …, pod 3 S. B., O. …, oboje iz S., . pod 4 M. B., O. …, iz S., ., pod 5 A. B., iz S. i pod 6 S. K. iz D., . 7, D. R., radi isplate, nakon održane glavne i javne rasprave zaključene 23. siječnja 2019. u nazočnosti punomoćnika tužitelja I. J. i tuženika, na ročištu radi objave dana 11. ožujka 2019.
+
+p r e s u d i o j e
+
+I Dužni su tuženici pod 1-6 solidarno isplatiti tužitelju iznos od 14.350,00 u USD u kunskoj protuvrijednosti po srednjem tečaju S. banke d.d. na dan plaćanja, sa zateznom kamatom na tu valutu (USD) koja za razdoblje od 14. ožujka 2002. do 31. prosinca 2005. teče po stopi koju banke u mjestu ispunjenja plaćaju na devizne štedne uloge po viđenju, od 1. siječnja 2006. do 31. prosinca 2007. u visini 15% godišnje, od 1. siječnja 2008. do 30. lipnja 2011. po stopi od 14% godišnje, od 1. srpnja 2011. do 31. srpnja 2015. po stopi od 12% godišnje, a od 1. kolovoza 2015. do isplate po stopi koja se određuje za svako polugodište uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za 3 (tri) postotna poena.
+
+II Nalaže se tuženicima solidarno u roku od 15 dana i pod prijetnjom ovrhe naknaditi tužitelju parnični trošak u iznosu od 16.454,50 kn.
+
+Obrazloženje
+
+Dana 14. veljače 2005. tužitelj je ustao protiv ranije označene tužene A. B. i tužene pod 1 M. B. tužbom radi isplate iznosa od 14.350,00 U. u kunskoj protuvrijednosti sa zateznom kamatom od 14. rujna 2001. Navodi kako je s ranije označenom tuženom A. B., dana 14. rujna 2001. sklopio ugovor o zajmu temeljem kojeg joj je predao označeni sporni iznos uz obvezu njegovog vraćanja do 13. ožujka 2002. Tome dodaje kako je istim ugovorom i tužena pod 1 M. B. stupila u obvezu kao solidarni dužnik, međutim ovu obvezu tužene nisu vratile nakon proteka roka iako su u više navrata pozvane na ispunjenje.
+
+U svom odgovoru od 17. lipnja 2005. ranije označena tužena A. B. i tužena pod 1 osporile su tužbu ističući kako ništa ne duguju tužitelju koji je na nezakonit način obračunavao i naplaćivao kamate, tako da su se u njegovom postupanju ostvarila obilježja kaznenog djela, zbog čega će podignuti kaznenu prijavu.
+
+Na ročištu održanom 26. travnja 2011. utvrđeno je kako je 1. listopada 2010. umrla ranije označena tužena A. B., zbog čega je prekinut postupak u odnosu na ovu stranku.
+
+Rješenjem od 26. travnja 2012. utvrđen je prekid postupka, a nastavljen je pravomoćnim rješenjem od 12. ožujka 2015., nakon čega je tužitelj podneskom od 5. travnja 2018. označio tuženike pod 1-6 iz uvoda ove odluke, a sve kao univerzalne nasljednike A. B.. Podneskom od 11. prosinca 2018. tužitelj je konačno postavio tužbeni zahtjev na način koji je sadržajno praktički istovjetan izreci presude.
+
+U tijeku postupka izvedeni su dokazi pregledom ugovora o zajmu od 14. rujna 2001., parničnog spisa broj IP-2704/04, rješenja o nasljeđivanju broj O-3450/10 od 3. lipnja 2014., punomoći od 15. kolovoza 2001., presude zbog ogluhe broj IP-2704/04 od 31. kolovoza 2005., saslušanjem svjedoka M. P., D. i A. B.-L. i N. B. te tužene pod 1 kao parnične stranke.
+
+Tužitelj je zatražio naknadu parničnog troška.
+
+Tužbeni zahtjev je osnovan.
+
+Među strankama je kao sporno valjalo utvrditi pitanje osnovanosti tužbe i visine postavljenog zahtjeva.
+
+Pregledom ugovora o zajmu od 14. rujna 2001. razvidno je kako su tužitelj M. J., kao zajmodavac i ranije označena tužena A. B., kao zajmoprimac, suglasno utvrdili kako je dana 1. kolovoza 1996. zajmodavac pozajmio zajmoprimcu iznos od 14.350,00 U. koji nije vraćen, a kojeg se zajmoprimac obvezuje vratiti do 13. ožujka 2002., a u slučaju da ga ne vrati do označenog dana, dugu pristupa kćerka zajmoprimca, ovdje tužena pod 1 M. B., koja prihvat duga potvrđuje ovjerenim potpisom na ugovoru. Ovome valja dodati kako tužena pod 1 nije učinila spornim svoj potpis.
+
+Pregledom rješenja o nasljeđivanju broj O-3450/10 od 3. lipnja 2014., razvidno je kako je A. B. umrla 1. listopada 2010., a njezinu ostavinu sačinjavaju dva računa kod H.-A.- A.-B. d.d. (u kunama i u valuti). Tuženici pod 1-6 njezini su univerzalni nasljednici, a nasljednicom ostavine proglašena je tužena pod 1 M. B. na osnovu zakona i ustupa ostalih nasljednika.
+
+Pregledom pravomoćne presude zbog ogluhe broj IP-2704/04 od 31. kolovoza 2005., razvidno je kako su ranije označena tužena A. B. i ovdje tužena pod 1 M. B. dužne solidarno isplatiti M. P. iznos od 8.180,67 E. u kunskoj protuvrijednosti.
+
+Odredbom iz čl. 262. st. 1. Zakona o obveznim odnosima (NN 53/91, 73/91, 111/93, 3/94, 7/96, 91/96, 112/99 i 88/01, dalje stari ZOO), kojeg je u ovom slučaju valjalo primijeniti u skladu s odredbom iz čl. 1163. st. 1. Zakona o obveznim odnosima (NN 35/05, 41/08, 125/11 i 78/15, dalje ZOO), propisano je kako je vjerovnik u obveznom odnosu ovlašten od dužnika zahtijevati ispunjenje obveze, a dužnik ju je dužan ispuniti savjesno u svemu kako ona glasi. Kad dužnik zakasni s ispunjenjem novčane obveze osim glavnice duguje i zateznu kamatu po stopi utvrđenoj zakonom, kako to propisuje odredba iz čl. 277. st. 1. Odredbom iz čl. 451. starog ZOO propisano je kako se ugovorom između vjerovnika i trećeg, kojim se ovaj obvezuje vjerovniku da će ispuniti njegovo potraživanje od dužnika, treći stupa u obvezu pored dužnika.
+
+Odredbom iz čl. 139. Zakona o nasljeđivanju (NN 48/03, 163/03, 35/05 i 127/13, dalje ZN) propisano je kako nasljednik odgovara za ostaviteljeve dugove do visine vrijednosti naslijeđene imovine, s tim da na visinu vrijednosti naslijeđene imovine i vrijednost ostaviteljevih dugova koje je nasljednik već podmirio, sud pazi na prigovor nasljednika. Kada ima više nasljednika, oni odgovaraju solidarno za ostaviteljeve dugove i to svaki do visine vrijednosti svog nasljednog dijela, bez obzira je li provedena dioba nasljedstva. Nasljednik koji se odrekao nasljedstva ne odgovara za ostaviteljeve dugove.
+
+Na temelju ovako provedenog dokaznog postupka nedvojbeno je utvrđeno kako je tužitelj 14. rujna 2001. s ranije označenom tuženom A. B. sklopio ugovor o zajmu, dok je istodobno s M. B. sklopio ugovor o pristupanju duga kojim se ova tužena obvezala vjerovniku ispuniti njegovo potraživanje prema dužniku. Na ovaj način nije došlo do promjene dužnika koji je i dalje ostao u obvezi, već je samo osnažen pravni položaj vjerovnika jer je njegov obvezno-pravni odnos proširen na dva dužnika koji odgovaraju za dug samostalno, a ne solidarno. Naime, solidarnost nije propisana citiranom odredbom iz čl. 451. starog ZOO, niti je za sklapanje ugovora o pristupanju duga propisan odgovarajući oblik. Kako ugovor od 14. rujna 2001. nije stavljen izvan snage, očito je kako proizvodi pravne učinke između njegovih sudionika, stoga je tužitelj dokazao odgovornost tužene pod 1 za povrat novčane pozajmice, a time i osnovanost tužbe u odnosu na ovu stranku. Što se tiče ostalih tuženika, nema dvojbe kako se radi o univerzalnim nasljednicima A. B. koji se u ostavinskom postupku nisu odrekli nasljedstva, već su ga se prihvatili i ustupili ga tuženoj pod 1. Ova činjenica ne utječe na njihovu odgovornost za ostaviteljeve dugove jer su prihvaćanjem nasljedstva postali nasljednici, a nakon toga odlučili o naslijeđenom ustupajući ga sestri. Dakle, ustupanje prethodno prihvaćenog nasljednog dijela nekom od sunasljednika nema pravno značenje odricanja od nasljedstva. Ovome valja dodati kako nasljednici odgovaraju za ostaviteljeve dugove do visine vrijednosti naslijeđene imovine, međutim sud na to ne pazi po službenoj dužnosti, već isključivo po prigovoru nasljednika, a tuženici do zaključenja raspravljanja nisu iskazali prigovor na ovu okolnost, stoga u tom smjeru nisu izvedeni nikakvi dokazi, a tuženici pod 2-6 također su odgovorni za potraživanje koje je predmet spora.
+
+Što se tiče visine tužbenog zahtjeva, ona jasno proizlazi iz sadržaja ugovora o zajmu u kojem je označena pozajmica A. B. u iznosu od 14.350,00 U.. Tuženici tvrde kako je dug vraćen, međutim na okolnost povrata tog iznosa u cijelosti ili barem dijelom nema nikakvog pisanog traga, niti je do zaključenja raspravljanja priložen dokaz koji bi nedvojbeno upućivao na zaključak o osnovanosti takvih tvrdnji. Naime, saznanja svjedoka D. i A. B.-L. i N. B. temelje se isključivo na kazivanju A. B. od koje su čuli za novčani dug i njegov povrat, međutim nemaju detaljnih saznanja o tome, niti su bili u prilici vidjeti da A. B. ili netko od njezine obitelji vraća tužitelju ili njegovoj punici M. P. pozajmljeni iznos i da bi se taj povrat odnosio upravo na pozajmicu iz ugovora o zajmu 14. rujna 2001. S tim u vezi, iskazi svjedoka ne mogu biti dokaz podmirenja tražbine koja je predmet ove parnice, pogotovo u situaciji kada svjedokinja M. P. inzistira na tvrdnji kako su A. i M. B. vratile dio njezinog novca, ali ne i novac koji se odnosi na potraživanje tužitelja. Vjerodostojnost iskaza ove svjedokinje potvrđuje i priložena pravomoćna presuda zbog ogluhe IP-2704/04 od 31. kolovoza 2005. Naime, iz njezinog sadržaja razvidno je kako je i svjedokinja P. imala novčano potraživanje koje A. i M. B. nisu dragovoljno podmirile, već je bila prisiljena to pravo ostvarivati sudskim putem. Zbog toga sud poklanja vjeru tužitelju i iskazu ove svjedokinje kada ustraje u navodima kako dug nije vraćen, posebno iz razloga što na tu okolnost nema nikakvog dokaza. Kod donošenja odluke svakako je valjalo cijeniti kako predmet zajma nije zanemariv i predstavlja znatan novčani iznos, stoga bi bilo životno i očekivano da su o eventualnom povratu dužnog iznosa vjerovnik i dužnici sastavili potvrdu ili kakav drugi pisani dokaz, pogotovo u situaciji kada je ugovor o zajmu iz 2001. sastavljen u obliku pisane isprave kojom se utvrđuje novčana pozajmica od 1. kolovoza 1996.
+
+Slijedom iznijetog, predmetna tužba ima valjano činjenično i zakonsko uporište u ranije citiranim odredbama starog ZOO, stoga je tužbeni zahtjev postavljen radi solidarne isplate glavnice u iznosu od 14.350,00 USD u kunskoj protuvrijednosti valjalo prihvatiti u cijelosti, a tužitelju pripada i pravo na kamatu koja teče od dospijeća 14. ožujka 2002. do isplate, na način propisan odredbom iz čl. 29. st. 2. ZOO, radi čega je odlučeno kao u točki I izreke presude.
+
+Odluka o parničnom trošku temelji se na odredbi iz čl. 154. st. 1. Zakona o parničnom postupku („NN“ 53/91, 91/92, 112/99, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13 i 89/14, dalje ZPP). Tužitelju je priznat trošak sastava tužbe od 14. veljače 2005. i podnesaka od 5. travnja i 11. prosinca 2018. te zastupanja na ročištima održanim 2. veljače 2006., 23. veljače 2012., 19. rujna i 13. studenog 2018. te 23. siječnja 2019. u iznosu od 1.000,00 kn za svaku označenu radnju i to u skladu s Tbr. 7. toč. 1., Tbr. 8. toč. 1., Tbr. 9. toč. 1. i Tbr. 50. Tarife o nagradama i naknadi troškova za rad odvjetnika (NN 142/12, dalje OT). Također mu je priznat trošak zastupanja na ročištima održanim 16. svibnja 2006., 10. prosinca 2008., 26. travnja i 14. srpnja 2011. te 8. veljače 2018. u iznosu od 500,00 kn za svako, a u skladu s Tbr. 9. toč. 2. OT. Također mu je priznat i trošak sastava podnesaka od 19. svibnja 2005. i 19. siječnja 2012. te zastupanja na ročištu održanom 29. svibnja 2018. u iznosu od 250,00 kn za svaku radnju, a u skladu s Tbr. 8. toč. 3. i Tbr. 9. toč. 5. OT, dok se u više zatraženom dijelu njegov zahtjev ne drži osnovanim i nužnim za vođenje parnice, uz napomenu kako trošak pristupa na ročište 5. travnja 2018. nije priznat jer je ono odgođeno bez raspravljanja isključivom krivnjom tužitelja koji nije postupio po prethodnom nalogu suda i označio parnične stranke i njihove adrese prebivališta.
+
+Slijedom iznijetog, tužitelju je priznat iznos od 11.250,00 kn koji je valjalo uvećati za 25% PDV i trošak sudske pristojbe žalbe i ove presude u iznosu od 2.392,00 kn (1.196,00 kn + 1.196,00 kn) tako da je na kraju svega tuženima valjalo naložiti naknadu njegovog parničnog troška u iznosu od 16.454,50 kn, kako je i odlučeno u točki II izreke presude.
+
+Split, 11. ožujka 2019.
+
+SUDAC
+
+Branko Malenica v.r.
+
+PRAVNA POUKA Protiv ove presude nezadovoljna stranka ima pravo žalbe u roku od 15 dana od dana primitka pismenog otpravka iste. Žalba se podnosi Županijskom sudu u Splitu, a putem ovog suda u tri primjerka.
