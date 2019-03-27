@@ -1,0 +1,75 @@
+,
+
+Poslovni broj:
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E NJ E
+
+Visoki trgovački sud Republike Hrvatske, u vijeću sastavljenom od sudaca Mirte Matić, predsjednika vijeća, Branke Šabarić Zovko, suca izvjestitelja i Ružice Omazić, člana vijeća u pravnoj stvari tužitelja DVORAC d.o.o., OIB 15734642164, Valpovo, M. A. Reljkovića 16, kojeg zastupaju punomoćnici AN, Hrvoje Krivić i Drago Aćimović, odvjetnici u Osijeku, protiv tuženika HIDROBEL d.o.o., OIB 90047074492, Belišće, Starovalpovački put 1, kojeg zastupa punomoćnik Zlatko Zvonarević, odvjetnik u Osijeku, radi ispunjenja ugovorne obveze, odlučujući o tužiteljevoj žalbi protiv presude Trgovačkog suda u Osijeku poslovni broj P-5/2016-16 od 11. travnja 2016., na sjednici vijeća održanoj 27. ožujka 2019.
+
+p r e s u d i o j e
+
+Odbija se tužiteljeva žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Osijeku poslovni broj P-5/2016-16 od 11. travnja 2016. u točkama I. i II. njene izreke.
+
+r i j e š i o j e
+
+Odbacuje se tužiteljeva žalba kao neosnovana protiv presude Trgovačkog suda u Osijeku poslovni broj P-5/2016-16 od 11. travnja 2016. u točki III. njene izreke.
+
+Obrazloženje
+
+Presudom Trgovačkog suda u Osijeku poslovni broj P-5/2016-16 od 11. travnja 2016. odbijen je tužbeni zahtjev da se naloži tuženiku isporučivati tužitelju vodu za piće u ukupnoj količini od 600.000 m3 godišnje po cijeni od 1,65 kn/m3 na način i u cijelosti sukladno ugovorenim uvjetima iz Ugovora o međusobnim odnosima u distribuciji vode za piće br. 227/06. od 15. svibnja 2006. i vršiti prihvat i pročišćavanje na uređaju za pročišćavanje komunalne otpadne vode koju skupi tužitelj, do količine od 480.00 m3 godišnje po cijeni od 1,65/m3 na način i u cijelosti sukladno uvjetima iz Ugovora o međusobnim odnosima u distribuciji vode za piće br. 228/06. od 15. svibnja 2006. (točka I. izreke). Točkom II. izreke naloženo je tužitelju naknaditi tuženiku troškove parničnog postupka u iznosu od 26.615,62 kn. Točkom III. izreke odbijen je tuženikov zahtjev za naknadu troškova parničnog postupka u iznosu od 7.871,87 kn.
+
+Protiv presude žalbu je podnio tužitelj zbog bitne povrede odredaba parničnog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava. Predlaže da ovaj žalbeni sud preinači presudu na način da prihvati tužbeni zahtjev, podredno ako smatra da je radi pravilnog utvrđivanja činjeničnog stanja potrebno pred drugostupanjskim sudom ponovno izvesti dokaze da zakaže raspravu pred drugostupanjskim sudom i pozove tužitelja na istu te nadalje podredno ako smatra da je činjenično stanje pogrešno i nepotpuno utvrđeno ukine presudu i vrati predmet prvostupanjskom sudu na ponovno suđenje. Zahtijeva naknadu troškova žalbenog postupka u iznosu od 14.062,50 kn.
+
+Tuženik nije podnio odgovor na žalbu.
+
+Žalba djelomično nije dopuštena, a djelomično nije osnovana.
+
+Tužitelj je podnio žalbu i protiv točke III. izreke presude kojom je odbijen tuženikov zahtjev za naknadu troškova parničnog postupka u iznosu od 7.871,87 kn, a protiv kojeg tužitelj nema pravni interes za podnošenje žalbe. Stoga je žalbu valjalo djelomično odbaciti kao nedopuštenu primjenom odredbe članka 358. stavka 3. Zakona o parničnom postupku („Narodne novine“ broj: 53/91, 91/92, 112/99, 88/01, 117/07, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 25/13 i 89/14; dalje: ZPP) kao što je odlučeno u izreci rješenja.
+
+Presuda u ostalom pobijanom dijelu ispitana je u granicama razloga navedenih u žalbi, sukladno odredbi članka 365. stavaka 1. i 2. ZPP-a i pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz članka 354. stavka 2. točaka 2., 4., 8., 9., 11., 13. i 14. ZPP-a, kao i na pravilnu primjenu materijalnog prava.
+
+Iz obrazloženja pobijane presude i podataka u spisu proizlazi da je predmet spora ispunjenje ugovorne obveze tuženika temeljem Ugovora o međusobnim odnosima u distribuciji vode za piće broj 227/06. i Ugovora o međusobnim odnosima u sakupljanju i pročišćavanju komunalnih otpadnih voda broj 228/06 sklopljenim 15. svibnja 2006. s društvom Kombel d.o.o. Belišće (dalje: Ugovori).
+
+Prvostupanjski sud je utvrdio da između stranaka nije sporno da je tužitelj s društvom Kombel d.o.o. Belišće sklopio Ugovore kojim je ugovorena cijena pitke vode i cijena troškova pročišćavanja komunalnih otpadnih voda u iznosu od 1,65 kn/m3, da je tuženik kao pravni sljednik društva Kombel d.o.o. Belišće, odnosno novoosnovano društvo preuzeo prava, obveze i dio imovine tog društva pa tako i Ugovore, da je tuženik dopisom od 18. srpnja 2014. dostavio tužitelju prijedloge novih ugovora u kojima je utvrđena veća cijena pitke vode i pročišćavanja otpadnih voda i to 4,20 kn/m3 za pitku vodu i 3,31 kn/m3 za pročišćavanje otpadnih voda koje tužitelj nije prihvatio, da je tuženik 21. travnja 2015. podnio prijedlog Vijeću za vodne usluge (dalje: Vijeće) za određivanje privremene mjere određivanjem cijene vode u iznosu od 4,20 kn/m3 te cijenu prihvata otpadne vode u iznosu od 3,31 kn/m3 prema tužitelju i da je Vijeće 11. lipnja 2015. donijelo privremeno rješenje kojim je odredilo cijenu isporuke vode u visini od 3,58 kn/m3 i cijenu prihvata i pročišćavanja otpadne vode u visini 2,66 kn/m3 koju tužitelj plaća tuženiku od tog trenutka. Također je utvrdio da je nesporno i da je Općinski sud u Valpovu donio rješenje poslovni broj Ovr-204/2015-3 kojim je radi osiguranja nenovčane tražbine predlagatelja osiguranja, ovdje tužitelja, na ispunjenje ugovorne obveze protivnika osiguranja, ovdje tuženika, iz Ugovora odredio privremenu mjeru zabrane tuženiku da na mjernim mjestima br. 1-vodobrojilo u ulici K. Tomislava u Belišću i mjernom mjestu br. 2. vodobrojilo u ulici Zinke Kunc u Belišću prestane isporučivati pitku vodu tužitelju i naložio mu isporučivati tužitelju vodu za piće i vršiti prihvat i pročišćavanje komunalne otpadne vode sukladno uvjetima iz Ugovora s time da ova privremena mjera ostaje na snazi najduže do proteka roka od 15 dana nakon nastupanja uvjeta za ovrhu osigurane tražbine.
+
+Prvostupanjski sud je ocijenio neosnovanim tuženikov prigovor da su Ugovori raskinuti njegovim dopisom od 1. rujna 2014. jer iz obavijesti o raskidu Ugovora proizlazi da ju je tužitelju dostavilo društvo Kombel d.o.o. Belišće, dakle, pravni prednik tuženika, a ne tuženik na kojeg su preneseni Ugovori temeljem Ugovora o prijenosu (ustupanju) Ugovora o prijenosu (kupoprodaji) gospodarske cjeline i prijenosu Ugovora od 20. veljače 2014. zbog čega oni nisu raskinuti između stranaka.
+
+Prvostupanjski sud je ocijenio i neosnovanim prigovor dvostruke litispendencije jer je u predmetu koji se pred istim sudom vodi pod poslovnim brojem P-249/2015 ovdje tuženik podnio tužbu protiv ovdje tužitelja da sud utvrdi cijenu pitke vode u iznosu od 4,20 kn/m3 i cijenu prihvata otpadne vode u iznosu od 3,31 kn/m3 određenu po društvu Hidrobel d.o.o. Belišće u njegovoj odluci od 1. srpnja 2014. i naložiti društvu Dvorac d.o.o. Valpovo da s njim zaključi ugovor o međusobnim odnosima u distribuciji vode za piće u kojem će cijena pitke i otpadne vode biti ugovorena prema toj odluci, dok u konkretnom slučaju društvo Dvorac d.o.o. Belišće traži da sud naloži društvu Hidrobel d.o.o. Belišće da tužitelju isporučuje pitku i otpadnu vodu u količinama po cijeni od 1,65 kn/m3 sukladno ugovorenim uvjetima iz Ugovora.
+
+Prvostupanjski sud je zaključio da tuženik ispunjava svoje obveze prema tužitelju temeljem Ugovora, kao i da tužitelj plaća tuženiku račune ispostavljene za isporučenu pitku i otpadnu vodu s time da je do donošenja privremenog rješenja Vijeća plaćao po ugovorenoj cijeni od 1,65 kn/m3, nakon toga plaća cijenu isporuke vode u visini od 3,58 kn/m3 i prihvata i pročišćavanja otpadne vode u visini od 2,66 kn/m3 koje su određene rješenjem. Također je zaključio da nakon donošenja privremenog rješenja Vijeća kojim je određena viša cijena isporuke pitke i otpadne vode tužitelj ne može više zahtijevati da sud naloži tuženiku da predmetnu uslugu vrši po cijeni od 1,65 kn/m3 i to na neodređeno vrijeme.
+
+Tužitelj u žalbi u bitnom navodi da je prvostupanjski sud pogrešno zaključio da tuženik ispunjava svoje obveze prema tužitelju temeljem Ugovora jer je to u suprotnosti sa dokaznim postupkom budući da sam tuženik ističe da su Ugovori raskinuti zbog čega ne ispunjava svoju obvezu na temelju Ugovora nego distribuciju vode vrši prema rješenju Vijeća. Također navodi i da je pogrešan zaključak prvostupanjskog suda kako nakon donošenja rješenja Vijeća kojim je određena viša cijena isporuke pitke i otpadne vode tužitelj više ne može zahtijevati od suda da naloži tuženiku da predmetnu uslugu vrši po cijeni od 1,65 kn/m3 i to na neodređeno vrijeme. To iz razloga jer ukoliko tuženik bude pravomoćno odbijen s tužbenim zahtjevom u postupku poslovni broj P-249/2015 privremeno rješenje Vijeća će biti stavljeno van snage. Stoga u tom slučaju tužitelj i dalje ima pravni interes tražiti ispunjenje važećih Ugovora kako oni glase sve dok se ugovorne strane ne sporazume drugačije ili dok sud u parničnom postupku ne donese odluku o izmjeni ugovorne cijene vode. Ističe i da u trenutku zaključenja glavne rasprave tuženik kao nezadovoljna strana ugovorenom cijenom vode nije podnio tužbu za izmjenu ugovorne cijene iz odredbe članka 208. stavka 3. Zakona o vodama, što je prvostupanjski sud propustio utvrditi.
+
+Dakle, odlučna činjenica u ovom postupku je da li je tuženik dužan isporučivati vodu po cijenama iz Ugovora, odnosno obvezuju li tužitelja cijene iz Ugovora i jesu li Ugovori raskinuti.
+
+Prvostupanjski sud je pravilno zaključio da Ugovori nisu raskinuti između stranaka, međutim, pogrešno je zaključio da su oni preneseni na tuženika prilikom preuzimanja obveza, prava i dijela imovine društva Kombel d.o.o. temeljem Ugovora o prijenosu (ustupanju) Ugovora o prijenosu (kupoprodaji) gospodarske cjeline i prijenosu Ugovora od 20. veljače 2014.
+
+Prije svega treba istaknuti da Ugovori jesu ugovori koji su sklopljeni između tuženika i treće osobe (trgovačkog društva Kombel d.o.o.), a na temelju kojih se treća osoba obvezala isporučiti tužitelju vodu za piće, odnosno na temelju kojih se obvezala prihvaćati i pročišćavati komunalne otpadne vode za tužitelja po cijeni od 1,65 kn/m3. Da bi takvi ugovori obvezivali tuženika, potrebno je da u skladu s pravilima obveznog prava budu preneseni na tuženika, odnosno da tuženik stupi u ugovorni odnos s tužiteljem umjesto treće osobe. Stoga je u ovom predmetu od odlučnog značaja činjenica jesu li takvi ugovori koji su sklopljeni između treće osobe kao isporučitelja javne usluge i tužitelja preneseni na tuženika zajedno s gospodarskom cjelinom ili nisu.
+
+Iz obrazloženja pobijane presude proizlazi da je prvostupanjski sud utvrdio da je tuženik pravni sljednik trgovačkog društva Kombel d.o.o. Belišće koji je preuzeo njegova prava, obveze i dio imovine, pa tako i predmetne ugovore, te da su Ugovori preneseni na tuženika.
+
+Međutim, takvo utvrđenje prvostupanjskog suda nije u skladu sa sadržajem isprava u spisu. Naime, predmet Ugovora o prijenosu od 20. siječnja 2014. nisu Ugovori od 15. svibnja 2006. Stoga je presuda zahvaćena bitnom povredom odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP-a jer postoji proturječnost razloga presude sa ispravama u spisu.
+
+Iz spisa proizlazi da je između trgovačkog društva Duropack Belišće d.o.o. i trgovačkog društva Kombel d.o.o. 30. prosinca 2013. sklopljen Ugovor o prijenosu (kupoprodaji) gospodarske cjeline i prijenosu ugovora (listovi 47. - 51. spisa, dalje: Ugovor o prijenosu od 30. prosinca 2013.), a predmet kojeg je kupoprodaja gospodarske cjeline opisane u članku 2. navedenog ugovora, kao i prijenos ugovora o radu. Predmetni Ugovor o prijenosu od 30. prosinca 2013. je prenesen na trgovačko društvo Hidrobel d.o.o., koje je nastalo podjelom trgovačkog društva Kombel d.o.o. odvajanjem s osnivanjem, i to na temelju Ugovora o prijenosu od 20. veljače 2014. Tada je tuženik postao vlasnik uređaja za proizvodnju pitke vode i predtretmana komunalnih otpadnih voda, odnosno proizvođač pitke vode, ali ne i nositelj prava i obveza iz Ugovora jer iz sadržaja Ugovora o prijenosu od 20. veljače 2014. proizlazi da na tuženika nisu prešli ugovori koje je Kombel d.o.o. sklopio s drugim javnim isporučiteljima, odnosno s ovdje tužiteljem, pa je ocjena prvostupanjskog suda u tom dijelu u suprotnosti sa sadržajem isprava u spisu.
+
+Da Ugovori nisu preneseni na tužitelja proizlazi i iz obavijesti o raskidu Ugovora koju je trgovačko društvo Kombel d.o.o. Belišće 1. rujna 2014. uputilo tuženiku (list 73. spisa), a kojom to društvo obavještava tužitelja da raskida Ugovore jer je tužitelj preuzimanjem gospodarske cjeline zapravo preuzeo djelatnost javne vodoopskrbe, javne odvodnje i izvođenja priključaka, dok ugovori sklopljeni između Kombel d.o.o. i tuženika nisu preneseni s gospodarskom cjelinom pa kao takvi više nisu održivi jer Kombel d.o.o. više nema u opisu svoje djelatnosti djelatnost javne vodoopskrbe i odvodnje te je izričito navedeno da se dosadašnji Ugovori između društva Kombel d.o.o. Belišće i tužitelja na tuženika ne prenose po sili zakona jer je to društvo drugi pravni subjekt s kojim se sklapaju ugovori o isporuci vode za piće i pročišćavanje otpadnih voda. Iz tužiteljevog dopisa od 22. rujna 2014. upućenog tuženiku (list 74. spisa) proizlazi da je tužitelj očitujući se na obavijest o raskidu Ugovora izričito naveo da je u tijeku otkazni rok od tri mjeseca. Stoga iz navedenih isprava nedvojbeno proizlazi da su Ugovori raskinuti.
+
+Budući da Ugovori nisu preneseni na tuženika, već su štoviše raskinuti između ugovornih strana-tužitelja i društva Kombel d.o.o. Belišće, tužitelj ne može tražiti od tuženika koji nije bio ni stranka Ugovora zahtijevati ispunjenje obveze određene Ugovorima za društvo Kombel d.o.o. Belišće. Stoga je već na temelju te činjenice trebalo odbiti tužbeni zahtjev kao neosnovan zbog čega su na rješenje spora između stranaka irelevantni privremeno rješenje Vijeća i tuženikovo postupanje glede određivanja cijene isporuke pitke i otpadne vode nakon donošenja tog rješenja, a koje činjenice je prvostupanjski sud utvrđivao tijekom postupka i o kojima je iznio razloge u obrazloženju pobijane presude. S obzirom na to ovaj sud nije ni ispitivao osnovanost žalbenih razloga u odnosu na te razloge.
+
+Slijedom navedenog, valjalo je primjenom odredbe članka 373.a ZPP-a u tom dijelu odbiti tužiteljevu žalbu kao neosnovanu i potvrditi presudu.
+
+Budući da je tuženik u cijelosti uspio u sporu, pravilno je prvostupanjski sud primjenom odredbe članka 154. stavka 2. i članka 155. ZPP-a naložio tužitelju da tuženiku naknadi troškove parničnog postupka, a u odnosu na koju odluku tužitelj ne ukazuje posebne žalbene razloge. Stoga je u tom dijelu valjalo primjenom odredbe članka 368. stavka 1. ZPP-a odbiti tužiteljevu žalbu kao neosnovanu i potvrditi presudu.
+
+Slijedom svega navedenog, valjalo je odlučiti kao u izreci ove odluke.
+
+Zagreb, 27. ožujka 2019.
+
+Predsjednik vijeća
+
+Mirta Matić, v. r.
