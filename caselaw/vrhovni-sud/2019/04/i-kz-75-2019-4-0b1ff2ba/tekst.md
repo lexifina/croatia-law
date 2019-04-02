@@ -1,0 +1,109 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: I Kž 75/2019-4
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske, u vijeću sastavljenom od sudaca dr. sc. Zdenka Konjića kao predsjednika vijeća te Damira Kosa i Miroslava Šovanja kao članova vijeća, uz sudjelovanje više sudske savjetnice Martine Slunjski kao zapisničarke, u kaznenom predmetu protiv optužene D. M. i drugih, zbog kaznenog djela iz članka 337. stavka 4. i drugih Kaznenog zakona („Narodne novine“ broj 110/97., 27/98. – ispravak, 50/00., 129/00., 51/01., 111/03., 190/03. – Odluka Ustavnog suda Republike Hrvatske, 105/04., 84/05. – ispravak, 71/06., 110/07. i 152/08. - dalje: KZ/97.), odlučujući o žalbi državnog odvjetnika podnesenoj protiv presude Županijskog suda u Zagrebu od 26. studenoga 2018. broj K-38/2018., u sjednici vijeća održanoj 2. travnja 2019.,
+
+r i j e š i o j e:
+
+Prihvaća se žalba državnog odvjetnika, ukida se pobijana presuda i predmet upućuje prvostupanjskom sudu na ponovno suđenje i odluku.
+
+Obrazloženje
+
+Pobijanom presudom Županijskog suda u Zagrebu, na temelju članka 453. točke 3. Zakona o kaznenom postupku („Narodne novine“ broj 152/08., 76/09., 80/11., 121/11. – pročišćeni tekst, 91/12. – Odluka Ustavnog suda Republike Hrvatske, 143/12., 56/13., 145/13., 152/14. i 70/17. - dalje: ZKP/08.), oslobođeni su optužbe i to pod točkom 1. izreke optužena D. M. da bi počinila kazneno djelo protiv službene dužnosti, zlouporabe položaja i ovlasti iz članka 337. stavka 4. KZ/97., pod točkom II. izreke optuženici D. M., Z. B. i D. H. da bi počinili kaznena djela protiv sigurnosti platnog prometa i poslovanja i to optužena D. M. zlouporabe ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. KZ/97., a optuženici Z. B. i D. H. pomaganja u zlouporabi ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. i člankom 38. KZ/97. te pod točkom 3. izreke optuženi D. H. da bi počinio kazneno djelo protiv krivotvorenja isprava, krivotvorenja službene isprave iz članka 312. stavka 2. KZ/97.
+
+Na temelju članka 149. stavka 1. ZKP/08. odlučeno je da troškovi postupka padaju na teret proračunskih sredstava.
+
+I Kž 75/2019-4
+
+Protiv te je presude žalbu podnio državni odvjetnik zbog pogrešno utvrđenog činjeničnog stanja (članak 470. stavak 1. ZKP/08.). Žalbom se predlaže „da Vrhovni sud Republike Hrvatske pobijanu presudu ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje“.
+
+Optuženi Z. B. je po branitelju, odvjetniku M. M., na žalbu državnog odvjetnika podnio odgovor, s prijedlogom „da Vrhovni sud Republike Hrvatske odbije žalbu Županijskog državnog odvjetništva u Zagrebu i potvrdi prvostupanjsku presudu“.
+
+Odgovor na žalbu državnog odvjetnika podnio je i optuženi D. H. po branitelju, odvjetniku S. M., s time da nije stavljen prijedlog kako postupiti s tom žalbom.
+
+Optužena D. M. na žalbu državnog odvjetnika nije podnijela odgovor. Sukladno članku 474. stavku 1. ZKP/08., spis je prije dostave sucu izvjestitelju dostavljen Državnom odvjetništvu Republike Hrvatske.
+
+Žalba državnog odvjetnika je osnovana.
+
+Uvodno treba reći da je ranije u ovom predmetu bila donesena također oslobađajuća presuda koja je prihvaćanjem žalbe državnog odvjetnika ukinuta rješenjem Vrhovnog suda Republike Hrvatske od 22. svibnja 2018. broj I Kž 590/2017-4.
+
+Prema ocjeni ovog suda, za sada je u pravu državni odvjetnik kada dovodi u sumnju utvrđenje suda prvog stupnja da iz provedenog dokaznog postupka nije utvrđeno da bi optužena D. M. počinila kaznena djela zlouporabe položaja i ovlasti iz članka 337. stavka 4. KZ/97. i zlouporabe ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. KZ/97., optuženi Z. B. pomaganja u kaznenom djelu zlouporabe ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. i člankom 38. KZ/97. te optuženi D. H. pomaganja u kaznenom djelu zlouporabe ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. i člankom 38. KZ/97. i kazneno djelo krivotvorenja službene isprave iz članka 312. stavka 2. KZ/97.
+
+U odnosu na djelo iz točke 1. izreke prvostupanjske presude:
+
+Sud prvog stupnja, i nakon što je prethodno u ukidnom rješenju Vrhovnog suda Republike Hrvatske upozoren na ovu okolnost, ponovno svoje utvrđenje da optužena D. M. nije počinila kazneno djelo iz članka 337. stavka 4. KZ/97. temelji i na činjenici da ona nije bila direktorica trgovačkog društva C. d.o.o. kroz cjelokupno inkriminirano razdoblje (od 1. siječnja 2009. do 5. studenoga 2009.), a niti do 3. rujna 2009. kako joj je to stavljeno na teret optužnicom (prema podacima u spisu predmeta, optuženica je bila direktor trgovačkog društva C. d.o.o. do 18. kolovoza 2009.) te da niti iz jednog dokaza u spisu predmeta ne proizlazi da je ista i nakon što je prestala biti direktor navedenog trgovačkog društva bila zajedno s K. H. ovlaštena u vođenju poslova trgovačkog društva donositi poslovne odluke i raspolagati imovinom društva jer da sadržaj poslova optuženice, kao samostalnog knjigovođe financija nikako nije takve razine da donosi odluke i raspolaže imovinom društva. Po stavu prvostupanjskog suda, optuženica je eventualno neke radnje koje bi prelazile okvire sadržaja njezinog radnog mjesta mogla poduzimati po nalogu K. H.
+
+I Kž 75/2019-4
+
+Međutim, ovakav je zaključak za sada uspješno doveden u sumnju žalbenim navodima državnog odvjetnika.
+
+Naime, a kako to s pravom ističe i državni odvjetnik u žalbi, optužena D. M. je i nakon što joj je prestalo svojstvo direktora u trgovačkom društvu C. d.o.o., kao samostalni knjigovođa (a što je bila prema ugovoru o radu) imala ovlasti za potpisivanje dokumentacije platnog prometa i raspolaganje sredstvima na računu društva pa je stoga ona i tada bila odgovorna i ovlaštena za vođenje poslovanja društva. I sama optuženica u svojoj obrani navodi da je ona s računa trgovačkog društva podizala gotovinu te prebacivala novac s računa društva, kako na svoj privatni račun, tako i na privatni račun K. H., pri čemu za takve radnje nije imala odgovarajuću dokumentaciju, iz čega proizlazi da je ona, neovisno o tome na kome je radnom mjestu, imala mogućnost i obvezu brinuti o zaštiti imovine društva.
+
+Stoga, s obzirom na činjenicu da je optuženica kroz cijelo inkriminirano razdoblje imala ovlasti podizati novčana sredstva s računa trgovačkog društva C. d.o.o., za sada se čini da je u pravu državni odvjetnik kada u žalbi tvrdi da je pogrešan zaključak prvostupanjskog suda da nije dokazano da bi optuženica činila kazneno djelo iz članka 337. stavka 4. KZ/97. na način kako joj je to stavljeno na teret u točki 1. izreke prvostupanjske presude jer da nije imala svojstvo odgovorne osobe. Osim toga, prvostupanjski sud zanemaruje i činjenicu da je i u razdoblju kada je optužena D. M. nesporno imala svojstvo direktora trgovačkog društva C. d.o.o., ista bez odgovarajuće dokumentacije iz koje bi proizlazilo da je novac podignut u svrhu imovinskih interesa navedenog društva, podizala gotovinu s računa tog trgovačkog društva te vršila bezgotovinska plaćanja koja također nisu bila praćena odgovarajućom dokumentacijom. Pritom nije od značaja za njezinu kaznenu odgovornost mogućnost da je postupala po nalogu K. H. (u kojoj bi situaciji on imao ulogu poticatelja) jer je i u situaciji kada su njih dvoje optuženi kao supočinitelji (kao što je to u prvotnoj optužnici prije nego što je u odnosu na K. H. donesena presuda na temelju sporazuma), kao i u situaciji da je optužena D. M. optužena da je inkriminirane radnje poduzimala na poticaj K. H., njezina procesna uloga jednaka. Naime, u obje te situacije ona se pojavljuje u svojstvu počinitelja.
+
+Nadalje, u pravu je prvostupanjski sud kada u pobijanoj presudi tvrdi da pogrešno državni odvjetnik u optužnici tereti optuženu D. M. da je od gotovine podignute s više računa trgovačkog društva C. d.o.o. u iznosu 385.000,00 kuna na svoj račun uplatila iznos od 25.000,00 kuna, a na račun K. H. 325.000,00 kuna jer iz nalaza i mišljenja stalne sudske vještakinje za financije i knjigovodstvo K. B. proizlazi da je do uplata navedenih 25.000,00 kuna i 325.000,00 kuna došlo bezgotovinskim plaćanjem koje se ni na koji način ne može povezati s gotovinom podignutom s računa trgovačkog društva C. d.o.o. u iznosu od 385.000,00 kuna (260.000,00 kuna podignuto jednokratno u banci te 125.000,00 kuna podignutih u više navrata na bankomatima). Međutim, pogrešno prvostupanjski sud smatra da nije ovlašten mijenjati takav činjenični opis.
+
+Naime, prvostupanjski sud prihvaća nalaz i mišljenje stalne sudske vještakinje za financije i knjigovodstvo K. B., iz kojeg proizlazi da je s više računa trgovačkog društva C. 00 kuna koji nije korišten za poslovanje tog društva. Niti sama optužena D. M. ne osporava da je podizala gotovinu s tih računa, a to potvrđuje i svjedok K. H. Iz obrane optužene D. M. proizlazi da je sav podignuti novac predavala K. H., dok iz iskaza u svojstvu svjedoka K. H. nije moguće utvrditi je li mu optuženica predala sav gotovinski iznos (jednokratno 260.000 kuna te višekratno 125.000,00 kuna) jer nije izričito upitan da se izjasni na ove okolnosti. No,
+
+I Kž 75/2019-4
+
+neovisno o tome je li optuženica sav novac predala K. H. ili je dio zadržala za sebe (koju će okolnost prvostupanjski sud svakako utvrditi u ponovljenom postupku ispitivanje u svojstvu svjedoka K. H., a što može biti od utjecaja na vrstu i visinu kaznene sankcije), za sada se čini da je osnovana tvrdnja iz optužnice da je upravo optužena D. M. podigla u gotovini s računa trgovačkog društva C. d.o.o. iznos od 385.000,00 kuna koji novac nije korišten za poslovanje tog društva te nije bilo nikakve zapreke da u tom smislu prvostupanjski sud izmijeni činjenični opis djela. Premda je točno da državni odvjetnik nije optužio i bezgotovinske transakcije (jednokratno 25.000,00 kuna na račun optužene D. M. te u šest navrata ukupno 325.000,00 kuna na račun K. H.) te da prvostupanjski sud nije ovlašten mijenjati činjenični opis na način da i te transakcije dodatno unosi u činjenični opis djela (jer bi time prekoračio optužbu), navedeni propust državnog odvjetnika nije od utjecaja na kaznenu odgovornost optužene D. M. jer su radnje na teret joj stavljenog kaznenog djela zlouporabe položaja i ovlasti ostvarene već podizanjem gotovine koja nije korištena za poslovanje društva (za što se tereti i u optužnici), a je li sav taj novac zadržala za sebe ili ga je uplatila na svoj račun ili račun K. H., nije od utjecaja za postojanje na teret joj stavljenog kaznenog djela.
+
+U odnosu na djelo iz točke 2. izreke prvostupanjske presude:
+
+Jednaka je situacija i u odnosu na svojstvo optužene D. M. kao odgovorne osobe za kazneno djelo iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. KZ/97. za koje ju je prvostupanjski sud oslobodio od optužbe također smatrajući da ona, s obzirom na činjenicu da nije kroz cijelo inkriminirano razdoblje bila direktor trgovačkog društva (od 4. ožujka 2009. do 20. listopada 2009.), nego je dio tog razdoblja bila samostalni knjigovođa financija, nije bila ovlaštena donositi poslovne odluke i raspolagati imovinom društva. Osim toga, prvostupanjski sud smatra da su odgovorne osobe trgovačkih društava kojima je, prema optužnici, bez ikakve ekonomske opravdanosti, kao i bez postojanja poslovnog odnosa i poslovne dokumentacije koja bi pratila poslovni odnos, uplaćivan novac na žiro račune trgovačkih društava, sve dogovarali s K. H., a da je optužena D. M. samo postupala po njegovom nalogu pa je i iz tog razloga oslobađa od optužbe.
+
+Naime, kao što je to navedeno u odnosu na djelo iz točke 1. izreke prvostupanjske presude (a i u ukidnom rješenju Vrhovnog suda Republike Hrvatske od 22. svibnja 2018. broj I Kž 590/2017-4), optužena D. M. je veći dio inkriminiranog razdoblja imala svojstvo direktora u trgovačkom društvu C. d.o.o. pa je u tom razdoblju i formalno bila odgovorna osoba u trgovačkom društvu. No, s pravom tvrdi državni odvjetnik u žalbi da je optuženica i u vrijeme kada nije bila direktor i nadalje imala svojstvo odgovorne osobe jer je kao samostalni knjigovođa imala ovlasti raspolagati novčanim sredstvima koja su se nalazila na žiro računima društva u kojem je bila zaposlena, a koja tvrdnja je suglasna pravnom stavu izraženom u niz odluka Vrhovnog suda. Osim toga, za kaznenu odgovornost optuženice za ovo kazneno djelo nije od značaja utvrđenje prvostupanjskog suda da je sve ove isplate dogovarao s odgovornim osobama trgovačkih društava kojima je novac uplaćivan na račun, pa i s optuženicima Z. B. i D. H., K. H., a ne optužena D. M.. Ovo stoga jer je uplate, dakle raspolaganje imovinom, vršila upravo optužena D. M., iako je znala (što proizlazi i iz njezine obrane) da te uplate ne prati odgovarajuća poslovna dokumentacija. Dakle, upravo ona po nalogu K. H. daje odobrenje banci da izvrši sporne transakcije, pri čemu se uplate odnose i na račune trgovačkih društava optuženika Z. B. i D. H., pa je za sada i u odnosu na ovu točku izreke prvostupanjske presude u pravu državni odvjetnik kada u žalbi tvrdi da je pogrešan zaključak prvostupanjskog suda da nema dokaza da je optužena D. M. počinila kazneno djelo iz članka 292. stavaka 2. u vezi sa stavkom 1. alinejom 5. KZ/97. Pritom, kao i u odnosu na
+
+I Kž 75/2019-4
+
+kazneno djelo iz točke 1. izreke pobijane presude, za kaznenu odgovornost optužene D. M. nije od značaja je li ona nedopuštene radnje poduzimala u dogovoru s K. H. ili na njegov nagovor.
+
+U odnosu na optuženike Z. B. i D. H., prvostupanjski sud smatra da nisu počinili kazneno djelo iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. i člankom 38. KZ/97., jer da nema niti jednog dokaza izvedenog na raspravi iz kojeg bi se moglo utvrditi da je do spornih isplata došlo na traženje navedenih optuženika te da nema niti jednog dokaza da su trgovačka društva D. S. d.o.o. i Z. d.o.o. pribavila bilo kakvu protupravnu imovinsku korist. U odnosu na optuženog Z. B., prvostupanjski sud smatra da se u konkretnoj situaciji radilo o pozajmici, jer je od iznosa 57.000,00 kuna koje je trgovačko društvo C. d.o.o. na traženje optuženog Z. B. uplatilo na račun trgovačkom društvu Z. d.o.o. u kojem je ovaj optuženik bio direktor, prema nalazu i mišljenju stalne sudske vještakinje za financije i knjigovodstvo K. B. vraćen iznos od 43.000,00 kuna te je ostao dug od 14.000,00 kuna (što proizlazi i iz obrane optuženog Z. B.).
+
+No, prema ocjeni ovog suda, da bi se mogao prihvatiti ovakav stav prvostupanjskog suda, nužno je utvrditi u kojem je trenutku došlo do vraćanja većeg dijela „pozajmljenog“ iznosa, a što prvostupanjski sud nije utvrdio. Naime, ako je do povrata novca došlo tek nakon što je otkriveno da su s računa trgovačkog društva C. d.o.o. bez ikakve ekonomske opravdanosti, kao i bez postojanja poslovnog odnosa i poslovne dokumentacije koja bi pratila poslovni odnos na račune više trgovačkih društava isplaćivani novčani iznosi, onda je teško prihvatiti tezu da se je tu radili o pozajmici jer je tada upitna i dragovoljnost vraćanja „pozajmljenog“ novca.
+
+Što se tiče optuženog D. H. i uplate novca u iznosu 155.0000,00 kuna na račun trgovačkog društva D. S. d.o.o., prvostupanjski sud smatra da je ovaj optuženik opravdano tražio od K. H. da mu vrati novac, s obzirom na činjenicu da je trgovačko društvo D. S. d.o.o. u kojem je u inkriminirano vrijeme formalno imala svojstvo direktora tadašnja supruga optuženog D. H., I. Š., dok je stvarno poslovanje tog društva vodio upravo optuženi D. H., u svojstvu jamca-platca plaćalo neplaćene rate leasinga za automobil koji je K. H. nabavio putem financijskog leasinga za trgovačko društvo Z. d.o.o., u kojem je, kao i u trgovačkom društvu C. d.o.o., imao svojstvo direktora. S obzirom na navedeno, prvostupanjski sud smatra da nije dokazano da bi optuženi D. H. poticao K. H. da kao direktor trgovačkog društva bez ikakve ekonomske opravdanosti, bez postojanja poslovnog odnosa i bez postojanja poslovne dokumentacije, uplati 155.000,00 kuna na račun trgovačkog društva D. S. d.o.o., a nakon što bi mu se upravo radi toga ustupio broj računa tog trgovačkog društva, jer da je optuženom D. H. sasvim svejedno s računa kojeg trgovačkog društva će trgovačkom društvu njegove tadašnje supruge K. H. vratiti novac. Pritom prvostupanjski sud zanemaruje činjenicu da između trgovačkih društava C. d.o.o. i D. S. d.o.o. u inkriminirano vrijeme nije bilo nikakve poslovne suradnje, kao i da spornu uplatu novca od strane trgovačkog društva C. d.o.o. nije pratila nikakva dokumentacije kojom bi se ova uplata opravdala.
+
+Pritom treba napomenuti u odnosu na optuženike Z. B. i D. H. da izričaj „na traženje“ u činjeničnom opisu djela iz točke 2. izreke prvostupanjske presude koje se njima stavlja na teret i koji može upućivati da bi se tu radilo o poticanju, a ne o pomaganju, ne predstavlja zapreku da ih se i proglasi krivima upravo za poticanje, ako se utvrdi da su to bile njihove radnje jer je i za poticanje i za pomaganje zakonom propisano da će se počinitelj kazniti kao
+
+I Kž 75/2019-4
+
+za djelo na čije je počinjenje poticao, odnosno u čijem je počinjenju pomagao pa nije jasno kako bi se tu radilo o težem djelu, jer u oba modaliteta sudioništva osuda i kazna biva izrečena na osnovno djelo.
+
+Stoga se za sada čini da je i u odnosu na optuženike Z. B. i D. H. u odnosu na kazneno djelo opisano u točki 2. izreke pobijane presude osnovana žalba državnog odvjetnika zbog pogrešno utvrđenog činjeničnog stanja.
+
+U odnosu na djelo iz točke 3. izreke prvostupanjske presude:
+
+Premda pogrešno u žalbi državni odvjetnik tvrdi da je optuženi D. H. zajedno sa svojom tadašnjom suprugom I. Š. bio osnivač i član trgovačkog društva D. S. d.o.o. pa da je stoga bio i odgovorna osoba u tom trgovačkom društvu (prema izvatku iz sudskog registra u inkriminirano je vrijeme I. Š. bila jedini osnivač i član trgovačkog društva D. S. d.o.o. i jedina ovlaštena za zastupanje tog društva, dok optuženi D. H. navedena svojstva stječe tek 2010.), za sada je u pravu državni odvjetnik kada tvrdi u žalbi da je u odnosu na optuženog D. H. pogrešan zaključak prvostupanjskog suda i da ovaj optuženik nije počinio na teret mu stavljeno kazneno djelo iz članka 312. stavka 2. KZ/97., jer da u inkriminirano vrijeme nije imao svojstvo odgovorne osobe u trgovačkom društvu D. S. d.o.o. Naime, iako je točno da formalno optuženi D. H. u trgovačkom društvu D. S. d.o.o. nije imao nikakvo svojstvo, sam optuženik je u svojoj obrani naveo da je u inkriminirano vrijeme bio direktor u trgovačkom društvu D. S. d.o.o. te da je pristao biti jamac-platac K. H., odnosno njegovom trgovačkom društvu Z. d.o.o. za nabavu automobila putem financijskog leasinga, kao i da je ponudu broj 20231 sastavilo knjigovodstvo njegovog trgovačkog društva po njegovom nalogu. Ispitana u svojstvu svjedoka optuženikova bivša supruga Ivana Šundov navela je da je ona u trgovačkom društvu D. S. d.o.o. bila „lutka za potpise“, da je sav posao vodio njezin tadašnji suprug D. H., dok je ona samo ponekad potpisala neke dokumente.
+
+Imajući na umu da iz optuženikove obrane te iskaza svjedokinje I. Š. proizlazi da je optuženi D. H., iako formalno u trgovačkom društvu D. S. d.o.o. nije imao nikakve ovlasti, u stvarnosti obavljao poslove direktora tog društva, na što s pravom upire i državni odvjetnik u svojoj žalbi, a što je prema stanovištu ovog suda izraženom u više ranijih odluka (III Kr 194/08-3, I Kž 735/12-8) dostatno za zaključak da je taj optuženik imao svojstvo odgovorne osobe u tom društvu, ocjena je ovog suda da i u odnosu na kazneno djelo iz članka 312. stavka 2. KZ/97. prvostupanjsku presudu treba ukinuti. Pritom treba prvostupanjskom sudu napomenuti da, u situaciji kada utvrdi da je optuženik u stvarnosti obavljao poslove koji spadaju u djelokrug poslova odgovorne osobe, iako formalno nije imao navedeno svojstvo, nije potrebno u činjeničnom opisu djela naznačiti da on nije formalno imao svojstvo odgovorne osobe, već je dovoljno da se ova okolnost navede u obrazloženju odluke.
+
+Slijedom svega navedenog, a budući da je žalbom državnog odvjetnika s uspjehom osporeno i dovedeno u pitanje utvrđenje suda prvog stupnja da iz provedenog dokaznog postupka nije nedvojbeno dokazano da bi optužena D. M. počinila kaznena djela zlouporabe položaja i ovlasti iz članka 337. stavka 4. KZ/97. i zlouporabe ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. KZ/97., optuženi Z. B. pomaganja u kaznenom djelu zlouporabe ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. i člankom 38. KZ/97. te optuženi D. H. pomaganja u kaznenom djelu zlouporabe ovlasti u gospodarskom poslovanju iz članka 292. stavka 2. u vezi sa stavkom 1. alinejom 5. i člankom 38. KZ/97. i kazneno djelo krivotvorenja službene
+
+I Kž 75/2019-4
+
+isprave iz članka 312. stavka 2. KZ/97. na način kako im je to optužnicom stavljeno na teret, pobijanu prvostupanjsku presudu trebalo je ukinuti i predmet uputiti sudu prvog stupnja na ponovno suđenje i odlučivanje.
+
+U ponovljenom postupku prvostupanjski sud će iznova provesti do sada izvedene dokaze, kao i druge dokaze za koje se pokaže potreba izvođenja. Sve izvedene dokaze sud prvog stupnja će savjesno i detaljno ocijeniti i utvrditi pravno odlučno činjenično stanje na temelju kojeg će, uzimajući u obzir i okolnosti na koje je upozoren ovom odlukom, donijeti zakonitu i pravilnu presudu koju će, sukladno odredbi članka 459. stavka 5. ZKP/08., i valjano obrazložiti, vodeći računa u slučaju osuđujuće presude i o pravnom kontinuitetu.
+
+Slijedom navedenog, na temelju članka 483. stavka 1. ZKP/08., odlučeno je kao u izreci.
+
+Zagreb, 2. travnja 2019.
+
+Zapisničarka:
+
+Predsjednik vijeća:
+
+Martina Slunjski, v. r.
+
+dr. sc. Zdenko Konjić, v. r.
