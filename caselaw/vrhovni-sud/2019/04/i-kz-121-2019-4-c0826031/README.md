@@ -1,0 +1,12 @@
+# I Kž-121/2019-4, Vrhovni sud Republike Hrvatske, 9.4.2019.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c0826031-fe3d-437d-9da7-4299168720b1
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2019-04-09
+- Publication date on source: 2019-08-16
+- ECLI: ECLI:HR:VSRH:2019:877
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: I Kž upisnik (drugostupanjski žalbeni)
+
+Text is the anonymised text as published by the official court-practice portal.
