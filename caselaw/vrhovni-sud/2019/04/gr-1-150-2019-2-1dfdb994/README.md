@@ -1,0 +1,12 @@
+# Gr 1-150/2019-2, Vrhovni sud Republike Hrvatske, 12.4.2019.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1dfdb994-596b-4201-a369-a17d124f024b
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2019-04-12
+- Publication date on source: 2019-11-04
+- ECLI: ECLI:HR:VSRH:2019:2217
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
