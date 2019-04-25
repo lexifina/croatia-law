@@ -1,0 +1,85 @@
+P-3072/17
+
+REPUBLIKA HRVATSKA
+
+OPĆINSKI SUD U SPLITU
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+i
+
+R J E Š E NJ E
+
+Općinski sud u Splitu, po sucu ovog suda Julijani Ponoš, a temeljem prijedloga višeg sudskog savjetnika T. R., u pravnoj stvari tužitelja J. S. iz S., OIB:…, zastupanog po pun. V. L. i Ž. V., odvjetnicima u O. L.-V.&p. u S., protiv tuženika H. osiguravajuća kuća d.d., Z., zastupano po pun.I. P., odvjetnici u O. O., P.&P. d.o.o. Z., radi naknade štete, nakon održane glavne i javne rasprave, zaključene dana 20.ožujka 2019. godine, u nazočnosti pun. tužitelja i pun.tuženika, dana 25.travnja 2019.godine,
+
+p r e s u d i o j e
+
+I.Nalaže se tuženiku da u roku od 15 dana isplati tužitelju iznos od 5.000,00 kuna sa zateznom kamatom koja teče od 25.travnja 2019.g. po stopi koja se određuje za svako polugodište uvećanjem prosječne kamatne stope na stanje kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena do isplate,
+
+dok se za više zatražene zakonske zatezne kamatama koje teku od 14.lipnja 2017.g. do 25.travnja 2019.g. po stopi koja se određuje za svako polugodište uvećanjem eskontne stope H. narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena,
+
+tužbeni zahtjev tužitelja u tom dijelu odbija kao neosnovan.
+
+r i j e š i o j e
+
+I. Ne dopušta se preinaka tužbe povećanjem zahtjeva u iznosu od 2.499,31 kuna sa zakonskom zateznom kamatom koja teče od 14.lipnja 2017.g. pa do isplate.
+
+II.Nalaže se tužitelju da u roku od 15 dana naknadi tuženiku parnični trošak u iznosu od 6.325,00 kuna sa zakonskom zateznom kamatom koja teče od presuđenja tj. od 25.travnja 2019.godine do isplate po stopi koja se određuje za svako polugodište uvećanjem prosječne kamatne stope na stanje kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena.
+
+Obrazloženje
+
+Dana 14.lipnja 2017.godine pred ovim sudom zaprimljena je tužba tužitelja u kojoj se navodi da je dana 05.svibnja 2017.g. došlo do prometne nezgode u S., koju je skrivio osiguranik tuženika Ž. S. upravljajući vozilom reg.oznake …, osiguranim kod tuženika po polici autoodgovornosti na način da se kretao u suprotnom smjeru kojom prilikom je oštećeno osobno vozilo tužitelja reg. oznake …. i da je osiguranik tuženika kritične prigode priznao krivnju za nastanak štete. Stoga, tužitelj ovom tužbom potražuje od tuženika na ime naknade imovinske štete na motornom vozilu tuženika isplatu iznosa od 5.000,00 kuna sa zakonskim zateznim kamatama, kao i troškovima parničnog postupka. Podneskom od 02.siječnja 2019.g., a nakon konačnog preciziranja tužbenog zahtjeva tužitelj potražuje od tuženika na ime neimovinske štete iznos od 7.499,31 kuna sa zakonskom zateznom koja na ovaj iznos teče od dana od 14. lipnja 2017.g. do isplate.
+
+U svom odgovoru na tužbu tuženik priznaje pasivnu legitimaciju i nastanak štetnog događaja, ali osporava odgovornost tuženika za sam nastanak štetnog događaja i svih posljedica koje su iz istog proizišle navodeći da je isključivi krivac za predmetnu nezgodu S. S., koja je upravljala vozilom u vlasništvu tužitelja na način da je udarila u vozilo osiguranika tuženika Ž. S. jer se ista nalazila na sporednoj cesti u raskrižju, te da je bila dužna propustiti sva vozila koja se kreću glavnom cestom pa tako i vozilo tuženika. Nadalje, navodi da ne postoji uzročno posljedičan veza o navodnoj povezanosti smjera vožnje osiguranika tuženika i uzroka predmetne prometne nezgode. Tuženik ističe da je nesporno da je njegov osiguranik vozio u zabranjenom smjeru, da ta okolnost ne mijenja činjenicu da se vozilo tužitelja nalazilo na sporednoj cesti, te da je bilo dužno propustiti sva vozila na glavnoj cesti pa tako i osiguranika tuženika. Ujedno osporava i početak tijeka zakonskih zateznih kamata obzirom da spisu ne prileži nikakva dokumentacija u vidu računa i slično iz koje bi se moglo sa sigurnošću utvrditi da je tužitelj eventualno otklonio štetu na svom vozilu.
+
+U tijeku postupka izveden je dokaz pregledom dopisa tuženika od 05.lipnja 2017.g., 08.svibnja 2017.g., 05.svibnja 2017.g., izvida štete od 05.svibnja 2017.g., fotografije (list spisa broj 17), saslušanjem tužitelja i svjedoka S. S., pisanog nalaza i mišljenja stalnog sudskog vještaka za strojarstvo, promet i motorna vozila, brodove i brodske havarije dipl. ing. N. K., te dopunskim prometno-tehničkim vještačenjem.
+
+Tužitelj je u tužbi predložio izvođenje dokaza saslušanjem svjedoka – osiguranika tuženika Ž. S., ali je sud odustao od izvođenja dokaza njegovim saslušanjem jer je tužitelj tijekom postupak izvijestio sud da ima saznanja da je predloženi svjedok u međuvremenu preminuo.
+
+Sud je odbio prijedlog tužitelja za provođenjem novog prometno-tehničkog vještačenja na okolnosti dinamike nastanka i visine nastale štete na motornom vozilu tužitelja kao suvišan. Stranke su popisale parnični trošak.
+
+Tužbeni zahtjev tužitelja je djelomično osnovan.
+
+Predmet ovog postupka je zahtjev tužitelja za naknadu štete, imovinske štete na vozilu tužitelja, marke Š. O. reg.oznake … a koja je istom nastala u prometnoj nezgodi koja se nesporno dogodila dana 05.svibnja 2017.g., a koju nezgodu je prouzrokovalo vozilo reg. oznake …. osigurano kod tuženika policom osiguranja od automobilske odgovornosti.
+
+Među strankama nije sporna pasivna legitimacija.
+
+Sporan je osnov i visina nastale štete na vozilu tužitelja.
+
+Odredbom čl.1090. Zakona o obveznim odnosima („NN“ br. 35/05 i 41/08, dalje:ZOO), propisano je da će sud, uzimajući u obzir i okolnosti koje su nastupile poslije prouzročenja štete, dosuditi naknadu u iznosu koji je potreban da se oštećenikova materijalna situacija dovede u stanje u kojem bi se nalazila da nije bilo štetne radnje ili propuštanja.
+
+Odredbom čl.190. ZOO-a propisano je da će sud uzimajući u obzir i okolnosti koje su nastupile poslije prouzročene štete, dosuditi naknadu u iznosu koji je potreban da se oštećenikova materijalna situacija dovede u ono stanje u kojem bi se nalazila da nije bilo štetne radnje ili propuštanja.
+
+Tužitelj J. S. u svom iskazu navodi da je vlasnik motornog vozila marke Š. o. reg. oznake …. kojim je kritične prigode 5.svibnja 2017.g. upravljala njegova supruga S. S., da on nije bio niti sudionik, niti je bio kritične prigode u vozilu, ali prema kazivanju supruge da mu je poznato da se ista kretala V. putem koji je sporedna cesta, da je trebala skrenuti u M. ulicu, koja je u jednom dijelu jednosmjerna, a u drugom smjeru da je dvosmjerna. Kritične prigode da se trebala uključiti u M. ulicu lijevo koja je u tom dijelu, dakle, gdje je ona trebala skrenuti samo jednosmjerna i omogućava kretanje samo onih vozila koji dolaze sa V. puta lijevo, a iz zabranjenog smjera da je naišlo vozilo kojim je upravljao osiguranik tuženika Ž. S. i kojom prilikom je došlo do sraza sa vozilom kojim je upravljala njegova supruga kojom prilikom je došlo do oštećenja. Nakon prometne nezgode da je na poziv supruge došao na mjesto događaja gdje ga je gospodin S. zamolio da ne zovu policiju, sa istim da je otišao u osiguravajuću kuću H. radi procjene štete, kada mu je gospodin Ž. S. priznao da je kriv za predmetnu nezgodu i kazao da mu se žurilo na carinu i da je spreman dati izjavu pred sudom. Navodi da nakon štetnog događaja još uvijek nije popravio svoje vozilo.
+
+Svjedokinja S. S. u svom iskazu navodi da je kritične prigode upravljala motornim vozilom u vlasništvom supruga, ovdje tužitelja, da se kretala sporednom ulicom V. put i da je namjeravala skrenuti lijevo u M. ulicu. Dolaskom do raskrižja da se zaustavila, dala lijevi pokazivač smjera, cesta da je na tom dijelu nepregledna iz kojeg razloga jer je morala izaći više sa svojim vozilom kako bi uočila vozila koja dolaze sa njene lijeve strane iz dijela u kojem je ta ulica jednosmjerna i u tom trenutku iz suprotnog smjera, dakle, zabranjenog smjera da je naišlo vozilo kojim je upravljao osiguranik tuženika Ž. S. i kojom prilikom je došlo do sraza, isti da se nije kretao prebrzo, negdje brzinom oko 30-40 km/h, a ona da se pripremala za polazak i da se kretala brzinom od 1 do 2 km/h. Nakon toga da je gospodin S. izašao iz vozila, govorio je "ja sam kriv, i da mu se žurilo i da je morao ići na C.". Ističe da su zajedno otišli u osiguravajuću kuću radi procjene štete na vozilu, da je gospodin S. uredno potpisao svu dokumentaciju i kazao da ukoliko to bude potrebno da je spreman dati izjave o nastanku predmetnog štetnog događaja. Svjedokinja navodi da nisu zvali policijske službenike iz razloga jer je drugi sudionik Ž. S. priznao krivnju za predmetnu prometnu nezgodu. Navodi da su na vozilu kojim je ona upravljala nastala oštećenja branika, haube, maske i motora, a što je sve navedeno u izvidu štete i da predmetno vozilo do danas nije popravljeno.
+
+Stalni sudski vještak prometno tehničke struke dipl.ing.N. K. u svom nalazu i mišljenju navodi da se prometna nezgoda dogodila u S., na raskrižju ulice V. put i M. ulice kritične prigode policija nije obavila očevid, niti su zabilježeni položaji vozila nakon sraza, niti bilo kakvi tragovi niti je moguće egzaktno odrediti mjesto sraza na osnovu iskaza saslušanog tužitelja i svjedokinje, te da može samo kazati da se mjesto sraza nalazi unutar raskrižja ulice V. put i M. ulice na način da je osobno vozilo Š. O. svojim prednjim dijelom bilo u M. ulici oko 2 m, a na koje je svojim prednjim dijelom naletjelo teretno vozilo C. B. koji se kretalo brzinom oko 30km/h i koji se prije sraza kretao iz pravca istoka u pravcu zapada zabranjenim smjerom. Neposredno prije sraza da je osobno vozilo Š. O. obavljalo radnju uključivanja sa kolnika ulice V. put u pravcu istoka na kolnik jednosmjerne M. ulice i da se u samom naletu nije kretalo brzinom većom od 5 km/h, da je do sraza prednjeg dijela vozila Š. O. i C. B. došlo negdje oko sredine raskrižja ulice V. put i M. ulice, a kad su uzdužne osi sudionika zatvarale kut oko 120 stupnjeva, pa je sraz definiran kao kutni. Nadalje, vještak navodi da se kolnik ulice V. put nastavlja na kolnik M. ulice pod kutom od 70 stupnjeva i da je V. put označen kao sporedna cesta odnosno vozačici Š. O. sa njezine desne strane da se neposredno prije uključivanja na kolnik M. ulice nalazi znak vertikalna signalizacija "nailazak na cestu sa prednošću prolaska" i obavezan smjer u pravcu istoka.
+
+Navodi da se osobnom vozilu „Š. O.“, neposredno prije uključivanja na kolnik sa njegove lijeve strane nalazi betonski zid visine preko 2 metra koje onemogućava bilo kakav pogled u M. ulicu u pravcu istoka, tako da vozač osobnog vozila nije mogao uočiti vozila iz pravca istoka sve dok sa više od polovine svog vozila ne uđe u M. ulicu.
+
+Vozačica osobnog vozila „Š. O.“ u potpunosti da može imati mogućnost uočavanja vozila koja joj dolaze iz pravca zapada M. ulicom kada sa svojim prednjim dijelom dođe do ruba raskrižja. Obzirom na konfiguraciju kolničke površine M. ulice i ulice V. put vozač teretnog vozila „C. B.“ imao je jasnu mogućnost uočavanja znaka vertikalne signalizacije uz sjeverni rub kolnika M. ulice, a koja je označena kao cesta kojom je zabranjeno kretanje motornih vozila iz pravca istoka u pravcu zapada, prekinuti kretanje suprotnim smjerom, i na taj način nalet bi se izbjegao. Nakon nezgode predmetno osobno vozilo pregledao je ovlašteni procjenitelj „H.“ osiguranja, koji je napravio popis dijelova za zamjenu i dijelova za popravak i to kalkulacijskim sustavom „A.“, i da ukupna visina štete na predmetnom osobnom vozilu iznosi 7.499,31 kuna. Tužitelj nije imao primjedbi na pisani nalaz i mišljenje stalnog sudskog vještaka, dok je tuženik prigovorio predmetnom vještvu navodeći da vještak uopće nije analizirao mogućnost izbjegavanja prometne nesreće od strane vozačice vozala Š. O. S. S., već da isti zaključuje kako ona nije imala dobru preglednost raskrižja zbog postojanja betonskog zida sa njezine lijeve strane i zbog toga da je morala sa više od polovine svog vozila ući u M. ulicu ne pojašnjavajući dimenzije niti zida niti njezina vozila, te da zbog nedostatka bilo kakvih materijalnih tragova se ne može sa sigurnošću utvrditi niti mjesto sudara jer je do istog došlo negdje oko sredine raskrižja kolnika ulice V. put i M. ulice i da vještak pri tome uopće nije utvrdio gdje se točno nalazilo vozilo tužitelja neposredno prije sudara, da li je prije skretanja u lijevo zakočilo ili nije, niti je analizirao mogućnost izbjegavanja prometne nesreće od strane vozačice Š. O..
+
+Sud je prihvatio nalaz i mišljenje stalnog sudskog vještaka kao stručno, logično i uvjerljivo, te drži da nema proturječnosti niti nedostataka zbog kojih bi trebalo provoditi novo vještačenje iz razloga jer je vještak i u svom nalazu i mišljenju i dopuni vještva po ocjeni ovog suda raspravio sva sporna pitanja, te je navedeni prijedlog tuženika za provođenjem novog prometno tehničkog sud ocijenio neosnovanim i protivnim načelu ekonomičnosti postupka, te ga je valjalo odbiti kao suvišan.
+
+Iz, u postupku izvedenih dokaza proizlazi da u svezi predmetne prometne nezgode nije sačinjen policijski zapisnik o očevidu prometne nezgode jer sudionici nisu pozvali policiju na mjesto događaja, da se osobno vozilo Š. O. kojim je upravljala supruga tužitelja kretalo neposredno prije samog sraza ulicom V. put u pravcu istoka, te da je obavljala radnju uključivanja u M. ulicu koja je u smjeru kretanja osobnog vozila Š. O. jednosmjerna i da se istom iz pravca istoka u pravcu zapada zabranjenim smjerom kretalo vozilo C. B. kojim je upravljao osiguranik tuženika i kojom prilikom je došlo do sraza vozila i da visina štete na vozilu tužitelja iznosi 7.499,31 kuna.
+
+Tuženik je stoga u obvezi podmiriti tužitelju na ime materijalne štete iznos od ukupno 5.000,00 kuna, kako je to isti zatražio u tužbi bez obzira što nalaza i mišljenja sudskog vještaka proizlazi da je ukupna visina štete na osobnom vozilu procijenjena na iznos od 7.499,31 kuna. Na dosuđeni iznos od 5.000,00 kuna tuženik je u obvezi istom naknaditi zakonskim zateznim kamatama koje na ovaj iznos teku od presuđenja tj. od 18.travnja 2019.g. do isplate jer se radi o tzv.nenovčanoj imovinskoj šteti, visina koje se utvrđuje po cijenama u vrijeme presuđenja temeljem odredbe čl.1089.st.2. ZOO-a, a ne od podnošenja tužbe tj. od 14.lipnja 2017.g. kako je to zatražio tužitelj, te je za više zatražene kamate na dosuđeni iznos od dana 14.lipnja 2017.g. do 18.travnja 2019.g. valjalo odbiti zahtjev tužitelja kao neosnovan. Tužitelj je podneskom od 02.siječnja 2019.g., a nakon provedenog prometno tehničkog vještačenja preinačio tužbeni zahtjev te konačno uređenim tužbenim zahtjevom potražuje od tuženika isplatu iznosa od ukupno 7.499,31 kuna, a kojoj preinaci se tuženik nije protivio. Kako je tužitelj preinačio tužbeni zahtjev nakon zaključenja prethodnog postupka, to sud nije dopustio preinaku tužbe, te je valjalo temeljem odredbe čl.190. Zakona o parničnom postupku (NN 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08 i 25/13 dalje: ZPP-a) odlučiti kao u tč.I.izreke rješenja.
+
+Odluka o parničnom trošku temelji se na odredbi čl.154.st.1. i čl.155. Zakona o parničnom postupku (NN 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08 i 25/13 dalje:ZPP-a). Tužitelju je priznat trošak sastava tužbe u iznosu od 500,00 kuna, zastupanja na ročištima 04.09.2018.g., 15.11.2018.g., 12.02.2018.g. i 20.03.2019.g. u iznosu od po 500,00 kuna za svako, ukupno 2.500,00 kuna, sve uvećano za 25% PDV-a u iznosu od 625,00 kuna, trošak sudske pristojbe tužbe u iznosu od 200,00 kuna, te trošak sudske pristojbe presude u iznosu od 200,00 kuna, što iznosi 3.525,00 kuna kojem trošku je pridodan trošak prometno tehničkog vještačenja u iznosu od 2.800,00 kuna, tako da ukupni trošak tužitelja iznosi 6.325,00 kuna koji trošak je u obvezi tuženik naknaditi tužitelju (tč.II. izreke rješenja).
+
+Tužitelju nije priznat zatraženi trošak sastava podnesaka od 10.07.2018.g. i 27.12.2018.g., jer isti trošak nije bio potreban za vođenje ovog postupka.
+
+U Splitu, 25. travnja 2019.godine
+
+S U D A C
+
+Julijana Ponoš,v.r.
+
+Pouka o pravnom lijeku:
+
+Protiv ove presude dopuštena je žalba Županijskom sudu u Splitu. Žalba se podnosi putem ovog suda,u roku od 8 dana od dana dostave pisanog otpravka iste, u tri primjerka. Presuda kojom se završava spor u postupku u sporovima male vrijednosti može se pobijati samo zbog bitne povrede odredaba parničnog postupka iz čl.354.st.2.toč.1.,2.,4., 5.,6.,8.,9.,10. i 11. ZPP-a i zbog pogrešne primjene materijalnog prava.
+
+Stranci koja je pristupila na ročište na kojem se presuda objavljuje i stranci koja je uredno obaviještena o tom ročištu, a na isto nije pristupila, smatra se da je dostava presude obavljena onog dana kad je održano ročište na kojem se presuda objavljuje. Stranci koja nije bila uredno obaviještena o ročištu na kojem se presuda objavljuje smatra se da je dostava presude obavljena danom zaprimanja pisanog otpravka iste.
