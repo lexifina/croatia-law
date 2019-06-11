@@ -1,0 +1,65 @@
+REPUBLIKA HRVATSKA
+
+Visoki trgovački sud Republike Hrvatske
+
+Berislavićeva 11, Zagreb
+
+Poslovni broj: 33 Pž-2033/2016-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki trgovački sud Republike Hrvatske, u vijeću sastavljenom od sudaca Dubravke Matas, predsjednice vijeća, Mladena Šimundića, suca izvjestitelja i Lenke Ćorić, člana vijeća, u pravnoj stvari tužitelja REPUBLIKA HRVATSKA, OIB 52634238587, kojeg zastupa Županijsko državno odvjetništvo u Puli, protiv tuženika OPĆINA VRSAR, OIB 03592077573, Vrsar, Trg Degrassi 1, kojeg zastupa punomoćnica Anka Zaharija, odvjetnica u Rovinju, Carera 6, radi ispravka upisa, odlučujući o tužiteljevoj žalbi protiv presude Trgovačkog suda u Pazinu poslovni broj P-1530/2015-23 od 12. studenoga 2015., u sjednici vijeća održanoj 11. lipnja 2019.
+
+p r e s u d i o j e
+
+Odbija se tužiteljeva žalba kao neosnovana i potvrđuje presuda Trgovačkog suda u Pazinu poslovni broj P-1530/2015-23 od 12. studenoga 2015.
+
+Obrazloženje
+
+Pobijanom presudom Trgovačkog suda u Pazinu poslovni broj P-1530/2015-23 od 12. studenoga 2015. u točki I. njezine izreke, odbijen je tužbeni zahtjev koji glasi:
+
+„Nalaže se zemljišnoknjižnom odjelu Općinskog suda u Poreču – Parenzo da po pravomoćnosti ove presude izvrši ispravak upisa prava vlasništva na novoformiranim k.č. 1855/2 i 1909 k.o. Vrsar tako da se na istima upiše vlasništvo Republike Hrvatske.“
+
+Točkom II. izreke pobijane presude naloženo je tužitelju da tuženiku naknadi trošak parničnog postupka u iznosu od 3.481,25 kn.
+
+Iz obrazloženja pobijane presude proizlazi da je prvostupanjski sud odbio tužbeni zahtjev tužitelja, jer je zaključio da nekretnine, koje su predmet tužbenog zahtjeva, imaju status turističkog zemljišta na kojima su izgrađeni hoteli i turistička naselja na koje se primjenjuju odredbe čl. 18., 19. i 20. Zakona o turističkom i ostalom građevinskom zemljištu neprocijenjenom u postupku pretvorbe i privatizacije („Narodne novine“ broj 92/10; dalje: ZTZ). Ta turistička zemljišta su u postupku preoblikovanja zemljišnih knjigaza k.o. Vrsar ispravno upisana kao vlasništvo tuženika temeljem odredbe čl. 20. ZTZ-a. O troškovima parničnog postupka sud je odlučio primjenjujući odredbu čl. 154. st. 1. Zakona o parničnom postupku.
+
+Protiv te presude tužitelj je podnio žalbu iz svih žalbenih razloga iz odredbe čl. 353. st. 1. Zakona o parničnom postupku. U žalbi u bitnome navodi da je raspravnim rješenjem od 9. travnja 2014. zakonskom zastupniku tužitelja naloženo da dostavi sporni Sporazum o razgraničenju između turističkog zemljišta u kampovima i turističkog zemljišta na kojima su izgrađeni hoteli i turistička naselja od 28. travnja 2011. koji tuženik nikada nije dostavio sudu, slijedom čega prvostupanjski sud nije mogao izvršiti uvid u isti. Navedeni sporazum nije dostavljen iz razloga što je sud rješenjem poslovni broj P-99/12-9 od 4. rujna 2014. prekinuo parnični postupak, te radi toga prvostupanjski sud nije izvodio ovaj dokaz. Iz raspravnog zapisnika od 7. listopada 2015. je razvidno da navedeni sporazum nije uzet u obzir u dokaznom postupku, a niti je strankama omogućeno da se očituju glede navedenog Sporazuma, sukladno načelu kontradiktornosti parničnog postupka. Također, na ročištu za glavnu raspravu od 7. listopada 2015., na kojem je zaključena glavna rasprava, ovaj dokaz na stranici 2 zapisnika nije naveden kao dokaz koji je izveden, iako se na njemu temelji pobijana presuda. Prema tome, pobijana presuda se temelji na dokazu koji nije izveden u prvostupanjskom postupku, slijedom čega je pobijana presuda nerazumljiva. Isto tako nezakonitim postupanjem prvostupanjskog suda tužitelju nije dana mogućnost da raspravlja pred sudom. Ovakvim postupanjem prvostupanjski sud je počinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 1. i 2. t. 6. i 11. Zakona o parničnom postupku. Nadalje u žalbi navodi da sporni Sporazum nije mogao biti osnova za upis prava vlasništva tuženika na predmetnim nekretninama, jer se radi o sporazumu koji se odnosi na sve nekretnine u k.o. Vrsar, ali se temeljem njega ne vrše pojedinačni upisi prava vlasništva na nekretninama tijekom ispravnog postupka, nego se rješavaju načelna pitanja. Da je prvostupanjski sud izvršio uvid u navedeni Sporazum, utvrdio bi da odredbe čl. 2. i 5. Sporazuma govore „o stvarnom korištenju prostora i stanju naravi“, s time da se predmetne nekretnine oduvijek koriste kao zemljište u kampovima. Odredba čl. 5. Sporazuma govori da je osnova „razgraničenja namjena površina prema stanju u naravi“ odnosno kulturi zemljišta. Iz navedenih odredaba je razvidno da je isti načelne naravi, koji se zasniva na stvarnom korištenju prostora, odnosno naravi i kulturi tih nekretnina. Iz zapisnika Općinskog suda u Poreču – Parenzo je razvidno da isti u vrijeme donošenja rješenja o upisu prava vlasništva tuženika, nisu potpisani od strane zakonskog zastupnika Republike Hrvatske, niti je on učinio nespornim upis prava vlasništva tuženika, niti je uložio prigovor, nego se samo kao osnova upisa navodi sporazum. Na temelju ovako pogrešno utvrđenog činjeničnog stanja, prvostupanjski sud izvodi pogrešan zaključak da su sporne nekretnine vlasništvo tuženika temeljem odredbe čl. 20. ZTZ-a. Ovakav zaključak prvostupanjski sud nije mogao izvesti iz izvedenih dokaza. Naime iz zapisnika Općinskog suda u Poreču – Parenzo broj Z-5050/2004/2128 od 26. svibnja 2011. i zapisnika Z-5050/2004/2055 od 5. svibnja 2011., je razvidno da su predmetne katastarske čestice, označene kao Auto kamp Koversada i Auto kamp, odnosno parkiralište unutar Kampa Petalon. Iz ovih zapisnika proizlazi da se radi o nekretninama koje su se oduvijek koristile kao autokamp, slijedom čega se radi o zemljištu iz odredbe čl. 6. ZTZ-a, odnosno turističkom zemljištu u kampovima čija vrijednost nije procijenjena u društveni kapital u postupku pretvorbe i privatizacije i vlasništvo su Republike Hrvatske. Nekretnine stare izmjere od kojih je nastala k.č.br. 1909 k.o. Vrsar i to od dijelova k.č.br. 1338/9 i 1338/10 nisu procijenjene u vrijednost društvenog kapitala prilikom pretvorbe društvenog poduzeća „Anita“, a što je utvrđeno uvidom u rješenje Hrvatskog fonda za privatizaciju klasa UP/I-943-01/98-02/36. Glede k.č.br. 1855/2 k.o. Vrsar je utvrđeno da je nastala od k.č.br. 1109/2 stare izmjere k.o. Vrsar, koja nije procijenjena u vrijednost društvenog kapitala prilikom pretvorbe društvenog poduzeća „Anita“. Iz ovih činjenica koje su utvrđene u ispravnom postupku, proizlazi da ne postoji pravna osnova za uknjižbu prava vlasništva tuženika na predmetnim nekretninama temeljem odredbe čl. 20. ZTZ-a. Stoga je prvostupanjski sud pogrešno zaključio da se radi o preostalom turističkom zemljištu, temeljeći odluku na Sporazumu koji je ništetan, i koji ne može biti pravna osnova za uknjižbu. Slijedom navedenoga predlaže pobijanu presudu ukinuti i predmet vratiti prvostupanjskom sudu na ponovno odlučivanje. Traži trošak sastava žalbe u ukupnom iznosu od 750,00 kn. Odgovor na žalbu nije podnesen.
+
+Žalba nije osnovana.
+
+Ispitavši pobijanu presudu na temelju odredbe čl. 365. Zakona o parničnom postupku („Narodne novine“ broj: 148/11-pročišćeni tekst, 25/13 i 89/14; dalje: ZPP) u granicama dopuštenih žalbenih razloga, pazeći pritom po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2., 4., 8., 9., 11., 13. i 14. ZPP-a, kao i na pravilnu primjenu materijalnog prava, ovaj sud nalazi da je pobijana presuda pravilna i na zakonu osnovana.
+
+Neosnovano tužitelj u žalbi navodi da je prvostupanjski sud prilikom donošenja pobijane presude počinio bitnu povredu odredbe čl. 354. st. 2. t. 11. ZPP-a. Obrazloženje pobijane presude sadrži razloge o odlučnim činjenicama koje nisu u suprotnosti s dokazima i ispravama u spisu, slijedom čega se pobijana presuda može ispitati.
+
+Predmet spora je tužbeni zahtjev tužitelja za ispravak upisa prava vlasništva na novoformiranim č. br. 1855/2 i k.č.br. 1909 k.o. Vrsar tako da se na istima upiše vlasništvo tužitelja. Pravo na podnošenje tužbe radi ispravka upisa tužitelj temelji na odredbi čl. 197. st. 1. i 2. Zakona o zemljišnim knjigama („Narodne novine“ broj: 91/96, 68/98, 137/99, 114/01, 100/04, 107/07, 152/08, 126/10, 55/13, 60/13 i 108/17; dalje: ZZK). Pravo vlasništva na novoformiranim česticama tužitelj temelji na odredbi čl. 6. st. 1. ZTZ-a.
+
+Iz spisa predmeta proizlazi da je prvostupanjski sud na temelju zapisnika Općinskog suda u Poreču-Parenzo, Zemljišno-knjižnog odjela broj Z-5050/2004/2055 od 5. svibnja 2011. (listovi 26.-27. spisa) a koji je sastavljen povodom preoblikovanja zemljišne knjige na osnovi ZZK-a, za Katastarsku općinu Vrsar, utvrdio da je tuženik na novoformiranoj čestici č.br. 1855/2 (oznaka zemljišta Autokamp Petalon, parkiralište, površine 2421m²) koja čestica je identična s česticom stare izmjere č.br. 1109/2 površine 4998 m², upisan kao vlasnik tuženik. Isto tako iz zapisnika Općinskog suda u Poreču-Parenzo, Zemljišno-knjižnog odjela broj Z-5050/2004/2128 od 26. svibnja 2011. (listovi 24.-25. spisa), a koji je sastavljen povodom preoblikovanja zemljišne knjige na osnovi ZZK-a utvrdio da je tuženik na novoformiranoj čestici č.br. 1909 (oznaka zemljišta Autokamp Koversada, dio autokampa, površine 2187m²) koja čestica je identična sa česticom stare izmjere č.br. 1338/9 i 1338/10 površine 6406 m², i 1486 m² upisan kao vlasnik tuženik. Nekretnine stare izmjere k.o. Vrsar bile su upisane u zemljišnu knjigu kao društveno vlasništvo s pravom korištenja „Anite“ Ugostiteljskog poduzeća Vrsar. Prvostupanjski sud je na temelju navedenih zapisnika u postupku utvrdio da su se navedene nekretnine na dan 23. srpnja 1991. nalazile unutar granica građevinskog područja, da iste nisu procijenjene u vrijednost društvenog kapitala, prilikom pretvorbe DP „Anita“, te da im je prostorno planskom dokumentacijom određena ugostiteljsko turistička namjena i to hotel, turističko naselje i kamp. Da navedene nekretnine prilikom pretvorbe nisu procijenjene u vrijednost društvenog kapitala DP „Anita“ prvostupanjski sud je utvrdio uvidom u rješenje Hrvatskog fonda za privatizaciju Klasa: UP/I-943-01/98-02/36, Urbroj: 563-04-403/99-6 od 17. ožujka 1999. (listovi 10.-19. spisa) i djelomično rješenje Hrvatskog fonda za privatizaciju Klasa: UP/I-943-01/98-02/36, Urbroj: 563-04-403/98-2, od 20. veljače 1998. (listovi 20.-23. spisa). Nadalje iz prije navedenih zapisnika proizlazi da su prema Sporazumu o razgraničenju između turističkog zemljišta u kampovima i turističkog zemljišta na kojima su izgrađeni hoteli i turistička naselja koji je sklopljen između ODO Pazin i Općine Vrsar predmetne nekretnine utvrđene su kao turističko naselje. Slijedom toga iste su temeljem odredbe čl. 20. ZTZ-a postale vlasništvo tuženika.
+
+Na temelju ovih utvrđenja prvostupanjski sud je zaključio da nekretnine koje su predmet tužbenog zahtjeva, imaju status turističkog zemljišta, da su iste u postupku preoblikovanja zemljišnih knjiga za k.o. Vrsar ispravno upisane u zemljišnu knjigu kao vlasništvo tuženika na temelju odredbe čl. 20. ZTZ-a.
+
+Ovaj sud kao drugostupanjski žalbeni sud ocjenjuje da je prvostupanjski sud u konkretnom slučaju pravilno primijenio odredbu čl. 20. ZTZ-a, temeljem koje je odbio tužbeni zahtjev tužitelja kao neosnovan.
+
+Odredbom čl. 20. ZTZ-a propisano je da je preostalo turističko zemljište na kojem je društveno poduzeće imalo pravo korištenja, upravljanja i raspolaganja, a koje nije procijenjeno u vrijednost društvenog kapitala vlasništvo je jedinice lokalne samouprave na čijem se području nalazi to zemljište.
+
+Glede primjene odredbe čl. 6. ZTZ-a na kojoj tužitelj temelji svoj tužbeni zahtjev, valja reći da je tužitelj u svezi predmetnih nekretnina, trebao u postupku dostaviti povijesni zemljišno knjižni izvadak iz kojeg bi se eventualno moglo utvrditi da su se predmetne nekretnine, odnosno turistička zemljišta nalazila baš unutar auto kampa Koversada i Petalon i da su se iste koristile za obavljanje turističko ugostiteljske djelatnosti.
+
+Također, tužitelj je trebao sukladno odredbi čl. 219. ZPP-a dokazati osnovanost tužbenog zahtjeva, s obzirom na to da iz isprava proizlazi upravo suprotno, odnosno osnovanost tuženikovog upisa prava vlasništva na predmetnim nekretninama.
+
+Slijedom navedenoga, tužitelj žalbenim navodima nije doveo u pitanje pravilnost i zakonitost pobijane presude.
+
+Pravilna je i zakonita odluka o troškovima parničnog postupka koji su tuženiku dosuđeni temeljem odredbe čl. 154. st. 1. ZPP-a. Dosuđeni parnični troškovi obračunati su u skladu s Tarifom o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ broj 142/12) i Tarifom sudskih pristojbi koja je sastavni dio Zakona o sudskim pristojbama („Narodne novine“ broj: 74/95, 57/96, 137/02, 125/11, 112/12, 157/13 i 110/15).
+
+Slijedom svega iznijetoga, valjalo je temeljem odredbe čl. 368. st. 1. ZPP-a odlučiti kao u izreci ove drugostupanjske presude.
+
+Zagreb, 11. lipnja 2019.
+
+Predsjednica vijeća
+
+Dubravka Matas, v. r.
+
+Za točnost otpravka – ovlašteni službenik
+
+Brankica Curman
