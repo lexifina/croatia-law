@@ -1,0 +1,12 @@
+# II Kž-230/2019-4, Vrhovni sud Republike Hrvatske, 28.6.2019.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1c48ead5-a27b-40b3-8de7-6695329cf6cc
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2019-06-28
+- Publication date on source: 2019-08-13
+- ECLI: ECLI:HR:VSRH:2019:850
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž upisnik (drugostupanjski žalbeni za)
+
+Text is the anonymised text as published by the official court-practice portal.
