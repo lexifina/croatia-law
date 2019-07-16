@@ -1,0 +1,79 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev-x 555/2016-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Gordane Jalšovečki predsjednice vijeća, dr. sc. Jadranka Juga člana vijeća i suca izvjestitelja, Damira Kontreca člana vijeća, Ivana Mikšića člana vijeća i Goranke Barać-Ručević članice vijeća, u pravnoj stvari tužitelja Grada Pule, protiv tuženika M. M. iz V., zastupanog po punomoćnici V. M., odvjetnici u P. i L. A. iz Italije, V., radi utvrđenja ništetnosti ugovora, utvrđenja prava vlasništva te utvrđenja i uspostave ranijeg zk. stanja, odlučujući o reviziji tuženika protiv dijela presude Županijskog suda u Puli-Pola broj Gž-987/15-2 i broj Gž-988/15-2 od 14. prosinca 2015., kojom je djelomično potvrđena, a djelomično preinačena presuda Općinskog suda u Puli-Pola broj P-1486/11-17 od 14. veljače 2014., te preinačena dopunska presuda Općinskog suda u Puli-Pola broj P-1486/11-23 od 15. siječnja 2015., u sjednici održanoj 16. srpnja 2019.,
+
+p r e s u d i o j e:
+
+Odbija se revizija tuženika kao neosnovana.
+
+Obrazloženje
+
+Prvostupanjskom presudom u toč. I izreke odbijen je tužbeni zahtjev tužitelja kojim je tražio utvrđenje da je ništetan kupoprodajni Ugovor zaključen u P. 21. srpnja 2002. između drugotuženice i prvotuženika kojim je drugotuženica prodala prvotuženiku nekretninu upisanu u z.k.ul. 1807 k.o. P., a koje se sastoje od 1/2 dijela k.č.br. 2737/1 kuća, dvorište i sporedna zgrada (u naravi gola zemlja s manjim suhim zidom, površine 219 m , te k.č.br. 5160/3 oranica 4.kl.192 m , također gola neplodna zemlja, a ujedno je odbijen zahtjev da se nalaže brisanje upisa u zemljišnim knjigama na navedenim nekretninama upisanim u zk.ul. 1807 k.o. P., izvršenog temeljem navedenog kupoprodajnog ugovora. Prvostupanjskom presudom odbijen je zahtjev tužitelja kojim je tražio utvrđenje da je tužitelj vlasnik k.č.br. 2737/1 i k.č.br. 5160/3 upisanih u zk.ul. 1807 k.o. P. te se nalaže tuženicima da tužitelju izdaju ispravu podobnu za upis prava vlasništva na 1/2 dijela nekretnina k.č.br. 2737/1 i k.č.br. 5160/3 k.o. P. što će u protivnom zamijeniti prvostupanjska presuda po pravomoćnosti. U toč. II izreke prvostupanjske presude naloženo je tužitelju da prvotuženiku naknadi trošak parničnog postupka u iznosu od 25.992,50 kn, a u toč. III izreke prvostupanjske presude odbijen je zahtjev tužitelja za naknadu troškova parničnog postupka.
+
+Dopunskom prvostupanjskom presudom dopunjena je prvostupanjska presuda na način da se u izreci iza toč. III dodaje točka IV kojom se odbija i eventualno kumulirani tužbeni zahtjev kojim je tužitelj tražio utvrđenje da je pravni prednik Grada Pule, bivša Općina Pula na dan 18. prosinca 1954. stekla trajno pravo korištenja na 1/2 dijela k.č.br. zgr. 2737/1 kuća, dvorište i sporedna zgrada (u naravi gola zemlja s manjim suhim zidom) površine 219 m[2] , te na 1/2 dijela k.č.br. 5160/3 oranica 4.kl. površine 192 m , obje upisane u zk.ul. 1807 k.o. P. temeljem čl. 1. Sporazuma između bivše SFRJ i Republike Italije sklopljenog 3. srpnja 1965., a kojeg je preuzela Republika Hrvatska temeljem čl. 33. Zakona o sklapanju i izvršavanju međudržavnih ugovora. Dopunskom presudom također je odbijen zahtjev tužitelja kojim je tražio utvrđenje da je tužitelj putem svojeg pravnog prednika danom stupanja na snagu Zakona o lokalnoj samoupravi i upravi sa danom 30. prosinca 1992. stekao pravo vlasništva na 1/2 dijela k.č.br. zgr. 2737/1 kuća, dvorište i sporedna zgrada površine 219 m[2] , te na 1/2 dijela k.č.br. 5160/3 oranica 4.kl. površine 192 m , obje upisane u zk.ul. 1807 k.o. P. Dopunskom presudom odbijen je zahtjev tužitelja kojim se nalaže brisanje upisa u zemljišnim knjigama na 1/2 dijela k.č.br. zgr. 2737/1 kuća, dvorište i sporedna zgrada (u naravi gola zemlja s manjim suhim zidom) površine 219 m[2] , te na 1/2 dijela k.č.br. 5160/3 oranica 4.kl. površine 192 m[2] , obje upisane u zk.ul. 1807 k.o. P., a koji je izvršen temeljem ugovora o prodaji zaključenog u P. dna 21. srpnja 2002. između drugotuženice i prvotuženika kojim je drugotuženica prodala prvotuženiku nekretnine upisane u zk.ul. 1807 k.o. P., a koje se sastoje od 1/2 dijela k.č.br. zgr. 2737/1 kuća, dvorište i sporedna zgrada (u naravi gola zemlja s manjim suhim zidom) površine 219 m[2] , te 1/2 dijela k.č.br. 5160/3 oranica 4.kl. površine 192 m[2] . Ujedno je dopunskom presudom odbijen zahtjev tužitelja da su mu tuženici dužni izdati ispravu podobnu za upis prava vlasništva na 1/2 dijela k.č.br. zgr. 2737/1 kuća, dvorište i sporedna zgrada (u naravi gola zemlja s manjim suhim zidom) površine 219 m[2] , te na 1/2 dijela k.č.br. 5160/3 oranica 4.kl. površine 192 m[2] , obje upisane u zk.ul. 1807 k.o. P. koju će za slučaj neizdavanja zamijeniti dopunska presuda po pravomoćnosti, a dopunskom presudom odbijen je i zahtjev tužitelja da mu tuženici naknade troškove parničnog postupka.
+
+Drugostupanjskom presudom u toč. I izreke odbijena žalba tužitelja kao neosnovana te je potvrđena odluka o glavnoj stvari iz prvostupanjske presude od 14. veljače 2014., dok je u toč. II prihvaćena žalba tužitelja te preinačena dopunska prvostupanjska presuda od 15. siječnja 2015. na način da je u cijelosti usvojen eventualno kumulirani zahtjev tužitelja. U toč. III drugostupanjske presude preinačena je i odluka o parničnom trošku sadržana u prvostupanjskoj presudi i dopunskoj presudi na način da je određeno da svaka strana snosi svoj parnični trošak., a u toč. IV drugostupanjske presude naloženo je tuženicima da tužitelju naknade trošak žalbenog dijela postupka u iznosu od 1.700,00 kuna.
+
+Protiv toč. II drugostupanjske presude kojom je preinačena dopunska prvostupanjska presuda i prihvaćen eventualno kumulirani tužbeni zahtjev tužitelja, kao i u odnosu na toč. III i IV drugostupanjske presude kojom je preinačena odluka o troškovima parničnog postupka odnosno naloženo tuženicima da tužitelju naknade trošak žalbe, reviziju je izjavio prvotuženik temeljem odredbe čl. 382. st. 2. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13, 28/13 i 89/14 – dalje: ZPP) zbog pogrešne primjene materijalnog prava navodeći tri materijalnopravna pitanja za koje smatra da su važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, predlažući da ovaj sud prihvati reviziju te preinači pobijanu presudu u pobijanom dijelu na način da odbije i eventualno kumulirani tužbeni zahtjev tužitelja, a podredno da u pobijanom dijelu ukine drugostupanjsku presudu i predmet vrati drugostupanjskom ili prvostupanjskom sudu na ponovno odlučivanje.
+
+Tužitelj nije dostavio odgovor na reviziju.
+
+Revizija nije osnovana.
+
+Prvotuženik je podnio reviziju temeljem odredbe čl. 382. st. 2. ZPP, međutim iz uvida u drugostupanjsku presudu vidljivo je da je drugostupanjski sud svoju odluku u odnosu na prvostupanjsku dopunsku presudu donio temeljem odredbe čl. 373.a st. 1. i 2. ZPP slijedom čega je u ovoj pravnoj stvari dopuštena revizija iz čl. 382. st. 1. toč. 3. ZPP te se revizija prvotuženika ima smatrati revizijom iz čl. 382. st. 1. ZPP (tzv. redovna revizija), a ne revizija iz čl. 382. st. 2. ZPP (tzv. izvanredna revizija).
+
+U smislu odredbe čl. 392.a st. 1. ZPP revizijski sud ispitao je pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i u granicama razloga određeno navedenih u reviziji.
+
+Predmet spora u revizijskoj fazi postupka je zahtjev tužitelja kojim traži utvrđenje da je njegov pravni prednik stekao u cijelosti prijeporne nekretnine temeljem Sporazuma između SFRJ i Republike Italije sklopljenog 3. srpnja 1965., a kojeg je Republika Hrvatska preuzela temeljem čl. 33. Zakona o sklapanju i izvršavanju međudržavnih ugovora ("Narodne novine", broj 28/96), a predmet spora je i da je tužitelj na taj način putem svog pravnog prednika danom stupanja na snagu Zakona o lokalnoj samoupravi i upravi ("Narodne novine", broj 90/92) stekao pravo vlasništva spornih nekretnina. U revizijskoj fazi postupka predmet spora je i zahtjev tužitelja kojim traži brisanje upisa u zemljišnim knjigama na 1/2 dijela spornih nekretnina, a koji upis je izvršen temeljem ugovora sklopljenog između tuženika 21. srpnja 2002., odnosno predmet spora je zahtjev tužitelja da mu tuženici izdaju tabularnu ispravu podobnu za upis prava vlasništva na 1/2 dijela spornih nekretnina.
+
+U postupku je utvrđeno:
+
+- da je otac drugotuženice pok. L. M. G. bio suvlasnik predmetnih nekretnina u 1/2 dijela,
+
+- da je drugotuženica A. L. talijanska državljanka po opciji uvaženoj rješenjem o opciji MUP-a NRH broj 6072-IV-49 od 15. listopada 1949., te da ista nije zadržala pravo na zadržavanje prava vlasništva na nekretninama na području tadašnje FNRJ, pa tako nije navedena u listi A, a kojom listom je utvrđeno 500 osoba koje su zatražile ostavljanje u vlasništvu – korištenju talijanskih državljana (optanata),
+
+- da je rješenjem o nasljeđivanju broj O-196/91 od 29. lipnja 1992. drugotuženica stekla 1/2 dijela spornih nekretnina nasljeđivanjem iza svog pokojnog oca koji je umro ...,
+
+- da je u postupku utvrđivanja ostavinske mase i prava na nasljeđivanje sud od tadašnje Općine Pula, Odsjeka za imovinskopravne poslove, zatražio i dobio podatke o mogućnosti nasljeđivanja imovine pokojnog L. M. G. iz kojeg proizlazi da se ostavina iza istog može provesti, ali da pritom nije tražena provjera statusa nasljednika, već je doneseno rješenje o nasljeđivanju kojim je kao nasljednica proglašena drugotuženica,
+
+- da je drugotuženica u trenutku opcije (1948.) bila nasljednica te imovine iza svog pokojnog oca, budući je on umro ....,
+
+- da se predmetna nekretnina nalazi unutar granica građevinskog područja Grada Pule,
+
+- da je na spornim nekretninama bilo upisano društveno vlasništvo na zemljištu bez zgrade – k.č.br. 2737/1 i vrtu –k.č.br. 5160/3, dok je na zgradi bez zemljišta sagrađenoj na k.č.br. 2737/1 – kuća i sporedna zgrada bilo upisano u 1/2 dijela društveno vlasništvo s pravom korištenja Općine Pula, te u 1/2 dijela pravo korištenja drugotuženice temeljem rješenja o nasljeđivanju,
+
+- da je navedeno zemljišnoknjižno stanje postojalo do 12. srpnja 2002. kada je rješenjem Općinskog suda u Puli broj Z-4308/02 od 12. srpnja 2002. dopuštena uknjižba prava vlasništva na 1/2 dijela k.č.br. 2737/1 kuća, dvorište i sporedna zgrada, k.č.br. 5160/3 vrt, u korist drugotuženice, te ujedno brisanje prava korištenja po čl. 37., 38. i 39. Zakona o nacionalizaciji najamnih zgrada i građevinskog zemljišta („Službeni list FNRJ“, broj52/58),
+
+- da je navedeni zadnji upis u zemljišnoj knjizi izvršen nakon što je prvotuženik pribavio vlasnički list, odnosno utvrdio stvarno stanje predmetne nekretnine,
+
+- da su tuženici sklopili ugovor o kupoprodaji 1/2 dijela nekretnina drugotuženice 21. srpnja 2002.,
+
+- da je tuženiku u trenutku sklapanja ugovora o kupoprodaji bilo poznato da ne postoji nikakva zgrada na predmetnom zemljištu.
+
+Na temelju tako utvrđenih odlučnih činjenica prvostupanjski sud je odbio eventualno kumulirani tužbeni zahtjev tužitelja kojim je tražio utvrđenje da je njegov pravni prednik stekao u cijelosti predmetne nekretnine temeljem Sporazuma između SFRJ i Republike Italije, a prvostupanjski sud odbio je i tužbeni zahtjev za utvrđenje da je pravni prednik tužitelja stekao vlasništvo predmetnih nekretnina temeljem Zakona o lokalnoj samoupravi i upravi iz 1992. te slijedom toga prvostupanjski sud odbija i zahtjev za brisanje upisanog prava suvlasništva prvotuženika i uknjižbu prava vlasništva na cjelokupnim nekretninama tužitelja. Pritom prvostupanjski sud zaključuje da je prvotuženik postupao u dobroj vjeri kod sklapanja Ugovora o kupoprodaji od 21. srpnja 2002. te se pouzdao u stanje zemljišne knjige, slijedom čega su na strani prvotuženika ispunjene pretpostavke iz čl. 122. st. 2. Zakona o vlasništvu i drugim stvarnim pravima ("Narodne novine", broj 91/96, 68/98, 137/99, 22/00, 73/00, 129/00 i 114/01 – dalje: ZVDSP).
+
+Drugostupanjski sud, suprotno zaključku prvostupanjskog suda, preinačuje dopunsku presudu prvostupanjskog suda te u cijelosti prihvaća eventualno kumulirani zahtjev tužitelja pri čemu navodi da na strani prvotuženika nema pretpostavki za stjecanje prava vlasništva temeljem zaštite povjerenja u zemljišne knjige iz razloga što je prvotuženik iz same zemljišne knjige mogao zaključiti da su predmetne nekretnine bile u statusu društvenog vlasništva na dan 1. siječnja 1997. kao dana stupanja na snagu ZVDSP, slijedom čega se temeljem odredbe čl. 388. st. 5. ZVDSP ne primjenjuje zaštita povjerenja u potpunost i istinitost zemljišnih knjiga. Osim toga drugostupanjski sud primjenjujući odredbu čl. 373.a ZPP utvrđuje da je prvotuženiku bilo poznato da stanje upisano u zemljišnoj knjizi ne odgovara stvarnom stanju u naravi, pa je tako istome bilo i poznato da u naravi uopće ne postoji zgrada koja bi bila izgrađena na predmetnom zemljištu.
+
+Prvotuženik u reviziji koju je izjavio temeljem odredbe čl. 382. st. 2. ZPP u bitnom smatra suprotno drugostupanjskom sudu da su na njegovoj strani bile ispunjene sve pretpostavke za stjecanje predmetne nekretnine temeljem zaštite povjerenja u zemljišne knjige i da je isti bio u dobroj vjeri kod stjecanja 1/2 dijela predmetnih nekretnina.
+
+Nije osnovan revizijski razlog pogrešne primjene materijalnog prava.
+
+Ovaj sud u cijelosti prihvaća zaključak drugostupanjskog suda da u konkretnoj pravnoj stvari nisu bile ispunjene pretpostavke na strani prvotuženika iz čl. 122. st. 2. ZVDSP za stjecanje 1/2 predmetnih nekretnina iz razloga što se u odnosu na predmetne nekretnine temeljem čl. 388. st. 5. ZVDSP nije moglo primijeniti načelo zaštite povjerenja u zemljišne knjige, a isto tako temeljem odredbe čl. 224. st. 2. Zakona o zemljišnim knjigama ("Narodne novine", broj 91/96, 68/98, 137/99 i 114/01 – dalje: ZZK). Naime, zaštita povjerenja u zemljišne knjige bilo je odgođeno temeljem ZZK do 2007. u odnosu na sve vrste upisanog vlasništva u zemljišnim knjigama, a nakon toga temeljem čl. 388. st. 5. samo u odnosu na one nekretnine koje su na dan stupanja na snagu ZVDSP 1. siječnja 1997. bile upisane kao društveno vlasništvo. U ovoj pravnoj stvari ispunjene su obje zakonske pretpostavke za odgodu zaštite povjerenja u zemljišne knjige, slijedom čega pogrešno prvostupanjski sud smatra da je temeljem čl. 122. st. 2. ZVDSP prvotuženik bio u dobroj vjeri kod stjecanja predmetne nekretnine jer to nije mogao iz razloga što je postojala odgoda zaštite povjerenja u zemljišne knjige. Također pored navedenog, proizlazilo bi iz utvrđenog činjeničnog stanja da je prvotuženik na temelju ostalih okolnosti mogao zaključiti da se u konkretnom slučaju radi o optanskoj imovini obzirom na boravište drugotuženice, da uopće na predmetnom zemljištu nije postojala zgrada koja je kao takva bila evidentirana u zemljišnoj knjizi te da je tužitelj bio upisan na 1/2 spornih nekretnina. Stoga ovaj sud u cijelosti prihvaća zaključak drugostupanjskog suda da u konkretnom slučaju se ne može primijeniti načelo zaštite povjerenja u zemljišne knjige i to iz razloga što prvotuženik nije bio u dobroj vjeri, a pored toga i bez obzira na navedeno, bila je na snazi odgoda zaštite povjerenja u zemljišne knjige u odnosu na stjecanje predmetne nekretnine. Stoga je pravilno drugostupanjski sud preinačio dopunsku presudu prvostupanjskog suda i usvojio eventualno kumulirani zahtjev tužitelja koji je predmetnu nekretninu stekao u cijelosti od svojeg prednika temeljem Sporazuma između SFRJ i Republike Italije, Zakona o lokalnoj samoupravi i upravi iz 1992, te u konačnici temeljem čl. 360. ZVDSP.
+
+Obzirom na navedeno, valjalo je reviziju prvotuženika odbiti kao neosnovanu temeljem odredbe čl. 393. ZPP i presuditi kao u izreci.
+
+Zagreb, 16. srpnja 2019.
+
+Predsjednica vijeća:
+
+Gordana Jalšovečki, v.r.
