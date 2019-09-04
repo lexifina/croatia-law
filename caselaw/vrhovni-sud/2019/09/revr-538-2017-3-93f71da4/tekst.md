@@ -1,0 +1,95 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revr 538/2017-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Davorke Lukanović-Ivanišević predsjednice vijeća, Željka Šarića člana vijeća i suca izvjestitelja, Mirjane Magud članice vijeća, Ljiljane Hrastinski Jurčec članice vijeća i mr. sc. Dražena Jakovine člana vijeća, u pravnoj stvari tužiteljice D. I. iz O., OIB: ..., koju zastupa punomoćnica M. S., odvjetnica u Z., protiv I. tuženika H. I. d.o.o. Z., OIB: ..., kojeg zastupa punomoćnik K. B., diplomirani pravnik, II. tuženika H. P. p. d.o.o., Z., OIB: ..., te III. tuženika H. C. d.o.o. Z., OIB: ..., koje zastupa punomoćnik Ž. S., odvjetnik u Odvjetničkom društvu S. i P. u Z., radi poništenja odluka, vraćanja na rad i isplate, odlučujući o revizijama I. - III. tuženika protiv presude Županijskog suda u Zagrebu poslovni broj Gž R-2396/14-2 od 21. veljače 2017., kojom je djelomično potvrđena, a djelomično preinačena djelomična presuda Općinskog građanskog suda u Zagrebu poslovni broj Pr-2393/07-134 od 19. lipnja 2009., u sjednici održanoj 4. rujna 2019.,
+
+p r e s u d i o j e:
+
+Revizije I. - III. tuženika odbijaju se kao neosnovane.
+
+Obrazloženje
+
+Prvostupanjskom djelomičnom presudom poništene su Odluke prednika tuženika od 4. ožujka 1993. i 11. lipnja 1993. kojima je utvrđeno da je od 26. srpnja 1993. trajno prestala potreba za radom tužiteljice (stavak I. izreke); naloženo je I. tuženiku vratiti tužiteljicu na ranije poslove i radne zadatke referenta platnog prometa ili druge poslove koji odgovaraju njenoj stručnoj spremi i radnom iskustvu u Područni odjel Računovodstva i financije O. (stavak II. izreke); naloženo je tuženicima isplatiti tužiteljici, solidarno, iznos od 390.456,09 kn s pripadajućim zateznim kamatama, po osnovi naknade neto plaće za razdoblje od srpnja 1993. do siječnja 2006. (stavak III. izreke); naloženo je tuženicima isplatiti tužiteljici, solidarno, iznos od 64.274,40 kn s pripadajućim zateznim kamatama, po osnovi naknade bruto plaće za razdoblje od veljače 2006. do prosinca 2006. (stavak IV. izreke); odbijen je, kao neosnovan, zahtjev tužiteljice za isplatom zateznih kamata na pojedine iznose naknada neto plaće u razdoblju od srpnja 1993. do siječnja 2006. te bruto plaće u razdoblju od veljače 2006. do prosinca 2006. za razdoblja pobliže određena u izreci (stavak V. izreke); naloženo je I. tuženiku isplatiti tužiteljici, po osnovi naknade bruto plaće u razdoblju od siječnja 2007. do travnja 2009., iznos od 179.695,92 kn s pripadajućim zateznim kamatama (stavak VI. izreke); odbijen je, kao neosnovan, zahtjev tužiteljice da joj II. i III. tuženici solidarno s I. tuženikom isplate iznos od 179.695,92 kn s pripadajućim zateznim kamatama, kao i zahtjev da joj I. tuženik isplati ostalu zakonsku zateznu kamatu na iznose bruto plaće za razdoblje od siječnja 2007. do travnja 2009. (stavak VII. izreke); naloženo je tuženicima, solidarno, isplatiti tužiteljici iznos od 1.846,02 kn, po osnovi naknade regresa za 1993., 1994. i 1998. godinu sa zakonskim zateznim kamatama, iznos od 7.800,00 kuna, po osnovi naknade za vjernost društvu, sa zakonskim zateznim kamatama, iznos od 300,00 kuna, po osnovi uskrsnice za 2006., sa zakonskim zateznim kamatama, iznos od 10.470,96 kn, po osnovi naknade neto božićnice za 1998., 1999., 2001., 2002., 2003., 2004., 2005. i 2006., sa zakonskim zateznim kamatama (stavak VIII. izreke); odbijen je, kao neosnovan, zahtjev tužiteljice da joj tuženici, solidarno, isplate ostalu zakonsku zateznu kamatu na iznose naknade regresa za 1993., 1994. i 1998., naknade za vjernost društvu, uskrsnice za 2006. i božićnice za 1998., 1999., 2001., 2002., 2003., 2004., 2005. i 2006., i to za razdoblja pobliže određena u izreci (stavak IX. izreke); naloženo je I. tuženiku isplatiti tužiteljici iznos od 600,00 kn po osnovi neto uskrsnice za 2007., 2008. i 2009. s pripadajućim zakonskim zateznim kamatama te iznos od 4.000,00 kn po osnovi neto božićnice za 2007. i 2008. sa zakonskim zateznim kamatama (stavak X. izreke); odbijen je, kao neosnovan, zahtjev tužiteljice u dijelu kojim zahtijeva da joj II. i III. tuženici solidarno s I. tuženikom isplate iznos od 600,00 kn po osnovi neto uskrsnice za 2007., 2008. i 2009., te iznos od 4.000,00 kn po osnovi naknade neto božićnice za 2007. i 2008., sa zahtijevanom zakonskom zateznom kamatom na pojedine iznose uskrsnice i božićnice od dospijeća do isplate, te u dijelu kojim zahtijeva da joj I. tuženik isplati ostalu zakonsku zateznu kamatu na iznos neto uskrsnice za 2007., 2008. i 2009., te na iznos božićnice za 2007. i 2008., i to za razdoblja pobliže određena u izreci (stavak XI. izreke); ujedno je odlučeno da će se o zahtjevima tužiteljice za isplatu iznosa od 2.000,00 kn, po osnovi solidarne pomoći, iznosa od 1.000,00 kn, po osnovi poklon bona, kao i o troškovima postupka odlučiti naknadno (stavak XII. izreke).
+
+Drugostupanjskom presudom djelomično su odbijene žalbe tuženika te je potvrđena djelomična prvostupanjska presuda u dijelu kojim je tužbeni zahtjev prihvaćen pod stavkom I, II., III., IV. VI., VIII., X. i XII. izreke osim zateznih kamata dosuđenih pod stavkom IV. i VI. izreke na iznose poreza na dohodak i prireza porezu na dohodak sadržanim u dosuđenim bruto iznosima (stavak I. izreke); preinačena je ista presuda u dijelu pod stavkom IV. i VI. izreke kojim je zahtjev tužiteljice za isplatu iznosa od 64.274,40 kn i iznosa od 179.695,92 kn prihvaćen sa zahtijevanim zateznim kamatama i na iznose poreza na dohodak i prireza porezu na dohodak sadržanim u dosuđenim iznosima bruto plaća za razdoblje od veljače 2006. do prosinca 2006. i za razdoblje od siječnja 2007. do travnja 2009. na način da je zahtjev tužiteljice u tom dijelu odbijen (stavak III. izreke); odbijen je zahtjev II. i III. tuženika za naknadom troškova žalbenog postupka (stavak III. izreke).
+
+Protiv drugostupanjske presude, u dijelu u kojem nije uspio sa žalbom, reviziju je podnio I. tuženik zbog pogrešne primjene materijalnog prava i bitne povrede odredaba parničnog postupka. Predlaže preinačiti nižestupanjske presude odbijanjem tužbenog zahtjeva tužiteljice u cijelosti. Podredno predlaže solidarno obvezati sve tuženike da vrate tužiteljicu na rad te da joj solidarno isplate naknadu plaće i ostala materijalna prava za razdoblje od siječnja 2007. do travnja 2009. Za slučaj da sud taj prijedlog ne prihvati, predlaže ukinuti obje nižestupanjske presude i predmet vratiti sudu prvog stupnja na ponovno suđenje. Protiv iste presude, u dijelu kojim nije prihvaćena njihova žalba, reviziju iz članka 382. stavka 1. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 57/11, 25/13 i 89/14 - dalje: ZPP) podnijeli su i II. i III. tuženici zbog bitne povrede odredaba parničnog postupka i zbog pogrešne primjene materijalnog prava. Podredno, podnose i reviziju iz stavka 2. istog članka iz razloga što odluka o predmetnom sporu ovisi o rješenju materijalnopravnog pitanja važnog za osiguranje jedinstvene primjene zakona i ravnopravnosti svih u njegovoj primjeni. Predložili su da revizijski sud preinači drugostupanjsku presudu u pobijanom dijelu, podredno da istu ukine i predmet vrati na ponovno suđenje.
+
+Tužiteljica je u odgovoru na revizije tuženika predložila iste odbiti kao neosnovane te obvezati tuženike da joj naknade trošak sastava odgovora na reviziju.
+
+Revizije tuženika nisu osnovane.
+
+Iako su II. i III. tuženici u reviziji postavili određeno pravno pitanje koje je, prema njihovom stajalištu, važno za osiguranje jedinstvene primjene zakona i ravnopravnosti svih u njihovoj primjeni, ovaj sud je njihovu reviziju ispitao kao reviziju iz članka 382. stavka 1. ZPP, budući da je revizija u ovom sporu dopuštena prema odredbi članka 382. stavka 1. točke 2. ZPP.
+
+Prema odredbi članka 392.a. stavka 1. ZPP, ovaj sud je pobijanu presudu ispitao samo u onom dijelu u kojem se pobija revizijom i u granicama razloga određeno navedenih u reviziji.
+
+Predmet spora je zahtjev za poništenje odluke prednika tuženika od 4. ožujka 1993. kojom je utvrđen trajni prestanak potrebe za radom tužiteljice, zahtjev za poništenje odluke prednika tuženika od 11. lipnja 1993. kojom je odbijen zahtjev tužiteljice za zaštitu prava, zahtjev za vraćanje tužiteljice na rad te zahtjev za isplatu naknada plaća, regresa, naknade vjernosti društvu, božićnice i uskrsnice.
+
+Polazeći od utvrđenja:
+
+- da je tužiteljica bila zaposlenica pravnog prednika tuženika H.-H. ž. d.o.o. u Službi za ekonomiku i financije RG jedinice O.,
+
+- da je 4. ožujka 1993. donesena Odluka o trajnom prestanku potrebe za radom tužiteljice u skladu s Programom rješavanja viška radnika,
+
+- da je zahtjev tužiteljice za zaštitu prava odbijen Odlukom prednika tuženika od 11. lipnja 1993.,
+
+- da je tužiteljicu, u smislu odredbe članka 58. Pravilnika o radnim odnosima (Službeni vjesnik H., broj: 11/92 – dalje: Pravilnik), bilo moguće rasporediti na neko drugo od radnih mjesta predviđenih sistematizacijom iz 1992.,
+
+- da je prednik tuženika prilikom utvrđivanja viška radnika na štetu tužiteljice prednost dao kriterijima koji nisu navedeni u članku 25. stavak 3. Zakona o radnim odnosima („Narodne novine“ broj 25/92 – dalje: ZRO), članku 55. stavku 1. Pravilnika te Programu rješavanja viška radnika,
+
+- da J. H., suprotno tvrdnjama tužiteljice, nije zadržana u radnom odnosu na njezinu štetu, ali da tuženici nisu dokazali da je njihov pravni prednik kod donošenja i provođenja Programa rješavanja viška radnika primijenio kriterije koje je bio dužan primijeniti (uspješnost u radu, posebna znanja i sposobnosti, stručna sprema, dužina radnog staža i socijalni status radnika),
+
+- da je radna jedinica u O., u kojoj je tužiteljica prije donošenja pobijane odluke bila zaposlena, novom organizacijom i podjelom prvobitnog tuženika prešla u sastav I. tuženika,
+
+- da je, na temelju rješenja Trgovačkog suda u Zagrebu poslovni broj Tt-06/9090 od 29. prosinca 2006., izvršen upis podjele društva H. d.o.o. razdvajanjem i osnivanjem 4 nova društva
+
+- H. I. d.o.o., H. V. V. d.o.o., H. P. p. d.o.o. te H. C. d.o.o,
+
+prvostupanjski sud zaključuje da je nezakonita odluka prednika tuženika o trajnom prestanku potrebe za radom tužiteljice, pa time i odluka kojom je odbijen zahtjev tužiteljice za zaštitu prava protiv te odluke. Slijedom takvog zaključka, sud prvog stupnja prihvaća zahtjev tužiteljice za poništenje tih odluka, zahtjev da je I. tuženik, kojemu je prilikom razdvajanja H. d.o.o. pripala radna jedinica u kojoj je tužiteljica radila, vrati na ranije poslove i radne zadatke referenta platnog prometa ili druge poslove koji odgovaraju njenoj stručnoj spremi i radnom iskustvu te da joj isplati naknadu plaća i ostala materijalna prava koja su nastala poslije 29. prosinca 2006. Nadalje, u odnosu na zahtjev za naknadu plaće i ostalih materijalnih davanja koja su dospjela do podjele prednika tuženika, na isplatu su obvezani svi tuženici, kao solidarni dužnici, pozivom na odredbu članka 187.a tada važećeg Zakona o poduzećima („Narodne novine“ broj 53/91) te članka 550. stavka 1. Zakona o trgovačkim društvima („Narodne novine“ broj 111/93, 34/99, 121/99, 52/00 i 118/03 – dalje: ZTD).
+
+Ovakvo shvaćanje u svojoj odluci prihvaća i drugostupanjski sud.
+
+U odnosu na reviziju I. tuženika valja reći da, suprotno njegovim navodima, u postupku pred sudom drugog stupnja nije počinjena bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP, budući da pobijana presuda nema nedostataka uslijed kojih se ne može ispitati, ista sadrži razloge o odlučnim činjenicama, a ti su razlozi jasni, razumljivi i neproturječni.
+
+Nižestupanjski su sudovi dali jasne razloge o tome zašto su tuženici, nakon što je tužiteljica tvrdila da se prilikom utvrđivanja viška radnika nisu primjenjivali propisani i utvrđeni kriteriji, bili dužni, komparacijom svih zaposlenika koji su po stručnoj spremi i radnom iskustvu konkurirali za ista radna mjesta kao i tužiteljica, dokazati da su utvrđeni kriteriji (uspješnost u radu, posebna znanja i sposobnosti, stručna sprema, dužina radnog staža i socijalni status) doista i primijenjeni. Upravo suprotno, sudovi su iz iskaza svjedokinje H. B., voditeljice ekonomskih poslova u radnoj upravi u O., utvrdili da prednik tuženika prilikom utvrđivanja viška radnika (za kojima je trajno prestala potreba) nije dao prednost kriterijima propisanim u članku 25. stavku 3. ZRO i članku 55. stavku 1. Pravilnika, odnosno Programu rješavanja viška radnika, jer je iz njezinog iskaza utvrđeno da je prednost dana kriteriju rada na određenom području i određenoj radnoj grupi, odnosno činjenici je li voditeljica osobno poznavala radnike ili ne.
+
+Jednako tako, dani su jasni i neproturječni razlozi za utvrđenje da je prednik tuženika mogao tužiteljicu rasporediti na neko od radnih mjesta predviđenih sistematizacijom iz 1992. godine. Sudovi su utvrdili da je tužiteljica opravdano privremeno utvrđena viškom iz organizacijskog i tehnološkog razloga, ali da je taj razlog otpao prije donošenja Programa rješavanja viška radnika (donesen 25. veljače 1993.). To stoga što su se nakon odlaska M. B. i M. T. u starosnu mirovinu (31. listopada 1992.), a V. Ž. u službu nabave (1. prosinca 1992.), oslobodila tri odgovarajuća radna mjesta. Nakon što je na mjesto M. B. raspoređen N. I., ostala je mogućnost da se tužiteljica rasporedi na jedno od preostala dva radna mjesta za koja je tužiteljica imala potrebnu stručnu spremu (SSS ekonomskog smjera) i iskustvo (rad na istim ili sličnim poslovima preko 4 mjeseca – za računovođu, odnosno 1 godine – za referenta za obračun plaća). Pritom sudovi utvrđuju da H. B. (koja je ostala voditeljica ekonomskih poslova u radnoj grupi u O.) nije obavijestila direkciju Direkciju H. i Koordinaciju sindikata da je u slučaju tužiteljice naknadno otpao organizacijsko-tehnički razlog za utvrđivanje viškom, ali da se ostvario ekonomski razlog prestanka potrebe za njezinim radom.
+
+Stoga su, pored takvog utvrđenja nižestupanjskih sudova, potpuno neodlučni razlozi koje I. tuženik u reviziji iznosi radi opravdanja pobijane odluke, kada se poziva na potrebu racionalizacije radne snage uvjetovane znatnim smanjenjem rada kod tuženika zbog okupacije teritorija i ratnih uvjeta nastalih 1992. godine.
+
+Na takva utvrđenja – da je tužiteljicu, u smislu odredbe članka 58. Pravilnika, bilo moguće rasporediti na neko drugo od radnih mjesta predviđenih sistematizacijom iz 1992. te da je prednik tuženika prilikom utvrđivanja viška radnika prednost dao kriterijima koji nisu navedeni u ZRO, Pravilniku i Programu rješavanja viška radnika – pravilno je primijenjeno materijalno pravo kada je utvrđena nezakonitom odluka o prestanku radnog odnosa koju je prednik tuženika donio 26. veljače 1993. To neovisno o tome što je u postupku pred nižestupanjskim sudovima utvrđeno da je u izradi Programa rješavanja viška radnika sudjelovao sindikat čiji član je bila tužiteljica.
+
+U situaciji kada nije sporno da je I. tuženik jedan od pravnih sljednika društva H.-H. ž. d.o.o., kojemu je podjelom tog društva pripala radna grupa O., onda nije sporna niti obveza I. tuženika vratiti tužiteljicu na rad, imajući vidu utvrđenje da je nezakonita odluka o prestanku radnog odnosa. S tim u vezi neupitna je i obveza I. tuženika da odgovara za obveze koje je preuzeo, što uključuje i isplatu naknade plaće i ostalih materijalnih davanja koja su nastala nakon 29. prosinca 2006.
+
+Slijedom toga, kada je utvrđena isključivo obveza I. tuženika na vraćanje tužiteljice na rad te na isplatu naknade plaće i ostalih materijalnih davanja nastalih nakon upisa razdvajanja prednika tuženika na nova društva, koju odluku tužiteljica ne pobija, neodlučno je polemiziranje I. tuženika o tome jesu li i ostali tuženici trebali biti solidarno obvezani na ispunjenje tih obveza. Obveza I. tuženika svakako postoji i dužan ju je ispuniti kako ona glasi, na način utvrđen u pobijanoj odluci.
+
+U odnosu na reviziju II. i III. tuženika valja reći da je suprotno njihovim navodima u pobijanoj presudi pravilno primijenjeno materijalno pravo iz članka 187.a Zakona o poduzećima, članka 550.o stavaka 1. i 6. ZTD-a te članka 7. Zakona o podjeli trgovačkog društva H.-H. ž. d.o.o. („Narodne novine“ broj 153/05 – dalje: Zakon o podjeli), kada je utvrđena solidarna odgovornost svih tuženika, kao sljednika društva H. d.o.o., za obveze njihovog prednika koje su nastale do upisa podjele u sudski registar.
+
+Prema Planu podjele trgovačkog društva H.-H. ž. d.o.o. Z. od 12. travnja 2006., zakonski okvir podjele tog društva bio je utvrđen Zakonom o podjeli i ZTD-om, a nova društva, osnovana radi provođenja podjele, sveopći su pravni sljednici trgovačkog društva H. d.o.o. te za obveze tog društva odgovaraju sukladno odredbi članka 7. stavka 2. Zakona o podjeli.
+
+I odredbom članka 7. stavka 2. Zakona o podjeli propisano je da su nova trgovačka društva (H. I. d.o.o., H. V. V. d.o.o., H. P. p. d.o.o. te H. C. d.o.o.) pravni sljednici trgovačkog društva H. d.o.o. u odnosu na preuzetu imovinu, prava i obveze, osim obveza iz članka 42. stavka 3. Zakona o željeznici.
+
+Prema shvaćanju ovog suda, to znači da je kod same podjele određeno koju imovinu (stvari i prava) preuzima svako od novonastalih društava, ali to ne mijenja činjenicu da za sve obveze društva koje se dijeli, a koje su nastale do upisa podjele u sudski registar, odgovaraju zajedno s društvom na koje je suglasno planu podjele ta obveza prešla i sva društva koja su sudjelovala u podjeli, uz ograničenja propisana odredbom članka 550.o stavka 1. ZTD, koja u konkretnom slučaju nisu dokazana.
+
+Ovakvo shvaćanje izraženo je i u odluci ovog suda poslovni broj Revr-35/14 od 13. svibnja 2015.
+
+Neosnovano II. i III. tuženici u konkretnom slučaju otklanjaju primjenu odredbe članka 550.o ZTD (odredbe o osiguranju vjerovnika), koja nije, kako to pogrešno smatraju ovi revidenti, u koliziji s odredbom članka 7. stavka 2. Zakona o podjeli.
+
+U odnosu na ostale revizijske navode o tome kako tužiteljicu nije bilo moguće rasporediti na drugo radno mjesto, te da je prednik tuženika kod donošenja Programa rješavanja viška radnika primijenio sve propisane kriterije, II. i III. tuženici se upućuju na prethodno izneseno obrazloženje, budući da se ovi revizijski navodi u bitnome preklapaju s prigovorima koje je u svojoj (posebnoj) reviziji iznio i I. tuženik. Pritom se posebno napominje da se ti prigovori u većem dijelu odnose na pogrešno i nepotpuno utvrđeno činjenično stanje, što nije od značaja za ocjenu pravilnosti i zakonitosti pobijane odluke s obzirom na to da se revizijski sud, u smislu odredbe članka 385. ZPP, nije ovlašten baviti prigovorima činjenične naravi.
+
+Obzirom na to da nije ostvaren niti revizijski razlog bitne povrede odredaba parničnog postupka, a niti pogrešne primjene materijalnog prava, valjalo je, na temelju odredbe članka 393. ZPP, revizije I., II. i III. tuženika odbiti kao neosnovane i odlučiti kao u izreci presude.
+
+Zagreb, 4. rujna 2019.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v. r.
