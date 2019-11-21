@@ -1,0 +1,11 @@
+# Gž-488/2019-2, Županijski sud u Osijeku, 21.11.2019.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=48bf9b17-2779-4025-b869-c8fb2b75cdb1
+- Court: Županijski sud u Osijeku
+- Decision date: 2019-11-21
+- Publication date on source: 2020-03-04
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
