@@ -1,0 +1,95 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Rev 259/2015-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Davorke Lukanović-Ivanišević predsjednice vijeća, Mirjane Magud članice vijeća i sutkinje izvjestiteljice, Željka Šarića člana vijeća, Viktorije Lovrić članice vijeća i mr. sc. Dražena Jakovine člana vijeća, u pravnoj stvari tužiteljice A. B. iz Republike Njemačke, W., koju zastupa punomoćnik I. S., odvjetnik u Z., protiv tuženika Ž. L. iz Z., kojeg zastupa punomoćnik M. P., odvjetnik u Z., radi iseljenja i predaje u posjed, i po protutužbi tužitelja Ž. L. iz Z., kojeg zastupa punomoćnik M. P., odvjetnik u Z., protiv tuženice A. B. iz SR Njemačke, W., koju zastupa punomoćnik I. S., odvjetnik u Z., radi utvrđenja prava vlasništva, odlučujući o reviziji tužiteljice protiv presude Županijskog suda u Zadru poslovni broj Gž- 2124/14-2 od 3. listopada 2014. kojom je preinačena presuda Općinskog suda u Zadru poslovni broj P-2004/12 od 29. travnja 2014., u sjednici održanoj 11. prosinca 2019.,
+
+p r e s u d i o j e :
+
+Revizija tužiteljice A. B. odbija se kao neosnovana.
+
+Obrazloženje
+
+Presudom suda prvog stupnja suđeno je:
+
+„I. Tuženik Ž. L. dužan je tužiteljici A. B. predati u posjed u stan u Z., nalazeći u potkrovlju zgrade sagrađene na kat. čest. ... upisane u zk. ul. ... k.o. Z., i to stan ... u potkrovlju zgrade, sveukupne neto površine 32,30 m2, koji stan je na skici stanja utvrđenog na očevidu koju je izradio stalni sudski vještak građevinske struke M. Č., dipl. ing. grad. dana 13. prosinca 2013. godine omeđen zelenom bojom, slobodan od svojih stvari i osoba, sve u roku od 15 dana od dana pravomoćnosti ove presude.
+
+II. Odbija se kao neosnovan protutužbeni zahtjev tuženika-protutužitelja koji glasi:
+
+„Utvrđuje se da je protutužitelj-tuženik Ž. L. stekao pravo vlasništva stana upisanog u zk. ulošku ..., k.o. Z., označen kao stan ..., garsonijera u potkrovlju zgrade površine 21,50 m2 u grafičkom prilogu elaborata obojan narančastom bojom, etažno vlasništvo E-17, što je tužiteljica-protutuženica A. B. dužna trpjeti i priznati da se temeljem ove presude vlasništvo tuženika-protutužitelja upiše u zemljišne knjige, a sve u roku od 15 dana, te je tužiteljica- protutuženica dužna tuženiku-protutužitelju naknaditi prouzročene parnične troškove.“
+
+III. Dužan je tuženik-protutužitelj naknaditi tužiteljici-protutuženice prouzročeni parnični trošak u iznosu od 27.735,00 kuna, sve u roku od 15 dana od dana pravomoćnosti ove presude.“
+
+Presudom suda drugog stupnja suđeno je:
+
+„1. Preinačuje se presuda Općinskog suda u Zadru, broj P-2004/12 od 29. travnja 2012. godine u toč. I. izreke na način da se odbija kao neosnovan tužbeni zahtjev tužiteljice- protutuženice A. B. koji glasi:
+
+„I. Tuženik Ž. L. dužan je tužiteljici A. B. predati u posjed stan u Z., nalazeći se u potkrovlju zgrade sagrađene na kat. čest. ... upisane u zk. ul. ... k.o. Z., i to stan ... u potkrovlju zgrade, sveukupno neto površine 32,30m2, koji stan je na skici stanja utvrđenog na očevidu koju je izradio stalni sudski vještak građevinske struke M. Č., dipl. ing. grad. dana 13. prosinca 2013. godine omeđen zelenom bojom, slobodan od svojih stvari i osoba, sve u roku od 15 dana od dana pravomoćnosti ove presude.“
+
+2. Odbija se djelomično žalba tuženika-protutužitelja Ž. L. i potvrđuje presuda Općinskog suda u Zadru, broj P-2004/12 od 29. travnja 2012. godine u toč. II. izreke.
+
+3. Preinačuje se ista prvostupanjska presuda u toč. III. izreke na način da svaka stranka snosi svoje troškove postupka.“
+
+Rješenjem suda drugog stupnja odlučeno je:
+
+„Odbija se žalba tuženika-protutužitelja Ž. L. kao neosnovana i potvrđuje rješenje Općinskog suda u Zadru, broj P-2004/12 od 9. lipnja 2014.“
+
+Protiv navedene presude suda drugog stupnja tužiteljica je podnijela reviziju zbog bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13, 28/13 i 89/14 - dalje: ZPP), zbog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP i zbog pogrešne primjene materijalnog prava. Predlaže da Vrhovni sud Republike Hrvatske prihvati reviziju, preinači pobijanu presudu na način da prihvati tužbeni zahtjev, podredno ukine pobijanu presudu i predmet vrati na ponovno suđenje drugom vijeću drugostupanjskog suda. Traži trošak sastava revizije.
+
+Na reviziju nije odgovoreno.
+
+Revizija tužiteljice nije osnovana.
+
+Predmet spora je zahtjev tužiteljice radi predaje u posjed stana, oznaka pobliže navedenih u izreci presude suda prvog stupnja, slobodnog od osoba i stvari.
+
+Sukladno odredbi čl. 392.a st. 1. ZPP u povodu revizije iz čl. 382. st. 1. toga Zakona revizijski sud ispituje pobijanu presudu samo u onom dijelu u kojem se ona pobija revizijom i samo u granicama razloga određeno navedenih u reviziji.
+
+U odnosu na navode tužiteljice kojima ukazuje na bitnu povredu odredaba parničnog postupka iz čl. 354. st. 1. ZPP učinjenu u postupku pred drugostupanjskim sudom valja navesti da unatoč tome što se drugostupanjski sud u obrazloženju presude pozvao na odredbu čl. 373. toč. 3. ZPP, iako iz sadržaja obrazloženja presude proizlazi da je u smislu odredbe čl. 373.a st. 2. ZPP drugačije ocijenio izvedene dokaze nego što je to učinio prvostupanjski sud, drugostupanjski sud navedenim postupanjem nije učinio bitnu povredu odredaba parničnog postupka koja je utjecala na donošenje zakonite i pravilne odluke u ovom predmetu. To iz razloga jer je drugostupanjski sud, prilikom donošenja odluke o žalbama stranaka, koristeći se procesnim ovlaštenjem iz čl. 373.a ZPP, preinačio prvostupanjsku presudu, utvrdivši sporne činjenice na temelju isprava i izvedenih dokaza koji se nalaze u spisu što je u skladu s njegovim zakonskim ovlaštenjem u smislu odredbe čl. 373.a st. 2. ZPP, odnosno ocjenjujući izvedene dokaze drugačije nego što je to učinio prvostupanjski sud.
+
+S tim u vezi nije učinjena ni bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP jer pobijana presuda sadrži razloge o odlučnim činjenicama za ovaj spor, koji razlozi su jasni i međusobno ne proturječe, baš kao što o odlučnim činjenicama ne postoji proturječnost između onoga što se u razlozima presude navodi o sadržaju isprava ili zapisnika danih u postupku i samih tih isprava i zapisnika, obzirom da je drugostupanjski sud u obrazloženju pobijane presude iznio potpune, razumljive i jasne razloge za svoju ocjenu izvedenih dokaza i za činjenična utvrđenja, a činjenica da ti stavovi nisu sukladni stavovima i tumačenjima tužiteljice ne predstavljaju bitnu povredu odredaba parničnog postupka kako to pogrešno smatra tužiteljica.
+
+U postupku pred sudom prvog stupnja utvrđene su sljedeće odlučne činjenice:
+
+- da su tužiteljica, kao kupac i I. V., kao prodavatelj 21. travnja 2010. sklopili Kupoprodajni ugovor prema kojem ugovoru je kao predmet kupoprodaje u toč. 1. označen stan ..., garsonijera u potkrovlju zgrade sveukupne netto površine 21,50 m2, u grafičkom prilogu elaborata obojan narančastom bojom, koji stan je upisan u zk. ul. broj ... k.o. Z., poduložak ... kao etažno vlasništvo, a isti se u roh-bau nalazi u zgradi sagrađenoj u Z., ..., koja je sagrađena na čest. zem. ... k.o. Z., a kojem stanu su pripadajući dijelovi i uređaji zgrade i pripadajući suvlasnički udio u zemljištu na kojem je zgrada sagrađena te prostorija u krovištu površine cca 23 m2 koja je sagrađena nakon etažiranja te je ukupna površina stana 43 m2 te da nitko nema pravo potraživanja niti korištenja te prostorije osim kupca navedene nekretnine,
+
+- da je toč. 5. Kupoprodajnog ugovora određeno da kupac stupa u posjed stana iz toč. 1. toga Ugovora po cjelokupnoj isplati kupoprodajne cijene, odnosno potpisivanjem Kupoprodajnog ugovora,
+
+- da iz Izjave od 26. svibnja 2009. koju je dao R. M., direktor trgovačkog društva L. d.o.o. Z., investitor i graditelj stambene zgrade u kojoj se nalazi predmetni stan, izričito stoji da stanu ... „pripada naknadno sagrađena prostorija u produžetku stana ... koji u stvarnosti ima 43m2, te da se pravo vlasništva naknadno sagrađene prostorije prenosi na sve iduće kupce garsonijere ... i nikoja treća osoba nema pravo potraživanja niti korištenja“,
+
+- da iz nalaza i mišljenja vještaka M. Č. od 13. prosinca 2013. proizlazi da se stan oznake ... u etažnom elaboratu stambenog objekta koji je izradio stalni sudski vještak V. M. u travnju 2006. nalazi na istoj tlocrtnoj dispoziciji potkrovlja zgrade kao i stan u kojem je napravljen sudski uviđaj, ali da nisu iste neto stambene površine niti unutarnjeg rasporeda te da stan izmjeren na licu mjesta u tijeku sudskog očevida ima neto stambenu površinu 32,30 m2,
+
+- da je tužiteljica upisana u zemljišnim knjigama kao vlasnica za cijelo stana oznake ..., u naravi garsonijera u potkrovlju zgrade sveukupne netto površine 21,50 m2 u grafičkom prilogu elaborata obojan narančastom bojom, a koji stan se nalazi u stambenoj zgradi izgrađenoj na čest. zem. ... k.o. Z.
+
+Na temelju navedenih činjeničnih utvrđenja sud prvog stupnja prihvatio je tužbeni zahtjev ocjenjujući da tužiteljica u predmetnom postupku u odnosu na površinu spornog stana do 21,50 m2 traži zaštitu svog prava vlasništva na temelju prave vlasničke tužbe (rei vindicatio) prema kojoj tužiteljica kao vlasnica (spornog stana upisanog u zemljišnim knjigama u površini od 21,50 m2) ima pravo zahtijevati od osobe koja posjeduje njezinu stvar (u ovom slučaju tuženik) da joj preda posjed te stvari jer da je tužiteljica tijekom postupka dokazala da je stan kojeg u svom posjedu drži tuženik, a u odnosu na koji je proveden dokaz uviđajem na licu mjesta 27. studenoga 2013. upravo onaj stan kojeg je tužiteljica prema Kupoprodajnom ugovoru od 21. travnja 2010. kupila od prodavatelja I. V., a da ga tuženik drži bespravno u posjedu, dok je u odnosu na površinu spornog stana preko 21,50 m2 do 32,30 m2, sud prvog stupnja ocijenio da je tužiteljica u tom dijelu svoj tužbeni zahtjev utemeljila na vlasničkoj tužbi predmnijevanog vlasnika (tzv. publicijanskoj tužbi) te da je dokazala pravni temelj stjecanja stvari u samostalan posjed i istinit način svojeg stjecanja i to sukladno Kupoprodajnom ugovoru od 21. travnja 2010. sklopljenim sa prodavateljem I. V. Sud drugog stupnja preinačio je presudu suda prvog stupnja i odbio tužbeni zahtjev ocjenjujući da tužiteljica tijekom postupka nije dokazala da je kupila stan koji je u etažnom elaboratu označen kao stan ... budući da ista u postupku nije dokazala identitet predmeta-stana prema Kupoprodajnom ugovoru od 21. travnja 2010. Naime, tužiteljica da je prema Kupoprodajnom ugovoru od 21. travnja 2010. kupila stan od prijašnjeg vlasnika I. V. prema kojem je I. V. vlasnik stana oznake ... koja se nalazi u zgradi koja je sagrađena na čest. zem. ... k.o. Z., kojem stanu pripada i prostorija u krovištu površine cca 23m2, koja je sagrađena nakon etažiranja te da ima ukupnu površinu od 43 m2. Međutim, da prema Ugovoru o prodaji nekretnine od 11. veljače 2008. slijedi da je I. V. od tvrtke „L.“ d.o.o. kupio stan u Z., oznake ..., površine 21,50 m2 koji je u grafičkom prilogu elaborata obojen narančastom bojom zbog čega u trenutku prodaje I. V. je prema tom Ugovoru bio vlasnik stana površine od 21,50 m2 i nije bio vlasnikom odnosno nije kupio dodatnu krovnu površinu bez obzira na Izjavu zakonskog zastupnika tvrtke „L.“ d.o.o., pa slijedom toga na tužiteljicu nije mogao prenijeti više prava nego što ga sam imao, budući da iz dokumentacije priložene spisu ne postoji dokument iz kojeg proizlazi da bi prodavatelj I. V. osim površine stana od 21,50 m2 kupio i dodatnu površinu od cca 22m2 koju bi prenio na tužiteljicu, a niti da postoji dokument iz kojeg slijedi da bi tužiteljica od tvrtke „L.“ d.o.o. kupila tu spornu površinu (od cca 22 m2) već da svoje pravo tužiteljica izvodi iz prava prednika prodavatelja I. V. koji nije bio vlasnik te sporne površine (od cca 22m2).
+
+Sud drugog stupnja nadalje ocjenjuje da je prilikom odlučivanja o tužbenom zahtjevu valjalo cijeniti iskaz svjedoka H. J., ujaka tužiteljice, koji je naveo da je tužiteljica po njegovom nagovoru kupila sporni stan, te da je on osobno svojim očima vidio stan kojeg je kupila njegova nećakinja i to godinu dana prije, a to iz razloga jer ga je on kupio godinu dana prije, ali se nije mogao uknjižiti na predmetnom stanu jer nije imao hrvatsko državljanstvo i da taj stan ne odgovara po etažnom elaboratu stanu ... jer da je kupio stan kojeg koristi tužiteljica, da je uveden u posjed, ali da to nije onaj stan kojeg koristi tuženik. Stoga sud drugog stupnja zaključuje da imajući u vidu iskaz navedenog svjedoka koji je prvotno kupio tzv. „nepostojeći stan“, u istoga uselio i koristio godinu dana prije nego ga je kupila tužiteljica po njegovom nagovoru budući da on nije se mogao uknjižiti na predmetnom stanu jer nije imao hrvatsko državljanstvo, te da je vidio stan prije kupoprodaje, dakle, da je znao u koji stan useljava, istoga koristio i prodao tužiteljici, dakle, da su prethodni vlasnik njezin ujak kao i tužiteljica znali koji stan kupuju te da su stupili u posjed istog, pa bez obzira na činjenicu da je tužiteljica u zemljišnoj knjizi upisana kao vlasnica stana oznake ... površine 21,50 m2, da je u trenutku kupoprodaje znala kao i njezin ujak da se ne radi o tom stanu, odnosno da nije kupila stan oznake ... već neki drugi stan, tzv. „nepostojeći stan“. Kako dakle, tužiteljica nije dokazala identitet stvari, stana čiju predaju traži u posjed od tuženika, odnosno da je stan kojeg u posjedu drži tuženik, upravo onaj stan na kojem je tužiteljica u zemljišnim knjigama upisana kao vlasnica, to sud drugog stupnja preinačava prvostupanjsku presudu i odbija tužbeni zahtjev.
+
+Neosnovano tužiteljica ukazuje da je u postupku pred drugostupanjskim sudom ostvaren revizijski razlog pogrešne primjene materijalnog prava koji postoji kad sud nije primijenio odredbu materijalnog prava koju je trebao primijeniti ili kad takvu odredbu nije pravilno primijenio (čl. 356. ZPP).
+
+Prema odredbi čl. 161. st. 1. Zakona o vlasništvu i drugim stvarnim pravima („Narodne novine“ broj 91/96, 68/98, 137/99, 22/00, 73/00, 114/01, 79/06, 141/06, 146/08, 153/09, 90/10 i 143/12 - dalje: ZV) vlasnik ima pravo zahtijevati od osobe koja posjeduje njegovu stvar da mu ona preda svoj posjed te stvari, dok je odredbom čl. 162. st. 1. ZV-a propisano da bi u postupku pred sudom ili drugim nadležnim tijelom ostvario svoje pravo da od osobe koja posjeduje njegovu stvar zahtijeva da mu ona preda svoj posjed te stvari, vlasnik mora dokazati da je stvar koju zahtijeva njegovo vlasništvo i da se nalazi u tuženikovu posjedu s time da vlasnik mora stvar koju zahtijeva opisati po njezinim osobinama koje se razlikuju od istovrsnih stvari, pa ne može zahtijevati stvari kao što su gotov novac pomiješan s drugim gotovim novcem, vrijednosne papire na donositelja pomiješane s istovrsnima, ako ne postoje okolnosti iz kojih tužitelj ipak može dokazati svoje pravo vlasništva i iz kojih je tuženik morao znati da tu stvar ne može prisvojiti (čl. 162. st. 2. ZV-a). Nadalje, odredbama čl. 161. st. 3. i čl. 163. ZV-a uređeni su prigovori kojima se tuženik može suprotstaviti zahtjevu vlasnika na predaju nekretnine, a koji prigovori negiraju ili ukidaju, odnosno zaustavljaju takav zahtjev.
+
+Tužiteljica u ovom postupku u odnosu na dio zahtjeva (predaju u posjed stana u površini od 21,50 m2 oznaka ...) traži vlasničkopravnu zaštitu reivindikacijskim zahtjevom u smislu odredbe čl. 161. st. 1. ZV-a, dok u odnosu na dio zahtjeva (predaje u posjed spornog stana u površini preko 21,50 m2 do 32,30 m2) traži zaštitu prava vlasništva vlasničkom tužbom predmnijevanog vlasnika (čl. 166. ZV-a).
+
+Dakle, kod reivindikacijske tužbe tužitelj mora dokazati svoje vlasništvo i tuženikov posjed stvari (čl. 162. st. 1. ZV), dok kod publicijanske tužbe (tužbe pretpostavljenog vlasnika- dakle, tužitelj još nema pravo vlasništva) tužitelj mora dokazati umjesto svoga prava vlasništva svoje jače pravo na posjed, dakle tužiteljev posjed mora biti zakonit, istinit i pošten (kvalificiran) što znači da mora imati i valjanu osnovu stjecanja i zakonit način stjecanja, a da iz opravdanih razloga nije znao, a nije mogao ni znati da nije postao vlasnik.
+
+U konkretnom slučaju tužiteljica je obzirom na tvrdnju da joj je kao vlasnici uskraćena ovlast posjedovati utuženu nekretninu (u površini od 21,50 m2 u kojoj je u zemljišnim knjigama upisana kao vlasnica stana ...), trebala dokazati ono na čemu temelji tužbeni zahtjev - da na toj nekretnini ima pravo vlasništva koje ju ovlašćuje na zahtijevani posjed, da se ta nekretnina nalazi u tuženikovu posjedu, a trebala je dokazati i identitet stvari čiju predaju traži u posjed od tuženika, dok je u odnosu na razliku između površine stana od 21,50 m2 do 32,30 m2 (koji predstavlja potkrovlje zgrade) trebala dokazati pravni temelj i istinit način svog stjecanja stvari (predmnijevano vlasništvo), odnosno da tuženik tu stvar posjeduje bez pravnog temelja ili na slabijem pravnom temelju.
+
+Kako tužiteljica nije dokazala jednu od osnovnih pretpostavki koja mora biti ispunjena kako bi mogla ostvariti vlasničkopravnu zaštitu za povrat stvari, a to je identitet stvari čiju predaju traži u posjed obzirom na tuženikov prigovor da stan čiju predaju u posjed traži od tuženika nije stan na kojem je u zemljišnim knjigama upisana kao vlasnica, dakle, nije dokazala objektivni identitet stvari, to je pravilno drugostupanjski sud ocijenio, a koju ocjenu prihvaća i ovaj sud da tužiteljica ne može ostvariti vlasničkopravnu zaštitu za predajom u posjed stvari od tuženika stana u površini od 21,50 m2 (pravu vlasničku tužbu), obzirom da nije riječ o stanu u čijem se posjedu nalazi tuženik, dok u odnosu na zahtjev za predaju razlike u površini od 21,50 m2 (stana) do 32,30 m2 (potkrovlja) tužiteljica nije dokazala da bi u trenutku prodaje spornog stana kupila i dodatnu krovnu površinu, obzirom da prodavatelj I. V. prema Ugovoru o kupoprodaji od 21. travnja 2010. nije bio vlasnik te krovne površine zbog čega nije mogao na tužiteljicu sklapanjem Ugovora o kupoprodaji prenijeti više prava nego što ga je sam imao. Iz navedenih razloga, i u tom dijelu ovaj sud prihvaća stav suda drugog stupnja da tužiteljica u odnosu na spornu površinu (potkrovlja) nije dokazala predmnijevano vlasništvo odnosno da ima valjanu osnovu stjecanja i zakonit način stjecanja, a da je tuženikov posjed bez pravnog temelja ili na slabijem pravnom temelju od tužiteljičinog posjeda.
+
+Stoga je pravilno drugostupanjski sud primijenio materijalno pravo kada je preinačio prvostupanjsku presudu i odbio zahtjev tužiteljice te se suprotna izlaganja u reviziji ne mogu prihvatiti.
+
+Iz navedenih razloga, valjalo je na temelju odredbe čl. 393. ZPP odbiti reviziju tužiteljice kao neosnovanu i odlučiti kao u izreci presude.
+
+Zagreb, 11. prosinca 2019.
+
+Predsjednica vijeća:
+
+Davorka Lukanović-Ivanišević, v.r.
