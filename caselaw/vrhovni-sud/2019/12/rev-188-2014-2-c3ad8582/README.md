@@ -1,0 +1,12 @@
+# Rev-188/2014-2, Vrhovni sud Republike Hrvatske, 17.12.2019.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c3ad8582-5ea9-4df2-a1dd-1dcb21d911ef
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2019-12-17
+- Publication date on source: 2021-01-04
+- ECLI: ECLI:HR:VSRH:2019:4501
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
