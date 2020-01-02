@@ -1,0 +1,12 @@
+# Revt-95/2016-4, Vrhovni sud Republike Hrvatske, 2.1.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=95db8cee-303b-46a9-a314-82e47076372c
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2020-01-02
+- Publication date on source: 2020-02-21
+- ECLI: ECLI:HR:VSRH:2020:74
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revt upisnik (revizija iz trgovačkog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
