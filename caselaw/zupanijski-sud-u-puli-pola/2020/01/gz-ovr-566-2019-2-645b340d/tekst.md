@@ -1,0 +1,49 @@
+REPUBLIKA HRVATSKA
+
+Županijski sud u Puli – Pola
+
+Kranjčevićeva 8, 52100 Pula – Pola
+
+Poslovni broj: Gž Ovr-566/2019-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Županijski sud u Puli-Pola, po sucu toga suda Kristini Pavičić-Sirotić, kao sucu pojedincu, u ovršnom predmetu ovrhovoditeljice K. M.-G. iz Z., ..., zastupane po punomoćnici L. R.-F., odvjetnici iz Z., protiv ovršenice Z. R. iz K., ..., OIB: ..., radi ovrhe odlučujući o žalbi ovrhovoditeljice protiv rješenja Općinskog suda u Novom Zagrebu, poslovni broj Ovr-996/2019-4 od 15. studenoga 2019., dana 14. siječnja 2020.
+
+r i j e š i o j e
+
+Odbija se kao neosnovana žalba ovrhovoditeljice te se potvrđuje rješenje Općinskog suda u Novom Zagrebu, poslovni broj Ovr-996/2019-4 od 15. studenoga 2019.
+
+Obrazloženje
+
+Pobijanim rješenjem o ovrsi prvostupanjskog suda odbačen je prijedlog za ovrhu ovrhovoditelja na novčanim sredstvima po računima ovršenika, podnesen Općinskom sudu u Novom Zagrebu, Stalna služba u Zaprešiću, od dana 7. kolovoza 2019. kao nedopušten. Pravovremenom i dopuštenom žalbom navedeno rješenje pobija ovrhovoditeljica zbog bitne povrede odredbi parničnoga postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava. Ističe da iz obrazloženja pobijane odluke slijedi da je razlog odbacivanja prijedloga za ovrhu nepostupanje ovrhovoditeljice po zaključku suda od 18. rujna 2019. kojim je pozvana na dostavu dokaza prema čl. 211. u vezi sa čl. 209. st. 8 OZ o nemogućnosti provedbe ovrhe naplate predmetnog potraživanja putem Fine. Činjenično stanje da je pogrešno utvrđeno, budući da se punomoćnica ovrhovoditeljice sukladno zaključku suda od 18. rujna 2019. javila telefonom sudu, a potom i podneskom od 3. listopada zaprimljenom kod suda dana 7. listopada 2019., a kojim je obavijestila sud da je podnijela zahtjev izravne naplate Financijskoj agenciji te je zamolila produljenje roka za dostavu izvornika potvrde (molba je izražena pogotovo obzirom na rok apsolutne zastare). U usmenom razgovoru telefonom sud je obaviješten da ovršenica odbija podmiriti predmetno potraživanje na sve načine, nema imovine u vlasništvu, a od prihoda jedino mirovinu. Predmetnom postupku prethodio je ovršni prijedlog protiv ovršenice na njezinoj mirovini, koji je odbačen rješenjem Ovr-1970/2017 od 13. rujna 2017. uz obrazloženje da se rješenjem o ovrsi određuje ovrha nad ovršenikom kojem se ne isplaćuje mirovina (plaća) na račun kod banke. Potvrdom Zavoda od 30. listopada 2017. navedeno je da ovršenica prima mirovinu na račun otvoren u banci, slijedom čega je podnesen ovršni prijedlog u ovom predmetu na svim njezinim novčanim sredstvima. Financijska agencija je ovrhovoditeljici vratila predmetnu ovršnu ispravu (osnovu za plaćanje) kao obavijest Klasa: 120-11/19-02/53, Ur.br. 08-2603- 19-JJ od 16. listopada 2019. o vraćanju zbog nemogućnosti provedbe zbog otvorenog stečaja potrošača nad ovršenicom. Ovrhovoditeljica je tu obavijest primila početkom studenog 2019. i istu dostavlja punomoćnici po primitku pobijanog rješenja iz kojeg razloga ista nije bila odmah proslijeđena sudu. Poziva se na odredbu čl. 37. OZ kojim je propisana stvarna nadležnost općinskih sudova za određivanje ovrhe i na novčanoj tražbini ovršenika po računu, osim kada je to posebnim propisom povjereno drugom tijelu. Ukazuje i na odredbu čl. 10. Zakona o izmjenama i dopunama Zakona o provedbi ovrhe na novčanim sredstvima („Narodne Novine“ br. 112/2012) propisana je primjena tog zakona na ovršne odluke i nagodbe domaćeg suda koje glase na ispunjenje novčane obveze koje su postale ovršne nakon 15. listopada 2012. Budući da u konkretnom slučaju predmetna ovršna isprava datira od 2009. predmetni ovršni prijedlog je podnesen sudu, a tek na traženje suda da se ipak prijedlog podnese i direktno Fini. Ovrhovoditeljica da je postupila po tome te zamolila da sud zastane s postupanjem do obavijesti Fine, što je sud obećao učiniti.
+
+Predlaže se pobijano rješenje ukinuti i predmet vratiti prvostupanjskom sudu na ponovni postupak.
+
+Žalba ovrhovoditeljice nije osnovana.
+
+Iz stanja predmeta koji je ovome sudu dostavljen na nadležno postupanje proizilazi da je predmetni ovršni postupak pokrenut po prijedlogu ovrhovoditeljice a radi naplate njene novčane tražbine koju ima prema ovršenici a koja proizilazi iz ovršne isprave - pravomoćne presude Općinskog suda u Zaprešiću poslovni broj P-1045/2009. od 27. listopada 2009. kojom je naloženo ovdje ovršenici nadoknaditi tužitelju V. M.-G. novčani iznos od ukupno 35.858,50 kn sa pripadajućom kamatom, da je temeljem rješenja o nasljeđivanju javnog bilježnika I. A. poslovni broj O-536/15 ovdje ovrhovoditeljici K. M.-G., kao nasljednici pok. V. M.-G. pripalo pravo potraživanja temeljem prethodno opisane presude, da je ovrhovoditeljica predlaže određivanje ovrhe na novčanim sredstvima po računima ovršenice, da je sud prvoga stupnja postupajući po prijedlogu ovrhovoditeljice zaključkom poslovni broj Ovr-996/19-2 od 18. rujna 2019. pozvao istu da dostavi potvrdu Financijske agencije o nemogućnosti izravne naplate temeljem pravomoćne presude Općinskog suda u Zaprešiću poslovni broj P-1045/2009. od 27. listopada 2009. u smislu čl. 211. Ovršnog zakona („Narodne novine“ broj 112/12, 25/13, 93/14, 55/16, 73/17 - dalje: OZ) u svezi čl. 209. st. 8. OZ, da je podneskom od dana 7. listopada 2019. ovrhovoditeljica obavijestila sud da je podnijela zahtjev za izravnu naplatu Fini ali da sastavljanja istoga podneska nije primila nikakvu obavijest Fine pa da stoga moli produljenje roka za dostavu izvornika obavijesti Fine, da je sud prvoga stupnja predmetnim rješenjem prijedlog ovrhovoditeljice odbacio kao nedopušten uz obrazloženje u osnovnom da u predmetnom slučaju ne postoje uvjeti za određivanje ovrhe na novčanim sredstvima ovršenika, obzirom da je ovrhovoditeljica bila ovlaštena temeljem čl. 209. st. 8. OZ zatražiti od Financijske agencije provedbu ovrhe temeljem predmetne ovršne isprave protiv ovršenika, pri čemu da nije po pozivu suda dostavila potvrdu Financijske agencije o nemogućnosti provedbe naplate preko Financijske agencije.
+
+Ispitujući pobijano rješenje u granicama žalbenih navoda ovrhovoditeljice, a pazeći pri tome - dodatno po službenoj dužnosti na bitne povrede odredbi ovršnog postupka i na pravilnu primjenu materijalnog (čl. 365. uvezi odredbe čl. 381. ZPP, a sve u vezi odredbe čl. 21. st. 1. i čl. 50. st. 5. OZ), ocjena je ovog drugostupanjskog suda da je pobijano rješenje pravilno i zakonito. Osim toga, prvostupanjski sud nije počinio bitne povrede odredaba ovršnog postupka na koje ovaj drugostupanjski sud pazi po službenoj dužnosti na temelju navedenih zakonskih odredbi, pa ovaj drugostupanjski sud ocjenjuje da u ovom postupku nije ostvaren zakonski žalbeni razlog bitnih povreda odredaba ovršnog postupka. Niti materijalno pravo nije pogrešno primijenjeno.
+
+Naime, ovrhovoditeljica u predmetnom slučaju zahtjeva sudsku ovrhu na novčanim sredstvima na računu ovršenika temeljeći svoj prijedlog na postojanju pravomoćne i ovršne isprave i to presude Općinskog suda u Zaprešiću poslovni broj P-1045/2009. od 27. listopada 2009. - koju tražbinu je naslijedila temeljem rješenja o nasljeđivanju poslovni broj O-536/15 od 10. lipnja 2015., dakle isprave koja je stekla svojstvo ovršnosti prije 15. listopada 2012.
+
+Međutim, dana 4. kolovoza 2018. stupio je na snagu Zakon o provedbi ovrhe na novčanim sredstvima ("Narodne novine" broj 68/18), kojim je usklađen pojam osnove za plaćanje s pojmom isprave podobne za pokretanje postupka izravne naplate iz Ovršnog zakona, pa tako osnovu za plaćanje sada predstavlja ovršna odluka domaćeg suda ili upravnog tijela koja ima potvrdu ovršnosti, ovršna nagodba sklopljena pred domaćim sudom ili upravnim tijelom, ovršna nagodba postignuta u postupku mirnog rješenja spora na temelju članka 186.a Zakona o parničnom postupku, zadužnica i bjanko-zadužnica, nalog za plaćanje Hrvatske radiotelevizije s potvrdom o ovršnosti, europski ovršni naslov i europski platni nalog, a koji glase na ispunjenje određene novčane tražbine, obračun poslodavca o neisplati dospjelog iznosa plaće, naknade plaće ili otpremnine, rješenje o ovrsi i rješenje o osiguranju nalog Ministarstva financija za naplatu po aktiviranom državnom jamstvu, nalog za pljenidbu u postupku prisilnog izvršenja pravomoćno izrečene novčane kazne u kaznenom i prekršajnom postupku.
+
+Stupanjem na snagu toga Zakona prestao je važiti Zakon o provedbi ovrhe na novčanim sredstvima „Narodne novine“ broj 91/10 i 112/12, odnosno prestala su ograničenja iz čl. 10. istoga Zakona na koje ukazuje ovrhovoditelj.
+
+Stoga suprotno žalbenim navodima ovrhovoditeljice u predmetnom slučaju ne dolazi do primjene odredba čl. 10. Zakona o izmjenama i dopunama Zakona o provedbi ovrhe na novčanim sredstvima („Narodne novine“ broj 112/12), pa je sud prvoga stupnja pravilno postupio kada je pozivom na odredbu čl. 209. st.1. u vezi s čl. 211. OZ prijedlog ovrhovoditelja odbacio kao nedopušten, obzirom ovrhovoditeljica uz svoj prijedlog a niti u naknadno ostavljenom roku, nije dostavila dokaz o nemogućnosti provedbe postupka izravne naplate pred Agencijom.
+
+Činjenica da je ovrhovoditeljica zatražila produljenje roka za dostavom dokaza da je pokrenula postupak izravne naplate kod Fine, ne utječe na zakonitost predmetnog rješenja, obzirom ovrhovoditeljica uz svoj podnesak kojim je zahtijevala produljenje roka za dostavu nije dostavila nikakav dokaz kojim bi opravdala svoje traženje.
+
+Obzirom na navedeno, kako je prvostupanjski sud na navedeno činjenično stanje, pravilno primijenio materijalno pravo i kako pri tome nije počinio ni one bitne povrede postupka na koje ovaj sud pazi po službenoj dužnosti, valjalo je na temelju odredbe čl. 380. st.
+
+2. ZPP-a u vezi odredbe čl. 21. st.1. OZ, žalbu ovrhovoditelja odbiti kao neosnovanu i odlučiti kao u izreci.
+
+Pula - Pola, 14. siječnja 2020.
+
+S u d a c:
+
+Kristina Pavičić-Sirotić, v.r.
