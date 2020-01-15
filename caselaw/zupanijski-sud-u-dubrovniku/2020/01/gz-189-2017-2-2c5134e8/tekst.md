@@ -1,0 +1,93 @@
+Republika Hrvatska
+
+Županijski sud u Dubrovniku
+
+Dubrovnik
+
+Poslovni broj: 2 Gž-189/2017-2
+
+U I M E R E P U B L I K E H R V AT S K E
+
+R J E Š E NJ E
+
+Županijski sud u Dubrovniku, u vijeću sastavljenom od sudaca Noemi Butorac, kao predsjednice vijeća, Emira Čustovića, kao člana vijeća i suca izvjestitelja, i Srđana Kuzmanića, kao člana vijeća, u pravnoj stvari tužitelja Grada D., OIB: …, protiv tuženika A. R. d.o.o., D., OIB: …, kojeg zastupa punomoćnik M. M., odvjetniku u O. društvu M. & P. d.o.o. u Z., radi predaje u suposjed, odlučujući o žalbi tuženika izjavljenoj protiv presude Općinskog suda u Dubrovniku broj P-503/2014 od 4. siječnja 2017., 15. siječnja 2020.
+
+r i j e š i o j e
+
+Žalba se uvažuje, te se ukida se presuda Općinskog suda u Dubrovniku broj P- 503/2014 od 4. siječnja 2017. i predmet vraća prvostupanjskom sudu na ponovno suđenje.
+
+Obrazloženje
+
+Prvostupanjskom presudom doslovce je suđeno:
+
+"I. Dužan je tuženik u roku od 15 dana od pravomoćnosti presude predati tužitelju u suposjed nekretnine označene kao čest. zem. 1767/1, 2449/1 i 1771/1, z.ul. 1945, sve k.o. D.
+
+II. Dužan je tuženik u roku naknaditi tužitelju troškove parničnog postupka u iznosu od 3.175,04 kuna, sa zateznom kamatom, koja teče od 04. siječnja 2017. godine pa do isplate, po stopi koja se određuje uvećanjem prosječne kamatne stope na stanje kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za 3 postotna poena"
+
+Protiv navedene presude tuženik je izjavio žalbu zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, bitnih povreda odredaba parničnog postupka i pogrešne primjene materijalnog prava, dakle, zbog svih razloga predviđenih člankom 353. stavak 1. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 123/08, 57/11, 148/11-pročišćeni tekst, 25/13, 89/14 i 70/19 - dalje: ZPP) s prijedlogom da se presuda preinači na način da se odbije tužbeni zahtjev tužitelja, ili podredno da se presuda ukine i predmet vrati prvostupanjskom sudu na ponovo suđenje.
+
+Tuženik je dopunio žalbu podneskom zaprimljenim kod prvostupanjskog suda 24. siječnja 2017.
+
+Žalba i dopuna su pravovremene i dopuštene.
+
+Žalba je osnovana.
+
+No, to ne znači da su osnovani i svi žalbeni navodi.
+
+Predmet ovog spora je zahtjev tužitelja za predaju u suposjed nekretnina označenih kao čest. zem. 1767/1, 2449/1 i 1771/1 k.o. D.. Nekretnine se nalaze u D., na predjelu Sv. J., ispod Doma M. predstavljaju bivši park Đ. zem. 1767/1 k.o. D. ima oblik slova "L", prostorno je najveća i zauzima prostor između Doma M. i ispred zgrade tuženika sve do mora, a na južnoj strani završava visokim ogradnim zidom. U naravi predstavlja park u visokom hortikulturnom stupnju uređenosti, terasastog oblika s podzidovima napravljenih od kamenih zidova. Sa zapadne strane ova nekretnina je ograđena visokim kamenim zidom u kojem se na sredini nalaze metalna vrata koja su stalno zaključana. Do tih vrata se nalazi staza koja vodi do obale. Čest. zem. 2449/2 k.o. D. u naravi predstavlja stubište koje vodi od vrha istočne granice čest. zem. 1767/1 k.o. D. obliku slova "L" i proteže se do starih skalina koje vode u uvalu što se nalazi između objekta tuženika i Hotela V. D.. Čest. zem. 1771/1 k.o. D. je uređen travnjak izgrađen s južne i sjeverne strane zida.
+
+Prvostupanjski je sud utvrdio da su stranke suvlasnice predmetnih nekretnina i da ih tuženik drži u isključivom posjedu.
+
+Suvlasnici imaju pravo na suposjed stvari, ali mogu odlučiti da će međusobno podijeliti posjed stvari i/ili izvršavanje svih ili nekih vlasničkih ovlaštenja glede stvari (članak 42. stavak 1. Zakona o vlasništvu i drugim stvarnim pravima - „Narodne novine“, broj 91/96, 68/98, 137/99, 22/00, 73/00, 114/01, 79/06, 141/06, 146/08, 38/09, 153/09, 143/12 i 152/14; u daljnjem tekstu: ZV).
+
+Tuženik je tvrdio da je pregovarao s tužiteljem o mogućnosti razrješenja svih imovinsko-pravnih odnosa na način da tuženik izgradi pristupnu stazu i stubište do kupališta na zemljištu što se nalazi izvan granica bivšeg parka Đ. i najvećim dijelom u vlasništvu tužitelja, te da je na sastanku održanom 28. prosinca 2010. definiran dogovor po kojemu je tuženik trebao izgraditi stubište i stazu do kupališta do početka sezone u kojem slučaju će tuženik zadržati posjed zemljišta, te da se ukupna cijena radova prebije s odgovarajućim dijelom zemljišta unutar bivšeg parka Đ. u suvlasništvu tužitelja i Republike Hrvatske.
+
+Tuženik je, dakle, tvrdio da ima pravo na isključivi posjed na osnovi dogovora s tužiteljem. Pored toga tuženik se protivio tužbenom zahtjevu iznoseći prigovor retencije. Naime, tuženik ističe da ima dospjelu tražbinu prema tužitelju s osnova izgradnje stubišta i staze do mora, pa, kao vjerovnik koji drži u posjedu nekretnine u tužiteljevom suvlasništvu, smatra da ih nije dužan predati dok mu tužitelj ne podmiri tražbinu.
+
+Na osnovi provedenih dokaza (iskaza svjedoka, stranaka i pregledom isprava) prvostupanjski sud je zaključio da su stranke postigle dogovor po kojemu je tužitelj dopustio tuženiku poduzimanje radova na uređenju parka Đ. i pristupnog stubišta do obale uz park,kako je to određeno potvrdom glavnog projekta Upravnog odjela za izdavanje i provedbu dokumenata prostornog uređenja i gradnje Grada D. od 5. svibnja 2011. broj Klasa: 361.03/11.02/05 i ništa iznad toga, s tim da je dogovor postignut na prijedlog tuženika uz obećanje da će sve radove izvesti o svom trošku, a što, po mišljenju suda proizlazi iz dopisa tuženika od 10. veljače 2019. (stranica 88. spisa). Nakon toga tužitelj je dao potrebne suglasnosti na temelju kojih je izdata potvrda glavnog projekta. Sud smatra da nije postignut dogovor o načinu korištenja parka, a niti je bilo odobreno zatvaranje ulaza u park, kao ni zaključavanje postojećeg zapadnog i istočnog ulaza u park. Potvrđuje da su stranke pregovarale o diobi nekretnina, a tuženik je, po mišljenju prvostupanjskog suda, diobom želio postati isključivi vlasnik nekretnina koje su predmet spora i na taj način koristiti nekretnine u turističke svrhe, a uređenje parka bio je način da dođe u povoljniju situaciju za ostvarenje cilja. Ocjenjuje da je ponašanje tuženika nesavjesno jer je najprije oduzeo posjed tužitelju radi izvođenja radove, a potom je zazidao ulaz iz ulice V. B. i zaključao sve prilaze parku. Ističe da stranke nisu mogle postići sporazum o diobi, jer jedinice lokalne samouprave ne mogu raspolagati nekretninama u svom vlasništvu bez javnog natječaja uz naknadu tržišne cijene, pa bi sporazum bio protivan odredbi članka 391. stavak 1. i 5. Zakona o vlasništvu i drugim stvarnim pravima („Narodne novine“, broj 91/96, 68/98, 137/99, 22/00, 73/00, 114/01, 79/06, 141/06, 146/08, 38/09, 153/09, 143/12 i 152/14 – u daljnjem tekstu: ZV) bio ništetan. Kod donošenja odluke prvostupanjski je otklonio tvrdnju tuženika da je, kao većinski suvlasnik, imao ovlaštenje odlučiti da stvar drži u isključivom posjedu. Tumačeći odredbu članka 42. stavak 1. ZV-a kojom je propisano da svim suvlasnicima pripada pravo na suposjed, ali da oni mogu odlučiti hoće li međusobno podijeliti posjed i/ili izvršavanje svih ili nekih suvlasničkih ovlasti glede stvari, sud drži da je to mogućnost za suvlasnika, ali da to oni ne moraju uradit niti im se to uređenje može nametnuti, te t
+
+ek kad se svi suvlasnici suglase da žele urediti način korištenja stvari, tada većinski suvlasnik može temeljem članka 41. stavak 2. ZV-a o tome odlučivati, s tim da se svakom suvlasnik treba omogućiti korištenje stvari.
+
+Prvostupanjski sud je otklonio tuženik prigovor prava retencije, jer je utvrdio da tuženikova tražbina nije dospjela, jer se o njoj odlučuje u posebnoj parnici i sporno je postojanje tražbine u toj parnici, jer je tužitelj izgubio posjed na predmetnoj nekretnini protiv svoje volje i jer bi tuženik ostao u suposjedu nekretnine i njegova pravna pozicija glede ubudućeg namirenja tražbine se ne mijenja bio on u posjedu ili suposjedu nekretnine.
+
+Što se tiče budućeg korištenja nekretnine prvostupanjski sud navodi da tužitelj ne može bez suglasnosti svih suvlasnika omogućiti pristup nekretnini građanima.
+
+Ovaj sud, kao i prvostupanjski, smatra da tuženik nema pravo zadržanja, ali ne iz svih razloga koje naveo u obrazloženju presude. Okolnost da se o tuženikovoj tražbini odlučuje u drugom parničnom postupku ne znači da tražbina nije dospjela. Ako postoji tražbina ona može, i u pravilu dospijeva prije samog čina utuženja. Za sada se ne može prihvatiti činjenični zaključak prvostupanjskog suda da je tužitelj izgubio posjed predmetnih nekretnina protiv svoje volje, jer to ne proizlazi iz raspravne građe.
+
+Međutim, prvostupanjski sud je pravilno primijetio da se pravni položaj tuženika, kao suvlasnika nekretnine, neće u bitnom izmijeniti ako ostane u suposjedu nekretnine umjesto isključivo u posjedu, a sve vezano za njegovu tražbinu zbog koje ističe prigovor prava zadržanja, te je zbog tog razloga utemeljeno otklonio prigovor retencije.
+
+Donošenje odluke o izvršavanju posjeda i vlasničkih ovlasti je posao redovite uprave o kojoj suvlasnici odlučuju većinom glasova s tim da se veličina računa po suvlasničkim dijelovima, a ne po broju suvlasnika. Prvostupanjski sud pogrešno tumači odredbu članka 42. ZV-a kada smatra da je potrebna suglasnost svih suvlasnika za donošenje odluke o uređenju načinu korištenja stvari, a tek kad se odluči koristiti ovlaštenje iz članka 42. ZV-a onda suvlasnici većinom glasova odlučuju o samom načinu korištenja. Iz navedenog slijedi da prvostupanjski sud smatra da u tom procesu postoje poslovi koji spadaju u izvanrednu upravu (donošenje odluke da će se podijeliti način korištenja) i redovitu upravu (odlučivanje o tome koji dio nekretnine će koristiti pojedini suvlasnici), a to je pogrešno. Ovdje se radi o poslu koji spada u redovito upravljanje stvari (članak 42. stavak 2. ZV-a). Međutim, ovaj sud smatra da se odlukom o izvršavanju posjeda i vlasničke ovlasti ne može isključiti suvlasnik iz suposjeda. Iz navedenog slijedi da tuženik ne može imati isključivi posjed nekretnine na osnovi odredbe članka 42. ZV-a.
+
+Iz raspravne građe proizlazi da su stranke vodile pregovore o razrješenju ukupnih imovinsko-pravnih odnosa glede predmetnih nekretnina. Prvostupanjski sud polazi od te činjenice, ali utvrđuje da nije postignut sporazum, da pregovori ne obvezuju, te da su stranke postigle sporazum po kojem je tužitelj dopustio tuženiku poduzimanje radova na uređenju bivšeg parka Đ. i pristupnog stubišta do obale uz park kako je to određeno potvrdom glavnog projekta i ništa izvan toga.
+
+Ovdje valja navesti da je tuženik u dva navrata izvodio radove u bivšem parku Đ. odnosno na stubištu uz park Đ.. Prvi put su izvođeni radovi na sanaciji oštećenih podzidova, hortikulturnom uređenju i sprječavanju daljnje štete na nekretninama, a koji su izvedeni na osnovi dopisa tuženika od 10. veljače 2010. kojim je izjavio da neće tražiti posebnu naknadu od Grada D. kao uknjiženog suvlasnika na ime sredstva utrošenih za nužno održavanje i saniranje podzidova radi sprječavanja štete u bivšem parku Đ. i zaključka tužitelja od 16. veljače 2010. kojim je dana suglasnost tuženiku da poduzme potrebite radnje na sanaciji oštećenih podzidova, hortikulturnom uređenju i sprječavanju daljnje štete. Tuženik je izveo navedene radove što proizlazi iz njegovog dopisa od 7. prosinca 2009. Drugi put tuženik je izvodio radove tijekom 2011., koji su završeni u pretežitom dijelu do 29. travnja 2011., a radilo se o izgradnji prilaznog stubišta kupalištu ispod ex parka Đ., a koji radovi su se izvodili na zemljištu u vlasništvu tužitelja. Za izvođenje tih radova bila je potrebna suradnja i suglasnost tužitelja, a oni su se počeli izvoditi nakon što su održana dva sastanka između stranaka. Na sastanku održanom 28. prosinca 2010. prisustvovali su gradonačelnik Grada D. A. V., punomoćnik tuženika M. M., zaposlenica tuženika M. D. i prokurist tuženika B. T., a na sastanku koji je održan početkom prosinca su pored gradonačelnika i prokuriste tuženika sudjelovali zamjenik gradonačelnika Š. i F. B.. Tuženik tvrdi da je na sastanku od 28. prosinca 2010. definiran dogovor po kojem je on trebao izgraditi prilazno stubište i stazu do kupalište do početka sezone (svibanj 2011.) i na osnovi toga zadržati u isključivom posjedu to zemljište, da prilazno stubište i staza ostane u vlasništvu Grada D., s time da se ukupna cijena radova prebije s odgovarajućim dijelom predmetnog zemljišta unutar ex parka Đ. u suvlasništvu tužitelja odnosno eventualno suvlasništvo Republike Hrvatske.
+
+Nije sporno među strankama da je u tijeku parnični postupak u kojem tuženik traži plaćanje naknade vrijednosti radova na prilaznom stubištu i stazi do kupališta, a radi se o zahtjevu koji premašuje svotu od milijun kuna.
+
+Zaključak prvostupanjskog suda da su se stranke suglasile o tome da tuženik izvede radove na sanaciji potpornih zidova u okviru ex parka Đ., horitkulturnom uređenju i sprječavanju štete, te da osim toga nije postignut nikakav dogovor, se, za sada, ne može prihvatiti kao pravilnom.
+
+Naime, izostala je ocjena svih provedenih dokaza od strane prvostupanjskog suda kod zaključivanja o postojanju navodnog sporazuma o diobi suvlasništva, odnosno o postojanju dogovora po kojemu je tuženik imao pravo na isključivi posjed ex parka Đ. Prvostupanjski sud ne analizira iskaze svjedoka u kojima svjedoče o rezultatima sa sastanka od 28. prosinca 2010., ne uspoređuje stavove stranaka i iskaze svjedoka, niti dovodi u vezu tvrdnje stranaka i isprave koje se nalaze u spisu. S tim u vezi valja navesti da punomoćnik tuženika u dopisu od 20. prosinca 2010. upućenom tužitelju navodi da je na inicijativu gradonačelnika V., uz sudjelovanje dogradonačelnika Š. i prokurista A. razvoj T. održan sastanak nakon kojeg je tuženik ishodio rješenje tj. prethodno odobrenje Ministarstva kulture, Uprave za zaštitu kulturne baštine, Konzervatorski odjel u D., za radove izgradnje prilaznog stubišta kupalištu, te predlaže da se ti radovi izvedu o trošku A. razvoja s tim da se ukupna cijena prebije s odgovarajućim suvlasničkim dijelom predmetnog zemljišta ex parka Đ. u suvlasništvu Grada D., da je nakon sastanka od 28. prosinca 2010. tuženik prijavio početak radova na izgradnji prilaznog stubišta kupalištu ispod ex parka Đ. te dostavio tužitelju zapisnik o utvrđivanju tržišne vrijednosti nekretnine i zamolio za hitan dogovor za zaključenje odgovarajućeg sporazuma o čemu je postignuta načelna suglasnost. Nameće se pitanje zašto tužitelj nije reagirao nakon zaprimanja dopisa s ovakvim sadržajem, i nakon održanog sastanka od 28. prosinca 2010., te zašto je dopustio izgradnju stubišta i staze do mora iako je znao za jasne namjere tuženika.
+
+Dopisom od 8. veljače 2011. Upravni odbor za gospodarenje nekretninama Grada D. je Središnjem Državnom uredu za upravljanje državnom imovinom izrazio zainteresiranost za rješavanje imovinsko-pravnih odnosa na predmetnim nekretninama na način da Grad D. ustupi tuženiku svoje suvlasničke dijelove, dok će Društvo o svom trošku izvršiti sanaciju i uređenje pristupnog puta istoimenom kupalištu koje se nalazi u području pored povijesnog parka Đ. te ga nakon provedene parcelacije ustupi u vlasništvu Gradu D.. Konačno, i činjenica da su izvršena znatna financijska ulaganja od strane tuženika u izgradnju prilazne staze i stubišta do kupališta dovodi u pitanje zaključak prvostupanjskog suda da stranke nisu postigle nikakav sporazum izuzev onog po kojem je tuženik izveo radove na popravci zidova u ex parku Đ. Iz raspravne građe proizlazi da je tužitelj poduzimao aktivne radnje da bi se izgradila staza i stubište do kupališta, a u situaciji kada je za izvođenje prethodnih radova na uređenju parka inzistirao na donošenju zaključka u kojem će se navesti da neće financirati izgradnju tih radova, a sada je to izostalo, postavlja se logično pitanje zašto je Grad aktivno sudjelovao u gradnji na njegovom zemljištu, a nije uvjetovao da se radovi izvode na račun tuženika.
+
+Protivno shvaćanju žalitelja ovaj sud nalazi da prvostupanjski sud nije počinio bitnu povredu odredaba parničnog postupka prekoračenjem tužbenog zahtjeva. Naime, činjenična osnova tužbe u ovom predmetu je i zahtjev tužitelja kao suvlasnika da mu se preda u posjed nekretnina. U tužbi se navodi: "Dakle, tužitelju je kao suvlasniku onemogućeno korištenje predmetnih nekretnina odnosno onemogućen je (su)posjed istih". Slijedom toga tužitelj postavlja tužbeni zahtjev za predaju u suposjed. Iz navedenih činjenica, po stajalištu ovog suda, proizlazi da se tužbeni zahtjev temelji i na činjenici da je tužitelj suvlasnik predmetne nekretnine, da je tuženik drži u svom isključivom posjedu, i da tužitelj kao suvlasnik ima pravo na suposjed. Istina, da je u historijatu tužbe navedeno i to da tuženik odbija otvoriti predmetni park za javnost i na taj ga način učiniti dostupnim svim građanima i posjetiteljima, ali kako je već navedeno pored ovog navoda činjeničnu osnovu tužbe sačinjava i tvrdnja tužitelja da je kao suvlasnik ima pravo na suposjed, a prvostupanjska presuda se temelji upravo na ovim činjenicama.
+
+I konačno valja navesti i to da je izrekom presude naloženo tuženiku predati tužitelju u suposjed nekretnine oznake čest. zem. 1767/1, 2449/1 i 1771/1, a radi se o uobičajenoj izreci u parnicama radi predaje u suposjed i kod takve izreke samo tužitelj ima pravo ući u posjed nekretnina. Na temelju ovakve odluke tužitelj ne može omogućiti općem građanstvu da uđe u posjed predmetnih nekretnina, tj da koristi predmetne nekretnine kao park, jer se ne radi o općem dobru.
+
+Prema tome, iz svega iznesenog proizlazi da je tijekom prvostupanjskog postupka počinjena bitna povreda odredaba parničnog postupka iz članak 354. stavak 1. u vezi sa člankom 8. ZPP-a jer prvostupanjski sud nije pravilno ocijenio provedene dokaze, a zbog toga i činjenično stanje nije pravilno utvrđeno, pa je stoga temeljem odredbe članka 369. stavak 1.
+
+ZPP-a riješeno kao u izreci.
+
+Ocjenjuje se potrebnim, a imajući u vidu izneseno pravo shvaćanje u ovoj odluci i radi racionalnijeg ponašanja parničnih strana, ukazati da bi bilo svrsishodno pokrenuti postupak mirenja. Ovo prvenstveno zbog shvaćanja ovog suda da tužitelj kao suvlasnik može zatražiti predaju u suposjed nekretnine, a ne može omogućiti korištenje građanima i turistima, i kada se ima u vidu ponudu tuženika za predaju u suposjed nekretnine iznesenu tijekom postupka.
+
+Radi izloženog riješeno je kao u izreci.
+
+Dubrovnik, 15. siječnja 2020.
+
+Predsjednica vijeća:
+
+Noemi Butorac, v.r.
+
+Za točnost otpravka – ovlašteni službenik
+
+Miranda Hodžić
