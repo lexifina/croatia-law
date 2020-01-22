@@ -1,0 +1,11 @@
+# Gž-2384/2019-2, Županijski sud u Rijeci, 22.1.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5328ceb6-8e5e-49a0-b3d4-ead9eedfe6bc
+- Court: Županijski sud u Rijeci
+- Decision date: 2020-01-22
+- Publication date on source: 2020-11-30
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
