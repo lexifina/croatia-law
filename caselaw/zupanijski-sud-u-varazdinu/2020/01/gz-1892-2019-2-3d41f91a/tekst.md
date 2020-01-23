@@ -1,0 +1,49 @@
+REPUBLIKA HRVATSKA
+
+Županijski sud u Varaždinu
+
+Stalna služba u Koprivnici
+
+Koprivnica, Hrvatske državnosti 5
+
+Poslovni broj: Gž-1892/2019-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Županijski sud u Varaždinu – Stalna služba u Koprivnici, kao sud drugog stupnja, u vijeću sastavljenom od sudaca Veljka Kučekovića kao predsjednika vijeća, Damira Ronića kao člana vijeća i suca izvjestitelja i Tatjane Kučić kao članice vijeća, u parničnom predmetu tužitelja-protutuženika HŽ I. d.o.o. Z., OIB: …, M. …, protiv tuženika-protutužitelja I. A., OIB: …, iz Z., T. …, kojeg zastupa punomoćnica S. G., odvjetnica u Z., radi iseljenja i isplate, odlučujući o žalbi tuženika-protutužitelja, protiv presude Općinskog građanskog suda u Zagrebu od 15. listopada 2019. godine broj Ps-199/16-51, u nejavnoj sjednici vijeća održanoj 23. siječnja 2020.,
+
+r i j e š i o j e
+
+Žalba tuženika-protutužitelja u cijelosti se uvažava, a prvostupanjska presuda Općinskog građanskog suda u Zagrebu od 15. listopada 2019. godine broj Ps-199/16-51 se ukida i predmet se vraća na novu glavnu raspravu.
+
+Obrazloženje
+
+Prvostupanjskom presudom naloženo je tuženiku da iseli i preda slobodno od osobi i stvari u posjed tužitelju stan koji se nalazi u Z., na adresi T. c. …, sagrađena na čkbr. 398 k.o. T. i upisana u zk.ul. 24573 k.o. T., a koji stan se sastoji od ulaznog hodnika, kupaonice, dnevnog boravka s kuhinjom i blagovaonom te manje sobe u ukupnoj površini od 60,85 m2 i koji se nalazi u potkrovlju stambene zgrade u Z., T. … lijevo. Istom presudom protutužitelj je odbijen s protutužbenim zahtjevom da mu protutuženik isplati iznos od 181.154,82 kn sa zakonskom zateznom kamatom od 1. siječnja 2005. godine pa do isplate. Također, naloženo je tuženiku da tužitelju naknadi parnični trošak u iznosu od 2.125,00 kn u roku od 15 dana pod prijetnjom ovrhe.
+
+Protiv ove presude u zakonskom roku žali se tuženik-protutužitelj iz svih razloga navedenih u odredbi čl. 353. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07 – Odluka USRH, 84/08, 96/08 – Odluka USRH, 123/08 - ispravak, 57/11, 148/11 – pročišćeni tekst, 25/13, 89/14 – Odluka USRH i 70/19 – dalje u tekstu: ZPP). Predlaže da drugostupanjski sud njegovu žalbu uvaži, pobijanu presudu ukine i predmet vrati na ponovno suđenje.
+
+Odgovor na žalbu nije podnesen.
+
+Žalba tuženika-protutužitelja je osnovana.
+
+Tuženik-protutužitelj u svojoj žalbi iznosi žalbeni razlog bitne povrede odredaba parničnog postupka, no međutim, ne navodi u čemu bi se ta bitna povreda sastojala, tako da je ovaj sud prvostupanjsku presudu u odnosu na taj žalbeni razlog ispitivao samo u odnosu na one bitne povrede parničnog postupka na čije postojanje ovaj sud pazi po službenoj dužnosti temeljem odredbe čl. 365. st. 2. ZPP-a. Ispitujući prvostupanjsku presudu na taj način ovaj sud je utvrdio da prvostupanjski sud tijekom postupka nije počinio niti jednu od takvih bitnih povreda tako da prvostupanjska presuda nije opterećena bitnom povredom.
+
+Međutim, u pravu je tuženik kada smatra da prvostupanjski sud nije pravilno primijenio materijalno pravo kada je usvojio tužbeni zahtjev tužitelja za predaju u posjed predmetnog stana.
+
+Prvostupanjski sud je na temelju izvedenih dokaza utvrdio da se tuženik nalazi u posjedu stana u potkrovlju zgrade u Z., T. u. …, koji stan ima površinu 60,85 m2. Također, sud je utvrdio da je taj stan vlasništvo tužitelja, a da se tuženik u posjedu tog stana nalazi bez pravne osnove. Naime, sud je utvrdio da je tužitelj taj stan dao na korištenje tuženiku i predao ga u posjed 7. kolovoza 1997. godine, ali je nakon toga svojom odlukom iz 1998. godine poništio tu svoju odluku zbog prigovora drugog radnika i na tu odluku tuženik je uložio prigovor, ali je taj prigovor odbijen 8. travnja 1998. godine. Nakon toga tužitelj podnosi ovu tužbu 4. listopada 1999. godine. S obzirom na ove utvrđene činjenice, prvostupanjski sud je zaključio da se tuženik bez valjane pravne osnove nalazi u posjedu predmetnog stana zbog čega je dužan predati taj stan u posjed tužitelju kao vlasniku. Pri tome prvostupanjski sud odbija prigovor tuženika da tužitelj nije dokazao svoju aktivnu legitimaciju jer na temelju dokumentacije koju je tužitelj dostavio u spis proizlazi da je predmetna nekretnina u postupku podjele imovine nekadašnje pravne osobe ŽTP Z. prešla u vlasništvo upravo tužitelja. U odnosu na protutužbeni zahtjev prvostupanjski sud je odbio istog jer je utvrdio da je tuženik nepošteni posjednik s obzirom da je još 1998. godine primio odluku kojom je poništena odluka tužitelja o davanju stana na korištenje i tuženik je pozvan da preda posjed tog stana tužitelju. Time je prestala pravna osnova posjedovanja predmetnog stana i sve radove koje je tuženik-protutužitelj izvodio od 2004. godine pa nadalje, nepošteni posjednik nema pravo potraživati, jer se ne radi o nužnim troškovima, tim više što je tim ulaganjima protutužitelj proširio površinu predmetnog stana sa 27 m2 koliko je stan imao površinu u trenutku kada mu je dodijeljen na 60,85 m2. Te radove je protutužitelj obavljao bez dopuštenja tužitelja kao vlasnika zbog čega se ti troškovi ne mogu smatrati nužnim troškovima koje bi vlasnik stana trebao naknaditi tuženiku kao nepoštenom posjedniku. Međutim, ovakvu primjenu materijalnog prava u odnosu na usvajanje tužbenog zahtjeva tužitelja za predaju posjeda predmetne nekretnine ovaj sud ne može prihvatiti, a kako je taj zahtjev u neposrednoj vezi sa protutužbenim zahtjevom valjalo je zbog toga ukinuti i dio prvostupanjske presude u odnosu na protutužbeni zahtjev.
+
+Pravilno je prvostupanjski sud utvrdio da se tuženik u posjedu predmetne nekretnine nalazi bez valjane pravne osnove iz razloga što je odluka tužitelja kojim je predmetni stan dodijeljen tuženiku poništena po prigovoru drugog radnika i protiv koje odluke je tuženik uložio prigovor, ali je isti odbijen. Također, tim odlukama naloženo je tuženiku da preda tužitelju u posjed predmetni stan zbog čega i po ocjeni ovoga suda tuženik nema pravnu osnovu za posjedovanje predmetnog stana. Međutim, unatoč tome, prvostupanjski sud je pogrešno primijenio materijalno pravo kada je naložio iseljenje tuženika iz predmetnog stana iz razloga što je tuženik u svom podnesku od 7. listopada 2016. godine (list 143 i 144) iznio činjenice da u tom stanu živi punih 19 godina sa svojom obitelji i to suprugom i kćerkom starom 11 godina, da je bio djelatnik tužitelja i njegovog prednika od 1984. godine do 2008. godine, a da niti on, a niti njegova supruga nemaju nikakvu imovinu u Republici Hrvatskoj ili u inozemstvu. Iako nije izrijekom stavio takav prigovor, iz ovih činjeničnih navoda može se zaključiti da je tuženik istaknuo prigovor prava na dom iz čl. 8. Konvencije za zaštitu ljudskih prava i temeljnih sloboda (u daljnjem tekstu: Konvencija). Tim člankom Konvencije propisano je da svatko ima pravo na poštovanje privatnog i obiteljskog života doma i dopisivanja, a javna vlast se neće miješati u ostvarivanje tog prava osim u skladu sa zakonom i ako je u demokratskom društvu nužno radi interesa državne sigurnosti, javnog reda i mira ili gospodarske dobrobiti zemlje, te radi sprečavanja nereda ili zločina, radi zaštite zdravlja ili morala ili radi zaštite prava i sloboda drugih. Prema stavu koji je zauzet na Sastanku predsjednika građanskih odjela županijskih sudova i Građanskog odjela Vrhovnog suda Republike Hrvatske održanog 27. studenog 2019., u parnicama radi iseljenja iz prostora koji se koristi za stanovanje sud pazi po službenoj dužnosti na prigovor poštivanja prava na dom u okviru iznesenih činjenica i predloženih dokaza u postupku. Kako je tuženik iznio činjenice koje po svom sadržaju predstavljaju isticanje prigovora prava na dom prvostupanjski sud je u tom slučaju morao provesti test razmjernosti radi utvrđenja da li je miješanje u njegovo pravo na dom utemeljeno na zakonu, da li je usmjereno na postizanje legitimnog cilja i da li je to miješanje nužno u demokratskom društvu, s time da treba utvrditi i da li predmetni stan u skladu sa odredbom čl. 8. Konvencije i Odlukama Europskog suda za ljudska prava predstavlja dom tuženika. Kako je prvostupanjski sud o tome propustio odlučiti, odnosno nije proveo tekst razmjernosti, a tuženik je iznošenjem činjenica koje su po svom sadržaju iznošenje prigovora prava na dom, prvostupanjski sud je pogrešno primijenio materijalno pravo na čiju primjenu ovaj sud pazi po službenoj dužnosti. S obzirom da zbog pogrešnog pravnog stava odnosno neprovođenja testa razmjernosti u odnosu na istaknuti prigovor prava na dom, prvostupanjski sud nije utvrđivao odlučne činjenice u odnosu na test razmjernosti, valjalo je žalbu tuženika u cijelosti uvažiti po službenoj dužnosti zbog pogrešne primjene materijalnog prava. Kako je odluka o zahtjevu za iseljenje iz predmetnog stana usko povezana sa protutužbenim zahtjevom, dok se ne donese odluka o predaji posjeda stana nakon što se provede odgovarajući test razmjernosti valjalo je ukinuti prvostupanjsku presudu i u odnosu na protutužbeni zahtjev.
+
+Radi naprijed navedenog proizlazi da je žalba tuženika-protutužitelja osnovana zbog čega je istu u cijelosti valjalo uvažiti, pobijanu presudu ukinuti i predmet vratiti na novu glavnu raspravu.
+
+Na novoj glavnoj raspravi prvostupanjski sud će, s obzirom na istaknuti prigovor prava na dom od strane tuženika, provesti odgovarajući test razmjernosti pri čemu će prvenstveno utvrditi da li predmetni stan predstavlja dom tuženika te će također utvrditi i ostale kriterije koji su izneseni u ovoj odluci, a koje je potrebno utvrđivati prilikom provedbe testa razmjernosti, te će nakon toga ponovno odlučiti o tužbenom zahtjevu tužitelja i protutužbenom zahtjevu protututužitelja.
+
+Koprivnica, 23. siječnja 2020.
+
+Predsjednik vijeća
+
+Veljko Kučeković v. r.
+
+Za točnost otpravka – ovlašteni službenik
