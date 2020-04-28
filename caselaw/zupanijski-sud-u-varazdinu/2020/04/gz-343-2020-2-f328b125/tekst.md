@@ -1,0 +1,69 @@
+REPUBLIKA HRVATSKA
+
+Županijski sud u Varaždinu
+
+Stalna služba u Koprivnici
+
+Koprivnica, Hrvatske državnosti 5
+
+Poslovni broj: Gž-343/2020-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Varaždinu – Stalna služba u Koprivnici, kao sud drugog stupnja, u vijeću sastavljenom od sudaca i to Miloša Lojena kao predsjednika vijeća, Vesne Rep kao članice vijeća i sutkinje izvjestiteljice i Veljka Kučekovića kao člana vijeća, u parničnom predmetu tužiteljice S. Z. iz B. n. M., OIB:…, zastupane po punomoćniku B. G., odvjetniku u B. n. M., protiv tuženika grad B. n. M., OIB:…, zastupan po L. M., odvjetniku u Z., radi sklapanja ugovora, odlučujući o žalbi tuženika protiv presude Općinskog suda u Zadru, Stalne službe u Biogradu na Moru poslovni broj P-1034/2019 od 2. prosinca 2019. godine, u nejavnoj sjednici vijeća održanoj 28. travnja 2020.,
+
+p r e s u d i o j e
+
+Žalba tuženika uvažava se kao osnovana te se presuda Općinskog suda u Zadru, Stalne službe u Biogradu na Moru poslovni broj P-1034/2019 od 2. prosinca 2019. godine preinačuje na način da se odbija tužbeni zahtjev tužiteljice u cijelosti.
+
+Nalaže se tužiteljici da tuženiku naknadi troškove postupka u iznosu od 1.171,87 kn (slovima: tisuću sto sedamdeset jedna kuna i osamdeset sedam lipa), u roku 15 dana.
+
+Obrazloženje
+
+Prvostupanjski sud je donio presudu kojom je naložio tuženiku da s tužiteljicom sklopi Ugovor o kupoprodaji za ½ alikvotnog dijela prizemne stambene zgrade zajedno sa zajedničkim dijelovima i uređajima zgrade i zemljištem nužnim za redovnu uporabu zgrade sagrađena na kat. čest. 7249 površine 182 m2 u postupku preoblikovanja zemljišne knjige upisane u zk.ul.br. 686 k.o. B. n. M. u korist Republike Hrvatske, a koji se suvlasnički dio neodvojivo povezuje sa posebnim dijelom zgrade (etažno vlasništvo) u naravi stan sa posebnim ulazom na zapadnoj strani zgrade, na adresi B. n. M., a koji je PPK V., B. n. M., rješenjem o davanju stana na korištenje broj … od 4. studenoga 1967. godine dodijelila na korištenje (stanarsko pravo) svom djelatniku sada pok. suprugu tužiteljice P. Z., za cijenu od 36.729,00 kn sa rokom otplate na 10 godina, te je obvezao tuženika da tužiteljici naknadi troškove parničnog postupka u iznosu od 3.750,00 kn.
+
+Protiv pobijane presude pravovremenu, potpunu i dopuštenu žalbu podnio je tuženik dana 17. prosinca 2019.g. zbog svih žalbenih razloga iz čl. 353. st. 1. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01,117/03, 88/05, 2/07 - Odluka USRH, 84/08, 96/08 - Odluka USRH, 123/08- ispravak, 57/11, 148/11, 25/13, 89/14 i 70/19 – u daljnjem tekstu: ZPP) te predlaže da drugostupanjski sud preinači pobijanu odluku i prihvati tužbeni zahtjev (vjerojatno se radi o grešci u pisanju pa bi prijedlog bio da se tužbeni zahtjev odbije) ili da istu ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje. Odgovor na žalbu podnijela je tužiteljica dana 15. siječnja 2020. godine kojim se osporavaju navodi žalbe u cijelosti te se predlaže istu odbiti kao neosnovanu.
+
+Žalba je osnovana.
+
+Tužiteljica u tužbi tvrdi da je nositelj stanarskog prava na stanu koji se nalazi na J.. U naravi da se radi o ½ dijela nekretnine katastarske oznake 7249, površine 182 m2, upisane u zk.ul.br. 686 k.o. B. n. M., a koji dio je neodvojivo povezan sa stanom koji ima poseban ulaz sa zapadne strane zgrade na adresi J. Navedeni stan da je pripadao bivšem poduzeću V., danas V. d.d., koji ga nije unio u temeljni kapital poduzeća, pa je taj stan pripao fondu grada B., odnosno sada bi vlasnik bio grad B. n. M..
+
+Tuženik je osporio svoju pasivnu legitimaciju jer nije upisan kao vlasnik u zemljišnoj knjizi, nedostatak pravnog interesa na strani tužiteljice jer se ta presuda ne bi mogla provesti u zemljišnoj knjizi, te da se tužiteljica trebala obratiti ministarstvu radi izdavanja tabularne isprave temeljem Zakona o upravljanju državnom imovinom.
+
+Na temelju dokaza koje je proveo prvostupanjski sud je utvrdio da je prema rješenju PPK „V.“ od 4. studenoga 1967. godine predmetni stan dan na korištenje P. Z. koji je nesporno suprug tužiteljice i koji je bio nositelj stanarskog prava, pa je temeljem odredbe čl. 64. st. 2. Zakona o stambenim odnosima („Narodne novine“ br. 51/85) to pravo priznato i tužiteljici kao bračnom drugu.
+
+Među strankama da je nesporno da društveno poduzeće V., taj stan nije unijela u temeljni kapital poduzeća, pa da je stoga temeljem odredbe čl. 47. Zakona o pretvorbi društvenih poduzeća („Narodne novine“ broj 19/91, 83/92, 84/92, 94/93, 2/94 i 9/95 – dalje ZPDP), stan predan na gospodarenje fondu (dalje: Fond), a nakon prestanka Fonda, temeljem odredbe čl. 3. Uredbe o prestanku rada fonda u stambenom gospodarstvu („Narodne novine“ broj 64/97- dalje: Uredba) da su prava i obveze preuzele jedinice lokalne samouprave i Grad Zagreb.
+
+S obzirom na navedeno, kako tuženik gospodari stanom, to da je dužan sa tužiteljicom sklopiti ugovor o kupoprodaji temeljem odredbe čl. 5. st. 1. Zakona o prodaji stanova na kojima postoji stanarsko pravo („Narodne novine“ broj 27/91, 54/91, 6/92, 8/92, 33/92, 46/92, 49/92, 69/92, 87/92, 25/93, 26/93, 48/93, 2/94, 29/94, 44/94, 47/94, 58/95, 103/95, 11/96, 76/96, 111/96, 11/97, 103/97, 68/98, 163/98, 22/99, 96/99, 120/00, 94/01 i 78/02 – dalje: ZPS).
+
+Prvostupanjski sud je utvrdio da se na navedenoj nekretnini na kojoj se nalazi predmetni stan upisala u zemljišnu knjigu Republika Hrvatska, ali ocjenjuje da je to nebitno za ovu vrstu postupka, jer se ne radi o utvrđenju prava vlasništva, a upis u zemljišnu knjigu da je oboriva presumpcija jer da ne može zbog posljedica koje su vezane na ranije u presudi navedene Zakone postojati osnova za prijelaz vlasništva stana na Republiku Hrvatsku, te da će ova presuda biti temelj za podnošenje deklaratorne tužbe na utvrđenje prava vlasništva u eventualnom sporu protiv Republike Hrvatske.
+
+Odbijen je i prigovor da se tužiteljica sa svojim zahtjevom trebala obratiti ministarstvu jer da Republika Hrvatska nije sudionik ovog postupka i nije uopće ovlaštena sklopiti ugovor čije sklapanje traži tužiteljica i jer se radi o sporu koji ide isključivo u sudsku nadležnost. Prvostupanjski sud je ocijenio da je tužiteljica na vrijeme predala zahtjev za otkup stana, jer se sve od kraja 2001. odnosno početka 2002. godine nije znalo jesu li stanovi ušli u temeljni kapital poduzeća, dok su se 28. prosinca 1995. godine stanari u stanovima na tom području obratili sa zahtjevom za otkup stanova Podružnici S. b. d.d. koja je po DP V. bila ovlaštena za prodaju stanova, ali se tome naknadno usprotivilo DP V., pa su se obratili u lipnju 1996. godine DP V. i gradu B. n. M., ali kako nije bilo odgovora, to su 23 stanara uključujući i tužiteljicu podnijeli tužbe.
+
+Zahtjevi za otkup stanova na kojima postoji stanarsko pravo da su se prema odredbi čl. 4. st. 2. ZPS-a, trebali podnijeti do 31. prosinca 1995. godine, a zahtjev za sklapanje ugovora o kupoprodaji stana da je kupac trebao podnijeti u roku šest mjeseci od dana podnošenja zahtjeva, dakle do 30. lipnja 1996. godine.
+
+U ovom postupku da je tužba podnesena 4. studenoga 1996. g., izvan roka, ali da prema odluci Ustavnog suda Republike Hrvatske broj U-III-344/2002 od 8. prosinca 2005. godine, ti rokovi nisu prekluzivni, pa da u svakom pojedinom slučaju treba voditi računa o cilju i svrsi zakona i ocijeniti i uvažiti objektivne okolnosti koje su građane spriječile u poduzimanju određenih radnji u propisanim rokovima.
+
+Prvostupanjski sud ocjenjuje da su u konkretnom slučaju postojale objektivne okolnosti zbog kojih treba smatrati da je zahtjev podnesen u roku. Ovo stoga što se radi o poratnom razdoblju, o području koje je praktički bilo na prvoj liniji fronte, da stanovnicima po povratku u svoje domove nije bio prvo na pameti otkup stanova, a pored toga da je bilo sporno vlasništvo, odnosno pravo raspolaganja, te da nisu ni znali kome se treba obratiti, te su se na vrijeme obratili S. b. d.d. koja je bila ovlaštena po DP V. na prodaju stanova, što joj je kasnije osporeno, a upravo obraćanje S. b. da je održalo propisani rok.
+
+Pored toga upravo da je tuženik i odredio cijenu stana i deklarirao se kao prodavatelj, što sada osporava.
+
+O kupoprodajnoj cijeni da se nisu provodili nikakvi dokazi, jer u tom pravcu nisu predlagani dokazi od strane stranaka, a i tuženik nije navedenu cijenu osporio. Zbog toga je usvojen zahtjev tužiteljice, te je tuženik obvezan da joj naknadi trošak primjenom odredbe čl. 154. st. 1. i čl.155. ZPP-a, čija visina je određena primjenom Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“, br. 142/12, 103/14, 118/14 i 107/15 – dalje: Tarifa).
+
+Tuženik u žalbi ističe da je prvostupanjski sud počinio bitnu povredu odredaba parničnog postupa iz čl. 354. st 2. toč. 11. ZPP-a jer da nije jasno na temelju čega je prvostupanjski sud zaključio da vrijednost predmetnog stana nije ušla u društveni kapital poduzeća DP V..
+
+Osporava i utvrđeno činjenično stanje te pravilnu primjenu materijalnog prava jer da tužiteljica nije zahtjev za otkup stana podnijela u zakonskom roku, jer se takav zahtjev mogao podnijeti do 31. prosinca 1995. godine, o čemu u spisu nema dokaza, kao što nema ni dokaza da su u narednih šest mjeseci podnijeli zahtjev za zaključenje kupoprodajnog ugovora. Pored toga da predmet kupoprodaje može biti samo stan, a ne ½ dijela nekretnine na kojoj se stan nalazi, te da tuženik nije vlasnik nekretnine na kojoj je izgrađen stan, pa mu se ne može nalagati sklapanje ugovora o kupoprodaji onoga što nije njegovo. Po ocjeni ovog suda, prvostupanjski sud nije počinio bitnu povredu na koju se poziva tuženik u žalbi, a nije počinio niti druge bitne povrede iz čl. 354. st. 2. ZPP-a na koje drugostupanjski sud pazi po službenoj dužnosti primjenom odredbe č. 365. st. 2. ZPP-a. Između stranaka nije sporno da je suprug tužiteljice P. Z. bio nositelj stanarskog prava na stanu koji je izgrađen na predmetnoj nekretnini, te da je i njoj priznato to pravo kao njegovoj supruzi temeljem čl. 64. st. 2. ZPS-a, da predmetni stan nije unesen u društveni kapital poduzeća temeljem odredbe čl. 2. st. 3. ZPDP-a, pa je stan temeljem odredbe čl. 47. istog zakona predan na upravljanje fondu, a nakon što je taj Fond prestao sa radom 31. prosinca 1997. godine, prema čl. 3. Uredbe, jedinice lokalne samouprave na području kojih je Fond upravljao stambenim zgradama preuzele su nekretnine tog Fonda koje su se nalazile na njihovom području i preuzele su prava i obveze u svezi s tim nekretninama.
+
+Prvostupanjski sud je ocijenio da je zahtjev za otkup stana i sklapanja ugovora podnesen u roku jer se ne radi o prekluzivnom roku, o čemu je stav zauzeo i Ustavni sud Republike Hrvatske u presudi na koju se prvostupanjski sud pozvao, a iz razloga što se ista obratila S. b. d.d. koja je bila ovlaštena po DP V. na prodaju stanova, što je ovo poduzeće naknadno osporilo, a upravo da je obraćanje S. b. d.d. održalo propisani rok. Zahtjev za otkup stana i istovremeno zahtjev za sklapanje ugovora da je tužiteljica kao i ostali stanari podnijela u lipnju 1996. godine, a tužbu je protiv DP V. i tuženika podnijela 4. studenoga 1996. godine.
+
+Odbijen je prigovor promašene pasivne legitimacije vezano na tvrdnju tuženika da je pravna pozicija tužitelja regulirana odredbama Zakona o upravljanju državnom imovinom („Narodne novine“ broj 145/10 i 70/12 –dalje: ZUDI) prema kojemu se tužiteljica treba obratiti ministarstvu za izdavanje tabularne isprave, jer Republika Hrvatska nije sudionik ovog postupka i jer se radi o imovinskom sporu koji spada u isključivu sudsku nadležnost. Ovaj stav prvostupanjskog suda nije pravilan. Prema odredbi čl. 49. ZUDI-a, neprocijenjena imovina, u smislu ovog Zakona su, između ostalog, i stanovi koji nisu procijenjeni u vrijednost društvenog kapitala društvenog poduzeća na temelju ZPDP-a, odnosno koji nisu uneseni u temeljni kapital trgovačkog društva u postupku privatizacije na temelju Zakona o privatizaciji, a na kojoj su pravo korištenja, upravljanja i raspolaganja imala društvena poduzeća, te u pogledu kojih imovinsko pravni odnosi nisu uređeni posebnim propisom. Neprocijenjenom imovinom u smislu ovog Zakona, smatraju se i stanovi koje su društvena poduzeća u postupku pretvorbe prenijela fondovima, a koji nisu prodani nositeljima stanarskog prava na temelju Zakona o prodaji stanova na kojima postoji stanarsko pravo. Gotovo ista odredba sadržana je i u čl. 65. Zakona o upravljanju i raspolaganju imovinom u vlasništvu Republike Hrvatske i čl. 56. Zakona o upravljanju i raspolaganju državnom imovinom („Narodne novine“ broj 52/18), koji je stupio na snagu 6. lipnja 2018. godine u kojoj se navodi da se neprocijenjenom imovinom smatraju i prava na stanovima koja su društvena poduzeća u postupku pretvore prenijela fondovima, a koji nisu predani nositeljima stanarskog prava na temelju Zakona o prodaji stanova na kojima postoji stanarsko pravo, imovina Republike Hrvatske.
+
+Kako je vlasnik predmetnog stana po samom zakonu postala Republika Hrvatska, to je ona i jedina ovlaštena sa tužiteljicom sklopiti ugovor o otkupu stana, pa je stoga osnovan prigovor promašene pasivne legitimacije zbog čega je zahtjev tužiteljice valjalo odbiti. Temeljem odredbe čl. 166. st. 2. ZPP-a, ovaj sud je odlučio i o troškovima cjelokupnog postupka na način da je primjenom odredbe čl. 154. st. 1. ZPP-a tuženiku priznao trošak žalbe protiv presude broj P-684/2018 od 11. listopada 2018. godine u iznosu od 1.171,87 kn, a koji se sastoji od nagrade za sastav žalbe prema Tbr. 10.1. Tarife u iznosu od 937,50 kn i PDV-a u iznosu od 234,37 kn. Ostali troškovi zastupanja nisu priznati jer isti nisu bili određeno postavljeni, a trošak sudske pristojbe na žalbu protiv ranije prvostupanjske odluke i protiv pobijane odluke nije zatražen, kao što nije zatražen niti trošak ove žalbe.
+
+Koprivnica, 28. travnja 2020.
+
+Predsjednik vijeća
+
+Miloš Lojen v. r.
