@@ -1,0 +1,12 @@
+# Revd-460/2020-2, Vrhovni sud Republike Hrvatske, 10.6.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3d6e71fb-fd8b-4ce5-9f28-4d67018e35d7
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2020-06-10
+- Publication date on source: 2020-12-30
+- ECLI: ECLI:HR:VSRH:2020:3597
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
