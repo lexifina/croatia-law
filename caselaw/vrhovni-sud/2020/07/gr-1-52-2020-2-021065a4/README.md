@@ -1,0 +1,12 @@
+# Gr 1-52/2020-2, Vrhovni sud Republike Hrvatske, 20.7.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=021065a4-af75-4cc1-9fea-91d76515a79b
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2020-07-20
+- Publication date on source: 2020-12-31
+- ECLI: ECLI:HR:VSRH:2020:3677
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
