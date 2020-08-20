@@ -1,0 +1,11 @@
+# P-35/2020-11, Trgovački sud u Varaždinu, 20.8.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=76dacb15-af5c-4423-b13c-09acf5185da9
+- Court: Trgovački sud u Varaždinu
+- Decision date: 2020-08-20
+- Publication date on source: 2021-12-20
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
