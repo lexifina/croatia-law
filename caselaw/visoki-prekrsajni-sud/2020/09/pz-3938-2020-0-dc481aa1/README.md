@@ -1,0 +1,12 @@
+# Pž-3938/2020-0, Visoki prekršajni sud Republike Hrvatske, 9.9.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=dc481aa1-7541-45de-87bb-f5342f74dc8f
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2020-09-09
+- Publication date on source: 2022-08-19
+- ECLI: ECLI:HR:VPS:2020:260
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pž - Upisnik za drugostupanjske predmete iz područja sigurnosti prometa na cestama
+
+Text is the anonymised text as published by the official court-practice portal.
