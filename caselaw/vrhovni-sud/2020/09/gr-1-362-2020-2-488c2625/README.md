@@ -1,0 +1,12 @@
+# Gr 1-362/2020-2, Vrhovni sud Republike Hrvatske, 11.9.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=488c2625-4fc3-420a-bf10-8e45cd57ae9f
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2020-09-11
+- Publication date on source: 2020-12-03
+- ECLI: ECLI:HR:VSRH:2020:3066
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
