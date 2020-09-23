@@ -1,0 +1,12 @@
+# U-zpz-36/2019-7, Vrhovni sud Republike Hrvatske, 23.9.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=50e5f1b3-d6d1-44d6-9109-1ffd780aaeec
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2020-09-23
+- Publication date on source: 2021-01-19
+- ECLI: ECLI:HR:VSRH:2020:4113
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: U-zpz upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
