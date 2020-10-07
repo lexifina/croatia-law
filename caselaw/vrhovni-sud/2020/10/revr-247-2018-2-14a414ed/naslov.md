@@ -1,0 +1,1 @@
+Revr-247/2018-2, Vrhovni sud Republike Hrvatske, 7.10.2020.
