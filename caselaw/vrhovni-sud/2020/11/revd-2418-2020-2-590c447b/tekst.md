@@ -1,0 +1,31 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 2418/2020-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Renate Šantek predsjednice vijeća, Željka Šarića člana vijeća i suca izvjestitelja i Željka Pajalića člana vijeća, u pravnoj stvari tužitelja G. S., S., protiv tuženika O. K., K., kojeg zastupa punomoćnik V. S., odvjetnik u S., radi isplate, odlučujući o prijedlogu tuženika za dopuštenje revizije protiv presude Visokog trgovačkog suda Republike Hrvatske poslovni broj Pž- 3271/2018-2 od 13. svibnja 2020., kojom je potvrđena presuda Trgovačkog suda u Splitu poslovni broj Povrv-204/2017 od 3. travnja 2018., u sjednici održanoj 4. studenog 2020.,
+
+r i j e š i o j e:
+
+Prijedlog za dopuštenje revizije se odbacuje.
+
+Obrazloženje
+
+Protiv drugostupanjske presude kojom je potvrđena prvostupanjska presuda tuženik je podnio prijedlog za dopuštenje revizije u smislu odredbe čl. 385. st. 1. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 57/11, 148/11, 25/13, 28/13, 89/14 i 70/19 – dalje: ZPP).
+
+Postupajući sukladno odredbama čl. 385.a i čl. 387. ZPP-a revizijski je sud ocijenio da pravna pitanja naznačena u prijedlogu za dopuštenje revizije nisu važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni niti za razvoj prava kroz sudsku praksu jer jasan odgovor na prvo pitanje daje čl. 299. ZPP, a odgovor na drugo pitanje ovisi o okolnostima konkretnog slučaja.
+
+Slijedom navedenog, a kako u ovoj pravnoj stvari nisu ispunjene pretpostavke za intervenciju revizijskog suda iz čl. 385.a st. 1. ZPP-a i dopuštenje revizije, to je na temelju odredbe čl. 392. st. 1., u svezi čl. 387. st. 5. ZPP-a, riješeno kao u izreci.
+
+Zagreb, 4. studenog 2020.
+
+Predsjednica vijeća:
+
+Renata Šantek, v.r.
