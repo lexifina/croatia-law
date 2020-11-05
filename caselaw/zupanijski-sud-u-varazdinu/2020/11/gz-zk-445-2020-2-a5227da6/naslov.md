@@ -1,0 +1,1 @@
+Gž Zk-445/2020-2, Županijski sud u Varaždinu, 5.11.2020.
