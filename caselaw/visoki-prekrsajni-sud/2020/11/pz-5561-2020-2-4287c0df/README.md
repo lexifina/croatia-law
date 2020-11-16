@@ -1,0 +1,12 @@
+# Pž-5561/2020-2, Visoki prekršajni sud Republike Hrvatske, 16.11.2020.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4287c0df-405e-438a-a39f-55a4aa5d3a10
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2020-11-16
+- Publication date on source: 2022-10-20
+- ECLI: ECLI:HR:VPS:2020:418
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pž - Upisnik za drugostupanjske predmete iz područja sigurnosti prometa na cestama
+
+Text is the anonymised text as published by the official court-practice portal.
