@@ -1,0 +1,11 @@
+# Ovr-6812/2017-84, Općinski građanski sud u Zagrebu, 24.3.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=43e4a31f-89e4-4a16-9dd6-75ef2ac67caa
+- Court: Općinski građanski sud u Zagrebu
+- Decision date: 2021-03-24
+- Publication date on source: 2026-05-31
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: Ovr - Upisnik za ovrhu
+
+Text is the anonymised text as published by the official court-practice portal.
