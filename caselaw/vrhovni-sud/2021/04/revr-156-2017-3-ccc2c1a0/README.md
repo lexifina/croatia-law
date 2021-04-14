@@ -1,0 +1,12 @@
+# Revr-156/2017-3, Vrhovni sud Republike Hrvatske, 14.4.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ccc2c1a0-bbac-4dbe-bd41-19cae948c47a
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2021-04-14
+- Publication date on source: 2021-08-27
+- ECLI: ECLI:HR:VSRH:2021:1120
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Revr upisnik (revizija iz radnog prava)
+
+Text is the anonymised text as published by the official court-practice portal.
