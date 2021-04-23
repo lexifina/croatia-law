@@ -1,0 +1,12 @@
+# II Kž-125/2021-6, Visoki kazneni sud Republike Hrvatske, 23.4.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=86c50759-517a-49be-b7f5-4d61083edb21
+- Court: Visoki kazneni sud Republike Hrvatske
+- Decision date: 2021-04-23
+- Publication date on source: 2021-05-19
+- ECLI: ECLI:HR:VKS:2021:218
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: II Kž - drugostupanjski žalbeni istražni zatvori
+
+Text is the anonymised text as published by the official court-practice portal.
