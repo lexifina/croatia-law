@@ -1,0 +1,11 @@
+# Gž-910/2021-2, Županijski sud u Splitu, 20.5.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6d7f106e-ff11-47f5-8790-718bc45831a8
+- Court: Županijski sud u Splitu
+- Decision date: 2021-05-20
+- Publication date on source: 2021-12-10
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
