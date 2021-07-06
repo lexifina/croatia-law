@@ -1,0 +1,11 @@
+# Gž R-1546/2021-2, Županijski sud u Zagrebu, 6.7.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c80cef91-7ccc-4094-a4d5-f3b1560ea5b9
+- Court: Županijski sud u Zagrebu
+- Decision date: 2021-07-06
+- Publication date on source: 2021-11-16
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
