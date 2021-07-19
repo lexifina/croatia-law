@@ -1,0 +1,11 @@
+# Gž Zk-550/2021-2, Županijski sud u Varaždinu, 19.7.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1d39f50f-a9a7-41ed-abd2-6dec30686ef5
+- Court: Županijski sud u Varaždinu
+- Decision date: 2021-07-19
+- Publication date on source: 2021-07-30
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Zk - Upisnik za drugostupanjske zemljišnoknjižne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
