@@ -1,0 +1,11 @@
+# Pr-559/2021-11, Općinski sud u Bjelovaru, 20.7.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=d7d9c3dc-36ba-4bb3-9588-ca3a22d216d2
+- Court: Općinski sud u Bjelovaru
+- Decision date: 2021-07-20
+- Publication date on source: 2022-09-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pr - Upisnik za razne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
