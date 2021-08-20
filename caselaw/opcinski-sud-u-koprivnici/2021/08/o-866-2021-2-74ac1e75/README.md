@@ -1,0 +1,11 @@
+# O-866/2021-2, Općinski sud u Koprivnici, 20.8.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=74ac1e75-082e-40a3-be63-d3e643cba3ab
+- Court: Općinski sud u Koprivnici
+- Decision date: 2021-08-20
+- Publication date on source: 2021-12-17
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: O - Upisnik za ostavine
+
+Text is the anonymised text as published by the official court-practice portal.
