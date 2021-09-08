@@ -1,0 +1,1 @@
+Gž Zk-606/2020-2, Županijski sud u Varaždinu, 8.9.2021.
