@@ -1,0 +1,12 @@
+# U-zpz-21/2021-8, Vrhovni sud Republike Hrvatske, 15.9.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=92afd32b-90d3-48d3-b1ed-ac87b458b571
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2021-09-15
+- Publication date on source: 2024-05-27
+- ECLI: ECLI:HR:VSRH:2021:7726
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: U-zpz upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
