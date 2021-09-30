@@ -1,0 +1,11 @@
+# Pr-2794/2021-8, Općinski sud u Splitu, 30.9.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=92cc1a86-01e3-48d3-9a78-903f1904713c
+- Court: Općinski sud u Splitu
+- Decision date: 2021-09-30
+- Publication date on source: 2023-10-16
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pr - Upisnik za razne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
