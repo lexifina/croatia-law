@@ -1,0 +1,11 @@
+# Gž R-494/2020-2, Županijski sud u Splitu, 8.12.2021.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1f85694b-2643-4833-84e0-37dc1f2fbea7
+- Court: Županijski sud u Splitu
+- Decision date: 2021-12-08
+- Publication date on source: 2022-01-25
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
