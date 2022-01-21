@@ -1,0 +1,1 @@
+Jž-596/2020-2, Visoki prekršajni sud Republike Hrvatske, 21.1.2022.
