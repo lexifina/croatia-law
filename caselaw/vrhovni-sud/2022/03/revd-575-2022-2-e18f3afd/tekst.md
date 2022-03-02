@@ -1,0 +1,33 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 575/2022-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Đura Sesse predsjednika vijeća, Mirjane Magud članice vijeća i sutkinje izvjestiteljice i Ljiljane Hrastinski Jurčec članice vijeća, u pravnoj stvari tužitelja mlljt. O. Z. iz Z., OIB: ..., kojeg zastupa majka i zz I. Z., a oboje zastupani po punomoćniku A. C., odvjetniku u Z., protiv tuženika E. o. d.d., Z., OIB: ..., kojeg zastupa punomoćnik I. G., odvjetnik u Odvjetničkom društvu G. P. u Z., radi naknade štete, odlučujući o prijedlogu tuženika za dopuštenje revizije protiv presude Županijskog suda u Bjelovaru broj Gž- 1022/2021-2 od 30. rujna 2021., kojom je preinačena presuda Općinskog građanskog suda u Zagrebu broj Pn-124/19-33 od 6. svibnja 2021., u sjednici održanoj 2. ožujka 2022.,
+
+r i j e š i o j e :
+
+Prijedlog tuženika za dopuštenje revizije se odbacuje kao nedopušten.
+
+Obrazloženje
+
+1. Tuženik je podnio prijedlog za dopuštenje revizije protiv presude Županijskog suda u Bjelovaru broj Gž-1022/2021-2 od 30. rujna 2021., kojom je preinačena presuda Općinskog građanskog suda u Zagrebu broj Pn-124/19-33 od 6. svibnja 2021.
+
+2. Odgovor na prijedlog za dopuštenje nije podnesen.
+
+3. Postupajući sukladno odredbama članka 385., članka 385.a i članka 387. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 57/11, 148/11, 25/13, 28/13, 89/14 i 70/19 - dalje: ZPP), revizijski sud je ocijenio da u prijedlogu za dopuštenje revizije nisu određeno izloženi razlozi zbog kojih tuženik smatra da su postavljena pitanja važna u smislu odredbe članka 385.a stavak 1. ZPP. Naime, navod tuženika da „pobijana odluka odstupa od prakse revizijskog suda“ nije dostatan razlog za intervenciju revizijskog suda.
+
+4. Slijedom navedenog, u ovoj pravnoj stvari u odnosu na sadržaj prijedloga za dopuštenje revizije, nisu kumulativno ispunjene pretpostavke iz članka 387. stavak 3. ZPP, to je na temelju odredbe članka 392. stavak 1. i 6. ZPP, riješeno kao u izreci.
+
+Zagreb, 2. ožujka 2022.
+
+Predsjednik vijeća:
+
+Đuro Sessa, v.r.
