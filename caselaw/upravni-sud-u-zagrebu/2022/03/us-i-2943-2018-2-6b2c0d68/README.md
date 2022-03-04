@@ -1,0 +1,11 @@
+# Us I-2943/2018-2, Upravni sud u Zagrebu, 4.3.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6b2c0d68-88e9-4b23-b23b-717964749489
+- Court: Upravni sud u Zagrebu
+- Decision date: 2022-03-04
+- Publication date on source: 2022-10-05
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
