@@ -1,0 +1,33 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 4599/2021-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, Željka Pajalića člana vijeća i suca izvjestitelja i Renate Šantek članice vijeća, u jednostavnom postupku stečaja nad imovinom potrošača V. T., D., OIB …, odlučujući o prijedlogu za dopuštenje revizije vjerovnice Republike Hrvatske, Ministarstva financija, OIB …, koju zastupa Općinsko državno odvjetništvo u Zagrebu, Stalna služba u Sesvetama, protiv rješenja Županijskog suda u Osijeku poslovni broj Gž-1066/2021-2 od 10. lipnja 2021., kojim je potvrđeno rješenje Općinskog suda u Sesvetama, Stalna služba u Sv. Ivanu Zelini poslovni broj Sp- 4262/2019-7 od 4. veljače 2021., u sjednici održanoj 9. ožujka 2022.,
+
+r i j e š i o j e:
+
+Prijedlog za dopuštenje revizije se odbacuje.
+
+Obrazloženje
+
+1. Vjerovnik Republika Hrvatska podnijela je prijedlog za dopuštenje revizije protiv rješenja Županijskog suda u Osijeku poslovni broj Gž-1066/2021-2 od 10. lipnja 2021.
+
+2. Postupajući sukladno odredbi čl. 385.a i čl. 387. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 57/11, 148/11-proč.tekst, 25/13, 28/13, 89/14 i 70/19 - dalje: ZPP) revizijski sud je ocijenio da prvo postavljeno pitanje nije važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni, jer je glede postavljenog pitanja sud drugog stupnja riješio u skladu s pravnim shvaćanjem koje je izraženo u rješenju ovog suda poslovni broj Rev 276/2021 od 27. travnja 2021.
+
+3. Drugo postavljeno pitanje nije važno za rješenje u ovom predmetu.
+
+4. Slijedom navedenog, kako u ovoj pravnoj stvarni nisu ispunjene pretpostavke za intervenciju revizijskog suda iz čl. 385.a st. 1. ZPP i dopuštenost revizije, to je na temelju odredbe čl. 387. st. 5. ZPP riješeno kao u izreci.
+
+Zagreb, 9. ožujka 2022.
+
+Predsjednik vijeća:
+
+Željko Glušić, v.r.
