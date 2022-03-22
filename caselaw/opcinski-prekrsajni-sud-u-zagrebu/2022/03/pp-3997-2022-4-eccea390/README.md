@@ -1,0 +1,11 @@
+# Pp-3997/2022-4, Općinski prekršajni sud u Zagrebu, 22.3.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=eccea390-09a3-4e57-89a9-f62c19e2d758
+- Court: Općinski prekršajni sud u Zagrebu
+- Decision date: 2022-03-22
+- Publication date on source: 2023-01-03
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pp - Upisnik predmeta smetanja posjeda
+
+Text is the anonymised text as published by the official court-practice portal.
