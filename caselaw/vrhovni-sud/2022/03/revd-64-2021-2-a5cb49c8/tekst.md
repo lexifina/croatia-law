@@ -1,0 +1,75 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 64/2021-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Željka Glušića predsjednika vijeća, dr. sc. Ante Perkušića člana vijeća i suca izvjestitelja i Renate Šantek članice vijeća, u pravnoj stvari tužiteljice D. C. iz I., OIB: …, koju zastupa punomoćnica M. A., odvjetnica u Z., protiv tuženika P. d.d. Z., OIB:…, kojeg zastupa punomoćnica S. K., odvjetnica u Odvjetničkom društvu L. i partneri u Z., radi isplate, odlučujući povodom prijedloga tužiteljice za dopuštenje revizije protiv presude Županijskog suda u Splitu, poslovni broj Gž-1619/2020-2 od 7. listopada 2020. kojom je preinačena presuda Općinskog suda u Vukovaru, poslovni broj P- 157/2020-10 od 24. srpnja 2020., u sjednici održanoj 23. ožujka 2022.,
+
+r i j e š i o j e:
+
+I. Određuje se prekid postupka zbog podnošenja Zahtjeva za prethodnu odluku Sudu Europske Unije u predmetu Općinskog građanskog suda u Zagrebu poslovni broj P-9883/2019, a u povodu kojeg zahtjeva se vodi postupak pred Sudom Europske unije pod brojem C-567/2020.
+
+II. Postupak će se nastaviti kada se završi postupak pred Sudom Europske unije u predmetu broj C-567/2020 ili kad sud ustanovi da više ne postoje razlozi da se čeka na njegov završetak.
+
+Obrazloženje
+
+1. Tužiteljica je ovome sudu podnijela prijedlog za dopuštenje revizije protiv presude Županijskog suda u Splitu, poslovni broj Gž-1619/2020-2 od 7. listopada 2020. kojom je preinačena presuda Općinskog suda u Vukovaru, poslovni broj P-157/2020-10 od 24. srpnja 2020.
+
+2. Općinski građanski sud u Zagrebu podnio je zahtjev za prethodnu odluku Sudu Europske unije u predmetu poslovni broj P-9883/2019, a u povodu kojeg zahtjeva se pred tim sudom vodi postupak pod brojem C-567/2020.
+
+3. U predmetu Općinskog građanskog suda u Zagrebu poslovni broj P-9883/2019 predmet spora je zahtjev potrošača za isplatu na temelju nepoštenih ugovornih odredbi o kojima se nije pojedinačno pregovaralo nakon što je, u skladu s odredbama Zakona o izmjenama i dopunama Zakona o potrošačkom kreditiranju („Narodne novine“, broj: 102/15 - dalje: ZPK/15), među strankama zaključen dodatak ugovora o kreditu.
+
+4. Pitanje postavljeno od strane Općinskog građanskog suda u Zagrebu u zahtjevu za donošenje prethodne odluke suda Europske unije koji se vodi pod brojem C- 567/2020 sadržajno predstavlja pitanje da li su potrošači potpisivanjem dodataka ugovora ili sporazuma o konverziji izgubili pravo na puno obeštećenje ili nisu.
+
+5. U ovom postupku također je predmet spora zahtjev potrošača za isplatu na temelju nepoštenih ugovornih odredbi ugovora o kreditu, nakon što je u skladu s odredbama ZID ZPK/15 među strankama zaključen dodatak ugovora o kreditu.
+
+6. U prijedlogu za dopuštenje revizije tužiteljica postavlja pitanja na koja odgovor ovisi i o tumačenju učinaka Dodatka Ugovora o kreditu kojim je izvršena konverzija ugovora o kreditu u CHF u kredit u EUR.
+
+7. Očito je da se radi o činjenično i pravno podudarnom predmetu s predmetom Općinskog građanskog suda u Zagrebu poslovni broj P-9883/2019 te da odluka suda o prijedlozima za dopuštenje revizije u ovom predmetu ovisi, između ostalog, i o odluci Suda Europske unije u predmetu C-567/2020.
+
+8. Odredbom čl. 213. st. 2. toč. 2. Zakona o parničnom postupku („Narodne novine“, broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 88/08 i 123/08, 57/11, 25/13, 89/14 i 70/19 - dalje: ZPP) je propisano da sud može odrediti prekid postupka ako je zahtjev Sudu Europske unije o tumačenju ugovora Europske unije te valjanosti i tumačenju akata institucija, tijela ureda ili agencija Europske unije već podnesen u drugom postupku, a odluka suda ovisi o rješenju toga zahtjeva.
+
+9. Prema shvaćanju ovog suda, a imajući na umu cilj i svrhu izmijene odredbe čl. 213. ZPP-a te sadržaj čl. 117. Zakona o izmjenama i dopunama Zakona o parničnom postupku („Narodne novine“, broj: 70/19 - dalje: ZID ZPP/19), nastala je pravna praznina u prijelaznoj odredbi čl. 117. ZID ZPP/19 te je potrebno tumačiti domašaj takve nedorečene pravne norme.
+
+10. Odredba čl. 41. ZID ZPP/19 - kojom se mijenja dosadašnji čl. 213. ZPP-a glasi:
+
+„Sud će prekid postupka odrediti i ako je:
+
+1) odlučio da sam ne rješava o prethodnom pitanju (članak 12.),
+
+2) odlučio podnijeti zahtjev Sudu Europske unije o tumačenju Ugovora Europske unije te valjanosti i tumačenju akata institucija, tijela, ureda ili agencija Europske unije.
+
+Sud može odrediti prekid postupka:
+
+1) ako odluka o tužbenom zahtjevu ovisi o tome je li učinjen trgovački prijestup ili je li učinjeno kazneno djelo za koje se goni po službenoj dužnosti, tko je počinitelj i je li on odgovoran, a osobito kad se pojavi sumnja da je svjedok ili vještak dao lažan iskaz ili da je isprava upotrijebljena kao dokaz lažna,
+
+2) ako je zahtjev Sudu Europske unije o tumačenju Ugovora Europske unije te valjanosti i tumačenju akata institucija, tijela, ureda ili agencija Europske unije već podnesen u drugom postupku, a odluka suda ovisi o rješenju tog zahtjeva,
+
+3) u postupku u kojemu odluka ovisi o rješavanju istog pravnog pitanja, kad se na mrežnoj stranici e-oglasna ploča sudova objavi rješenje kojim se dopušta prijedlog za zauzimanje pravnog shvaćanja Vrhovnog suda Republike Hrvatske u oglednom postupku radi rješenja pitanja važnog za jedinstvenu primjenu prava (glava trideset druga - b).
+
+Protiv rješenja o prekidu postupka zbog podnošenja zahtjeva Sudu Europske unije (stavak 1. točka 2. ovoga članka) nije dopuštena žalba.
+
+Ako je sud odredio prekid postupka zbog razloga iz stavka 1. točke 2. ovoga Zakona, o prekidu postupka, odnosno podnošenju zahtjeva Sudu Europske unije dužan je obavijestiti ministarstvo nadležno za vanjske poslove.“
+
+11. Svrha i cilj sporne novele iz čl. 41. ZID ZPP/19 bila je odmah riješiti i sve dvojbe u odnosu na pitanje prekida postupka ako je zahtjev Sudu Europske unije o tumačenju Ugovora Europske unije te valjanosti i tumačenju akata institucija, tijela, ureda ili agencija Europske unije već podnesen u drugom postupku, a odluka suda ovisi o rješenju tog zahtjeva, a analogno zakonskom rješenju za prethodni postupak.
+
+12. S obzirom na navedenu svrhu novele iz čl. 213. st. 2. toč. 2. ZPP-a i sadržaj prijelazne odredbe čl. 117. ZID ZPP/19, očito je u njoj zaostalu pravnu prazninu valja tumačiti na način da se novelirani čl. 213. ZPP-a primjenjuje odmah na sve postupke u tijeku, neovisno kada su ti postupci pokrenuti. U protivnom, izmjena bi bila nesvrsishodna i dijelom (s obzirom na stanje i broj istovrsnih predmeta kod nižestupanjskih sudova i različito vrijeme pokretanja postupaka u kojima je sporno isto pravno pitanje) bi izgubila smisao.
+
+13. Dakle, s obzirom je podnesen već spomenuti zahtjev Općinskog građanskog suda u Zagrebu za prethodnu odluku Sudu Europske unije, ovaj sud smatra da će odluka Suda Europske unije koja će biti donijeta u spomenutom predmetu C- 567/2020 biti od utjecaja na donošenje odluke u ovom predmetu, odnosno donošenje odluke u ovom predmetu ovisi o rješenju toga zahtjeva. Stoga je sud odredio prekid ovog postupka.
+
+14. U skladu s odredbom čl. 215. st. 4. ZPP-a odlučeno je da će se postupak nastaviti kada se završi postupak pred Sudom Europske unije, a povodom zahtjeva za prethodnu odluku iz predmeta Općinskog građanskog suda u Zagrebu poslovni broj P-9883/2019, u povodu kojeg se vodi postupak pred sudom Europske unije pod brojem C-567/2020 ili kada sud ustanovi da više ne postoje razlozi da se čeka na njegov završetak.
+
+15. Slijedom navedenog, valjalo je odlučiti kao u izreci ovog rješenja.
+
+Zagreb, 23. ožujka 2022.
+
+Predsjednik vijeća
+
+Željko Glušić, v.r.
