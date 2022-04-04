@@ -1,0 +1,11 @@
+# Pr-322/2021-7, Općinski sud u Metkoviću, 4.4.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=d98b878f-d9a4-4e1b-ace3-f088e3b0842c
+- Court: Općinski sud u Metkoviću
+- Decision date: 2022-04-04
+- Publication date on source: 2022-06-15
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pr - Upisnik za razne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
