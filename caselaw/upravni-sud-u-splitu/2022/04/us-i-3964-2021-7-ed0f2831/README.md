@@ -1,0 +1,11 @@
+# Us I-3964/2021-7, Upravni sud u Splitu, 11.4.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ed0f2831-33bc-459a-a865-fcbde7a252fb
+- Court: Upravni sud u Splitu
+- Decision date: 2022-04-11
+- Publication date on source: 2023-03-29
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
