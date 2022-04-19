@@ -1,0 +1,39 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 1508/2022-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Mirjane Magud predsjednice vijeća, Ljiljane Hrastinski Jurčec članice vijeća i sutkinje izvjestiteljice i Đura Sesse člana vijeća, u pravnoj stvari tužitelja D. Z. iz S., ..., OIB ..., kojeg zastupa punomoćnik M. S., odvjetnik u S., protiv tuženika centra S., OIB ..., sa sjedištem u S., ..., radi isplate, odlučujući o prijedlogu tužitelja za dopuštenje revizije protiv presude Županijskog suda u Zagrebu poslovni broj Gž R-1723/2021-3 od 3. prosinca 2021., kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog suda u Splitu poslovni broj Pr-2475/2021 od 21. svibnja 2021., u sjednici održanoj 19. travnja 2022.,
+
+r i j e š i o j e:
+
+Odbacuje se prijedlog za dopuštenje revizije tužitelja kao nedopušten.
+
+Obrazloženje
+
+1. Tužitelj je podnio prijedlog za dopuštenje revizije protiv presude Županijskog suda u Zagrebu poslovni broj Gž R-1723/2021-3 od 3. prosinca 2021., kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog suda u Splitu poslovni broj Pr- 2475/2021 od 21. svibnja 2021.
+
+2. Prema odredbi čl. 385.a Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13, 28/18, 89/14 i 70/19 – dalje: ZPP), Vrhovni sud Republike Hrvatske dopustit će reviziju ako se može očekivati odluka o nekom pravnom pitanju koje je važno za odluku u sporu i za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni ili za razvoj prava kroz sudsku praksu, a neki razlozi su u toj odredbi navedeni kao osobito važni.
+
+3. Prema odredbi čl. 387. st. 1. ZPP Vrhovni sud Republike Hrvatske odlučuje o dopuštenosti revizije na temelju prijedloga za dopuštenje revizije. U prijedlogu stranka mora određeno naznačiti pravno pitanje zbog kojeg predlaže da joj se dopusti podnošenje revizije, te određeno izložiti razloge zbog kojih smatra da je ono važno u smislu odredaba čl. 385.a st. 1. ZPP.
+
+4. Tužitelj svojim pitanjem dovodi u pitanje pravo zaposlenika u javnim službama na isplatu razlike plaće primjenom povećanje osnovice od 5.415,37 kuna za razdoblje od 27. siječnja 2017. do 31. listopada 2017. a sve sukladno Sporazumu o osnovici za plaće u javnim službama od 23.11.2006., Dodatak Sporazumu o osnovici za plaće u javnim službama od 13.05.2009. i Izmjene i dopune Dodatka Sporazumu o osnovici za plaće u javnim službama od 26.10.2011.
+
+5. Postupajući sukladno odredbama čl. 385.a i čl. 387. vijeće ovoga suda ocijenilo je da podneseni prijedlog sadrži pitanja koji se ne može smatrati pitanjem koje bi bilo važno za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni i/ili za razvoj prava.
+
+5.1. Navedeno iz razloga što je riječ o pitanju glede kojeg pobijana odluka ne odstupa od prakse revizijskog suda i zauzetog pravnog shvaćanja u odluci poslovni broj Rev-269/2022 od 12. travnja 2022.
+
+6. Zbog svega gore navedenog odlučeno je kao u izreci sukladno odredbi čl. 387. st. 5. ZPP-a.
+
+Zagreb, 19. travnja 2022.
+
+Predsjednica vijeća:
+
+Mirjana Magud, v.r.
