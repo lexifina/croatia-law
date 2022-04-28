@@ -1,0 +1,11 @@
+# Pr-5091/2021-8, Općinski sud u Splitu, 28.4.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3d6f2498-26f4-47e4-b31a-753ead58bf18
+- Court: Općinski sud u Splitu
+- Decision date: 2022-04-28
+- Publication date on source: 2023-09-05
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pr - Upisnik za razne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
