@@ -1,0 +1,12 @@
+# Revd-138/2022-2, Vrhovni sud Republike Hrvatske, 8.6.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=db41729c-e44c-408e-839e-c7a3de8e4758
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2022-06-08
+- Publication date on source: 2024-01-18
+- ECLI: ECLI:HR:VSRH:2022:3623
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
