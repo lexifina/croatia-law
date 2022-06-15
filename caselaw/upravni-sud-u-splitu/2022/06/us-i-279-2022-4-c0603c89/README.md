@@ -1,0 +1,11 @@
+# Us I-279/2022-4, Upravni sud u Splitu, 15.6.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c0603c89-5d2b-454d-8090-5fdc285f3ccb
+- Court: Upravni sud u Splitu
+- Decision date: 2022-06-15
+- Publication date on source: 2023-12-15
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
