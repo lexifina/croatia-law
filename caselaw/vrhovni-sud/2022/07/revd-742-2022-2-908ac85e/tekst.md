@@ -1,0 +1,33 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 742/2022-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Željka Šarića predsjednika vijeća, dr. sc. Ante Perkušića člana vijeća i suca izvjestitelja i mr. sc. Igora Periše člana vijeća, u pravnoj stvari tužiteljice V. L. iz V., OIB: …, koju zastupa punomoćnik M. B., odvjetnik u O., protiv tuženika P. Z. d.d. Z., OIB: …, kojeg zastupa punomoćnica S. K., odvjetnica u Odvjetničkom društvu L. i partneri u Z., radi utvrđenja i isplate, odlučujući o prijedlogu tuženika za dopuštenje revizije protiv presude Županijskog suda u Varaždinu, Stalne službe u Koprivnici, poslovni broj Gž- 872/21-2 od 16. rujna 2021. kojom je potvrđena presuda Općinskog suda u Osijeku, poslovni broj P-1241/19-28 od 25. svibnja 2021., u sjednici vijeća održanoj 13. srpnja 2022.,
+
+r i j e š i o j e:
+
+Prijedlog tuženika za dopuštenje revizije se odbacuje.
+
+Obrazloženje
+
+1. Tuženik je podnio prijedlog za dopuštenje revizije protiv presude Županijskog suda u Varaždinu, Stalne službe u Koprivnici, poslovni broj Gž-872/21-2 od 16. rujna 2021. kojom je potvrđena presuda Općinskog suda u Osijeku, poslovni broj P- 1241/19-28 od 25. svibnja 2021.
+
+2. Odgovor na prijedlog za dopuštenje revizije nije podnesen.
+
+3. Postupajući u skladu s odredbama čl. 385., 385.a i 387. Zakona o parničnom postupku ("Narodne novine", broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11- pročišćeni tekst, 25/13, 89/14 - Odluka Ustavnog suda Republike Hrvatske i 70/19 - dalje: ZPP), revizijski sud je ocijenio da pravna pitanja naznačena u prijedlogu za dopuštenje revizije nisu važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni ili za razvoj prava kroz sudsku praksu jer je riječ o pitanjima glede kojih pobijana odluka ne odstupa od ustaljene prakse revizijskog suda i zauzetih pravnih shvaćanja u odlukama ovog suda poslovni broj Revt 249/14 od 9. travnja 2015., Rev-2245/17 od 20. ožujka 2018. i Rev 3142/18 od 19. ožujka 2019. Osim toga, prema pravnom shvaćanju ovoga suda nije riječ niti o pravnim pitanjima u odnosu na koja bi bilo potrebno preispitati sudsku praksu (tako i Revd-844/22-2 od 1. ožujka 2022.).
+
+4. Slijedom navedenog, kako u ovoj pravnoj stvari u odnosu na navedena pravna pitanja nisu ispunjene pretpostavke za intervenciju revizijskog suda iz čl. 385.a st. 1. ZPP-a i dopuštenje revizije, valjalo je na temelju odredbe čl. 387. st. 5. ZPP-a riješiti kao u izreci.
+
+Zagreb, 13. srpnja 2022.
+
+Predsjednik vijeća
+
+Željko Šarić, v.r.
