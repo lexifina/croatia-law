@@ -1,0 +1,11 @@
+# Gž-650/2022-2, Županijski sud u Sisku, 4.8.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=dfc4417c-74d5-4437-bced-d0d9571c1ae1
+- Court: Županijski sud u Sisku
+- Decision date: 2022-08-04
+- Publication date on source: 2022-09-29
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
