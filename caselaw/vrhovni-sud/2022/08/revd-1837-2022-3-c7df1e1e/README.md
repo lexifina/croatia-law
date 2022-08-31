@@ -1,0 +1,12 @@
+# Revd-1837/2022-3, Vrhovni sud Republike Hrvatske, 31.8.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c7df1e1e-1c39-483b-9d6d-772347f8abc1
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2022-08-31
+- Publication date on source: 2023-12-15
+- ECLI: ECLI:HR:VSRH:2022:3053
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
