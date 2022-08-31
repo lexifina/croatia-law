@@ -1,0 +1,11 @@
+# Pl-60/2022-3, Općinski sud u Bjelovaru, 31.8.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ee927f0a-9873-4e33-b5c1-7aa579d94fba
+- Court: Općinski sud u Bjelovaru
+- Decision date: 2022-08-31
+- Publication date on source: 2022-09-01
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Pl - Upisnik za platne naloge
+
+Text is the anonymised text as published by the official court-practice portal.
