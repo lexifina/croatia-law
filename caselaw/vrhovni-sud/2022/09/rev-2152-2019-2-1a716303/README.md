@@ -1,0 +1,12 @@
+# Rev-2152/2019-2, Vrhovni sud Republike Hrvatske, 6.9.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1a716303-4225-40de-bc2c-5a0765b3f158
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2022-09-06
+- Publication date on source: 2024-12-14
+- ECLI: ECLI:HR:VSRH:2022:7300
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
