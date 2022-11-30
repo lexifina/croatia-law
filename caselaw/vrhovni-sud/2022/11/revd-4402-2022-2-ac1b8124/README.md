@@ -1,0 +1,12 @@
+# Revd-4402/2022-2, Vrhovni sud Republike Hrvatske, 30.11.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ac1b8124-e5f0-42b9-bcf6-50064fb36737
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2022-11-30
+- Publication date on source: 2023-09-22
+- ECLI: ECLI:HR:VSRH:2022:2199
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
