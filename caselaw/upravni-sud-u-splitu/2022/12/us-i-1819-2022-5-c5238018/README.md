@@ -1,0 +1,11 @@
+# Us I-1819/2022-5, Upravni sud u Splitu, 8.12.2022.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c5238018-b6d8-48c6-9bcb-c8aa1ae06428
+- Court: Upravni sud u Splitu
+- Decision date: 2022-12-08
+- Publication date on source: 2024-05-31
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
