@@ -1,0 +1,41 @@
+REPUBLIKA HRVATSKA
+
+OPĆINSKI SUD U SLAVONSKOM BRODU
+
+Trg pobjede 13, 35000 Slavonski Brod
+
+Poslovni broj:14 Ovr-1583/2022-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Općinski sud u Slavonskom Brodu, po sucu Pavi Gariću kao sucu pojedincu na prijedlog višeg sudskog savjetnika-specijalista Davora Lovrića, u ovršnom predmetu ovrhovoditelja B.d.o.o.za usluge, OIB: …, O….zastupano po punomoćniku J.M. odvjetniku u O…., protiv ovršenika J.K., OIB: …iz G…, radi ovrhe, dana 4.siječnja 2023.
+
+r i j e š i o j e
+
+I.Nalaže se ovršeniku J.K., OIB: …, iz G…. da ovrhovoditelju B.d.o.o. za usluge, OIB: …, O…., naknadi daljnji trošak izvan sudske ovrhe u ukupnom iznosu 46,66 eura[1] / 351,55 kuna, sa zateznom kamatom po stopi zatezne kamate koja se određuje za svako polugodište, uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godinu dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena koja teče od dana donošenja rješenja do konačne isplate, sve u roku od 8 dana.
+
+Obrazloženje
+
+1.Na temelju pravomoćnog i ovršnog rješenja javnog bilježnika R.A.Č. iz S.B. poslovni broj Ovrv-7931/2022 od 7.studenog 2022., ovrhovoditelj je dana 19.prosinca2022. pokrenuo postupak izvan-sudske ovrhe protiv ovršenika kod nadležne Financijske agencije zahtjevom za izravnu naplatu novčane tražbine koja je još uvijek u tijeku.
+
+2.Ovrhovoditelj je podneskom od 20.prosinca 2022. pravovremeno podnio prijedlog za naknadu troškova postupka izvan-sudske ovrhe ovom sudu prema članku 14. stavak 4. i 6. Ovršnog zakona („Narodne novine“ broj: 112/2012., 93/2014., 73/2017., 131/2020 - dalje OZ) .
+
+3. O zahtjevu za naknadu troška postupka izvan-sudske ovrhe, sud je odluku donio na temelju odredbe članka 14. stavak 4. OZ te članka 155. Zakona o parničnom postupku („Narodne novine“ broj: 148/2011. – pročišćeni tekst, 25/2013., 70/2019.-dalje: ZPP) koji se primjenjuju na temelju članka 21. stavak 1. OZ, uz odgovarajuću primjenu odredbe članka 22. Zakona o provedbi ovrhe na novčanim sredstvima („Narodne novine“ broj: 68/2018., 02/2020., 46/2020., 47/2020. – dalje: ZPONS), a koji troškovi su odmjereni u skladu s Tarifom o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ broj 142/2012, 103/2014, 118/2014, 107/2015, 37/22 - dalje: Tarifa). Pri odmjeravanju troškova postupka sud je u obzir uzeo visinu ovrhovoditeljeve tražbine, a koja iznosi 78,80 eura / 593,75 kuna.
+
+4.Ovrhovoditelju su kao osnovani priznati trošak sastava zahtjeva za provedbu izvansudske ovrhe kod FINA-e (Tbr.11 st.5 Tarife - PDV uključen), iznos od 31,11 eura / 234,37 kuna te sastav ovoga prijedloga (prema Tbr. 11.stavak 8. Tarife – PDV uključen) 15,55 eura/ 117,18 kuna, tako da ukupan iznos osnovanog troška postupka kojega je sud priznao ovrhovoditelju iznosi 46.66 eura / 351,55 kuna.
+
+Slavonski Brod, 4.siječanj 2023.
+
+Sudac
+
+Pavo Garić
+
+UPUTA O PRAVNOM LIJEKU: Protiv ovog rješenja stranke mogu izjaviti žalbu u roku od 8 dana od dana dostave pisanog prijepisa istog. Žalba se predaje ovom sudu u dovoljnom broju primjeraka za sud i protivnu stranku, a o istoj odlučuje nadležni Županijski sud.
+
+DNA:
+
+1. Odvjetnik J.M., O….
+
+2. J.K., G….
