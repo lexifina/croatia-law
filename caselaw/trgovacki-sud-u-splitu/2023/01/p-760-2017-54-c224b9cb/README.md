@@ -1,0 +1,11 @@
+# P-760/2017-54, Trgovački sud u Splitu, 18.1.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c224b9cb-6b6d-4ebb-b800-47f8e90d6c84
+- Court: Trgovački sud u Splitu
+- Decision date: 2023-01-18
+- Publication date on source: 2023-02-16
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
