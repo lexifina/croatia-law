@@ -1,0 +1,1 @@
+Pp-939/2022-5, Općinski sud u Koprivnici, 24.1.2023.
