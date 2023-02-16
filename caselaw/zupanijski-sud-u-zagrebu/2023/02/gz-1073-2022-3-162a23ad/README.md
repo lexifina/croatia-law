@@ -1,0 +1,11 @@
+# Gž-1073/2022-3, Županijski sud u Zagrebu, 16.2.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=162a23ad-4d50-49b1-884c-fda5a07615db
+- Court: Županijski sud u Zagrebu
+- Decision date: 2023-02-16
+- Publication date on source: 2023-03-27
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
