@@ -1,0 +1,101 @@
+Republika Hrvatska
+
+Općinski sud u Virovitici
+
+Virovitica, Tomaša Masaryka 8
+
+Poslovni broj: 14 Sp-455/2022-8
+
+U I M E R E P U B L I K E H R V A T S K E
+
+Z A K L J U Č A K
+
+I
+
+R J E Š E N J E
+
+Općinski sud u Virovitici, po sutkinji Ljubici Kovač Katalinić, u jednostavnom postupku stečaja nad imovinom potrošača B.I., P., OIB: … odlučujući o prijedlogu Financijske agencije za provedbu jednostavnog postupka stečaja nad imovinom potrošača, 17. veljače 2023.
+
+z a k l j u č i o j e
+
+vrijednost potrošačevih pokretnina, odnosno prava, sud utvrđuje u iznosu od 0,00 EUR.
+
+r i j e š i o j e
+
+I. Otvara se jednostavni postupak stečaja nad imovinom potrošača – B.I., P., OIB: ...
+
+Postupak stečaja potrošača otvoren je objavom ovog Rješenja na mrežnoj stranici e-oglasna ploča sudova.
+
+II. Zaključuje se jednostavni postupak stečaja nad imovinom potrošača - B.I., P., OIB: ...
+
+III. Oslobađa se potrošač od preostalih obveza u odnosu na osnove za plaćanje i u odnosu na vjerovnike iz odredbe članka 79. a Zakona o stečaju potrošača ("Narodne novine" broj 100/15., 67/18., dalje ZSP), i to:
+
+1. osnova broj Ovrv-7283/12-AKTIV, izdavatelja javne bilježnice M.P. iz S. - vjerovnik (1) H.T. d.d., Z., OIB: …, zaprimljena 2. srpnja 2021., glavnica: 206,73 EUR, kamata: 287,24 EUR, trošak: 144,57 EUR;
+
+2. osnova broj Ovrv-6081/14 AKTIV, izdavatelja javne bilježnice D.F.-K. iz V. - vjerovnik (1) H.T. d.d., Z., OIB: …. zaprimljena 7. srpnja 2021., glavnica: 420,96 EUR, kamata: 354,25 EUR, trošak: 230,15 EUR;
+
+3. osnova broj Ovrv-3038/2022, izdavatelja suda u V. - vjerovnik (1) E.M. d.o.o., Z., OIB: …, zaprimljena 11. siječnja 2023., glavnica: 54,08 EUR, kamata: 4,80 EUR, trošak: 59,06 EUR;
+
+4. osnova broj Ovrv-2133/15-AKTIV, javne bilježnice D.F.-K. iz V. - vjerovnik (1) Z.h. d.o.o., Z., OIB: …, zaprimljena 18. prosinca 2020., glavnica: 13,27 EUR, kamata: 26,50 EUR, trošak: 33,98 EUR;
+
+5. osnova broj Ovrv-1014/2021, izdavatelja suda u V. - vjerovnik (1) E.M. d.o.o., Z., OIB: … zaprimljena 27. svibnja 2022., glavnica: 23,72 EUR, kamata: 3,79 EUR, trošak: 35,67 EUR.
+
+Obrazloženje
+
+1. Financijska agencija je, temeljem odredbe članka 79. d ZSP-a, 5. prosinca 2022. podnijela ovome sudu prijedlog za provedbu jednostavnog postupka stečaja potrošača u odnosu na potrošača B.I.
+
+2. Potrošač se nije očitovao na prijedlog Financijske agencije, zbog čega se sukladno odredbi članka 79. c stavka 2. ZSP smatra da je suglasan s provođenjem ovog postupka.
+
+3. Iz prijedloga Financijske agencije proizlazi da je potrošač u trenutku podnošenja prijedloga dugovao s osnova glavnice iznos od 5.008,04 kune te kroz neprekinuto razdoblje od 1153 dana imao evidentirane neizvršene osnove za plaćanje, što znači da su ispunjene pretpostavke za provođenje ovoga postupka.
+
+4. Sukladno odredbi članka 79. f stavka 1. ZSP-a sud je na mrežnoj stranici e- oglasna ploča sudova objavio oglas koji je sadržavao poziv potrošačevim vjerovnicima da obavijeste sud o imovini potrošača koja bi se mogla unovčiti kao stečajna masa.
+
+5. Na navedeni oglas nije se javio nitko od potrošačevih vjerovnika.
+
+6. Radi utvrđenja postojanja uvjeta za otvaranje jednostavnog postupka stečaja nad imovinom potrošača i vrijednosti potrošačeve imovine koja bi se mogla unovčiti, sud je, službenim putem pribavio podatke iz Očevidnika redoslijeda osnova za plaćanje (dalje: Očevidnik) te podatke o imovini potrošača izvan Očevidnika putem Fina-e koja je ovlaštena predmetne podatke pribavljati od Ministarstva i drugih tijela i osoba koje vode evidenciju o imovini potrošača (tzv. vanjske provjere).
+
+7. Iz podataka pribavljenih putem Očevidnika na dan donošenja ovog Rješenja utvrđeno je da razdoblje u kojem potrošač ima evidentiranu jednu ili više neizvršenih osnova za plaćanje traje neprekidno 1227 dana, te da u Očevidniku redoslijeda osnova za plaćanje postoji pet evidentiranih neizvršenih osnova za plaćanje koje po osnovi glavnice iznose ukupno 718,76 EUR, evidentirano dugovanje potrošača po osnovama koje je Fina prestala izvršavati sukladno odredbi članka 12. Zakona o provedbi ovrhe nad novčanim sredstvima ("Narodne novine" broj 68/18.,02/20., 46/20., 47/20.) iznosi 1.985,89 EUR, dok nije evidentirano dugovanje po osnovama koje je Fina prestala izvršavati sukladno zahtjevu ovrhovoditelja/odluci nadležnog tijela (osnove povučene s izvršenja nakon slanja Poziva potrošaču).
+
+8. Sud je izvršio provjeru imovine potrošača putem Financijske agencije i Zajedničkog informacijskog sustava zemljišnih knjiga i katastra (ZIS) te utvrdio da potrošač nema u vlasništvu nekretnina.
+
+9. Sud je utvrdio i da je potrošač tijekom relevantnog perioda od 1. siječnja 2020. do 31. prosinca 2022. imao evidentiranih novčanih primitaka. Tijekom 2020. potrošač je stekao iznos od 443,36 kune po osnovi nesamostalnog rada (plaće) te iznos od 48.666,50 kuna po osnovi dohotka od imovine i imovinskih prava. Tijekom 2021. godine potrošač je stekao primitak u visini od 21.310,05 kuna po osnovi dohotka od imovine i imovinskih prava, dok je tijekom 2022. godine prihod potrošača po istoj osnovi iznosio 15.734,70 kuna.
+
+10. Iz podataka sadržanih u Jedinstvenom registru računa slijedi da potrošač ima evidentirana dva (blokirana) transakcijska računa, i to u P.b.Z. d.d. i u E.&S.b.d.d. 11. Sukladno izvršenim vanjskim provjerama, potrošač ima u vlasništvu osobni automobil marke F., tip vozila E., model vozila …, godina proizvodnje ..., koji je stečen ..., odjavljen ..., bez tržišne vrijednosti.
+
+12. Potrošač nema u vlasništvu zrakoplov, plovilo, nije nositelj založnih prava, nema dionice ni poslovne udjele (prema podacima od 12. prosinca 2022.), kao ni prihod od dividende.
+
+13. Osim navedenog, potrošač nema druge imovine, pa primjenom odredbe članka 79. f stavka 3. ZSP-a sud utvrđuje da vrijednost potrošačevih pokretnina i prava iznosi 0,00 EUR.
+
+14. Uzevši u obzir utvrđenu vrijednost potrošačeve imovine, broj dana blokade računa potrošača (1227 dana) i stanje duga stanje duga po osnovi glavnice u odnosu na neizvršene tražbine na temelju evidentiranih aktivnih osnova (718,76 EUR) prema podatcima upisanima u Očevidnik na dan donošenja ovog Rješenja, sud nalazi da su ispunjeni uvjeti iz odredbe članka 79. g. stavka 1. ZSP-a za istodobno otvaranje i zaključenje jednostavnog postupka stečaja nad imovinom potrošača te oslobađanje potrošača od preostalih obveza u odnosu na evidentirane aktivne osnove.
+
+15. Kako iznos tražbina iz evidentiranih osnova (718,76 EUR) zajedno sa iznosom tražbina iz osnova koje je Fina prestala izvršavati po posebnom zakonu (1.985,89 EUR) prelazi maksimalan iznos od 20.000,00 kn / 2.654,46 EUR prema odredbi članka 79.a. stavka 3. alineja 2. ZSP-a, sud nalazi da nisu ispunjeni uvjeti da se postupak jednostavnog stečaja potrošača provede u odnosu na sve tražbine, već samo u odnosu na neizvršene tražbine iz evidentiranih osnova.
+
+16. Slijedom navedenog, odlučeno je kao u izreci ovog Rješenja.
+
+U Virovitici 17. veljače 2023.
+
+Sutkinja:
+
+Ljubica Kovač Katalinić
+
+Uputa o pravnom lijeku:
+
+Protiv zaključka žalba nije dopuštena. (odredba članka 27. stavka 7. ZSP-a). Protiv Rješenja je dopuštena žalba. Žalba se podnosi putem ovog suda u roku od 15 dana od dana dostave prvostupanjskog rješenja. O žalbi odlučuje nadležni Županijski sud. Žalba ne odgađa provedbu rješenja (odredba članka 27. stavka 2. ZSP-a)
+
+Dostaviti:
+
+Svim sudionicima putem mrežne stranice e- pošta:
+
+1. B.I., P.
+
+2. H.T. d.d., Z.
+
+3. E.M. d.o.o., Z.
+
+4. Z.h. d.o.o., Z.
+
+E oglasna ploča:
+
+I. FINA, web servisom sada i nakon pravomoćnosti
+
+Smatra se da je dostava pismena obavljena istekom osmog dana od dana objave pismena na mrežnoj stranici e- oglasna ploča sudova ( odredba članka 25. stavka 1. i stavka 2. ZSP-a)
