@@ -1,0 +1,11 @@
+# Ovr-3660/2021-27, Općinski sud u Osijeku, 22.2.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=89973c25-2015-46d5-b626-69a449a8eddc
+- Court: Općinski sud u Osijeku
+- Decision date: 2023-02-22
+- Publication date on source: 2023-03-21
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ovr - Upisnik za ovrhu
+
+Text is the anonymised text as published by the official court-practice portal.
