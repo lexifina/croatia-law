@@ -1,0 +1,12 @@
+# Rev-2169/2019-4, Vrhovni sud Republike Hrvatske, 1.3.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=041f7960-2522-4e05-bc24-6514ddc462f4
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2023-03-01
+- Publication date on source: 2024-04-11
+- ECLI: ECLI:HR:VSRH:2023:3125
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Rev upisnik (revizija)
+
+Text is the anonymised text as published by the official court-practice portal.
