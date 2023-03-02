@@ -1,0 +1,51 @@
+Poslovni broj: Ovr-451/2022.-4.
+
+Republika Hrvatska
+
+Općinski sud u Kutini
+
+Hrvatskih branitelja 1
+
+44320 Kutina
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Općinski sud u Kutini, po sutkinji toga suda Dragani Lazarević-Kosanović, u ovršnom postupku ovrhovoditelja A. H. d.o.o., Z., V. p. 1, OIB …, zastupani po punomoćnici E. A. K., odvjetnici iz Z., protiv ovršenika M. H., iz O., C. ulica 136, OIB …, radi ovrhe, 2. ožujka 2023.,
+
+r i j e š i o j e
+
+Nalaže se ovršeniku M. H. da naknadi ovrhovoditelju A. H. d.o.o. trošak ovršnog postupka u iznosu od 62,21 eura[1] / 468,75 kn, uvećano za zakonsku zateznu kamatu tekuću od dana donošenja rješenja do isplate, uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotnih poena, sve u roku od osam dana.
+
+Obrazloženje
+
+1. Podneskom od 27. listopada 2022. ovrhovoditelj je zatražio daljnje troškove ovršnog postupka. Ovrhovoditelj je zatražio trošak sastava prijedloga radi dostave pravomoćnog i ovršnog rješenja o ovrsi u iznosu od 33,18 eura[1] / 250,00 kn, te trošak sastava podneska kojim traži naknadu troška u iznosu od 16,59 eura[1] / 125,00 kn, a sve sa PDV-om od 25% u iznosu od 12,44 eura[1] / 93,75 kn, što ukupno iznosi 62,21 eura / 468,75 kn.
+
+2. Sud je zahtjev ovrhovoditelja ocijenio osnovanim.
+
+3. Ovrhovoditelju je tako priznat trošak sastava prijedloga radi dostave pravomoćnog i ovršnog rješenja o ovrsi sukladno Tbr. 11. toč.5. Tarife u iznosima od 33,18 eura[1] / 250,00 kn, trošak sastava podneska od 27. listopada 2022. sukladno Tbr. 11. toč.8. Tarife u iznosu od 16,59 eura[1] / 125,00 kn, te PDV od 25% u iznosu od 12,44 eura[1] / 93,75 kn, budući su navedeni troškovi bili nužni za provođenje postupka izravne naplate, sukladno članku 14. stavak 4. Ovršnog zakona (Narodne novine broj: 112/12, 25/13, 93/14, 55/16, 73/17, 131/20 dalje: OZ).
+
+4. Prema odredbi čl. 14.st.4. OZ ovršenik odnosno protivnik osiguranja dužni su ovrhovoditelju odnosno predlagatelju osiguranja naknaditi troškove koji su bili potrebni za ovrhu i osiguranje. Točkom 6. citirane odredbe zahtjev za naknadu troškova podnosi se najkasnije u roku od 30 dana od dana završetka postupka.
+
+5. Slijedom navedenog Sud je ovrhovoditelju dosudio trošak postupka izravne naplate u ukupnom iznosu od 62,21 eura[1] / 468,75 kn, a sve sukladno članku 14. stavak 4. OZ. i članka 155. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 117/03, 84/08, 123/08, 57/11., 148/11, 25/13, 89/14, 70/19, 80/22.) u svezi člankom 21. stavak 1. OZ-a.
+
+6. Rješenje je doneseno sukladno Zakonu o uvođenju eura kao službene valute u Republici Hrvatskoj (Narodne novine 57/22 i 88/22).
+
+7. Obzirom na iznijeto riješeno je kao u izreci.
+
+U Kutini 2. ožujka 2022.
+
+S u t k i nj a:
+
+Dragana Lazarević-Kosanović, v.r.
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja nezadovoljna stranka ima pravo na žalbu u roku 8 dana od primitka istog. Žalba se podnosi u tri primjerka putem ovoga suda, a o istoj odlučuje Županijski sud.
+
+DNA:
+
+1. ovrhovoditelju po punomoćniku
+
+2. ovršeniku uz zahtjev za naknadu troškova s prilozima
