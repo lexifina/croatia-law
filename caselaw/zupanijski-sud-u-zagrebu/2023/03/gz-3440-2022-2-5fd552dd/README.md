@@ -1,0 +1,11 @@
+# Gž-3440/2022-2, Županijski sud u Zagrebu, 6.3.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5fd552dd-42df-42d1-8704-0d22d8667b2c
+- Court: Županijski sud u Zagrebu
+- Decision date: 2023-03-06
+- Publication date on source: 2023-05-03
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
