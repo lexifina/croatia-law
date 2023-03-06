@@ -1,0 +1,12 @@
+# Pž-686/2023-2, Visoki trgovački sud Republike Hrvatske, 6.3.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9d9f7639-69a5-43d6-a590-1521dc6ba0b4
+- Court: Visoki trgovački sud Republike Hrvatske
+- Decision date: 2023-03-06
+- Publication date on source: 2024-03-25
+- ECLI: ECLI:HR:VTS:2023:470
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Pž upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
