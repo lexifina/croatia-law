@@ -1,0 +1,11 @@
+# Us I-3027/2022-23, Upravni sud u Zagrebu, 7.3.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4099f0e5-3e03-4541-bf58-025a59f3b89d
+- Court: Upravni sud u Zagrebu
+- Decision date: 2023-03-07
+- Publication date on source: 2024-01-05
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
