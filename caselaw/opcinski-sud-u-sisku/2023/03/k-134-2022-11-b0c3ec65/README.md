@@ -1,0 +1,11 @@
+# K-134/2022-11, Općinski sud u Sisku, 20.3.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b0c3ec65-7d2b-432d-ad1d-8e3b6b205529
+- Court: Općinski sud u Sisku
+- Decision date: 2023-03-20
+- Publication date on source: 2023-12-07
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Kazneni upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
