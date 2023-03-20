@@ -1,0 +1,11 @@
+# Kv I-11/2023-4, Županijski sud u Vukovaru, 20.3.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0126cf38-a842-4cce-b65a-a85a5c0de754
+- Court: Županijski sud u Vukovaru
+- Decision date: 2023-03-20
+- Publication date on source: 2024-03-14
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Kv I - Upisnik za izvanraspravno kazneno vijeće
+
+Text is the anonymised text as published by the official court-practice portal.
