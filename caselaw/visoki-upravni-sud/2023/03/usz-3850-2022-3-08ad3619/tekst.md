@@ -1,0 +1,65 @@
+Poslovni broj: Usž-3850/22-3
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga Suda Sanje Štefan, predsjednice vijeća, Ante Galić i Blanše Turić, članova vijeća te sudske savjetnice Martine Barić, zapisničarke, u upravnom sporu tužitelja T. J. L., I., E., kojeg zastupa opunomoćenica N. P., odvjetnica u Odvjetničkom društvu M. P. R. R. d.o.o. Z., protiv tuženika Ministarstva financija Republike Hrvatske, Samostalnog sektora za drugostupanjski upravni postupak, Z., radi zloporabe prava – poreznog jamstva, odlučujući o žalbi tužitelja protiv presude Upravnog suda u Zagrebu, poslovni broj: UsI-1692/21-6 od 13. srpnja 2022., na sjednici vijeća održanoj 22. ožujka 2023.
+
+p r e s u d i o j e
+
+I. Odbija se žalba tužitelja i potvrđuje presuda Upravnog suda u Zagrebu, poslovni broj: UsI-1692/21-6 od 13. srpnja 2022.
+
+II. Odbija se zahtjev tužitelja za naknadu troška žalbenog postupka.
+
+Obrazloženje
+
+1. Presudom prvostupanjskog suda odbijen je tužbeni zahtjev za poništenje rješenja tuženika klasa: UP/II-415-03/17-01/47, urbroj: 513-04-21-2 od 3. ožujka 2021. (točka I. izreke) te je odbijen zahtjev tužitelja za naknadu troška upravnog spora (točka II. izreke).
+
+2. Navedenim rješenjem tuženika odbijena je žalba tužitelja protiv rješenja Ministarstva financija, Porezne uprave, Područnog ureda Z., klasa: UP/I-415-07/15- 01/12, urbroj: 513-07-24-15-2 od 18. rujna 2017. kojim je utvrđeno da je tužitelj, kao porezni jamac, odgovoran zbog zlouporabe prava, za dospjele neplaćene porezne obveze trgovačkog društva G. D. d.o.o. Z., (u trenutku donošenja rješenja G. U. d.o.o. Š.) koje su na dan 10. srpnja 2015. iznosile 19.574.067,27 kuna, na način kako je to specificirano u I. točki izreke, utvrđeno je da porezni jamac za dug iz točke I. izreke tog rješenja odgovoran za iznos od 8.549.781,73 kuna duga (točka II. izreke), uz nalog da iznos duga uplati u roku od 8 dana od izvršnosti rješenja (točka III. izreke) te da će se u slučaju da porezni jamac ne postupi po nalogu, naplata provesti prisilnim putem na cjelokupnoj imovini tužitelja (točka IV. izreke).
+
+3. Tužitelj je podnio žalbu protiv prvostupanjske presude zbog bitne povrede pravila sudskog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava. U bitnome u žalbi iznosi kronološki tijek utvrđenih činjenica na način kako su ih utvrdila javnopravna tijela i prvostupanjski sud te iznosi da su takva utvrđenja netočna, a pobijana rješenja i prvostupanjska presuda nezakonite. Stava je da prvostupanjski sud nije ulazio u ocjenu osnovanosti tužbenog zahtjeva, već je svoje obrazloženje utemeljio na obrazloženju iz rješenja tuženika. Navodi da je tužitelj u tužbi istaknuo da on nikada nije bio član društva ni član uprave društva G. U. d.o.o., odnosno K. U. d.o.o. Ističe da prvostupanjski sud u obrazloženju svoje presude nije iznio razloge zbog kojih dokaze dostavljene od strane tužitelja nije smatrao relevantnima, a iz kojih je proizlazilo da se tužitelja ne može smatrati poreznim jamcem za obveze društva. Osvrće se i na to da je sud odbio izvođenje dokaza financijsko – knjigovodstvenim vještačenjem na okolnost izvršenih isplata, kao i da nije nastala šteta za državni proračun. Navodi da prvostupanjski sud nije pravilno utvrdio pravno sljedništvo navedenih društava, kao ni okolnost da je tužitelj bio članom ili članom uprave predmetnih društava, kao i da je nejasno iz kojih razloga se namirenje duga nije ostvarilo preko odnosnog društva. Stava je da nisu ispunjene pretpostavke za naplatu predmetnog duga od poreznog jamca. Ističe da je, u slučaju da postoji odgovornost tužitelja kao poreznog jamca, bilo potrebno utvrditi u kojem razdoblju je tužitelj bio član uprave društva te koje konkretne radnje je eventualno poduzeo da bi se one mogle smatrati zloporabom ovlasti. Opetovano ističe tužbene navode da društva C. d.o.o. i G. D. d.o.o. ne predstavljaju povezana društva te da porezna tijela nisu valjano obrazložila vezu s društvom K. U. d.o.o., odnosno G. U. d.o.o., a da je prvostupanjski sud, prihvaćanjem takvog stava, nepotpuno utvrdio činjenično stanje i pogrešno primijenio materijalno pravo. Ističe da nije nastala šteta za državni proračun, čak i kada bi se tumačilo da je tužitelj odgovoran za eventualni porezni dug društva G. D. d.o.o. U žalbi daje svoj osvrt na institute preuzimanja duga i preuzimanja ispunjenja te ističe da sudionici u prometu slobodno uređuju obvezne odnose dok oni nisu u suprotnosti s Ustavom, prisilnim propisima i moralu društva. Predlaže da ovaj Sud poništi prvostupanjsku presudu i presudom sam riješi stvar na način da poništi osporavana rješenja, a podredno da predmet vrati tuženiku na ponovni postupak te obveže tuženika na snošenje troška upravnog spora.
+
+4. Tuženik, iako uredno pozvan, nije podnio odgovor na žalbu.
+
+5. Žalba nije osnovana.
+
+6. Ispitivanjem pobijane prvostupanjske presude sukladno odredbi članka 73. stavka 1. Zakona o upravnim sporovima („Narodne novine“ 20/10., 143/12., 152/14., 94/16., 29/17. i 110/21.; dalje: ZUS), ovaj Sud je utvrdio da ne postoje žalbeni razlozi zbog kojih se presuda pobija.
+
+7. Prema ocjeni ovoga Suda, prvostupanjski upravni sud nije počinio nijednu postupovnu povredu, a tužitelj, osim toga što ukazuje da presudu pobija iz svih žalbenih razloga, ne ukazuje na postojanje neke od bitnih povreda sudskog postupka koje bi utjecale na donošenje zakonite i pravilne presude.
+
+8. Iz spisa proizlazi da je prvostupanjski sud pri utvrđivanju činjeničnog stanja u sporu, uz činjenice koje je sam utvrdio uvidom u dokumentaciju priloženu u tijeku spora, uzeo u obzir i činjenice utvrđene u postupku donošenja osporavanih odluka (članak 33. stavak 2. ZUS-a). Iz obrazloženja osporavanih rješenja, koje prihvaća i prvostupanjski sud, proizlazi pravilnim zaključak da je u provedenom postupku utvrđeno postojanje osnove da se tužitelja smatra poreznim jamcem odgovornim za neplaćene porezne obveze navedenog poreznog dužnika zbog zlouporabe ovlasti pri vođenju poslovanja društva. Stoga je činjenično stanje pravilno i u potpunosti utvrđeno i na njega pravilno primijenjeno materijalno pravo kada je doneseno rješenje o naplati poreznog duga od osobe koja kao porezni jamac odgovara za obveze društva.
+
+9. Odredbom članka 29. stavka 1. Općeg poreznog zakona („Narodne novine“ 115/16.; dalje: OPZ) propisano je da članovi uprave i izvršni direktori društva kapitala odgovaraju kao porezni jamci ako pri vođenju poslova društva zloupotrebljavaju svoje ovlasti što ima za posljedicu nemogućnost ispunjenja obveza iz porezno-dužničkog odnosa i oštećenje poreznog tijela. Radnjama kojima se oštećuje porezno tijelo kao vjerovnik u porezno-dužničkom odnosu osobito se smatraju: preusmjeravanje novčanih tokova na druge pravne ili fizičke osobe radi izbjegavanja plaćanja poreznih obveza, korištenje društva radi postizanja ciljeva koje ne bi sam mogao postići, a koji su zabranjeni, umanjenje ili otuđenje imovine društva ako je isto za posljedicu imalo nemogućnost plaćanja obveza iz porezno-dužničkog odnosa (stavak 2.). Osobna odgovornost postoji i u slučaju osobe koja se koristi drugim osobama koje djeluju kao njegovi povjerenici, tako da se u društvu kao član iskazuje netko drugi, ali to čini po nalogu i uputama te osobe (stavak 3.). Za podmirenje obveza društva, ali najviše do visine ostvarene koristi, supsidijarno odgovaraju i povezane osobe u čiju korist je poduzeto raspolaganje na štetu društva, što za posljedicu ima neispunjavanje obveze iz porezno-dužničkog odnosa (stavak 4.).
+
+10. Stoga je prvostupanjski sud ocijenio da je tužitelj, kao direktor povezanog društva C. d.o.o. izbjegavao platiti obveze prema društvu G. D. d.o.o., u kojoj je također bio direktor, iznos od 6.702.836,96 kuna u vrijeme blokade računa G. D. d.o.o. te je u 2014. plaćao obveze za G. D. d.o.o. prema HGK i HEP d.d. u iznosu od 1.915.694,77 kuna, čime je ostvario obilježje zloporabe prava.
+
+11. Naime, tužitelj je u vrijeme blokade računa društva G. D. d.o.o. potpisao Aneks ugovora o zakupu u upravljanju od 1. srpnja 2014. u ime oba povezana društva za iznajmljivanje navedene garaže povezanom društvu C. d.o.o., a zatim kao direktor društva C. d.o.o. nije platio obveze društvu G. D. d.o.o. za razdoblje od 16. prosinca 2013. do 11. svibnja 2015. u iznosu od 6.634.086,96 kuna.
+
+12. Odredbom članka 14. stavaka 1. i 2. Zakona o provedbi ovrhe na novčanim sredstvima („Narodne novine“ 91/10. i 112/12.) propisano je da je obračunsko plaćanje namira međusobnih novčanih obveza i potraživanja između sudionika obračunskog plaćanja bez uporabe novčanih sredstava, a provodi se kompenzacijom, cesijom, asignacijom, preuzimanjem duga te drugim oblicima namire međusobnih novčanih obveza i potraživanja. Ovršenik – poslovni subjekt ne smije obavljati obračunsko plaćanje ako u Jedinstvenom registru računa ima oznaku blokade računa, odnosno zabranu raspolaganja oročenim novčanim sredstvima.
+
+13. U pogledu žalbenih navoda tužitelja da činjenice u predmetnom postupku pogrešno utvrđene i da tužitelj nije bio član ili član uprave predmetnih društava, kao i da je nejasno iz kojih razloga se namirenje duga nije ostvarilo preko trgovačkog društva, ovaj Sud je stava da su porezna tijela i prvostupanjski sud pravilno utvrdili navedene okolnosti te da su osporavane odluke poreznih tijela zakonite.
+
+14. Dopustivost provođenja postupka utvrđivanja zlouporabe prava proizlazi i iz članka 10. stavka 3. Zakona o trgovačkim društvima („Narodne novine“ 152/11. – pročišćeni tekst, 111/12. i 68/13.), prema kojemu onaj tko zloupotrebljava okolnost da kao član trgovačkog društva ne odgovara za obveze društva ne može se pozvati na to da po tom Zakonu ne odgovara za te obveze. Smatra se prema stavku 4. toga članka Zakona, da je ispunjena pretpostavka za odgovornost člana društva iz stavka 3. toga članka naročito: ako koristi društvo za to da bi postigao cilj koji mu je inače zabranjen (točka 1.), ako koristi društvo da bi oštetio vjerovnike (točka 2.), ako protivno zakonu upravlja imovinom društva kao da je to njegova imovina (točka 3.), i ako u svoju korist ili u korist neke druge osobe umanji imovinu društva, iako je znao ili morao znati da ono neće moći podmiriti svoje obveze (točka 4.).
+
+15. Stoga je prema ocjeni ovog Suda pravilno utvrđeno da se tužitelj ima smatrati poreznim jamcem za manje plaćeni porez i kamate u utvrđenom iznosu sukladno mjerodavnim odredbama zakona na način kako je to utvrdio prvostupanjski sud.
+
+16. Slijedom navedenog, ovaj Sud smatra da su prigovori tužitelja neosnovani te bez utjecaja na rješavanje predmetne stvari, a osobito jer se u bitnome radi o istim prigovorima koje je isticao i tijekom prvostupanjskog upravnog spora, o kojima se prvostupanjski sud očitovao, a s tim zaključcima je u bitnome suglasan i ovaj Sud.
+
+17. Budući da je utvrđeno da nisu osnovani žalbeni razlozi zbog kojih tužitelj pobija prvostupanjsku presudu niti postoje razlozi na koje ovaj Sud pazi po službenoj dužnosti, to je na temelju članka 74. stavka 1. ZUS-a žalba odbijena i potvrđena prvostupanjska presuda.
+
+18. Odluka o trošku je utemeljena na odredbi članka 79. stavka 4. ZUS-a.
+
+U Zagrebu 22. ožujka 2023.
+
+Predsjednica vijeća
+
+Sanja Štefan, v.r.
