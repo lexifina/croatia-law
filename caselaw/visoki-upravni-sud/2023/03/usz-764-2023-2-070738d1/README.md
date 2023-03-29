@@ -1,0 +1,12 @@
+# Usž-764/2023-2, Visoki upravni sud Republike Hrvatske, 29.3.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=070738d1-a0b7-4940-a080-56d52211096e
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2023-03-29
+- Publication date on source: 2023-09-25
+- ECLI: ECLI:HR:VUS:2023:287
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
