@@ -1,0 +1,11 @@
+# Us I-3615/2021-15, Upravni sud u Zagrebu, 10.5.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=460f8357-fe3d-46af-9020-44f8a669ebea
+- Court: Upravni sud u Zagrebu
+- Decision date: 2023-05-10
+- Publication date on source: 2024-12-02
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
