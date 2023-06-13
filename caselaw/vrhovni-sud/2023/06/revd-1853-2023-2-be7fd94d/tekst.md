@@ -1,0 +1,39 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 1853/2023-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca dr. sc. Jadranka Juga predsjednika vijeća, Slavka Pavkovića člana vijeća i suca izvjestitelja, Damira Kontreca člana vijeća, Gordane Jalšovečki članice vijeća i mr. sc. Igora Periše člana vijeća, u pravnoj stvari tužiteljice L. S., OIB: ..., iz P., zastupane po punomoćniku R. M.-B., odvjetniku u P., protiv tuženice O. b. P., - O. g. d. P., OIB: ..., zastupane po punomoćniku E. S., odvjetniku u P., radi isplate, odlučujući o prijedlogu tuženika za dopuštenje revizije protiv presude Županijskog suda u Zadru poslovni broj Gž R-108/2022-2 od 27. prosinca 2022., kojom je potvrđena presuda Općinskog suda u Puli-Pola, poslovnog broja Pr-172/2019-25 od 29. rujna 2022., u sjednici održanoj 13. lipnja 2023.,
+
+r i j e š i o j e:
+
+Prijedlog za dopuštenje revizije se odbija.
+
+Obrazloženje
+
+1. Tuženik je podnio prijedlog za dopuštenje revizije protiv drugostupanjske presude.
+
+2. U prijedlogu za dopuštenje revizije je postavio pravna pitanja za koje je naveo da su važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni i za razvoj prava kroz praksu.
+
+3. Ovaj je sud prijedlog razmotrio sukladno odredbama čl. 387. st. 1. i čl. 389. i 400. st. 3. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 57/11, 148/11-pročišćeni tekst, 25/13, 28/13, 89/14, 70/19 i 80/22 - dalje: ZPP).
+
+4. U pogledu prvog pravnog pitanja je za navesti da se na njega ne može dati jedinstven odgovor koji bi bio primjenjiv u svim budućim situacijama i da će odgovor na to pitanje ovisiti o okolnostima svakog konkretnog slučaja, pa to pitanje ne predstavlja pravno pitanje u smislu čl. 385.a ZPP-a.
+
+4.1. Osim toga, iako je, s obzirom na prethodno, irelevantno za odluku, za obrazložiti je da je sud u pobijanoj odluci, sukladno odlukama revizijskog suda poslovni broj Rev 290/2021 od 1. lipnja 2021., Rev 281/2021-3 od 27. travnja 2021. (i druge) primijenio Zaključke Zajedničkog povjerenstva za tumačenje Kolektivnog ugovora.
+
+5. Drugo postavljeno pravno pitanje polazi od pretpostavke da je sud u pobijanoj odluci primijenio određeni pravni izvor (Dodatak III Kolektivnom ugovoru) i propituje mogućnost primjene tog dodatka. Međutim, pobijana odluka se ne temelji na primjeni tog izvora prava, čime se to pitanje ukazuje neutjecajnim na odluku u sporu.
+
+6. Slijedom navedenog, valjalo je, na temelju odredbe čl. 389.b st. 1. ZPP-a, odlučiti kao u izreci.
+
+Zagreb, 13. lipnja 2023.
+
+Predsjednik vijeća:
+
+dr. sc. Jadranko Jug, v.r.
