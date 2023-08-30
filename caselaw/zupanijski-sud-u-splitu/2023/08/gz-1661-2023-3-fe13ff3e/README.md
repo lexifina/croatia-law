@@ -1,0 +1,11 @@
+# Gž-1661/2023-3, Županijski sud u Splitu, 30.8.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=fe13ff3e-bb21-477b-997d-5987fbb4f0ad
+- Court: Županijski sud u Splitu
+- Decision date: 2023-08-30
+- Publication date on source: 2023-12-04
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
