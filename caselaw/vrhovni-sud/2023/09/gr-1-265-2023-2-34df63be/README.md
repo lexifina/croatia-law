@@ -1,0 +1,12 @@
+# Gr 1-265/2023-2, Vrhovni sud Republike Hrvatske, 6.9.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=34df63be-80f4-423f-ba06-87a6c516bb71
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2023-09-06
+- Publication date on source: 2025-04-02
+- ECLI: ECLI:HR:VSRH:2023:6622
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gr 1 upisnik (delegacija i sukoba nadležnosti)
+
+Text is the anonymised text as published by the official court-practice portal.
