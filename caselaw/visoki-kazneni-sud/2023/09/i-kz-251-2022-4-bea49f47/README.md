@@ -1,0 +1,12 @@
+# I Kž-251/2022-4, Visoki kazneni sud Republike Hrvatske, 27.9.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=bea49f47-baf5-4ec2-a291-d759df5a84cd
+- Court: Visoki kazneni sud Republike Hrvatske
+- Decision date: 2023-09-27
+- Publication date on source: 2024-04-29
+- ECLI: ECLI:HR:VKS:2023:1297
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: I Kž - drugostupanjski žalbeni
+
+Text is the anonymised text as published by the official court-practice portal.
