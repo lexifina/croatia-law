@@ -1,0 +1,49 @@
+Poslovni broj: 2 St-94/2021-125
+
+Republika Hrvatska
+
+Trgovački sud u Zadru
+
+Zadar, Dr. Franje Tuđmana 35
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Trgovački sud u Zadru, po sutkinji Ani Markač, u stečajnom postupku nad stečajnim dužnikom Kamen produkt j.d.o.o. za građevinske radove u stečaju, Vir, Biskupljača IX 32, OIB: 15509175064, kojeg zastupa stečajna upraviteljica Petra Gjurašić iz Zagreba, dana 2. studenog 2023.,
+
+r i j e š i o j e
+
+Ispravlja se rješenje o namirenju ovog suda poslovni broj St-94/2021-115 od 28. rujna 2023. u točki II.2. izreke, treći red, u odnosu na broj računa razlučnog vjerovnika REPUBLIKA HRVATSKA, Ministarstvo financija, Carinska uprava, Središnji ured, OIB: 18683136487, tako da umjesto: " IBAN: [broj bankovnog računa], model: HR68, poziv na broj primatelja: 5258- 67446890872", treba stajati: " IBAN: [broj bankovnog računa], model: HR68, poziv na broj primatelja: 5258-15509175064.''
+
+Obrazloženje
+
+1. Trgovački sud u Zadru je 28. rujna 2023. u stečajnom postupku nad uvodno označenim stečajnim dužnikom donio rješenje o namirenju pod poslovnim brojem St-94/2021-115, a nakon što je postalo pravomoćno rješenje o dosudi poslovni broj St-94/2021-93 od 28. srpnja 2023.
+
+2. Prilikom pisanja predmetnog rješenja o namirenju sud je u odnosu na podatke o broju računa razlučnog vjerovnika, a na koji broj je Financijska agencija bila dužna isplatiti dio kupovnine sukladno rješenju o namirenju od 28. rujna 2023., prepisao podatke o broju računa iz podneska razlučnog vjerovnika od 28. rujna 2023.
+
+3. Financijska agencija je 23. listopada 2023. izvijestila sud da nije u mogućnosti provesti namirenje u odnosu na razlučnog vjerovnika Republiku Hrvatsku, Ministarstvo financija, Carinsku upravu, Središnji ured, OIB: 18683136487, sukladno dostavljenom broju računa iz razloga jer da vrsta prihoda ne odgovara PNB modelu primatelja odnosno da je neispravan poziv na broj primatelja navedenog u rješenju o namirenju.
+
+4. Zaključkom od 24. listopada 2023. predmetni razlučni vjerovnik pozvan je na dostavu ispravnog poziva na broj primatelja, a sve kako bi Financijska agencija mogla postupiti sukladno pravomoćnom rješenju o namirenju poslovni broj St-94/2021-115.
+
+5. Podneskom od 2. studenog 2023. razlučni vjerovnik Republika Hrvatska, Ministarstvo financija, Carinska uprava, Središnji ured, OIB: 18683136487, dostavio je tražene podatke, slijedom čega je ovaj sud temeljem čl. 342. st. 1., a u vezi čl. 347. Zakona o parničnom postupku ("Narodne novine" broj 53/1991, 91/1992, 112/1999, 88/2001, 117/2003, 88/2005, 2/2007, 84/2008, 123/2008, 57/2011, 25/2013, 89/2014 i 7020/19) i čl. 10. Stečajnog zakona (Narodne novine broj 71/2015 i 104/2017) donio ovo rješenje i ispravio navedenu pogrešku.
+
+U Zadru 2. studenog 2023.
+
+Sutkinja
+
+Ana Markač
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja može se izjaviti žalba u roku od 8 (osam) dana od dostave rješenja, a dostava se smatra obavljenom istekom osmog dana od dana objave rješenja na mrežnoj stranici e-Oglasna ploča sudova (čl. 12. st. 1. i čl. 19. st. 1. i 2. SZ-a). Žalba se podnosi ovom sudu u 2 (dva) istovjetna primjerka, a o žalbi odlučuje Visoki trgovački sud Republike Hrvatske.
+
+Dostaviti:
+
+1. stečajnoj upraviteljici Petri Gjurašić iz Zagreba, putem e-Komunikacije, 2. razlučnom vjerovniku Republici Hrvatskoj, Ministarstvu financija, Carinskoj upravi, Središnjem uredu, po Županijskom državnom odvjetništvu u Zadru, putem web servisa,
+
+3. e-Oglasna ploča sudova, uz list spisa 536,
+
+4. Financijskoj agenciji Split, Mažuranićevo šetalište 24B, nakon pravomoćnosti,
+
+5. u spis.
