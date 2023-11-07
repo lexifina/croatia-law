@@ -1,0 +1,12 @@
+# Revd-3168/2023-2, Vrhovni sud Republike Hrvatske, 7.11.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e3c9166f-749b-4a09-a5a0-595dd335c72d
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2023-11-07
+- Publication date on source: 2024-02-13
+- ECLI: ECLI:HR:VSRH:2023:1702
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
