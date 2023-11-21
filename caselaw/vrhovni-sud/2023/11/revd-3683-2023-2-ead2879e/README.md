@@ -1,0 +1,12 @@
+# Revd-3683/2023-2, Vrhovni sud Republike Hrvatske, 21.11.2023.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ead2879e-0ccf-4d35-9f51-e8d3a4986569
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2023-11-21
+- Publication date on source: 2025-04-08
+- ECLI: ECLI:HR:VSRH:2023:7681
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
