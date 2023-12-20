@@ -1,0 +1,41 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd 3517/2023-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Ivana Vučemila, predsjednika vijeća, Jasenke Žabčić, članice vijeća i sutkinje izvjestiteljice, te Marine Paulić, Dragana Katića i Darka Milkovića, članova vijeća, u pravnoj stvari tužitelja G. K., OIB ... iz T., koga zastupa punomoćnica V. G., odvjetnica u P., protiv tuženika A. b. d.d., iz Z., OIB ..., koga zastupa punomoćnica I. Š., odvjetnica u Z., radi utvrđenja i isplate, odlučujući o prijedlogu tuženika za dopuštenje revizije protiv presude Županijskog suda u Zagrebu broj Gž-2021/2023-2 od 9. svibnja 2023. kojom je potvrđena presuda Općinskog suda u Požegi broj P-72/2021-31 od 24. ožujka 2023., u sjednici održanoj 20. prosinca 2023.,
+
+r i j e š i o j e:
+
+Prijedlog za dopuštenje revizije se odbija.
+
+Obrazloženje
+
+1. Tuženik je podnio prijedlog za dopuštenje revizije protiv presude Županijskog suda u Zagrebu broj Gž-2021/2023-2 od 9. svibnja 2023. kojom je potvrđena presuda Općinskog suda u Požegi broj P-72/2021-31 od 24. ožujka 2023.
+
+2. U prijedlogu za dopuštenje revizije tuženik je naznačio sedam materijalnopravnih i postupovnopravnih pitanja koja se odnose na primjenu čl. 502.c ZPP-a, informiranje tužitelja o pravnim i ekonomskim posljedicama ugovaranja valutne klauzule CHF, nepoštenost tuženika i tijek zateznih kamata te s tim u vezi bitnu povredu odredba parničnog postupka iz čl. 354. st. 2. točke 11. ZPP-a, popunjavanje pravnih praznina izračunom promjenjive kamatne stope primjenjive na kunske kredite za predmetno razdoblje, popunjavanje pravnih praznina odredbama o nepromjenjivosti početno ugovorene kamatne stope i ukidanjem valutne klauzule te s tim u vezi bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. točke 11. ZPP-a.
+
+3. Predlagatelj navodi da je riječ o pitanjima o kojima postoji različita praksa nižestupanjskih sudova, a o kojima revizijski sud nije zauzeo shvaćanje odnosno pitanjima o kojima je zauzeto pravno shvaćanje koje tuženik smatra neodrživim. Ističe da su postavljena pitanja važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni kao i za razvoj prava kroz sudsku praksu te se poziva na odluke viših sudova, revizijskog suda i Suda Europske unije.
+
+4. Tužitelj nije odgovorio na prijedlog.
+
+5. Prijedlog nije osnovan.
+
+6. Postupajući sukladno odredbama čl. 385.a st. 1. i čl. 387. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 123/08, 57/11, 148/11-proč.tekst, 25/13, 89/14, 70/19, 80/22 i 114/22 - dalje: ZPP) vijeće revizijskog suda je ocijenilo da pitanja koja je tuženik postavio u prijedlogu za dopuštenje revizije nisu važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni ili za razvoj prava kroz sudsku praksu.
+
+7. Naime, postavljena pitanja nisu važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni ili za razvoj prava kroz sudsku praksu budući da u pogledu tih pitanja pobijana odluka ne odstupa od ustaljene prakse revizijskog suda i pravnih shvaćanja izraženih u odlukama ovoga suda broj Revt-249/14 od 9. travnja 2015., Rev-2245/17 od 20. ožujka 2018., Rev-3142/18 od 19. ožujka 2019., Rev-2221/2018 od 3. rujna 2019. i dr., a nije riječ o pitanjima u pogledu kojih bi bilo potrebno preispitivati ustaljenu sudsku praksu (tako i ovaj sud u odluci broj Revd 4030/2022 od 8. ožujka 2023., Revd-5607/2021 od 15. veljače 2022., Revd- 2542/2023 od 3. listopada 2023. i dr.). Pri tome, a u odnosu na pitanje koje se odnosi na informiranje tužitelja o pravnim i ekonomskim posljedicama ugovaranja valutne klauzule, valja napomenuti da je u ovom postupku izveden dokaz saslušanjem tužitelja i zaposlenice tuženika (kreditnog referenta), a glede pitanja koja se odnose bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. točke 11. ZPP-a treba reći da predlagatelj polazi od pogrešne pretpostavke da nižestupanjske presude ne sadržavaju razloge o odlučnim činjenicama.
+
+8. Budući da, slijedom navedenog, nisu ispunjene pretpostavke za intervenciju revizijskog suda u smislu odredbe čl. 385.a st. 1. ZPP-a, ovaj sud je na temelju odredbe čl. 389.b st. 1. ZPP-a riješio kao u izreci.
+
+Zagreb, 20. prosinca 2023.
+
+Predsjednik vijeća:
+
+Ivan Vučemil, v.r.
