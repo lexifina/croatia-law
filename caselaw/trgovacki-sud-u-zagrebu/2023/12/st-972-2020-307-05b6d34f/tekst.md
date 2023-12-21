@@ -1,0 +1,53 @@
+REPUBLIKA HRVATSKA
+
+Trgovački sud u Zagrebu
+
+Zagreb, Trg Johna Fitzgeralda Kennedyja 11
+
+14. St-972/20
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Trgovački sud u Zagrebu, po sucu pojedincu Lovri Sardeliću, u stečajnom postupku nad dužnikom GORUP STOČARSTVO d.o.o. u stečaju, Tomaševec, Tomaševec 2, OIB: 97328499380, dana 21. prosinca 2023. godine
+
+r i j e š i o j e
+
+Ispravlja se rješenje ovog suda poslovni broj St-972/2020-287 od 20. listopada 2023. u točki I. izreke rješenja na način da umjesto:
+
+„I. Iz sredstava u iznosu od 26.166,66 eura / 196.775,97 kn,...“
+
+valja stajati
+
+„I. Iz sredstava u iznosu od 26.116,66 eura / 196.775,97 kn,...“.
+
+Obrazloženje
+
+U rješenju ovog suda označenom u izreci nastale su očite pogreške u pisanju, tako što je prilikom pisanja omaškom naznačeni pogrešni iznos koji je dobiven unovčenjem nekretnina stečajnog dužnika.
+
+Pogreške u imenima i brojevima, i druge očite pogreške u pisanju i računanju, nedostatke u obliku i nesuglasnost prijepisa presude s izvornikom ispravit će sudac pojedinac, odnosno predsjednik vijeća u svako doba sukladno čl. 342. st. 1. i čl. 347. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 25/13 89/14, 70/19 i 80/22; dalje: ZPP), u svezi sa čl. 10. Stečajnog zakona („Narodne novine“ broj 71/15, 104/17 i 36/22, dalje: SZ).
+
+U Zagrebu, 21. prosinca 2023.
+
+SUDAC
+
+Lovre Sardelić
+
+UPUTA O PRAVNOM LIJEKU: Protiv ovog rješenja dopuštena je žalba. Žalba se podnosi u roku 8 dana ovom sudu u dovoljnom broju primjeraka, a o žalbi odlučuje Visoki trgovački sud Republike Hrvatske.
+
+DNA:
+
+1. e-oglasna ploča suda
+
+2. stečajni upravitelj
+
+3. razlučni vjerovnik:
+
+- Ministarstvo financija, Porezna uprava, Područni ured Virovitica putem ŽDO Zagreb
+
+4. Porezna uprava, Av. Dubrovnik 32
+
+Po pravomoćnosti:
+
+5. FINA RC Zagreb
