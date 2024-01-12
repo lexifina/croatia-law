@@ -1,0 +1,11 @@
+# Gž Ovr-530/2023-2, Županijski sud u Rijeci, 12.1.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=89707ddc-5d13-4b1c-8588-35e75ef7c7bf
+- Court: Županijski sud u Rijeci
+- Decision date: 2024-01-12
+- Publication date on source: 2024-03-14
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
