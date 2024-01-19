@@ -1,0 +1,11 @@
+# Kž-489/2023-4, Županijski sud u Osijeku, 19.1.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a666c4b9-59c8-4e73-854d-f826be5608fd
+- Court: Županijski sud u Osijeku
+- Decision date: 2024-01-19
+- Publication date on source: 2024-03-29
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Kž - Upisnik za drugostupanjske kaznene predmete
+
+Text is the anonymised text as published by the official court-practice portal.
