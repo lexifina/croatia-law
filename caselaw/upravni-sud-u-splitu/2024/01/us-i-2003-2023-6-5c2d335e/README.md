@@ -1,0 +1,11 @@
+# Us I-2003/2023-6, Upravni sud u Splitu, 19.1.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5c2d335e-26f7-4722-9ffe-717275c3903d
+- Court: Upravni sud u Splitu
+- Decision date: 2024-01-19
+- Publication date on source: 2024-03-26
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
