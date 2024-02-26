@@ -1,0 +1,65 @@
+Republika Hrvatska
+
+Trgovački sud u Splitu
+
+Poslovni broj: 9. P-465/2023
+
+Sukoišanska 6, Split
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A Z B O G O G L U H E
+
+Trgovački sud u Splitu, po sucu ovog suda Vinki Mitrović, u pravnoj stvari tužitelja HRVATSKO DRUŠTVO SKLADATELJA iz Zagreba, Berislavićeva 9, OIB: 56668956985, zastupano po Pavle Fellneru, odvjetniku u Zagrebu, protiv tuženika LUŠTICA TONI vl. obrta GAROFULIN, OIB 70657466203, Put sv. Petra 12, Poljana, radi zabrane javnog priopćavanja i isplate, dana 26.veljače 2024.
+
+p r e s u d i o j e
+
+I Zabranjuje se tuženom LUŠTICA TONI da u svom ugostiteljskom objektu caffe baru „GAROFULIN“, Poljana, Centar 6, Preko priopćava javnosti autorska glazbena djela hrvatskih i stranih autora, snimke izvedbi umjetnika izvođača i snimke sadržane na fonogramima za koje ne posjeduje odobrenje udruge nositelja prava iz čl. 160. ZAPSP NN 167/03, odnosno organizacije za kolektivno ostvarivanje prava iz čl. 233. ZAPSP NN 111/21.
+
+II Nalaže se tuženom LUŠTICA TONI, OIB: 70657466203, platiti tužitelju HRVATSKOM DRUŠTVU SKLADATELJA iz Zagreba iznos od 720,57 EUR/ 5.429,19 kn zajedno sa zakonskom zateznom kamatom u skladu s čl. 29. st. 2. Zakona o obveznim odnosima (NN 35/05, 41/08, 125/11, 78/15, 29/18, 126/21, 114/22 i 156/22) i to do 31.12.2022. godine po stopi koja se za svako polugodište određuje uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena, a od 01.01.2023. godine pa do isplate po stopi koja se određuje za svako polugodište uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotna poena, koja kamata teče:
+
+na iznos od 35,42 eur /266,87 kn od dana 01.07.2021. pa do naplate, na iznos od 46,00 eur /346,58 kn od dana 01.08.2021. pa do naplate, na iznos od 46,00 eur /346,58 kn od dana 01.09.2021. pa do naplate, na iznos od 35,42 eur /266,87 kn od dana 01.10.2021. pa do naplate, na iznos od 31,89 eur /240,31 kn od dana 01.11.2021. pa do naplate, na iznos od 31,89 eur /240,31 kn od dana 01.12.2021. pa do naplate, na iznos od 31,89 eur /240,31 kn od dana 01.01.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.02.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.03.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.04.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.05.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.06.2022. pa do naplate, na iznos od 35,78 eur /269,58 kn od dana 01.07.2022. pa do naplate, na iznos od 66,37 eur /500,06 kn od dana 01.08.2022. pa do naplate, na iznos od 66,37 eur /500,06 kn od dana 01.09.2022. pa do naplate, na iznos od 35,78 eur /269,58 kn od dana 01.10.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.11.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.12.2022. pa do naplate, na iznos od 32,22 eur /242,76 kn od dana 01.01.2023. pa do naplate,
+
+kao i troškove parničnog postupka 226,00 eur zajedno sa zakonskom zateznom kamatom od dana donošenja presude pa do isplate u skladu s čl. 29. st. 2. Zakona o obveznim odnosima (NN 156/22) po stopi koja se određuje za svako polugodište uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotna poena, sve u roku petnaest dana.
+
+Obrazloženje
+
+1. Tužitelj je pred ovim sudom podnio tužbu 13. rujna 2023. koja je dostavljena tuženiku na odgovor, s pozivom da u roku od 45 dana od prijema poziva podnese pisani odgovor na tužbu. Tuženik je uredno zaprimio tužbu i to s danom 4. listopada 2023. Tuženik nije u ostavljenom roku od 45 dana podnio odgovor na tužbu, stoga su ispunjeni zakonski uvjeti propisani člankom 331. b) Zakona o parničnom postupku (Narodne Novine broj 28/13, 89/14-dalje ZPP) radi čega je presuđeno kao u izreci presude.
+
+2. Temeljem članka 154. i 155. ZPP-a tužitelju je priznat trošak za sastav tužbe u iznosu od 149,31 eur, trošak PDV od 37,32 eur, što primjenom OTbr. 7. stavak 1., 8. stavak 1 i 42 Tarife o nagradama i naknadi troška za rad odvjetnika (NN 149/09), te pristojba tužbe i presude u iznosu od 39,82 eur, tako da je tužitelju ukupno priznati trošak u iznosu od 226,00 eur, sve kako je navedeno u točki II. izreke presude.
+
+U Splitu, 26. veljače 2024
+
+Sudac
+
+Vinka Mitrović
+
+PRAVNA POUKA:
+
+Protiv ove presude (rješenja) nezadovoljna stranka može podnijeti žalbu u roku od 15 dana od dana dostave presude (rješenja). Žalba se podnosi preko ovog suda za Visoki Trgovački sud Republike Hrvatske u tri primjerka.
+
+DNA:
+
+- Tužitelju
+
+- Tuženiku
+
+- u spis
+
+Broj zapisa: 9-30864-044c5
+
+Kontrolni broj: 020c0-a76da-3fe0f
+
+Ovaj dokument je u digitalnom obliku elektronički potpisan sljedećim certifikatom:
+
+CN=VINKA MITROVIĆ, L=SPLIT, O=TRGOVAČKI SUD U SPLITU, C=HR
+
+Vjerodostojnost dokumenta možete provjeriti na sljedećoj web adresi:
+
+https://usluge.pravosudje.hr/provjera-vjerodostojnosti-dokumenta/
+
+unosom gore navedenog broja zapisa i kontrolnog broja dokumenta.
+
+Provjeru možete napraviti i skeniranjem QR koda. Sustav će u oba slučaja prikazati izvornik ovog dokumenta.
+
+Ukoliko je ovaj dokument identičan prikazanom izvorniku u digitalnom obliku, Trgovački sud u Splitu potvrđuje vjerodostojnost dokumenta.
