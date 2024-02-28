@@ -1,0 +1,12 @@
+# Revd-580/2024-2, Vrhovni sud Republike Hrvatske, 28.2.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4126fb9f-e496-4e12-add0-beaac54c8a4e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2024-02-28
+- Publication date on source: 2024-06-06
+- ECLI: ECLI:HR:VSRH:2024:192
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
