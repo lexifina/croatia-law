@@ -1,0 +1,11 @@
+# Gž Ovr-1935/2023-2, Županijski sud u Zagrebu, 12.3.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7b89b1f9-b700-4f31-a661-1c76595875d2
+- Court: Županijski sud u Zagrebu
+- Decision date: 2024-03-12
+- Publication date on source: 2024-10-02
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
