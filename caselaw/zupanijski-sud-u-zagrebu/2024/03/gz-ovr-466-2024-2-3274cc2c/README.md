@@ -1,0 +1,11 @@
+# Gž Ovr-466/2024-2, Županijski sud u Zagrebu, 21.3.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3274cc2c-aedb-4736-82ed-d72cd0f99e2b
+- Court: Županijski sud u Zagrebu
+- Decision date: 2024-03-21
+- Publication date on source: 2024-12-07
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
