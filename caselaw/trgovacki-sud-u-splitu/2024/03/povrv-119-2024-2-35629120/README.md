@@ -1,0 +1,11 @@
+# Povrv-119/2024-2, Trgovački sud u Splitu, 25.3.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=35629120-1c98-46a7-8a52-e29e0290e930
+- Court: Trgovački sud u Splitu
+- Decision date: 2024-03-25
+- Publication date on source: 2024-04-26
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
