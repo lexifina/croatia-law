@@ -1,0 +1,11 @@
+# Gž Zk-29/2024-2, Županijski sud u Zagrebu, 9.4.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=318e2b6b-9a28-4d15-be1b-cc043be46183
+- Court: Županijski sud u Zagrebu
+- Decision date: 2024-04-09
+- Publication date on source: 2026-07-13
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Zk - Upisnik za drugostupanjske zemljišnoknjižne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
