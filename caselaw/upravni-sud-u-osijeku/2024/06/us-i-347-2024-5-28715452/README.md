@@ -1,0 +1,11 @@
+# Us I-347/2024-5, Upravni sud u Osijeku, 11.6.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=28715452-fbe9-47ae-8cf2-3db09bf19497
+- Court: Upravni sud u Osijeku
+- Decision date: 2024-06-11
+- Publication date on source: 2024-12-11
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
