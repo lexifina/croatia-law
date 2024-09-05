@@ -1,0 +1,11 @@
+# Kž-479/2024-4, Županijski sud u Osijeku, 5.9.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a9870c99-007e-4036-ab29-e5e2130ae224
+- Court: Županijski sud u Osijeku
+- Decision date: 2024-09-05
+- Publication date on source: 2024-09-27
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Kž - Upisnik za drugostupanjske kaznene predmete
+
+Text is the anonymised text as published by the official court-practice portal.
