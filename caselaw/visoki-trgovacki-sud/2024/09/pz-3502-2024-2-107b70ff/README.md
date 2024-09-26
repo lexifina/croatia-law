@@ -1,0 +1,12 @@
+# Pž-3502/2024-2, Visoki trgovački sud Republike Hrvatske, 26.9.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=107b70ff-c9b8-47f8-acae-378ce7fbdb7b
+- Court: Visoki trgovački sud Republike Hrvatske
+- Decision date: 2024-09-26
+- Publication date on source: 2024-10-30
+- ECLI: ECLI:HR:VTS:2024:119
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Pž upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
