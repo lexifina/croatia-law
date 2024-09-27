@@ -1,0 +1,11 @@
+# Gž R-268/2024-2, Županijski sud u Rijeci, 27.9.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1fa79e54-d250-40de-8bbd-6a2c4d630264
+- Court: Županijski sud u Rijeci
+- Decision date: 2024-09-27
+- Publication date on source: 2024-12-13
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
