@@ -1,0 +1,11 @@
+# Gž-4328/2023-5, Županijski sud u Zagrebu, 8.10.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2207233b-98b6-49a4-923b-345ad9616c54
+- Court: Županijski sud u Zagrebu
+- Decision date: 2024-10-08
+- Publication date on source: 2024-11-12
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
