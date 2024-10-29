@@ -1,0 +1,1 @@
+Revd-1488/2024-2, Vrhovni sud Republike Hrvatske, 29.10.2024.
