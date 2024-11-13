@@ -1,0 +1,47 @@
+Poslovni broj: Usž-1227/2024-3
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga suda Marine Kosović Marković, predsjednice vijeća, Jelene Rajić i mr.sc. Inge Vezmar Barlek članica vijeća, te više sudske savjetnice Ivane Jasprica Konjuh zapisničarke, u upravnom sporu tužitelja Županijskog državnog odvjetništva u Osijeku, Kapucinska 21, Osijek, protiv tuženika Ministarstva pravosuđa i uprave, Uprave za građansko, trgovačko i upravno pravo, Zagreb, Ulica grada Vukovara 49, uz sudjelovanje zainteresirane osobe HE, [adresa], kojeg zastupa odvjetnica Paula Kiš, Zagreb, Strossmayerov trg 8, radi naknade za oduzetu imovinu, odlučujući o žalbi tužitelja protiv presude Upravnog suda u Osijeku, poslovni broj UsI-24/2023-11 od 21. veljače 2024., na sjednici vijeća održanoj 13. studenoga 2024.
+
+p r e s u d i o j e
+
+Odbija se žalba i potvrđuje presuda Upravnog suda u Osijeku, poslovni broj UsI-24/2023-11 od 21. veljače 2024.
+
+Obrazloženje
+
+1. Presudom prvostupanjskog suda odbijen je tužbeni zahtjev tužitelja za poništavanje rješenja tuženika KLASA: UP/II-942-01/22-01/27, URBROJ: 514-04-02- 01-01/08-22-03 od 19. prosinca 2022. kojim je odbijena žalba tužitelja izjavljena protiv djelomičnog rješenja Osječko - baranjske županije, Upravnog odjela za imovinsko - pravne poslove, KLASA: UP/I-943-01/20-01/42, URBROJ: 2158/1-19/04-21-15 od 6. prosinca 2021., kojim su ovlašteniku naknade zainteresiranoj osobi HE dane u vlasništvo nekretnine pobliže navedene u izreci rješenja tijela prvog stupnja.
+
+2. Tužitelj u žalbi navodi da upravo iz odluke o konfiskaciji imovine grofu HETI i to Odluke komisije za konfiskaciju broj: 5968/1945 od 6. rujna 1945. koja je donesena pozivom na odluku Antifašističkog vijeća Narodnog oslobođenja Jugoslavije od 21. studenoga 1944. proizlazi da je imovina oduzeta kao pripadniku njemačkog Reicha odnosno kao Nijemcu. Pitanje imovine koja je oduzeta pripadnicima njemačkog Reicha, odnosno osobama njemačke narodnosti bez obzira na državljanstvo riješena je međunarodnim Sporazumom o reparacijama koje je morala platiti Njemačka. Zaključuje da je pitanje naknade bivšeg vlasnika u konkretnom slučaju u cijelosti riješeno međunarodnim sporazumima radi čega AETI nije ovlaštenik naknade, a samim time ni njegov nasljednik HE. Predlaže usvojiti žalbu i tužbeni zahtjev tužitelja.
+
+3. Tuženik nije dostavio odgovor na žalbu.
+
+4. Odgovor na žalbu dostavila je zainteresirana osoba HE u kojem navodi da je već doneseno nekoliko pravomoćnih djelomičnih rješenja temeljem Zakona o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine. U nastavku citira odluke Vrhovnog suda Republike Hrvatske te upire na odluku AVNOJ-a od 21. studenoga 1944., a ističe da je predniku zainteresirane osobe imovina oduzeta temeljem Zakona o konfiskaciji. U nastavku analizira odredbe Sporazuma o reparacijama iz 1946., Ugovor o reguliranju pitanja proizašlih iz rata i okupacije uz pripadajući Protokol o završetku okupacijskog režima Saveznoj Republici Njemačke iz 1955. te konačno navodi da se radi o konfisciranoj imovini koja se ne nalazi na područja tri sile potpisnice, a njezino oduzimanje nije bilo provedeno radi ratnih reparacija nego u svrhu stavljanja imovine neprijatelja komunističkog režima pod vlasništvo države pa se ugovor iz 1955. ne može smatrati ugovorom kojim se u konkretnom slučaju rješava pitanje naknade u smislu članka 10. stavka 1. Zakona o naknadi. Predlaže žalbu odbiti.
+
+5. Žalba nije osnovana.
+
+6. Prvostupanjski sud je pravilno ocijenio osporeno rješenje tuženika kao i rješenje prvostupanjskog tijela zakonitim, ali ne iz razloga navedenih u obrazloženju osporene presude, već iz niže navedenih razloga.
+
+7. Imovina koja je predmet naknade oduzeta je predniku zainteresirane osobe na temelju Odluke Kotarskog narodnog odbora, Upravnog odjela Valpovo, broj: 5968/45 od 6. rujna 1945. pozivom na članak 1. i 2. odluke AVNOJ-a od 21. studenoga 1944. o prelazu u državno vlasništvo neprijateljske imovine, o državnoj upravi nad imovinom neprisutnih osoba i o sekvestru nad imovinom koju su okupatorske vlasti prisilno otuđile. Ista je donesena na temelju članka 30. Zakona o konfiskaciji koja se provodila sukladno Zakonu o konfiskacija imovine i izvršenju konfiskacije ("Sl. list DFJ br. 40/45. i 70/45.) koji propis se navodi u odredbi članka 2. točka 1. Zakona o naknadi za imovinu oduzetu za vrijeme jugoslavenske komunističke vladavine ("Narodne novine", 92/96., 39/99., 42/99., 92/99., 43/00., 131/00., 27/01., 65/01., 118/01., 80/02., 81/02. i 98/19., dalje: Zakon o naknadi). Nadalje, proizlazi da je prijašnjem vlasniku, djedu zainteresirane osobe, imovina oduzeta kao jugoslavenskom državljaninu i da je 11. rujna 1947. postao austrijski državljanin, odnosno nije utvrđeno da je u trenutku oduzimanja ili kasnije imao njemačko državljanstvo, a što je već sve utvrđeno u presudi ovog Suda poslovni broj: Usž-3600/2021 od 21. siječnja 2022. koja se odnosi na iste stranke u predmetu naknade za oduzetu imovinu te na istovjetne odluke o oduzimanju. Naprijed navedeno proizlazi i iz presude Vrhovnog suda poslovni broj: U-zpz-17/2023 od 1. veljače 2024.
+
+8. Dakle, u konkretnom slučaju suprotno mišljenju tužitelja, kao i obrazloženju presude prvostupanjskog suda, ovdje nema mjesta primjeni pitanja o mogućnosti povrata imovine njemačkim državljanima, jer je u konkretnom slučaju, kao što je to već navedeno u presudi Suda poslovni broj: Usž-3600/2021 od 21. siječnja 2022., imovina prednika tužitelja oduzeta kao jugoslavenskom državljaninu u primjeni restriktivnih mjera jugoslavenske komunističke vlasti, konfiskacijom imovine, slijedom čega zainteresiranoj osobi, kao ovlašteniku naknade, temeljem odredbe članka 9. Zakona o naknadi pripada naknada za imovinu konfisciranu njenom predniku.
+
+9. Pri tome treba reći da osnovano tuženik upire da ovdje nema mjesta primjeni odredbe članka 27. stavka 2. Državnog ugovora o uspostavljanju nezavisne i demokratske Austrije od 15. svibnja 1955. Naime, u konkretnom slučaju nisu ispunjeni kumulativni uvjeti za primjenu navedenog Ugovora za primjenu kojeg je potrebno da budu ispunjena dva kumulativna uvjeta, a to je da se radi o imovini osobe koja je u trenutku oduzimanja i u trenutku zaključenja međunarodnog ugovora strani državljanin, čemu ovdje nije udovoljeno, budući je, kao što je već naprijed navedeno, predmetna imovina, djedu zainteresirane osobe konfiscirana kao jugoslavenskom državljaninu Odlukom od 6. rujna 1945.
+
+10. Trebalo je stoga, temeljem odredbe članka 74. stavka 1. Zakona o upravnim sporovima ("Narodne novine", 20/10., 143/12., 152/14., 29/17. i 110/21., a sukladno ovlaštenju iz članka 169. Zakona o upravnim sporovima ("Narodne novine", 36/24.), žalbu odbiti kao neosnovanu.
+
+U Zagrebu, 13. studenoga 2024.
+
+Predsjednica vijeća
+
+Marina Kosović Marković
