@@ -1,0 +1,11 @@
+# Us I-2177/2021-7, Upravni sud u Zagrebu, 14.11.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=447d842d-7d93-4122-877d-54ea3b6593d8
+- Court: Upravni sud u Zagrebu
+- Decision date: 2024-11-14
+- Publication date on source: 2025-01-23
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
