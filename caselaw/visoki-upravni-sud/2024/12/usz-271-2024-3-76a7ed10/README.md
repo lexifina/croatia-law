@@ -1,0 +1,11 @@
+# Usž-271/2024-3, Visoki upravni sud Republike Hrvatske, 4.12.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=76a7ed10-3be1-4071-9f83-006ef4c7ab96
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2024-12-04
+- Publication date on source: 2025-03-11
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
