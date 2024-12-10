@@ -1,0 +1,12 @@
+# Revd-4812/2024-2, Vrhovni sud Republike Hrvatske, 10.12.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2d0fc7ea-4543-4b44-a03e-af355ff3f528
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2024-12-10
+- Publication date on source: 2025-07-28
+- ECLI: ECLI:HR:VSRH:2024:4386
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
