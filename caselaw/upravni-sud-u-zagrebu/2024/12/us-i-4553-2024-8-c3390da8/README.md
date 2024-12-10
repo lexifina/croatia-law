@@ -1,0 +1,11 @@
+# Us I-4553/2024-8, Upravni sud u Zagrebu, 10.12.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c3390da8-5f36-4534-8078-b533371254b5
+- Court: Upravni sud u Zagrebu
+- Decision date: 2024-12-10
+- Publication date on source: 2025-01-04
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
