@@ -1,0 +1,53 @@
+Republika Hrvatska
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj: Ppž-5508/2024
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki prekršajni sud Republike Hrvatske u vijeću sastavljenom od sutkinja Ivanke Mašić kao predsjednice vijeća te Anđe Ćorluka i Mirjane Medić kao članica vijeća, uz sudjelovanje sudskog savjetnika Mladena Budiše kao zapisničara, u prekršajnom postupku protiv okrivljenog CŠ, zbog prekršaja iz članka 71. stavka 1. točke 6. Zakona o nabavi i posjedovanju oružja građana („Narodne novine“, broj 94/18., 42/20. i 114/22.) odlučujući o prigovoru okrivljenog CŠ podnesenom protiv prekršajnog naloga Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave vukovarsko - srijemske, Policijske postaje Vinkovci, broj: 211-07/24-3/5152 od 1. svibnja 2024., u sjednici vijeća održanoj 12. prosinca 2024.
+
+p r e s u d i o j e
+
+IOdbija se prigovor okrivljenog CŠ kao neosnovan te se pobijani prekršajni nalog potvrđuje.
+
+IINa temelju članka 139. stavka 6. Prekršajnog zakona (Narodne novine broj 107/07., 39/13., 157/13., 110/15., 70/17., 118/18. i 114/22.), okrivljeni CŠ se oslobađa obveze naknade troškova žalbenog postupka iz članka 138. stavka 2. točke 3.c) Prekršajnog zakona.
+
+Obrazloženje
+
+1.Pobijanim prekršajnim nalogom Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave vukovarsko - srijemske, Policijske postaje Vinkovci, broj: 211-07/24-3/5152 od 1. svibnja 2024., okrivljeni CŠ proglašen je krivim zbog prekršaja iz članka 71. stavka 1. točke 6. Zakona o nabavi i posjedovanju oružja građana, za što mu je izrečena novčana kazna u iznosu od 390,00 eura, uz pogodnost plaćanja dvije trećine izrečene kazne. Uz kaznu, okrivljenik je dužan na ime troškova prekršajnog postupka naknaditi iznos od 66,36 eura te mu je oduzet predmet počinjenja prekršaja.
+
+2.Protiv navedenog prekršajnog naloga, okrivljeni CŠ podnio je pravodobni prigovor zbog odluke o novčanoj kazni. U prigovoru ističe okolnosti koje su prethodile počinjenju prekršaja. Osim toga, navodi kako nije u mogućnosti platiti izrečenu novčanu kaznu.
+
+3.Prigovor nije osnovan.
+
+4.Ispitujući pobijani prekršajni nalog u smislu odredbe članka 238. stavka 11. i članka 202. stavka 1. Prekršajnog zakona Visoki prekršajni sud Republike Hrvatske (dalje: Sud) nalazi da prvostupanjsko prekršajno tijelo nije počinilo bitne povrede odredaba prekršajnog postupka iz članka 195. stavka 1. točaka 6., 7., 9. i 10. Prekršajnog zakona, da nisu počinjene povrede materijalnog prava na štetu okrivljenika i da u predmetu nije nastupila zastara prekršajnog progona, na koje povrede ovaj Sud pazi po službenoj dužnosti.
+
+5.U odnosu na navode prigovora, ovaj Sud smatra da je okrivljeniku za počinjeni prekršaj izrečena mjera kazne primjerena stupnju njegove krivnje, opasnosti djela i svrsi kažnjavanja iz članka 32. Prekršajnog zakona.
+
+1.Za prekršaj za koji je okrivljenik proglašen krivim zakonom je propisana novčana kazna u visini od 390,00 do 1.990,00 eura ili kazna zatvora do 30 dana, pa izrečena novčana kazna u iznosu od 390,00 eura predstavlja najnižu zakonom propisanu kaznu za predmetni prekršaj.
+
+2.Imajući na umu okolnosti počinjenja prekršaja i s time povezanu jačinu ugrožavanja zaštićenog dobra i stupanj pogibeljnosti te imajući na umu da u konkretnom slučaju nisu utvrđene naročito izražene olakotne okolnosti, kao i to da su vrlo izraženi i zahtjevi generalno preventivnog djelovanja otklonjena je mogućnost primjene instituta ublažavanja kazne, jer se opća svrha prekršajnopravnih sankcija iz članka 6. Prekršajnog zakona i svrha kažnjavanja iz članka 32. Prekršajnog zakona ne bi mogla postići blažim kažnjavanjem. Kod takvog stanja stvari, sve okolnosti koje se ističu u prigovoru našle su dovoljno odraza u izrečenoj novčanoj kazni, koju prihvaća i ovaj Sud.
+
+3.Stoga, i ovaj Sud ocjenjuje da je izrečena novčana kazna u iznosu od 390,00 eura, dakle u visini zakonom propisanog posebnog minimuma, primjerena i dostatna kako svim okolnostima konkretnog slučaja, tako i svim vidovima zakonske svrhe kažnjavanja.
+
+6.Na temelju članka 139. stavka 6. Prekršajnog zakona, okrivljenik je oslobođen obveze naknade troškova žalbenog postupka iz članka 138. stavka 2. točke 3.c Prekršajnog zakona zbog slabog imovnog stanja.
+
+7.Slijedom navedenog odlučeno je kao u izreci ove presude.
+
+U Zagrebu 12. prosinca 2024.
+
+Zapisničar:
+
+Predsjednica vijeća:
+
+Mladen Budiša, v.r.
+
+Ivanka Mašić, v.r.
+
+Presuda se dostavlja Ministarstvu unutarnjih poslova Republike Hrvatske, Policijskoj upravi vukovarsko - srijemskoj, Policijskoj postaji Vinkovci, u 3 ovjerena prijepisa: za spis i okrivljenika.
