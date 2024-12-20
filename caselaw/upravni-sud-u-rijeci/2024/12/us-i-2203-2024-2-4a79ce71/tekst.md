@@ -1,0 +1,57 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U RIJECI
+
+Poslovni broj: Us I-2203/2024-2
+
+[adresa] F 5
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Rijeci, po sucu dr. sc. Alenu Rajku, uz sudjelovanje zapisničarke Marlene Štimac, u predmetu sudske kontrole zakonitosti ograničenja kretanja smještajem u prihvatni centar za strance, u koji je smješten FJ, rođ. **.**.1979., državljanin Kameruna (u nastavku teksta: stranac), 20. prosinca 2024.,
+
+p r e s u d i o j e
+
+Potvrđuje se rješenje Ministarstva unutarnjih poslova, Policijske uprave brodsko-posavske, Postaje granične policije Stara Gradiška, KLASA: UP/I-216-01/24- 03/3, URBROJ: 511-11-11-24-427 od 16. prosinca 2024. godine.
+
+Obrazloženje
+
+1. Ministarstvo unutarnjih poslova, Policijska uprava brodsko-posavska, Postaja granične policije Stara Gradiška, dostavilo je ovom Sudu rješenje KLASA: UP/I-216- 01/24-03/3, URBROJ: 511-11-11-24-427 od 16. prosinca 2024., uz pripadajući spis predmeta, radi provedbe sudske kontrole zakonitosti ograničenja kretanja stranca smještajem u Tranzitni prihvatni centar za strance Tovarnik.
+
+2. Navedeno rješenje i spis predmeta dostavljeni su u skladu sa člankom 216. stavkom 4. Zakona o strancima („Narodne novine“, broj 133/20, 114/22 i 151/22). Prema toj odredbi, odmah po donošenju rješenja o smještaju stranca u smještaj, upravnom sudu će se dostaviti spisi predmeta o smještaju u centar, a upravni sud će u roku od pet dana od dana dostave spisa predmeta donijeti odluku kojom se rješenje o smještaju ukida ili potvrđuje.
+
+3. U dostavljenom rješenju citirane su i druge mjerodavne odredbe Zakona o strancima. Te su odredbe strancu, stoga, poznate.
+
+4. U ovome predmetu postupa Upravni sud u Rijeci, u skladu s rješenjem predsjednice Visokog upravnog suda Republike Hrvatske, broj: 31 Su-446/2024-6 od 12. srpnja 2024. godine. Tim je rješenjem određena delegacija dijela predmeta iz Upravnog suda u Osijeku u Upravni sud u Rijeci, kao manje opterećen sud.
+
+5. Sud je odlučio ovaj spor riješiti bez rasprave (čl. 98. t. 4. Zakona o upravnim sporovima, „Narodne novine“, broj 36/24, u nastavku teksta: ZUS, vezano uz čl. 8. toga Zakona).
+
+6. U ovoj vrsti predmeta utvrđuje se: postoji li kod stranca rizik od izbjegavanja prisilnog udaljenja; ako postoji, može li se prisilno udaljenje osigurati blažim mjerama; ako ne može, je li rok prisilnog smještaja određen u konkretnom slučaju primjeren najkraćem vremenu koje je potrebno za aktivnosti prisilnog udaljenja koje se izvršavaju s dužnom pažnjom.
+
+7. Predmetnim rješenjem strancu je određen smještaj u centru do najdulje dva mjeseca jer postoje okolnosti koje ukazuju na postojanje rizika od izbjegavanja iz članka 214. stavka 2. Zakona o strancima, a prisilno udaljenje ne može se osigurati primjenom blažih mjera propisanih u članku 213. stavku 1. toga Zakona.
+
+8. U postupku donošenja predmetnog rješenja stranac je izjavio, u bitnome, da je nezakonito ušao u Republiku Hrvatsku.
+
+9. Sud utvrđuje da su u predmetnom slučaju bile ispunjene pretpostavke propisane za smještaj stranca u prihvatni centar. Nesporno je da je stranac nezakonito ušao u Republiku Hrvatsku, u kojoj nema prijavljeni boravak. Javnopravno tijelo je u tom pogledu iznijelo valjane razloge, uključujući one koje se tiču određenog roka smještaja, s kojima je ovaj Sud suglasan, a koji razlozi su strancu poznati.
+
+10. Sukladno prethodnom, Sud je, na temelju članka 216. stavka 4. Zakona o strancima i članka 12. stavka 2. točke 5. ZUS-a, potvrdio predmetno rješenje Ministarstva unutarnjih poslova.
+
+11. Bez obzira na ishod ovog postupka, stranac može u upravnome sporu osporavati zakonitost predmetnog rješenja, u skladu s uputom o pravnom lijeku iznesenom u rješenju.
+
+U Rijeci 20. prosinca 2024.
+
+Sudac
+
+dr. sc. Alen Rajko
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog Suda u roku od 15 dana od dana dostave presude. Žalba odgađa izvršenje pobijane presude (čl. 126. i čl. 127. ZUS).
+
+Dostaviti:
+
+- Ministarstvu unutarnjih poslova, Policijskoj upravi brodsko-posavskoj, Postaji granične policije Stara Gradiška, Stara Gradiška, Kralja Tomislava 8
+
+- strancu, putem Tranzitnog prihvatnog centra Tovarnik, Rudina Mlaka 2, uz dopis
