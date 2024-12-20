@@ -1,0 +1,11 @@
+# Us I-2117/2023-7, Upravni sud u Zagrebu, 20.12.2024.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b32f05fe-6b60-4730-9313-1770cbd1bedb
+- Court: Upravni sud u Zagrebu
+- Decision date: 2024-12-20
+- Publication date on source: 2025-01-08
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
