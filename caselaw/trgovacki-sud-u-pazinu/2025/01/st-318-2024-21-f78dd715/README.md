@@ -1,0 +1,11 @@
+# St-318/2024-21, Trgovački sud u Pazinu, 8.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f78dd715-f809-4c46-90b9-f04eb1aafc69
+- Court: Trgovački sud u Pazinu
+- Decision date: 2025-01-08
+- Publication date on source: 2025-01-25
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
