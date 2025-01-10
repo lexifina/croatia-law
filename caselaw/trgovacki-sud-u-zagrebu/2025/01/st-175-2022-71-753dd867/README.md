@@ -1,0 +1,11 @@
+# St-175/2022-71, Trgovački sud u Zagrebu, 10.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=753dd867-4f43-46c7-a504-5abe3190a1af
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-01-10
+- Publication date on source: 2025-01-26
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
