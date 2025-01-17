@@ -1,0 +1,81 @@
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U ZAGREBU
+
+Zagreb, Trg Johna Fitzgeralda Kennedyja 11
+
+St-997/2024-23
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Zagrebu, sudac Ivana Čuk Prpić, u postupku povodom prijedloga predlagatelja FINANCIJSKE AGENCIJE, Regionalni centar Zagreb, OIB 85821130368, Zagreb, Ulica grada Vukovara 70, za otvaranje stečajnoga postupka nad dužnikom T.S produkt 2202 j.d.o.o, OIB 93011282129, Zagreb, Ulica Davora Zbiljskog 32, 17. siječnja 2025.
+
+r i j e š i o j e
+
+I. Otvara se stečajni postupak nad dužnikom T.S produkt 2202 j.d.o.o, OIB 93011282129, Zagreb, Ulica Davora Zbiljskog 32. Rješenje o otvaranju stečajnog postupka nad dužnikom istaknuto je na mrežnoj stranici e-Oglasna ploča Trgovačkog suda u Zagrebu 17. siječnja 2025. u 14,50 sati.
+
+II. Za stečajnog upravitelja imenuje se Vanda Kovačević Gelenčer, OIB [osobni identifikacijski broj], Virovitica, A. Mihanovića 1/3.
+
+III. Zaključuje se stečajni postupak nad dužnikom T.S produkt 2202 j.d.o.o, OIB 93011282129, Zagreb, Ulica Davora Zbiljskog 32.
+
+IV. Otvaranje i zaključenje stečajnog postupka upisat će se u sudski registar, a po pravomoćnosti ovog rješenja sudski registar provest će brisanje dužnika iz registra.
+
+Obrazloženje
+
+1. Financijska agencija podnijela je ovom sudu prijedlog za otvaranje stečajnog postupka nad dužnikom T.S produkt 2202 j.d.o.o, OIB 93011282129, Zagreb, Ulica Davora Zbiljskog 32, sukladno odredbi čl. 110. st. 1. Stečajnog zakona („Narodne novine“ broj 71/15, 104/17, 36/22 i 27/24 dalje: SZ). Iz prijedloga proizlazi da je na dan 21. ožujka 2024. dužnik u Očevidniku redoslijeda osnova za plaćanje (dalje: Očevidnik) imao evidentirane neizvršene osnove za plaćanje u neprekinutom razdoblju od 120 dana u ukupnom iznosu od 2.301,01 EUR i 1 (jednog) zaposlenog.
+
+2. Sud je sukladno odredbi čl. 115. st. 1. SZ-a rješenjem od 26. ožujka 2024. pokrenuo prethodni postupak nad dužnikom radi utvrđivanja pretpostavki za otvaranje stečajnog postupka, a zaključkom od istog dana je naredio osobi ovlaštenoj za zastupanje dužnika dostaviti sudu pisano izvješće o financijsko – gospodarskom stanju dužnika te je pozvao osobu ovlaštenu za zastupanje dužnika po zakonu na ročište radi očitovanja o prijedlogu za otvaranje stečajnog postupka. Navedene odluke su dostavljene sukladno odredbi čl. 12. st. 1. SZ-a.
+
+3. Na ročište radi očitovanja o prijedlogu za otvaranje stečajnog postupka koje je održano 10. srpnja 2024., a koje je temeljem odredbe čl. 128. st. 5. SZ-a spojeno s ročištem radi rasprave o pretpostavkama za otvaranje stečajnog postupka, nije pristupio zastupnik po zakonu dužnika (iako uredno pozvan sukladno čl. 12. st. 1. SZ- a) niti se o prijedlogu za otvaranje stečajnog postupka pisano očitovao. U svezi očitovanja o imovini ističe se da osoba ovlaštena za zastupanje dužnika po zakonu odgovara vjerovnicima osobno za naknadu štete koju im je prouzročila uskratom davanja ili davanjem netočnih ili nepotpunih podataka, obavijesti i izvješća prema odredbama čl. 117. st. 1. i 2. SZ-a, uključujući dakle i pisano izvješće o financijsko- gospodarskom stanju dužnika (čl. 117. st. 3. SZ-a). Osoba ovlaštena za zastupanje dužnika po zakonu odgovara za davanje netočnih ili nepotpunih podataka, obavijesti i izvješća prema odredbama članka 117. st. 1. i 2. SZ-a, uključujući dakle i pisano izvješće o financijsko-gospodarskom stanju dužnika, kao za davanje lažnoga iskaza u postupku pred sudom (čl. 117. st. 4. SZ-a).
+
+4. Uvidom u podnesak Financijske agencije od 27. ožujka 2024. (str. 21. spisa) utvrđeno je da je dužnik na dan 27. ožujka 2024. u Očevidniku redoslijeda osnova za plaćanje imao neizvršene osnove za plaćanje u neprekinutom razdoblju od 125 dana u ukupnom iznosu od 2.303,21 EUR.
+
+5. Uvidom u e-Blokade utvrđeno je da na dan donošenja ovog rješenja dužnik ima neizvršene osnove za plaćanje u ukupnom iznosu od 2.407,19 EUR i da je najstarija neizvršena osnova za plaćanje evidentirana u Očevidnik 23. studenog 2023. (str. 48. i 49. spisa). Dakle, na dan donošenja ovog rješenja kod dužnika postoji stečajni razlog nesposobnosti za plaćanje u smislu odredbe čl. 6. st. 1. i 2. SZ-a.
+
+6. Odredbom čl. 132. st. 1. SZ-a je propisano ako prije otvaranja stečajnog postupka sud utvrdi da imovina dužnika koja bi ušla u stečajnu masu nije dovoljna ni za namirenje troškova tog postupka ili je neznatne vrijednosti, rješenjem će pozvati osobe koje imaju pravni interes za provedbom stečajnog postupka da u roku od 15 dana uplate predujam za namirenje troškova prethodnog i otvorenog stečajnog postupka. Odredbom čl. 132. st. 2. SZ-a propisano je da će sud, ako osobe iz stavka 1. tog članka ne predujme traženi iznos, donijeti rješenje o otvaranju i zaključenju stečajnog postupka.
+
+7. Sud je na temelju ovlaštenja iz odredbe čl. 11. st. 3. SZ-a pribavio podatke o imovini od trećih osoba i na temelju očitovanja Hrvatske agencije za civilno zrakoplovstvo (str. 27. spisa) utvrdio da dužnik nema u vlasništvu zrakoplov upisan u Hrvatski registar civilnih zrakoplova, dok je na temelju očitovanja Središnjeg klirinškog depozitarnog društva d.d. (str. 31. spisa) utvrdio da ne postoji račun nematerijaliziranih vrijednosnih papira dužnika. Uvidom u Zajednički informacijski sustav zemljišnih knjiga i katastra sud je utvrdio da dužnik nije evidentiran kao vlasnik nekretnina (službe bilješka na str. 8. spisa), a iz Uvjerenja Gradskog ureda za katastar i geodetske poslove (str. 32. i 33. spisa) da dužnik nije upisan u katastarski operat. Sud je na temelju sadržaja uvjerenja Centra za vozila Hrvatske d.d., Stanice za tehnički pregled vozila (str. 28. spisa) utvrdio da dužnik nije evidentiran kao vlasnik vozila. Sud je uvidom u e-Plovila utvrdio da dužnik nije evidentiran kao vlasnik plovila (str. 47. spisa).
+
+8. Kako iz potvrda ovlaštenih tijela koje je ovaj sud pribavio po službenoj dužnosti proizlazi da dužnikova imovina nije dostatna za namirenje troškova otvorenog stečajnog postupka jer je neznatne vrijednosti, sud je (pravomoćnim) rješenjem od 10. srpnja 2024. pozvao osobe koje imaju pravni interes za provedbom stečajnoga postupaka nad dužnikom u roku 15 dana predujmiti iznos od 929,05 EUR za pokriće troškova prethodnog i stečajnog postupka, uz upozorenje na pravne posljedice nepostupanja po pozivu suda u određenom roku iz čl. 132. st. 2. SZ-a. Navedeno rješenje objavljeno je na mrežnoj stranici e-Oglasna ploča Trgovačkog suda u Zagrebu 10. srpnja 2024. Osobe s pravnim interesom za provedbu stečajnog postupka nad dužnikom nisu u određenom roku pa niti do dana donošenja ovog rješenja predujmile zahtijevani iznos za pokriće troškova prethodnog i otvorenog stečajnog postupka u skladu s navedenim rješenjem, a što je utvrđeno provjerom u računovodstvo suda te uvidom u kartice novčane obveze u e-Spisu.
+
+9. S obzirom na to da kod dužnika postoji stečajni razlog nesposobnosti za plaćanje i da imovina dužnika koja bi ušla u stečajnu masu u konkretnom slučaju nije dovoljna za namirenje troškova prethodnog i stečajnog postupka i da nije predujmljen iznos za pokriće troškova prethodnog i stečajnog postupka određen rješenjem suda sukladno odredbo čl. 132. st. 1. SZ-a, sud je na temelju odredbe čl. 132. st. 2. SZ-a donio rješenje o otvaranju i zaključenju stečajnog postupka nad dužnikom (točka I. i III. izreke).
+
+10. Stečajni upravitelj izabran je metodom slučajnoga odabira na temelju odredbe čl. 132. st. 2. SZ-a u vezi s odredbom čl. 432. SZ-a o imenovanju stečajnog upravitelja u skraćenim stečajnim postupcima (točka II. izreke).
+
+11. Odluka iz točke IV. izreke se temelji na odredbi čl. 286. st. 3. u vezi s odredbom čl. 132. st. 4. SZ-a.
+
+12. Stečajni upravitelj je dužan i nakon zaključenja stečajnog postupka zastupati stečajnu masu odnosno nakon zaključenja stečajnog postupka (i brisanja dužnika) u ime i za račun stečajne mase voditi postupke radi unovčenja imovine koja u nju ulazi (čl. 133. st. 1. SZ-a), ako se eventualno ispune pretpostavke za nastavljanje postupka radi naknade diobe iz čl. 289. st. 1. SZ-a (između ostalog, pronađe imovina dužnika koja ulazi u stečajnu masu), sud će rješenjem o nastavljanju postupka pozvati stečajne vjerovnike da u roku od 30 dana stečajnom upravitelju prijave svoje tražbine i zakazati ročište na kojem će se ispitati prijavljene tražbine (čl. 133. st. 5. SZ-a).
+
+Zagreb, 17. svibnja 2025.
+
+SUDAC
+
+Ivana Čuk Prpić
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja može se izjaviti žalba Visokom trgovačkom sudu Republike Hrvatske u roku od osam dana od dostave rješenja, a izjavljuje se putem ovog suda u dva (2) primjerka. Dostava se smatra obavljenom istekom osmoga dana od dana objave ovog rješenja na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu (čl. 12. st. 1. SZ-a).
+
+DNA:
+
+1. e-Oglasna ploča suda
+
+2. predlagatelj - FINA
+
+3. dužnik
+
+4. zz dužnika
+
+5. HZMO
+
+6. stečajnom upravitelju
+
+7. sudski registar - elektronski - po donošenju - elektronski i ručno po pravomoćnosti 8. ŽDO Zagreb, Građansko-upravni odjel
+
+9. Ministarstvo financija, Porezna uprava
+
+10. Erste & Steiermarkische bank d.d.
+
+11. Stečajni upisnik
