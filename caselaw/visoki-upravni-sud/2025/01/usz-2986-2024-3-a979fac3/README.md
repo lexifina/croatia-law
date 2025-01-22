@@ -1,0 +1,11 @@
+# Usž-2986/2024-3, Visoki upravni sud Republike Hrvatske, 22.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a979fac3-d02b-4e13-97ce-853ed22b7448
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2025-01-22
+- Publication date on source: 2025-06-27
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
