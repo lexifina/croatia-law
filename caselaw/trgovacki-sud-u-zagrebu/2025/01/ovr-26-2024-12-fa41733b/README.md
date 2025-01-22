@@ -1,0 +1,11 @@
+# Ovr-26/2024-12, Trgovački sud u Zagrebu, 22.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=fa41733b-3b16-4490-ae21-0d0287a6b175
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-01-22
+- Publication date on source: 2025-02-12
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ovr - Upisnik za ovrhu
+
+Text is the anonymised text as published by the official court-practice portal.
