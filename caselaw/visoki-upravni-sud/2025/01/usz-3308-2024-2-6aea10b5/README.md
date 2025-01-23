@@ -1,0 +1,11 @@
+# Usž-3308/2024-2, Visoki upravni sud Republike Hrvatske, 23.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6aea10b5-b6cc-462a-ba8a-01ff112aedb0
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2025-01-23
+- Publication date on source: 2025-06-26
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
