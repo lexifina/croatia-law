@@ -1,0 +1,11 @@
+# Us I-368/2025-2, Upravni sud u Zagrebu, 27.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5a86f258-6d34-4111-bb56-3b72eb6f49bb
+- Court: Upravni sud u Zagrebu
+- Decision date: 2025-01-27
+- Publication date on source: 2025-02-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
