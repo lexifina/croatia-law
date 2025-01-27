@@ -1,0 +1,12 @@
+# Revd-4920/2024-4, Vrhovni sud Republike Hrvatske, 27.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f879211e-eb70-4591-9f2c-5a90f0fe0645
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2025-01-27
+- Publication date on source: 2025-09-25
+- ECLI: ECLI:HR:VSRH:2025:667
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
