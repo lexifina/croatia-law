@@ -1,0 +1,11 @@
+# Gž R-698/2023-2, Županijski sud u Zagrebu, 29.1.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b67c7622-3978-480a-93ce-620020f850fc
+- Court: Županijski sud u Zagrebu
+- Decision date: 2025-01-29
+- Publication date on source: 2025-10-04
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
