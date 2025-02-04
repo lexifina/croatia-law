@@ -1,0 +1,37 @@
+Republika Hrvatska
+
+Trgovački sud u Varaždinu
+
+Varaždin, Braće Radić 2
+
+Poslovni broj: P-11/2025-8
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Trgovački sud u Varaždinu po višoj sudskoj savjetnici – specijalistici Ivani Starčević, u pravnoj stvari tužitelja GP STANORAD d.o.o., Čakovec, Ulica Matice hrvatske 10, OIB: 28410884585, zastupanog po punomoćniku Goranu Ružiću, odvjetniku iz Čakovca, protiv tuženika STANOING d.o.o. u stečaju, Varaždin, Juraja Habdelića 4, OIB: 21611439134, radi isplate, dana 4. veljače 2025.
+
+r i j e š i o j e
+
+Tužba se odbacuje.
+
+Obrazloženje
+
+Sud je uvidom u stečajni predmet poslovni broj St-326/2023-115 utvrdio da je tužitelj prijavio svoju tražbinu u stečajni postupak tuženika, te mu je ista u cijelosti priznata. Stoga se ovdje radi o pravomoćno presuđenoj stvari, pa je temeljem čl. 333. st. 2. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 25/13, 89/14, 70/19 i 80/22, 114/2022 i 155/2023- dalje u tekstu: ZPP), tužbu valjalo odbaciti, o čemu je odlučeno kao u izreci..
+
+U Varaždinu 4. veljače 2025.
+
+Viša sudska savjetnica-specijalistica
+
+Ivana Starčević
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja nezadovoljna stranka ima pravo žalbe u roku od 8 dana od dana dostave presude, putem ovog suda na Visoki trgovački sud u Zagrebu. Žalba se podnosi u pisanom obliku, u dovoljnom broju primjeraka za sud i protivnu stranku, a moguće ju je predati i putem informacijskog sustava elektroničke komunikacije sa sudovima, što je obvezno za obvezne sudionike elektroničke komunikacije, navedene u čl. 106.a st. 5. ZPP-a, a fakultativno za ostale sudionike, ako su ispunili uvjete za pristup informacijskom sustavu elektroničke komunikacije sa sudovima.
+
+DNA:
+
+- tužitelju po punomoćniku Goranu Ružiću
+
+- tuženiku po stečajnom upravitelju Slavici Orehovec
