@@ -1,0 +1,11 @@
+# Us I-2546/2024-5, Upravni sud u Splitu, 7.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3d1c2629-9e94-4c68-8430-fd70704596af
+- Court: Upravni sud u Splitu
+- Decision date: 2025-02-07
+- Publication date on source: 2025-02-23
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
