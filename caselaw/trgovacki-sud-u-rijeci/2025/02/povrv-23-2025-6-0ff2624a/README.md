@@ -1,0 +1,11 @@
+# Povrv-23/2025-6, Trgovački sud u Rijeci, 7.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0ff2624a-2130-49fc-9ad3-4c3c7cdcf2b0
+- Court: Trgovački sud u Rijeci
+- Decision date: 2025-02-07
+- Publication date on source: 2025-02-26
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
