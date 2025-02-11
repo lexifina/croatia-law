@@ -1,0 +1,11 @@
+# Usž-4004/2024-2, Visoki upravni sud Republike Hrvatske, 11.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=158ff414-b765-4d1d-8552-8c1e8d7be34b
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2025-02-11
+- Publication date on source: 2025-06-27
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
