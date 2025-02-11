@@ -1,0 +1,12 @@
+# Pž-3743/2024-3, Visoki trgovački sud Republike Hrvatske, 11.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=11bc1b84-dc05-4e71-a6c9-8fdace36be0a
+- Court: Visoki trgovački sud Republike Hrvatske
+- Decision date: 2025-02-11
+- Publication date on source: 2025-05-19
+- ECLI: ECLI:HR:VTS:2025:563
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pž upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
