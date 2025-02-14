@@ -1,0 +1,12 @@
+# Pž-629/2025-2, Visoki trgovački sud Republike Hrvatske, 14.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=37d06c4e-d20d-498d-a6ec-e430b9cfed0d
+- Court: Visoki trgovački sud Republike Hrvatske
+- Decision date: 2025-02-14
+- Publication date on source: 2025-05-16
+- ECLI: ECLI:HR:VTS:2025:529
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Pž upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
