@@ -1,0 +1,55 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd-3111/2024-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Renate Šantek predsjednice vijeća, mr. sc. Igora Periše člana vijeća i suca izvjestitelja, mr. sc. Dražena Jakovine člana vijeća, Željka Pajalića člana vijeća i Jadranke Anić-Matić članice vijeća, u pravnoj stvari tužitelja BČ iz [adresa], OIB [osobni identifikacijski broj], kojeg zastupa punomoćnik Igor Metelko, odvjetnik u Zagrebu, protiv tuženika Zagrebačke banke d.d., iz Zagreba, Trg bana Josipa Jelačića 10, OIB 929632223473, kojeg zastupaju punomoćnici iz Odvjetničkog društva Porobija & Porobija, odvjetnici u Zagrebu, radi utvrđenja ništetnosti i isplate, odlučujući o prijedlogu tužitelja za dopuštenje revizije protiv presude Županijskog suda u Bjelovaru, poslovni broj Gž-286/2023-2 od 8. veljače 2024. kojom je djelomično potvrđena i djelomično preinačena presuda Općinskog građanskog suda u Zagrebu, poslovni broj P-2683/2020-44 od 19. prosinca 2022., u sjednici održanoj 19. veljače 2025.,
+
+r i j e š i o j e:
+
+I. Prijedlog za dopuštenje revizije tužitelja u odnosu na pravna pitanja se odbija.
+
+II. Prijedlog za dopuštenje revizije tužitelja u odnosu na povredu temeljnog prava zajamčenog Ustavom Republike Hrvatske i Konvencijom za zaštitu ljudskih prava i temeljnih sloboda se odbacuje.
+
+Obrazloženje
+
+1. Tužitelj je podnio prijedlog za dopuštenje revizije protiv drugostupanjske presude naznačivši u njemu pitanja za koje smatra da je su pravna pitanja važna za odluku u sporu i za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni i za razvoj prava u sudskoj praksi u smislu čl. 385.a st. 1. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 57/11, 148/11, 25/13, 28/13, 89/14, 70/19, 80/22, 114/22 i 155/23 - dalje: ZPP), a smatra da mu reviziju treba dopustiti i na temelju st. 2. toga članka zato što su mu povrijeđena temeljna ljudska prava zajamčena Ustavom Republike Hrvatske (dalje: - Ustav) i Europskom konvencijom za zaštitu ljudskih prava i temeljnih sloboda (dalje: EKLJP).
+
+2. Tuženik nije odgovorio na prijedlog za dopuštenje revizije.
+
+3. Prijedlog za dopuštenje revizije je djelomično neosnovan a djelomično nedopušten.
+
+4. U prijedlogu za dopuštenje revizije tužitelj je naveo da prijedlog podnosi zbog sljedećih pravnih pitanja:
+
+"1. Ukoliko je u potrošačkom Ugovoru o kreditu s valutnom klauzulom vezanom uz CHF ugovorena jednostrano promjenjiva kamatna stopa koja se sastoji od varijabilnog / promjenjivog parametra i fiksne marže kreditora, pri čemu je kao varijabilni element primijenjen LIBOR (6-mjesečni), ima li osnova za primjenu navedenog varijabilnog elementa ukoliko kredit, uslijed naknadne ništetnosti valutne klauzule vezane uz CHF, više nije indeksiran na valutu CHF, te se kreditor nije zaduživao na inozemnom tržištu u valuti CHF?
+
+2. Ukoliko nema osnove za primjenom LIBOR-a unutar početno ugovorene kamatne stope, a ugovorena je promjenjiva kamatna stopa koja više nema varijabilni element u sebi, može li kamatna stopa opstati u visini marže kreditora koja je fiksna, ili u visini početno ugovorene kamatne stope kao fiksne za cijelo vrijeme trajanja ugovornog odnosa, obzirom na narav kamatne stope koja i dalje mora biti promjenjiva jer je kao takva ugovorena, obzirom da je kao ništetna suđena samo njezina jednostrana promjenjivost odlukom banke?
+
+3.Ukoliko je potrošač prilikom preispitivanja njegove kreditne sposobnosti od strane kreditora ocijenjen kao kreditno sposoban samo za ugovor o kreditu sa valutnom klauzulom vezanom uz CHF a kreditno nesposoban za bilo koju drugu tada raspoloživu valutu može li se smatrati da je takva okolnost bila odlučna/bitna pobuda za sklapanje ugovora o kreditu sa valutnom klauzulom vezanom uz CHF, te da je takvim uvjetovanjem valutna klauzula izdignuta na razinu bitnog sastojka ugovora bez kojeg isti ne može opstati?
+
+4. Prilikom odmjeravanja tečajnih razlika s osnova valutne klauzule, da li se kao referentan ima uzeti tečaj na dan korištenja kredita ili tečaj na dan sklapanja /potpisivanja ugovora o kreditu?"
+
+5. Kao razloge zbog kojih pitanja smatra važnima za odluku o sporu, osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni ili za razvoj prava kroz sudsku praksu, predlagatelj se poziva na pravomoćnu presudu Trgovačkog suda u Zagrebu poslovni broj P-1401/12 od 4. srpnja 2013. te na više odluka revizijskog suda i suda Europske unije, smatrajući da pobijana presuda odstupa od pravnih shvaćanja izraženima u tim odlukama.
+
+6. U prijedlogu za dopuštenje revizije nije riječ o važnim pravnim pitanjima u smislu odredbe čl. 385.a st. 1. ZPP
+
+7. Naime, postupajući u skladu s odredbom čl. 385.a i čl. 387. ZPP revizijski je sud ocijenio da pravna pitanja koja je tužitelj postavio u prijedlogu za dopuštenje revizije nisu važna za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primjeni ili za razvoj prava kroz sudsku praksu, jer je riječ o pitanjima glede kojih pobijana odluka ne odstupa od ustaljene prakse revizijskog suda i zauzetih pravnih shvaćanja u odlukama ovog suda broj Rev-2221/2018-11 od 3. rujna 2019., Rev- 1172/18-2 od 19. ožujka 2019. i Rev-308/22-2 od 19. travnja 2022, a nije riječ niti o pitanjima u odnosu na koje bi bilo potrebno preispitati ustaljenu sudsku praksu. Uz navedeno, presude na koje se tužitelj u prijedlogu poziva nisu donesene u podudarnim činjeničnim i pravnim situacijama.
+
+8. Slijedom navedenog, kako u ovoj pravnoj stvari nisu ispunjene pretpostavke za postupanje revizijskog suda propisane odredbom čl. 385.a st. 1. ZPP, valjalo je, na temelju odredbe čl. 389.b st. 1. i 2. ZPP, riješiti kao u toč. I. izreke ovog rješenja.
+
+9. Tužitelj je tvrdio da mu je u postupku pred nižestupanjskim sudovima povrijeđeno temeljno pravo na pravično suđenje iz čl. 29. Ustava Republike Hrvatske i čl. 6. Konvencije za zaštitu ljudskih prava i temeljnih sloboda. Međutim, nižestupanjske odluke su obrazložene, sadrže dostatne i relevantne razloge i ne mogu se po ocjeni ovoga suda smatrati arbitrarnima niti očito nerazumnima, pa slijedom navedenog nije učinjeno vjerojatnim da bi zbog osobito teških povreda odredaba parničnog postupka ili pogrešne primjene materijalnog prava bilo povrijeđeno pravo na pravično suđenje.
+
+10. Iz tih razloga prijedlog za dopuštenje revizije u dijelu u kojem je on koncipiran u smislu čl. 385.a st. 2. ZPP je odbačen, na temelju odredbe čl. 389.a st. 3. ZPP, te je odlučeno kao u toč. II. Izreke ovog rješenja.
+
+Zagreb, 19. veljače 2025.
+
+Predsjednica vijeća
+
+Renata Šantek
