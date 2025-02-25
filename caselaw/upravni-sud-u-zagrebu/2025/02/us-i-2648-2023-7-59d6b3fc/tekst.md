@@ -1,0 +1,81 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U ZAGREBU
+
+Zagreb, Avenija Dubrovnik 6 i 8
+
+Poslovni broj: Us I-2648/2023-7
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Zagrebu, po sutkinji Lidiji Prica, uz sudjelovanje zapisničarke Gordane Katarine Ronyi, u upravnom sporu tužiteljice EĆ iz [adresa], protiv tuženika Hrvatskog zavoda za zdravstveno osiguranje, Direkcije, Zagreb, Margaretska 3, OIB: 02958272670, radi prava iz obveznog zdravstvenog osiguranja s osnova profesionalne bolesti, 25. veljače 2025.,
+
+p r e s u d i o j e
+
+Odbija se tužbeni zahtjev za poništenje rješenja Hrvatskog zavoda za zdravstveno osiguranje, Direkcije, KLASA: UP/II-502-03/23-01/186, URBROJ: 338-01- 06-05-23-06 od 10. svibnja 2023.
+
+Obrazloženje
+
+1. Osporenim rješenjem tuženika, KLASA: UP/II-502-03/23-01/186, URBROJ: 338-01-06-05-23-06 od 10. svibnja 2023., odbijena je žalba tužiteljice protiv rješenja Hrvatskog zavoda za zdravstveno osiguranje, Regionalnog ureda Zagreb, Područne službe [adresa], KLASA: UP/I-502-03/22-03/85, URBROJ: 338-07-02-22-07 od 24. siječnja 2023., kojim se tužiteljici dijagnoza šifre prema MKB klasifikaciji I80.8 ne priznaje kao profesionalna bolest te se u vezi iste ne priznaju prava iz obveznog zdravstvenog osiguranja s osnova profesionalne bolesti.
+
+2. Tužiteljica u tužbi navodi da je dobila trombozu u desnoj ruci (ne trombozu u lijevoj ili desnoj nozi, ne plućnu emboliju, ne začepljenje arterije, već trombozu u desnoj ruci), a nalazi pretraga ukazuju da je tromboza posljedica traume u ruci. Isključen je genski faktor i trombofilija. Tvrdi kako su traumu u ruci izazvali prekomjerni pokreti u ruci desnog ramena zbog obujma posla na koji ju je poslodavac prisiljavao u nedostatku radnog osoblja. Opisuje kako je 5. svibnja 2022. najprije podnijela zahtjev za priznavanjem ozljede na radu, koji je odbijen, jer se ozljeda na radu uistinu i ne može priznati. Predmetni zahtjev je odbijen uz obrazloženje da "njezina bolest nije obuhvaćena Listom profesionalnih bolesti". U podnesenoj žalbi ukazala je na točke 37.1. i 41. Liste profesionalnih bolesti, a nigdje nisu naveli po kojoj osnovi trauma u ruci izazvana prekomjernim pokretima nije obuhvaćena Listom. Tužiteljica tvrdi kako su prekomjerni pokreti kroz duži vremenski period, a koji nisu smjeli biti spori, već u „petoj brzini“ zbog obujma posla (svog i tuđeg), oštetili rame i venu u pazuhu, a vena kako bi se zaštitila stvarala je tromb na oštećenom mjestu u pazuhu i u određenom momentu trombovi su se razišli dužinom cijele ruke. Ali tuženik i dalje aludira na to da trauma u ruci nije dokazana, kao i što zaokružuje cijelu priču opet spominjući „obiteljsku anamnezu“, koja je isključena. Proizlazi kako predlaže poništiti osporeno rješenje.
+
+3. Tuženik u odgovoru na tužbu obrazlaže kako je predmetni upravni postupak pokrenut na zahtjev tužiteljice dana 10. studenoga 2022. godine, radi utvrđivanja i priznavanja bolesti izražene dijagnozom šifre prema MKB-10 klasifikaciji: I80.8/ Flebitis i tromoflebitis ostalih lokalizacija, profesionalnom bolesti. Spisu prileži izjava tužiteljice od 10. studenoga 2022. o okolnostima nastanka bolesti, medicinska dokumentacija, izvješće izabranog doktora opće/obiteljske medicine od 14. studenoga 2022. te osobni zdravstveni karton tužiteljice. U svom očitovanju tužiteljica prigovara utvrđenjima do kojih je liječničko povjerenstvo Zavoda došlo rješavajući o njenom prethodnom zahtjevu za priznavanjem iste dijagnoze ozljedom na radu, smatrajući neutemeljenim zaključak kako je uzrok venske tromboze obiteljska anamneza i anatomska anomalija, jer da za takvo što nema uporišta u medicinskim nalazima, budući da je obradom isključena trombofilija i genski faktor. U vezi toga ističe da je uzrok trombozi dokazana trauma i prekomjerni pokreti rukom, čemu u prilog govori i nalaz kardiologa koji u otpusnom pismu spominje „provociranu“ duboku vensku trombozu desne ruke. Ističe kako se poslodavac opetovano oglušio na molbe za dostavu nadležnim tijelima podataka o opisu radnog mjesta tužiteljice. Nadalje, poziva se na točku 37.1 i 41. Liste profesionalnih bolesti i opisuje kako je od 3. kolovoza 2020. zaposlena kao čistačica u ugostiteljskom objektu (... „...“). Radi se o zahtjevnom fizičkom poslu koji uključuje redovito pranje i dezinficiranje kompletnog objekta od 100 m2, podova, radnih ploha, lustera, svih staklenih površina i vitrina, zatim metenje terase, zalijevanje cvijeća. Sve to u 2 sata (od 06:00 kad počinje radno vrijeme do 08:00 kad se lokal otvara za goste). Nakon toga je redovito i vrlo temeljito do 10:30 sati čistila i pospremala stambeni prostor iste kvadrature te obavljala i druge kućanske poslove, da bi potom krenula odrađivati posao kolegice NĆ, često odsutne zbog bolovanja. Tako je još u kuhinji prala velike količine posuđa od izrade kolača, ponekad do 16:00 sati, umjesto do predviđenih 13:00 sati. Zaključuje kako je trombozu u desnoj ruci dobila, jer je bila prisiljena raditi brzinske i divljačke pokrete, za što je odgovoran poslodavac koji ju nije ni uputio na prethodnu provjeru zdravstvene sposobnosti.
+
+3.1. Tuženik navodi kako u tijeku prvostupanjskog postupka tužiteljica nije dostavila mišljenje specijaliste medicine rada o profesionalnoj bolesti, o čemu je sastavljena službena bilješka od 22. studenoga 2022. Poslodavac je u spis dostavio rekapitulaciju naknada za rad odnosno pregled bolovanja i naknada isplaćenih tužiteljici u vremenu od 03.08.2020. do 31.10.2022. i obrazac eM-1P (prijava tužiteljice na Hrvatski zavod za mirovinsko osiguranje). U očitovanju od 9. prosinca 2022. navodi da nije izvršio prijavu profesionalne bolesti Zavodu, jer nije imao saznanja da bi se kod tužiteljice radilo o profesionalnoj bolesti. Od kad je otišla na bolovanje zbog tromboze ruke nije bilo spomena o ozljedi na radu ili profesionalnoj bolesti. Tek su u svibnju 2022. godine saznali da je prijavila ozljedu na radu, ali kako je isti zahtjev odbijen uz obrazloženje da nije bilo traumatizacije na radnom mjestu, već da se radi o anatomskoj anomaliji, odbili su joj kasnije ispuniti prijavu za profesionalnu bolest, jer ne vjeruju da se radi o profesionalnoj bolesti. U opisu njenog radnog mjesta čistačice je pranje poda i stepeništa te staklenih površina i terase ugostiteljskog objekta, pranje suđa te pranje i peglanje rublja. Spisu prileži i rješenje Zavoda, RU Zagreb, PS Bjelovar, KLASA: UP/l- 502-03/22- 02/114, URBROJ: 338-07-02-22-5 od 11. srpnja 2022. o nepriznanju tužiteljici dijagnoze I80.8 ozljedom na radu, zajedno s njenom pisanom izjavom od. svibnja 2022. danom u predmetnom postupku.
+
+3.2. Nadalje, u tijeku postupka prvostupanjsko je tijelo zatražilo mišljenje Službe za medicinu rada Hrvatskog zavoda za javno zdravstvo, koje svojim mišljenjem, KLASA: 502- 03/22-09/1311, URBROJ: 381-09-90-23-2 od 11. siječnja 2023., ne potvrđuje profesionalnu etiologiju uputne dijagnoze šifre prema MKB-10 klasifikaciji I80.8/ Flebitis i tromboflebitis ostalih lokalizacija, jer osiguranica boluje od bolesti koja nije pokrivena važećom Listom profesionalnih bolesti prema Zakonu o listi profesionalnih bolesti i njegovim izmjenama (Narodne novine br. 162/88, 107/07). Iz tog razloga, navodi se u mišljenju, dostava mišljenja nadležnog specijalista medicine rada u konkretnom slučaju nije nužna, budući da ono ne bi imalo utjecaja na konačno mišljenje i ocjenu o postojanju profesionalne bolesti kod osiguranice.
+
+3.3. Prema službenim podacima evidencije osiguranih osoba Zavoda tužiteljica je bila obvezno zdravstveno osigurana kao osoba u radnom odnosu kod poslodavca ... I ... "...", vl. ŠĆ, u razdoblju od 03.08.2020. do 21.02.2023. te je od 15.07.2021. do 17.02.2023. bila privremeno nesposobna za rad po dijagnozi I80 (I80.8)/ Flebitis i tromboflebitis.
+
+3.4. U mišljenju dr.med. ZĆ, spec.med.rada iz Ustanove za zdravstvenu skrb FENIKS od 17. studenoga 2022. stoji kako se kod tužiteljice ne radi o profesionalnoj bolesti dijagnoze I80.8, jer je iz otpusnog pisma OB Bjelovar, Interna medicina od 26.07.2021. jasna pozitivna obiteljska anamneza, prema kojoj je internističkim pregledom 2018. godine dobiven anamnestički podatak da su majka i baka tužiteljice umrle od plućne embolije, čemu se dodaje podatak da tužiteljica od 16. godine puši 20 cigareta dnevno, pa nije moguće potvrditi uzročno-posljedičnu vezu između nastanka duboke venske tromboze i obavljanja poslova spremačice.
+
+3.5. Postupajući po žalbi u provedbi drugostupanjskog postupka, tuženik je pribavio stručno medicinsko mišljenje liječničkog povjerenstva Direkcije Zavoda, koje je uzimajući u obzir cjelokupnu priloženu dokumentaciju i uvažavajući mišljenje Službe za medicinu rada HZJZ-a od 11. siječnja 2023., donijelo nalaz, mišljenje i ocjenu, KLASA: UP/ll-502-03/23-01/186, URBROJ: 338-01-10-04-23-05 od 24. travnja 2023., kojim utvrđuje da se ne može potvrditi profesionalna etiologija za bolest dijagnoze izražene šifrom: I80.8/ Flebitis i tromboflebitis ostalih lokalizacija, budući da ista nije obuhvaćena važećom Listom profesionalnih bolesti prema Zakonu o listi profesionalnih bolesti i njegovim izmjenama, a osim toga je kod osiguranice razvidna i jasna obiteljska anamneza (majka i baka preminule od plućne embolije).
+
+3.6. Sukladno iznesenom činjeničnom stanju i utvrđenjima koja proizlaze iz provedenog stručno-medicinskog vještačenja liječničkog povjerenstva Direkcije Zavoda, iz kojeg je razvidno kako se kod tužiteljice tražena bolest dijagnoze I80.8/ Flebitis i tromboflebitis ostalih lokalizacija ne može potvrditi kao profesionalno oboljenje, tuženik je utvrdio kako nema elemenata za usvajanje predmetnog zahtjeva u smislu odredbe članka 68. Zakona o obveznom zdravstvenom osiguranju. Naime, ista odredba propisuje da je profesionalna bolest ona bolest za koju se dokaže da je izazvana dužim neposrednim utjecajem procesa rada i uvjeta rada na određenim poslovima odnosno koja je uvrštena na Listu profesionalnih bolesti i za koju je poznato da se javlja kao bolest uzročno-posljedično povezana s određenim poslovima i pod određenim uvjetima. S obzirom da se bolest od koje tužiteljica boluje (dg. I80.8) ne nalazi na Listi, tuženik zaključuje da istu nije moguće razmatrati kao profesionalno oboljenje koje bi bilo izazvano neposrednim djelovanjem radnog procesa (u konkretnom slučaju ponavljajućim pokretima dominantne desne ruke prilikom obavljanja poslova čistačice u ugostiteljskom objektu). Tuženik ukazuje kako se točka 37.1 Liste, na koju se tužiteljica poziva, odnosi na bolesti uzrokovane mehaničkim vibracijama koje se prenose na ruke, kojima nije bila izložena na radnom mjestu čistačice niti boluje od vibratornog sindroma ruke, dok točka 41. obuhvaća mišićno- koštane poremećaje uzrokovane kumulativnom traumom u smislu sindroma prenaprezanja, koja vrsta bolesti nije potvrđena kod tužiteljice. Predlaže odbiti tužbeni zahtjev.
+
+4. Tužbeni zahtjev nije osnovan.
+
+5. Tijekom postupka sud je izvršio uvid u sudski spis i spis tuženika dostavljen uz odgovor na tužbu. Sud je raspravu 11. veljače 2025. proveo u odsutnosti uredno pozvanih stranaka, koje izostanak nisu opravdale, na temelju članka 91. stavka 3. u vezi članka 89. stavka 4. Zakona o upravnim sporovima (Narodne novine broj 36/24, dalje ZUS).
+
+6. Prema odredbama članka 68. stavaka 1. i 2. Zakona o obveznom zdravstvenom osiguranju (Narodne novine broj 80/13, 137/13, 98/19, 33/23) profesionalne bolesti su bolesti izazvane dužim neposrednim utjecajem procesa rada i uvjeta rada na određenim poslovima. Lista profesionalnih bolesti i poslova na kojima se te bolesti javljaju i uvjeti pod kojima se smatraju profesionalnim bolestima utvrđuju se posebnim zakonom.
+
+7. Prema odredbi članka 49. stavka 2. Pravilnika o pravima, uvjetima i načinu ostvarivanja prava iz obveznog zdravstvenog osiguranja u slučaju ozljede na radu i profesionalne bolesti (Narodne novine broj 75/14, 154/14, 79/15, 139/15, 105/16, 40/17, 66/17, 109/17, 132/17, 119/18, 41/19, 22/20, 39/20 i 2/22) u postupku utvrđivanja činjenica radi priznavanja profesionalne bolesti obvezno se pribavlja mišljenje nadležnog doktora specijaliste medicine rada i Hrvatskog zavoda za javno zdravstvo.
+
+8. Spisu ne prileže mišljenja specijaliste medicine rada ni Hrvatskog zavoda za javno zdravstvo temeljem kojih bi se tužiteljici predmetna dijagnoza mogla priznati kao profesionalna bolest.
+
+8.1. Prema službenoj zabilješki od 22. studenoga 2022., toga dana voditeljica prvostupanjskog postupka zaprimila je telefonski poziv tužiteljice, u kojem je izjavila da neće dostaviti nalaz medicine rada, budući da je dobila negativno mišljenje specijalista medicine rada o profesionalnoj bolesti.
+
+8.2. Mišljenje Službe za medicinu rada Hrvatskog zavoda za javno zdravstvo, KLASA: 502- 03/22-09/1311, URBROJ: 381-09-90-23-2 od 11. siječnja 2023., ne potvrđuje profesionalnu etiologiju uputne dijagnoze šifre prema MKB-10 klasifikaciji I80.8/ Flebitis i tromboflebitis ostalih lokalizacija, jer osiguranica boluje od bolesti koja nije pokrivena važećom Listom profesionalnih bolesti prema Zakonu o listi profesionalnih bolesti i njegovim izmjenama (Narodne novine br. 162/88, 107/07). Iz tog razloga, navodi se u mišljenju, dostava mišljenja nadležnog specijalista medicine rada u konkretnom slučaju nije nužna, budući da ono ne bi imalo utjecaja na konačno mišljenje i ocjenu o postojanju profesionalne bolesti kod osiguranice.
+
+8.3. Tužiteljica je uz žalbu priložila mišljenje dr. med. ZĆ, spec. med. rada iz Ustanove za zdravstvenu skrb FENIKS od 17. studenoga 2022., u kojem se navodi da je isključena trombofilija kao uzrok duboke venske tromboze, da je specijalist interne medicine mišljenja da je ista nastala uslijed traume ruke, ali da je iz otpusnog pisma jasna pozitivna obiteljska anamneza, gdje stoji da je uslijed internističkog pregleda 2018. godine anamnestički dobiven podatak da su majka i baka umrle od plućne embolije, čemu se dodaje podatak da tužiteljica od 16. godine puši do 20 cigareta dnevno. Zaključno se navodi da ne postoji uzročno-posljedična veza između nastanka duboke venske tromboze i obavljanja poslova spremačice te se ne radi o profesionalnoj bolesti dijagnoze I80.8.
+
+9. Nije osnovan prigovor tužiteljice kojim ističe kako je u žalbi ukazala na točke 37.1. i 41. Liste profesionalnih bolesti, a da tuženik nije naveo po kojoj osnovi trauma u ruci izazvana prekomjernim pokretima nije obuhvaćena Listom. Naime, tuženik je u osporenom rješenju naveo da se točka 37.1 Liste odnosi na bolesti uzrokovane mehaničkim vibracijama koje se prenose na ruke, kojima nije bila izložena na radnom mjestu čistačice niti boluje od vibratornog sindroma ruke, dok točka 41. obuhvaća mišićno-koštane poremećaje uzrokovane kumulativnom traumom u smislu sindroma prenaprezanja, koja vrsta bolesti nije potvrđena kod tužiteljice.
+
+10. Vezano za prigovore tužiteljice sud napominje da je tužiteljica imala mogućnost u ovome sporu predložiti provođenje medicinskog vještačenja po sudskom vještaku medicine rada, na temelju čijeg nalaza i mišljenja bi sud eventualno mogao utvrditi drugačije činjenično stanje u pogledu spornih medicinskih činjenica, za utvrđivanje kojih sud nema potrebno stručno znanje. Da je tužiteljica pristupila na raspravu, na koju je uredno pozvana, sud bi je na tu mogućnost upozorio.
+
+11. Budući da se prema mišljenjima dr. med. ZĆ, spec. med. rada, Službe za medicinu rada Hrvatskog zavoda za javno zdravstvo te liječničkog povjerenstva tuženika ne može potvrditi profesionalna etiologija predmetne bolesti, a tužiteljica u ovome sporu nije predložila izvođenje drugih dokaza, sud na temelju stanja spisa nema osnove za donošenje drugačije odluke u ovoj upravnoj stvari.
+
+12. Stoga je sud na temelju članka 116. stavka 1. ZUS-a odbio tužbeni zahtjev kao neosnovan.
+
+U Zagrebu 25. veljače 2025.
+
+Sutkinja
+
+Lidija Prica
+
+Uputa o pravnom lijeku:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog suda, u dovoljnom broju primjeraka za sud i sve stranke u sporu (četiri primjerka), u roku od 15 dana od dana dostave ove presude.
+
+Dna:
+
+1. EĆ, [adresa]
+
+2. Hrvatski zavod za zdravstveno osiguranje, Direkcije, Margaretska 3, [adresa] Zagreb
+
+3. Kavana i slastičarna „Zagorje“, vl. ŠĆ, [adresa]
+
+4. U spis
