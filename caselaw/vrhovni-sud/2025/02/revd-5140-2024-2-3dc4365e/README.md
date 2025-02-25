@@ -1,0 +1,12 @@
+# Revd-5140/2024-2, Vrhovni sud Republike Hrvatske, 25.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3dc4365e-bccd-4d3d-a971-d4ac606d258e
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2025-02-25
+- Publication date on source: 2025-09-25
+- ECLI: ECLI:HR:VSRH:2025:981
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
