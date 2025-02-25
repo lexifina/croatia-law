@@ -1,0 +1,49 @@
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U SPLITU
+
+Split, Sukoišanska 6
+
+Poslovni broj: P-90/2025
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Splitu, po sutkinji Heleni Silić Ivanković, u pravnoj stvari tužitelja STRABAG d.o.o. OIB: 74971361430, Zagreb, Ulica Petra Hektorovića 2, kojeg zastupa punomoćnik Marin Budmir, odvjetnik u Odvjetničkom društvu Budimir i partneri d.o.o., Split, protiv tuženika ARCHING d.o.o. u stečaju, OIB: 15349725542, Split, Šimićeva 56, radi isplate, 25. veljače 2025.
+
+r i j e š i o j e
+
+I. Nastavlja se postupak prekinut rješenjem ovog suda poslovni broj P-327/2019 od 14. studenog 2019.
+
+II. Obustavlja se postupak u ovoj pravnoj stvari.
+
+III. Svaka stranka snosi svoje troškove u postupku koji je prethodio donošenju rješenja o obustavi.
+
+Obrazloženje
+
+1. U parničnom postupku između uvodno navedenih stranaka, rješenjem ovog suda poslovni broj P-327/2019 od 14. studenog 2019., utvrđen je prekid postupka jer je tuženik brisan iz sudskog registra te je isti prestao postojati. Navedeno rješenje je postalo pravomoćno 16. siječnja 2020.
+
+2. Člankom 215.b stavkom 2. Zakona o parničnom postupku („Narodne novine“ broj 53/1991., 91/1992., 112/1999., 88/2001., 117/2003., 88/2005., 2/2007., 84/2008., 96/2008., 123/2008., 57/2011., 148/2011., 25/2013., 89/2014., 70/2019., 80/2022., 114/2022., 155/2023.; dalje: ZPP) propisano je da će se postupak koji je prekinut zbog razloga navedenog u članku 212. točki 4. tog zakona (kad stranka koja je pravna osoba prestane postojati) nastaviti i istodobno obustaviti ako pravni slijednik pravne osobe ne preuzme postupak ili protivna strana ne predloži da ga sud pozove da to učini u roku od tri mjeseca od pravomoćnosti rješenja o prekidu postupka.
+
+3. S obzirom na to da pravni slijednik tuženika nije preuzeo postupak niti je tužitelj predložio da ga sud pozove da to učini u roku od tri mjeseca od pravomoćnosti rješenja o prekidu postupka, na temelju članka 215.b stavka 2. ZPP-a odlučeno je kao pod točkama I. i II. izreke ovog rješenja, dok je na temelju članka 215.b stavka 7. ZPP- a odlučeno kao pod točkom III. izreke ovog rješenja.
+
+Split, 25. veljače 2025.
+
+Sutkinja
+
+Helena Silić Ivanković
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja dopuštena je žalba. Žalba se podnosi putem ovog suda, u roku od 15 (petnaest) dana od dana primitka pisanog otpravka ovog rješenja, a o žalbi odlučuje Visoki trgovački sud Republike Hrvatske.
+
+Dna:
+
+- tužitelju po punomoćniku
+
+- Županijskom državnom odvjetništvu u Splitu, Split, Gundulićeva 29a
+
+- ranijem stečajnom upravitelju tuženika CG
+
+- u spis
