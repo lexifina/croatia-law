@@ -1,0 +1,47 @@
+Poslovni broj: Usž-670/2025-3
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga Suda, Blanše Turić, predsjednice vijeća, Borisa Markovića i Ljiljane Karlovčan-Đurović, članova vijeća te sudske savjetnice Marte Sraka, zapisničarke, u upravnom sporu tužitelja KJ iz [adresa], OIB: [osobni identifikacijski broj], protiv tuženika Ministarstva pravosuđa, uprave i digitalne transformacije Republike Hrvatske, Ulica grada Vukovara 49, Zagreb, radi šutnje uprave, odlučujući o žalbi tužitelja izjavljenoj protiv rješenja Upravnog suda u Splitu, poslovni broj: UsI-2560/2024-2 od 13. siječnja 2025., na sjednici vijeća održanoj 26. veljače 2025.
+
+r i j e š i o j e
+
+Odbija se žalba tužitelja KJ iz [adresa] i potvrđuje rješenje Upravnog suda u Splitu, poslovni broj: UsI-2560/2024-2 od 13. siječnja 2025.
+
+Obrazloženje
+
+1. Rješenjem Upravnog suda u Splitu, poslovni broj: UsI-2560/2024-2 od 13. siječnja 2025. odbačena je tužba tužitelja izjavljena zbog šutnje tuženika pozivom na odredbu članka 46. stavka 1. točke 7. Zakona o upravnim sporovima ("Narodne novine", broj: 36/24.).
+
+2. Protiv navedenog rješenja tužitelj je izjavio žalbu u kojoj u bitnom navodi da mu je pobijanim rješenjem povrijeđeno pravo na pristup sudu zajamčeno člankom 29. stavkom 1. Ustava Republike Hrvatske te smatra da je prvostupanjski sud svoje proizvoljno "shvaćanje" upravne stvari temeljem proizvoljnog tumačenja članka 2. Zakona o općem upravnom postupku podveo pod članak 46. stavak 1. točku 7. Zakona o upravnim sporovima, što se pravno ne može primijeniti jer općim pravilima Zakona o općem upravnom postupku nije određeno što nije upravna stvar, odnosno što nije upravni postupak. Smatra da je prvostupanjski sud bitno povrijedio pravila sudskog postupka iz razloga što, ukoliko je prvostupanjski sud utvrdio da je on podnio tužbu pogrešnom sudu u tom slučaju bio dužan utvrditi koji sud je nadležan i proslijediti mu tužbu na nadležno postupanje. Tužitelj traži da mu se dostave dokazi da je Republika Hrvatska ispunila Međunarodnim ugovorom preuzete obveze ("Službeni list Europske unije" L300/89 od 09/11/2013). Predlaže da ovaj Sud poništi osporavano rješenje prvostupanjskog suda.
+
+3. Žalba nije osnovana.
+
+4. Prema podacima u spisu predmeta proizlazi da je tužitelj pokrenuo upravni spor navodeći da je tuženiku podnio prigovor radi nedobivanja obavijesti u propisanom roku u predmetu prijedloga za provedbu nadzora primjene propisa kod jedinica lokalne samouprave, pa kako tuženik na isti nije odgovorio, to je sukladno odredbi članka 155. Zakona o općem upravnom postupku ("Narodne novine", broj: 47/09.) izjavio prigovor čelniku tijela koji također o prigovoru nije odlučio.
+
+5. Prema odredbi članka 155. stavka 1. Zakona o općem upravnom postupku javnopravno tijelo dužno je obavijestiti zainteresiranu osobu na njezin zahtjev o uvjetima, načinu i postupku ostvarivanja i o zaštiti njezinog prava ili pravnog interesa u određenoj upravnoj stvari.
+
+5. Stavkom 4. navedenog članka Zakona propisano je da ako javnopravno tijelo u propisanom roku ne izda obavijest, zainteresirana osoba ima pravo izjaviti prigovor.
+
+6. Traženje obavijesti u propisanom roku u predmetu prijedloga za provedbu nadzora primjene propisa kod jedinica lokalne samouprave i pokretanje postupka po službenoj dužnosti nije postupanje u smislu naprijed navedene odredbe članka 155. Zakona o općem upravnom postupku jer se ne radi o postupanju koje ima neposredni učinak na prava, obveze ili pravne interese stranaka, a niti se radi o postupanju u određenoj upravnoj stvari kakvu ima u vidu odredba članka 2. Zakona o općem upravnom postupku na koju osnovano upire prvostupanjski sud u obrazloženju rješenja.
+
+7. Imajući na umu navedeno, prigovor tužitelja podnesen na temelju odredbe članka 122. Zakona o općem upravnom postupku nije dopušten, pa nema propuštanja tuženika da o prigovoru meritorno odluči.
+
+8. Slijedom navedenog, osnovano je prvostupanjski sud tužbu tužitelja odbacio kao nedopuštenu na temelju odredbe članka 46. stavka 1. točke 7. Zakona o upravnim sporovima, jer je tužba podnesena u stvari koja ne može biti predmet upravnog spora.
+
+9. S obzirom na navedeno, trebalo je na temelju odredbe članka 135. stavka 1. u vezi s člankom 128. stavkom 4. Zakona o upravnim sporovima, odlučiti kao u izreci.
+
+U Zagrebu 26. veljače 2025.
+
+Predsjednica vijeća:
+
+Blanša Turić
