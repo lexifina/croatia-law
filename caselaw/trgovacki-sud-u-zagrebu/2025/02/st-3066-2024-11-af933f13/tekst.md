@@ -1,0 +1,45 @@
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U ZAGREBU
+
+Zagreb, Trg Johna Fitzgeralda Kennedyja 11
+
+St-3066/2024-11
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Trgovački sud u Zagrebu, po sucu Alenu Aliću, u stečajnom postupku nad dužnikom SAFETY BAY d.o.o., OIB: 44412486208, Zagreb, Ulica grada Vukovara 274, dana 26. veljače 2025.,
+
+r i j e š i o j e
+
+I. Obustavlja se postupak nad dužnikom SAFETY BAY d.o.o., OIB: 44412486208, Zagreb, Ulica grada Vukovara 274.
+
+II. Nalaže se dužniku u roku 8 dana naknaditi troškove predlagatelja u iznosu od 23,23, Eur na račun predlagatelja IBAN:
+
+[broj bankovnog računa], model HR05, poziv na broj: 66672- 44412486208.
+
+Obrazloženje
+
+1. Financijska agencija podnijela je ovo sudu prijedlog za otvaranje stečajnog postupka nad dužnikom. U tijeku postupanja prestao je stečajni razlog nesposobnosti za plaćanje
+
+2. Naime, uvidom u Očevidnik neizvršenih osnova za plaćanje sa specifikacijom naplate na dan 26. veljače 2025., sud je utvrdio kako ukupno preostali iznos duga za naplatu / zapljena po svim neizvršenim osnovama za plaćanje iznosi 0,00 Eur. Slijedom navedenog, sud je izveo zaključak kako dužnikov račun nije blokiran te je time dužnik postao sposoban za plaćanje pa je na temelju odredbe čl. 128. st. 9. Stečajnog zakona (“Narodne novine” br 71/15, 104/17 i 36/22, dalje SZ) riješio kao u točki I. izreke.
+
+3. Prema odredbi čl. 128. st. 9. SZ-a troškove postupka dužan je naknaditi dužnik (točka II. izreke). Naime, Financijska agencija za podnošenje prijedloga za otvaranje stečajnoga postupka iz stavka 1. ovoga članka ima pravo na naknadu troška. Visina naknade troška Financijske agencije za podnošenje prijedloga za otvaranje stečajnoga postupka, određena je čl. 3. st. 1. Pravilnika o vrsti i visini naknade troškova Financijske agencije u predstečajnom postupku i visini naknade troška Financijske agencije za podnošenje prijedloga za otvaranje stečajnog postupka („Narodne novine“ broj 106/15, dalje: Pravilnik) te iznosi 18,58 Eur uvećano za porez na dodanu vrijednost pa, dakle, sveukupno iznosi 23,23 Eur.
+
+U Zagrebu 26. veljače 2025.
+
+Sudac:
+
+Alen Alić
+
+POUKA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja, nezadovoljna stranka može uložiti žalbu Visokom trgovačkom sudu Republike Hrvatske u roku od 8 dana po primitku rješenja, a ulaže se putem ovog Suda u 2 primjerka za Sud i po 1 za svaku protivniku stranku.
+
+DNA:
+
+1. e-oglasna ploča
+
+2. Fina
