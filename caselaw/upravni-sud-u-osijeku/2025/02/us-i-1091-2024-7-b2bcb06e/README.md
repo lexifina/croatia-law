@@ -1,0 +1,11 @@
+# Us I-1091/2024-7, Upravni sud u Osijeku, 27.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b2bcb06e-8a32-40f6-a0fd-f04abdad68ad
+- Court: Upravni sud u Osijeku
+- Decision date: 2025-02-27
+- Publication date on source: 2025-03-18
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
