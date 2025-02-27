@@ -1,0 +1,11 @@
+# St-452/2024-12, Trgovački sud u Rijeci, 27.2.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9627c7bc-7134-4839-910b-5a88d1e81db6
+- Court: Trgovački sud u Rijeci
+- Decision date: 2025-02-27
+- Publication date on source: 2025-03-16
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
