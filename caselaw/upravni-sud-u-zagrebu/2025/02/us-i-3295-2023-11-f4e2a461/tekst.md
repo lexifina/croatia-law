@@ -1,0 +1,191 @@
+Republika Hrvatska
+
+Upravni sud u Zagrebu
+
+Zagreb, Avenija Dubrovnik 6
+
+Poslovni broj: Us I-3295/2023-11
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Zagrebu, po sutkinji toga suda Mirjani Harapin, te Ljerki Perici, zapisničarki, u upravnom sporu tužiteljice HŠ iz [adresa], OIB: [osobni identifikacijski broj], koju zastupa opunomoćenik Martin Sherri, odvjetnik u Zagrebu, Kordunska 1, protiv tuženika Grada Zagreba, Gradonačelnika, Zagreb, Trg Stjepana Radića 1, OIB: 61817894937, kojeg zastupa opunomoćenica IŠ, radi novčane pomoći za roditelja odgojitelja, 28. veljače 2025.,
+
+p r e s u d i o j e
+
+I. Odbija se tužbeni zahtjev za poništenje rješenja Grada Zagreba, Gradonačelnika, KLASA: UP/II-551-06/23-014/2036, URBROJ: 251-02-01/001-23-3 od 14. lipnja 2023.
+
+II. Odbija se zahtjev tužiteljice za naknadu troškova ovog upravnog spora.
+
+Obrazloženje
+
+1. Osporavanim rješenjem Grada Zagreba, Gradonačelnika, KLASA: UP/II-551- 06/23-014/2036, URBROJ: 251-02-01/001-23-3 od 14. lipnja 2023. odbija se prigovor tužiteljice protiv rješenja Grada Zagreba, Gradskog ureda za socijalnu zaštitu, zdravstvo, branitelje i osobe s invaliditetom, Sektora za socijalnu politiku, Odjela za demografski razvoj, Odsjeka za pronatalitetnu politiku, KLASA: UP/I-551-06/22- 013/4472, URBROJ: 251-09-22-1/002-23-02 od 31. ožujka 2023. (točka I. izreke). Istim rješenjem odbijen je zahtjev tužiteljice za naknadu troškova (točka II. izreke).
+
+1.1. Navedenim prvostupanjskim rješenjem od 31. ožujka 2023. zamijenjen je zaključak Grada Zagreba, Ureda za demografiju Grada Zagreba, KLASA: 551-06/19- 013/239, URBROJ: 251-21-21-1/003-19-2 od 1. travnja 2019. na način kako je izrekom toga rješenja određeno.
+
+2. Tužiteljica tužbom i tijekom spora osporava zakonitost rješenja tuženika u cijelosti u bitnome navodeći odluke i kronologiju postupanja upravnog tijela u predmetu priznavanja i određivanja prava na ostvarivanje novčane pomoći roditelja odgojitelja do donošenja osporenog rješenja, pa u tom smislu iznosi detaljno i sadržaj podnesenog pravnog lijeka – prigovora na prvostupanjsko rješenje. Ističe kako je prvostupanjsko rješenje doneseno pozivom na odredbe članka 6. Odluke o izmjenama i dopunama Odluke o novčanoj pomoći za roditelja odgojitelja („Službeni glasnik Grada Zagreba“ broj 25/22., dalje u tekstu Odluka/22), međutim protekom roka koji je definiran navedenom odlukom pa u tom smislu problematizira narav navedenog roka, ističući da je taj rok procesno pravni, prekluzivni, zakonski. Ukazuje na povrede odredaba Zakona o općem upravnom postupku ("Narodne novine", broj: 47/09. i 110/21., dalje ZUP), članka 23. budući da je prvostupanjsko rješenje doneseno od strane osobe koja nije bila službena osoba koje je u opisu poslova vođenje upravnog postupka i / ili donošenje upravnog akta. Navodi prigovor da je drugostupanjski upravni postupak vodilo apsolutno neovlašteno tijelo, pa se u tom smislu poziva na odredbe članka 2. Zakona o Gradu Zagrebu i Statuta Grada Zagreba te članka 76. Zakona o lokalnoj i područnoj (regionalnoj samoupravi). Smatra povrijeđenim i odredbe članka 5. ZUP-a kojim je propisano načelo zakonitosti jer je upravno tijelo odlučivalo po službenoj dužnosti bez pravnog osnova, u suprotnosti s člankom 6. Odluke. Navodi kako je o njenom pravu riješeno pravomoćnim upravnim aktom koji se može mijenjati, ukidati ili poništavati pod uvjetima koji su propisani zakonom a koji u konkretnom predmetu nisu ispunjeni pa se u tom smislu poziva na odluke Ustavnog suda, npr. U-IIIB-4366/2005 od 5. travnja 2006. Tužiteljica navodi da su povrijeđene odredbe članka 30. stavka 1. i 2. ZUP-a jer nije proveden prethodni postupak niti je tužiteljica na bilo koji način upoznata s time da se upravni postupak koji se u odnosu na nju vodi u tijeku a čime je narušeno načelo koje jamči pravo sudjelovanje stranke u postupku i načelo pomoći neukoj stranci iz članka 7. ZUP-a. Nadalje navodi kako se prvostupanjsko rješenje ne može ispitati jer nije jasno na koji način tuženik odlučuje da se baš djetetu (poimence navedeno u izreci) od sve djece odjednom dodjeljuje novčana pomoć posebno imajući u vidu da je Odlukom/22 propisana samo promjena opsega i visine novčane naknade ali nikako i samog korisnika. Navodi kako su pobijanim rješenjima narušena njena prava, pa tako i pravo vlasništva zajamčeno Ustavom Republike Hrvatske pozivom na Odluku Ustavnog suda broj U-IIIB-4366/2005 od 5. travnja 2006. te narušena načela zakonitosti, razmjernosti, predvidivosti pravne norme odnosno izvjesnosti te određenosti norme, a posljedično i načelo zaštite stečenih prava stranaka jer je prvostupanjsko rješenje u suprotnosti sa apsolutnim zabranama "ne bis in idem" i "res judicata" koje su posljedica pravomoćnosti akta.
+
+2.1. U podnescima dostavljenim tijekom spora pobija da bi osporeno rješenje potpisao gradonačelnik Grada Zagreba te detaljno obrazlaže razloge iz kojih smatra da se iz potpisa na istome ne može utvrditi identitet osobe kojoj pripada predmetni rukopis. U prilog navodima tužbe poziva se na praksu izraženu u pojedinačno naznačenim presudama.
+
+2.2 Predlaže da sud poništi osporeno i prvostupanjsko rješenje uz naknadu troškova.
+
+3. Tuženik u odgovoru na tužbu u cijelosti ostaje kod navoda danih u obrazloženju rješenja, jer da tužiteljica ne iznosi pravno relevantne prigovore.
+
+3.1. Predlaže odbiti tužbu i tužbeni zahtjev u cijelosti.
+
+4. Sud je 14. veljače 2025. održao usmenu i javnu raspravu, na koju je pozvao stranke spora, pa je time strankama, u skladu s odredbom članka 6. stavka 1. Zakona o upravnim sporovima („Narodne novine“, broj: 36/24, dalje u tekstu: ZUS) dana mogućnost izjasniti se o zahtjevima i navodima drugih stranaka te o svim činjenicama i pravnim pitanjima koja su predmet ovog upravnog spora.
+
+4.1. Na navedenoj raspravi stranke spora u bitnome navode kao u tužbi, odnosno odgovoru na tužbu.
+
+4.2. Tužiteljica predlaže provesti dokazni postupak izvođenjem dokaza navedenih u tužbi te saslušanjem tužiteljice na okolnosti zadiranja u obiteljski život, kao i priklopom spisa postupka u kojemu je doneseno rješenje o priznatom pravu 2016. godine. Dodaje da je pred Europskim sudom za ljudska prava (ESLJP) pokrenut postupak upravo u predmetu prava na novčanu naknadu za roditelja odgojitelja, pa u spis predaje po sudskom tumaču prevedeni podnesak po zahtjevu br. 9461/24 (ĐŠ protiv Republike Hrvatske) s pitanjima koje se za stranke u postupku postavljaju a vezano za to da li se donesenim odlukama u predmetu podnositeljice (gubitak prava na novčanu pomoć koju dodjeljuju lokalna nadležna tijela za roditelje koji odgajaju djecu /roditelji odgojitelji/) o kršenju pojedinačno naznačenih prava propisanih Konvencijom za zaštitu ljudskih prava i temeljnih sloboda (dalje: Konvencija), posebno članka 8. Konvencije – pravo na poštivanje privatnog i obiteljskog života. Traži i vlastito saslušanje na okolnost utjecaja zadiranja u obiteljski život i prilagodbu života cjelokupnoj situaciji, kao i priklop spisa o stjecanju prava iz 2019.
+
+4.3. Tuženik se protivi izvođenju daljnjeg dokaznog postupka na način kao je predloženo od tužiteljice. Poziva se na presudu Visokog upravnog suda Republike Hrvatske poslovni broj: Usž-3412/2024 i na stajališta izražena u istoj, vezano za rok iz odredbe članka 6. Odluke, te ovlaštenje tijela za neposrednim rješavanjem upravne stvari temeljem odredbe članka 49. ZUP-a.
+
+5. Ocjenjujući zakonitost osporenog rješenja te razmatrajući sporna činjenična i pravna pitanja, sud je izveo dokaze uvidom u sudski spis predmeta i uz odgovor na tužbu priloženi spis tuženika.
+
+5.1. Raspravnim rješenjem suda odbijeni su prijedlozi tužiteljice za provođenjem daljnjeg dokaznog postupka uz obrazloženje da je isto nepotrebno i neekonomično, te protivno načelu učinkovitosti spora. Ovo zato, jer je sudskom spisu priložen spis tuženika, a tužbi dokumentacija na koju se poziva tužiteljica. Saslušanje tužiteljice sud nije cijenio opravdanim provoditi, jer se u konkretnom slučaju radi o primjeni odredaba Odluke, a o pitanju povrede prava na vlasništvo i primjenu testa razmjernosti očitovao se tuženik, odnosno Visoki upravni sud Republike Hrvatske u postupku ocjene zakonitosti općeg akta – Odluke, te Ustavni sud Republike Hrvatske.
+
+6. Na temelju razmatranja svih činjeničnih i pravnih pitanja, sukladno odredbi članka 114. stavka 3. ZUS-a, sud je utvrdio da je tužbeni zahtjev neosnovan.
+
+7. U ovom predmetu nije sporno da je pravomoćnim zaključkom Grada Zagreba, Ureda za demografiju, KLASA: 551-06/19-013/239, URBROJ: 251-21-21-1/003-119- 2 AP od 01. travnja 2019. tužiteljici temeljem Odluke/18 priznato pravo na novčanu pomoć za roditelja odgojitelja na način kako je izrekom tog zaključka određeno, počevši od 01. travnja 2019., uz određenje da novčana pomoć prestaje sukladno odredbama članka 7. navedene Odluke.
+
+8. Prvostupanjskim rješenjem od 31. ožujka 2023. izmijenjene su točke II. i III. izreke zaključka iz točke 7. na način da se umjesto utvrđene visine isplate mjesečnog iznosa i prestanka priznatog prava određenog zaključkom, naknada isplaćuje mjesečno i to:
+
+-do 31. ožujka 2023. u iznosu od 65 % prosječne bruto plaće djelatnika u gospodarstvu Grada Zagreba za razdoblje I. - VIII. mjesec prethodne godine;
+
+-od 1. travnja 2023. do 30. lipnja 2023. u iznosu neto minimalne plaće za 2023. u Republici Hrvatskoj;
+
+-od 1. srpnja 2023. do prestanka novčane pomoći sukladno članku 7. ove odluke, u iznosu od 50 % neto minimalne plaće za tekuću godinu u Republici Hrvatskoj.
+
+8.1. Istim rješenjem utvrđuje se da novčana pomoć prestaje:
+
+- 30. rujna 2023., korisniku čije je dijete za koje je ostvarena novčana pomoć navršilo 7 godina ili će do 30. rujna 2023. navršiti 7 godina;
+
+-posljednjeg dana u mjesecu u kojem je dijete za koje je ostvarena novčana pomoć navršilo 7 godina, korisniku čije će dijete navršiti 7 godina nakon 30. rujna 2023.;
+
+-posljednjeg dana u mjesecu u kojem je odjavljeno prebivalište u [adresa] ili je evidentiran privremeni odlazak iz Republike Hrvatske korisnika ili djece;
+
+-posljednjeg dana u mjesecu u kojem je podnesen zahtjev za prestankom novčane pomoći od strane korisnika;
+
+-posljednjeg dana u mjesecu u kojem su dijete za koje je ostvarena novčana pomoć ili ostala djeca ispisana iz osnovne škole na području Grada Zagreba ili Zagrebačke županije;
+
+-posljednjeg dana u mjesecu u kojem se navršava šest mjeseci od kada je preminulo dijete za koje je ostvarena novčana pomoć.
+
+8.2. Prvostupanjsko tijelo obrazlaže da je Gradska skupština donijela Odluku/22 koja je stupila na snagu 17. rujna 2022., a da je člankom 6. Odluke/22 propisano da će o iznosima novčane pomoći i razlozima prestanka gradsko upravno tijelo po službenoj dužnosti donijeti pojedinačne akte, radi usklađenja s tom odlukom do 31.12.2022, da je Visoki upravni sud Republike Hrvatske rješenjem Usoz-143/22-15 obustavio izvršenje Odluke/22 do donošenja odluke u postupku zakonitosti općeg akta, da su presudom Visokog upravnog suda Republike Hrvatske Usoz-143/22-19 od 27. veljače 2022. odbijeni prijedlozi za ocjenu zakonitosti Odluke/22 i stavljeno izvan snage ranije navedeno rješenje o obustavi izvršenja Odluke/22.
+
+8.3. Stoga, prvostupanjsko tijelo navodi da nije moglo postupati ranije, da je rok iz članka 6. Odluke/22 instruktivan rok čije propuštanje direktno ne dovodi do štetnih posljedica, pa se radi o radnji koja se može obaviti i naknadno, navodeći dalje da se ne dira u ostvareno pravo, već se usklađuju iznosi novčane pomoći i razlozi prestanka u skladu s člancima 3. i 4. Odluke/22. Također se obrazlaže da će o prestanku novčane pomoći nadležno tijelo odlučiti po službenoj dužnosti, a da je korisnik dužan prijaviti promjenu podataka koji utječu na ostvarenje prava u roku od 15 dana od nastanka promjene uz upozorenje da će iznos ne pripadajuće primljene naknade korisnik biti dužan vratiti, u suprotnom će tijelo povrat ostvarivati tužbom pred nadležnim sudom.
+
+9. Tuženik je odbio kao neosnovan prigovor tužiteljice potvrđujući rješenje prvostupanjskog tijela pravilnim i zakonitim. Poziva se na odredbe članka 10. Odluke o novčanoj pomoći za roditelja odgojitelja („Službeni glasnik Grada Zagreba, 10/18., 20/21. i 25/22., dalje: Odluka) te članka 6. Izmjene i dopune Odluke o novčanoj pomoći za roditelja odgojitelja („Službeni glasnik Grada Zagreba“ 25/22., dalje:
+
+Odluka/22. kao i točke 123. i 124. obrazloženja pravomoćne presude Visokog upravnog suda Republike Hrvatske broj: Usoz-8/22 od 5. srpnja 2022. kojima su cijenjeni neosnovanima pojedinačno naznačeni prigovori koje tužiteljica sada ponavlja u tužbi, navodeći da je taj sud ustvrdio kako pravomoćni pojedinačni akti kojima je roditeljima odgojiteljima priznata novčana pomoć proizvode pravne posljedice za njihove adresate i u budućnosti. Isti priznaj upravo na novčanu pomoć u duljem vremenskom razdoblju (u pravilu do navršene petnaeste godine života djeteta), a koje razdoblje, u vrijeme stupanja na snagu Odluke u pravilu nije završilo, pa pravo koje im je pojedinačnim odlukama priznato, još nije u cijelosti realizirano (ostvareno/konzumirano). Stoga visoki upravni sud Republike Hrvatske zaključuje kako Odluka 29/21 ni na koji način ne zadire u prava ostvarena do njezina stupanja na snagu (ne zadire u pravo kao takvo, ni u njegov opseg) već utječe na opseg prava i trajanje prava u budućnosti, dakle djeluje na zatečene odnose koji se nastavljaju u budućnosti. Nadalje, tuženik navodi kako je Odluka/22 bila obustavljena od izvršenja rješenjem Visokog upravnog suda Republike Hrvatske od 12. prosinca 2022., pa u vrijeme obustave nadležno gradsko upravno tijelo nije smjelo postupati po istoj i donositi pojedinačne odluke.
+
+9.1. Otklanjajući navode prigovora tužiteljice tuženik se poziva na odluke Visokog upravnog suda Republike Hrvatske u presudi Usoz-143/22 od 27. veljače 2023., te Usoz 8/22 od 5. srpnja 2022. navodeći da se ne radi novčanoj pomoći u klasičnom smislu već financijskoj pomoći koju je javna vlast ovlaštena dodijeliti, ali i oduzeti, a koje se ne temelji na obvezi javne vlasti, nego solidarnosti zbog čega adresati Odluke/16 i Odluke/17 nemaju legitimno pravo očekivati trajnu nepromjenjivost pravnog uređenja statusa roditelj odgojitelj, a da je ocijenjenim i legitimno pravo Gradske skupštine Grada Zagreba na uređivanje odnosno modificiranje predmetne novčane pomoći.
+
+9.2. Tuženik stoga ističe da je Visoki upravni sud Republike Hrvatske ocijenio legitimnim pravo Gradske skupštine Grada Zagreba na uređivanje odnosno modificiranje predmetne novčane pomoći, te je pobijano rješenje donijeto upravo na temelju Odluke kojom se uređuje odnosno modificira predmetna novčana pomoć, jer da je tužiteljica stekla pravo na novčanu pomoć za majku odgojiteljicu, a prvostupanjskim je rješenjem zamijenjeno rješenje samo u dijelu koji se odnosi na iznose novčane pomoći i razloge prestanka.
+
+9.3. U odnosu na pozivanje tužiteljice na tumačenje izdano jednoj od korisnica predmetne mjere (dopis Gradskog ureda za obrazovanje, kulturu i sport Grada Zagreba na pritužbu od 15. ožujka 2017.), tuženik navodi da isto nije od utjecaja, jer se radi o očitovanju, a ne pravnom tumačenje i isto nije obvezujuće budući da je dano u konkretnom slučaju, a pored toga u svezi povratnog djelovanja Odluke Visoki upravni sud Republike Hrvatske zauzeo je stajalište da se radi o kvaziretroaktivnosti, to jest o pravnom učinku općeg akta koji je pod određenim uvjetima dopušten.
+
+9.4. Vezano za zahtjev tužiteljice za naknadom troškova upravnog postupka, tuženik navodi da isti nije osnovan, pozivom na odredbe članka 161. ZUP-a navodeći da je postupak pokrenut po službenoj dužnosti, međutim, isti nije povoljno okončan za stranku, te ne ostvaruje pravo na troška postupka, kao ni na naknadu troška upravne pristojbe.
+
+10. Odlukom o novčanoj pomoći za roditelja odgojitelja („Službeni glasnik Grada Zagreba“ broj: 10/18., 20/21., 29/21. i 25/22. – dalje u tekstu Odluka) uređuju se uvjeti, način i postupak ostvarivanja novčane pomoći za roditelja odgojitelja.
+
+10.1. Budući da je navedena Odluka više puta mijenjana izmjenama i dopunama u pozivanju na pojedine članke sud će u daljnjem dijelu presude iste definirati i oznakom Odluke te broja Službenog glasnika u kojemu je objavljena, ukoliko se radi o člancima koji su Odluci dodani (npr. čl. 6. Odluke/22.).
+
+10.2. Člancima 2. i 3. Odluke propisani su uvjeti pod kojima novčanu pomoć može ostvariti roditelj odgojitelj, dok su člankom 7. Odluke propisane okolnosti koje imaju za posljedicu prestanak novčane pomoći.
+
+11. Člankom 5. stavkom 2. Odluke propisano je da se novčana pomoć isplaćuje mjesečno, i to:
+
+- do 31. ožujka 2023. u iznosu od 65 % prosječne bruto plaće djelatnika u gospodarstvu Grada Zagreba za razdoblje I. - VIII. mjesec prethodne godine;
+
+- od 1. travnja 2023. do 30. lipnja 2023. u iznosu neto minimalne plaće za 2023. u Republici Hrvatskoj;
+
+- od 1. srpnja 2023. do prestanka novčane pomoći sukladno članku 7. ove odluke, u iznosu od 50 % neto minimalne plaće za tekuću godinu u Republici Hrvatskoj.
+
+12. Imajući u vidu činjenicu da je tužiteljici prvostupanjskim zaključkom od 01. travnja 2019. priznato pravo na novčanu pomoć za roditelja odgojitelja, proizlazi da je predmetnim prvostupanjskim rješenjem od 31. ožujka 2023. zamijenjen navedeni zaključak samo u dijelu koji se odnosi na iznose novčane pomoći i razloge prestanka novčane pomoći, a sve sukladno odredbi članka 6. Odluke/22, a koja Odluka/22 je i bila predmet ocjene zakonitosti pred Visokim upravnim sudom Republike Hrvatske i presudom toga suda H143/22 od 27. veljače 2023., ocijenjena zakonitom.
+
+13. Sud prihvaća obrazloženja i razloge koje je tuženik iznio u odgovoru na tužbu i obrazloženju rješenja, a kojima je otklonio prigovore tužiteljice u dijelu koji se odnose na intervenciju u pravomoćni akt, jer je pravilno tijelo izmijenilo rješenje samo u dijelu koji se odnosi na iznose novčane pomoći i vrijeme trajanja te razloge zbog kojih prestaje isplata novčane pomoći, a sve u skladu s naprijed navedenom Odlukom i pravnim shvaćanjem Visokog upravnog suda Republike Hrvatske iznesenim u odluci od 27. veljače 2023.
+
+13.1. Pri tom se napominje da je Ustavni sud Republike Hrvatske donio odluku U- III/1744/2023 od 21. studenoga 2023., kojom je odbio ustavne tužbe podnesene u povodu presude Visokog upravnog suda Republike Hrvatske broj: Usoz-143/22-91 od 27. veljače 2023. i rješenja Visokog upravnog suda Republike Hrvatske broj: Usoz-149/22-12 od 13. ožujka 2023.
+
+14. U pogledu prigovora tužiteljice o zadiranju u pravomoćni upravni akt, Sud još jednom ukazuje na točku 124. presude Visokog upravnog suda Republike Hrvatske, poslovni broj: Usoz-8/22-68 od 5. srpnja 2022. u kojoj taj sud ističe da Odluka 29/21. ni na koji način ne zadire u prava ostvarena do njezina stupanja na snagu (ne zadire ni u pravo, kao takvo, ni u njegov opseg), već utječe na opseg prava i trajanje prava u budućnosti te zaključuje da djeluje na zatečene odnose koji se nastavljaju u budućnosti. Nastavno na navedeno za napomenuti je da se odredbama Odluke 25/22. ponovno usklađuje visina mjesečnih iznosa novčane pomoći, ali se i nadalje ne dira u pravomoćnost upravnog akta u dijelu koji se odnosi na ostvarivanje prava na novčanu pomoć.
+
+14.1. Nadalje, ističe se da je u presudi Visokog upravnog suda Republike Hrvatske, poslovni broj: Usoz-143/22-91 od 27. veljače 2023. taj sud utvrdio kako (pod točkom 35. obrazloženja) su stajališta toga Suda izražena u prethodnoj odluci Usoz-8/22-68 od 5. srpnja 2022. u potpunosti primjenjiva na osporenu Odluku, stoga Sud nalazi neodlučnim navode podnositelja o zabranjenom povratnom djelovanju Odluke i gubitku stečenih prava korisnika mjere, jer se radi o istovjetnim navodima iz ranijeg sudskog spora, a u presudi Usoz-8/22-68 od 5. srpnja 2022. jasno je zaključeno da Odluka/21 nema povratno djelovanje koje je za opće akte beziznimno zabranjeno, već je riječ o kvaziretroaktivnosti, tj. o pravnom učinku općeg akta koji je pod određenim uvjetima dopušten.
+
+15. Nadalje, odredbom članka 10. Odluke propisano je da se prigovor na pojedinačne akte nadležnog gradskog upravnog tijela donesene na temelju ove odluke podnosi gradonačelniku Grada Zagreba u roku od 8 dana od dostave pojedinačnog akta, preko nadležnoga gradskoga upravnog tijela. Gradonačelnikova odluka o prigovoru je konačna.
+
+16. Navedena odredba članka 10. Odluke bila je predmetom ocjene zakonitosti u postupku pred Visokim upravnim sudom Republike Hrvatske, povodom čega je donesena pravomoćna presuda poslovni broj Usoz-254/23-7 od 19. prosinca 2023., kojom su odbijeni zahtjev i prijedlog za ocjenu zakonitosti članka 10. Odluke. U navedenoj presudi je sud iznio stav da pravni lijek iz ove odredbe ne onemogućuje sudsku zaštitu, jer se nakon odluke o prigovoru može pokrenuti sudski spor pred sudom pune jurisdikcije, u kojem sporu je sud ovlašten preispitati sva činjenična i pravna pitanja, a stranka u sporu ima sva prava zajamčena Ustavom Republike Hrvatske. Osim toga, da je nakon odluke prvostupanjskog upravnog suda, pod zakonom propisanim uvjetima, moguće izjaviti žalbu Visokom upravnom sudu Republike Hrvatske, čime se osigurava dvostupanjska sudska zaštita. Dakle, Visoki upravni sud Republike Hrvatske je spornu odredbu ocijenio zakonitom.
+
+17. Navedeno pravno shvaćanje prihvaća i ovaj sud i smatra da je za odlučivanje o prigovoru protiv predmetnog prvostupanjskog rješenja, sukladno citiranoj odredbi, koja je u postupku pred Visokim upravnim sudom Republike Hrvatske ocijenjena zakonitom, nadležan gradonačelnik Grada Zagreba.
+
+17.1. Stoga prigovore tužiteljice vezano za ovlaštenje za odlučivanje o propisanom pravnom lijeku sud nije prihvatio osnovanima.
+
+18. Napominje se da nije postojala obveza donošenja odluka o novčanoj pomoći roditeljima odgojiteljima s obzirom na činjenicu da prava koja su uređena tim odlukama nisu zakonom zajamčena prava niti je jedinica lokalne i područne (regionalne) samouprave dužna urediti pitanja koja su uređena tim odlukama. Polazeći od navedenoga kao i neupitne ovlasti jedinice lokalne i područne (regionalne) samouprave da autonomno uređuje dodjelu novčane pomoći u okviru svog samoupravnog djelokruga, prema mišljenju ovog suda nadležnost za donošenje odluke o dodjeljivanju novčane pomoći, visini novčane pomoći i prestanku novčane pomoći u nadležnosti je jedinice lokalne samouprave. Time što je člankom 10. navedene Odluke propisan prigovor kao pravni lijek protiv pojedinačnog upravnog akta, o kojem odlučuje gradonačelnik, nije onemogućeno pravo stranke na kontrolu zakonitosti pojedinačnog upravnog akta od strane suda pune jurisdikcije.
+
+19. Neosnovan je i prigovor tužiteljice da su predmetna prvostupanjska rješenja trebala biti donesena do 31. prosinca 2022., a sukladno odredbi članka 6. Odluke/22. Ovo stoga što se prema mišljenju ovog suda radi o procesnom, a ne materijalnom roku, budući se radi u roku u kojem je upravno tijelo dužno donijeti određenu odluku, te da se radi o instruktivnom roku, budući da nisu propisane posljedice ne postupanja u navedenom roku. Nadalje, Visoki upravni sud Republike Hrvatske je dana 12. prosinca 2022. obustavio od izvršenja Odluku/22 do donošenja odluke Visokog upravnog suda Republike Hrvatske u postupku ocjene zakonitosti toga općeg akta, a koja odluka je donesena 27.veljače 2023. Dakle, za vrijeme obustave izvršenja Odluke/22 nadležno gradsko upravno tijelo nije smjelo postupati po istoj odnosno nije smjelo donositi pojedinačne akte.
+
+19.1. Ovakvo stajalište potvrđeno je i presudom Visokog upravnog suda Republike Hrvatske poslovni broj: Usž-3412/2024-2 od 8. listopada 2024. na koju se poziva tuženik na raspravi (točka 10. obrazloženja navedene presude).
+
+20. Nadalje, vezano za odredbu članka 6. Odluke/22, napominje se da je Visoki upravni sud Republike Hrvatske u presudi Usoz-254/2023-7 od 19. prosinca 2023. naglasio da je Sud zakonitost tih odredbi razmatrao u povodu prijedloga zasnovanih na istim prigovorima kao i u ovom postupku, pri tom se pozivajući na odredbe članka 10. stavka 2. ZUS-a kojim je propisano da je pravomoćna presuda suda kojom se odlučuje o zakonitosti općeg akta obvezna za sve, navodeći da je Odlukom, koju su zakonitom i ustavnopravno prihvatljivom ocijenili taj Sud, a tako i Ustavni sud Republike Hrvatske, Grad Zagreb na drugačiji način riješio uvjete i način dodjele novčane pomoći za roditelje odgojitelja, slijedom čega ima pravo pojedinačnim aktima odrediti trajanje novčane pomoći i njenu visinu u skladu s pravilima uspostavljenima novom Odlukom (točke 21. do 23. obrazloženja navedene presude).
+
+20.1. Slijedom navedenog, prigovore tužiteljice vezano za primjenu odredbe članka 6. Odluke, sud nije prihvatio osnovanima. Pri tom pozivanje stranaka na izražena shvaćanja Visokog upravnog suda Republike Hrvatske o naravi roka za postupanje/pokretanje postupka/donošenje rješenja u pojedinačnim odlukama, a u drugim upravnim stvarima (na primjer vezano za rješenje o prestanku državne službe, rok za rješavanje o žalbi) nisu od utjecaja, budući da je upravo citirana odredba članka 6. Odluke/22. bila predmet razmatranja i pred Visokim upravnim sudom Republike Hrvatske i pred Ustavnim sudom Republike Hrvatske.
+
+21. Osporavanje potpisa od strane gradonačelnika na osporenom rješenju i osporavanje da bi potpisnik prvostupanjskog rješenja bio ovlaštena službena osoba za donošenje predmetnog rješenja prema ocjeni ovoga suda, samo je usmjereno na odugovlačenje upravnih sporova i upravnih postupaka podnesenih u velikom broju od strane opunomoćenika tužiteljice pred ovim sudom. Naime, prema ocjeni suda navedeni prigovori tužiteljice su neosnovani i nisu doveli u pitanje zakonitost osporenih rješenja koja su prema ocjeni ovoga potpisano od za to ovlaštenih osoba i na način koji prihvaća ovaj sud.
+
+22. Uvidom u Sistematizaciju radnih mjesta u uredu (članak 73.), koji je Prilog Pravilnika o izmjenama i dopunama Pravilnika o unutarnjem redu Gradskog ureda za socijalnu zaštitu, zdravstvo, branitelje i osobe s invaliditetom ( Službeni glasnik Grada Zagreba, broj: 13/22 i 31/22) (članak 5. podtočka 2.2.1.) razvidno je da je u opisu poslova i zadataka višeg stručnog savjetnika za provedbu mjera pronatalitetne politike, a koja službena osoba je donijela prvostupanjsko rješenje, rješavanje u složenijim upravnim stvarima u prvom stupnju sukladno Odluci o novčanoj pomoći za roditelja odgojitelja. Dakle, prvostupanjsko rješenje donijela je ovlaštena službena osoba.
+
+23. Sud prihvaća pravilnim obrazloženje tuženika o neposrednom rješavanju predmetne upravne stvari (članak 49. stavak 1. ZUP-a), jer se činjenično stanje u konkretnoj upravnoj stvari moglo utvrditi na temelju podataka koji imaju službeni karakter i kojima raspolaže tijelo i nije bilo potrebno posebno izjašnjavanje stranke, a posebice u situaciji kada tijelo u donošenju rješenja postupa po spomenutim odlukama kako Visokog upravnog suda Republike Hrvatske tako i Ustavnog suda Republike Hrvatske.
+
+24. Člankom 49. stavkom 1. točkom 1. ZUP-a propisano je da službena osoba može neposredno riješiti upravnu stvar u postupku koji je pokrenut po službenoj dužnosti ako se pravo stanje stvari može utvrditi na temelju službenih podataka kojima raspolažu javnopravna tijela, a nije potrebno posebno izjašnjenje stranke radi zaštite njezinih prava ili pravnih interesa.
+
+24.1. Imajući u vidu citiranu odredbu kao i činjenice konkretnog predmeta iz kojega nedvojbeno proizlazi da se radi o usklađivanju novčane pomoći prethodno priznate korisnicima mjere roditelj odgojitelj na identičan način u dijelu koji se odnosi na visinu novčane pomoći i računanje trajanja, kako je propisano odredbama Odluke, te da nisu od utjecaja na opseg priznatog prava individualne okolnosti svakog korisnika osim podatka o djetetu/djeci korisnika za koje je pravo priznato, a koje je utvrđeno već ranijim rješenjem o priznatom pravu (kod tužiteljice zaključak iz 2019.) te se nedvojbeno mogu iz tih podataka utvrditi relevantne činjenice, sud prihvaća stajalište upravnih tijela da je prvostupanjsko rješenje moglo biti doneseno primjenom citirane odredbe, neposrednim rješavanjem, bez posebnog ispitnog postupka.
+
+25. Otklanjaju se kao neosnovani navodi tužiteljice kojima nezakonitost prvostupanjskog rješenja pobija tvrdnjama da se radi i o izmjeni korisnika mjere roditelj odgojitelj, suprotno odredbama Odluke koja u tom smislu ne propisuje nikakve izmjene ili dopune Odluke, jer navedeno ne proizlazi iz sadržaja izreke prvostupanjskog rješenja.
+
+26. Nadalje, prigovor tužiteljice da se ne može Odluka primijeniti na korisnike mjere koji su pravo ostvarili po ranijim odlukama, nije osnovan. Naime, osnovano i opravdano ukazuje tuženik da je Odlukom u skladu s člankom 11. (Odluka/18.) propisano usklađenje novčane pomoći roditeljima odgojiteljima koji su novčanu pomoć ostvarili do stupanja na snagu te odluke, s mjesečnim novčanim iznosima iz članka 5. te odluke.
+
+26.1. Pri tom se ističe da su navedeni prigovori bili predmet ocjene pred Visokim upravnim sudom Republike Hrvatske, o čemu se isti očitovao u presudi Usoz-143/22- 91 od 27. veljače 2023., a zakonitost i pravilnost te presude potvrdio je i Ustavni sud Republike Hrvatske Odlukom U-III-1744/2023.
+
+27. Ostali navodi tužbe ponovljeni su navodi prigovora, na koje se na sudu prihvatljiv način očitovao tuženik u osporenom rješenju, odnosno radi se i o ponovljenim navodima koje su korisnici mjere isticali u postupku zakonitosti Odluke pred Visokim upravnim sudom Republike Hrvatske i pred Ustavnim sudom Republike Hrvatske, s kojima je tužiteljica kroz odluke tuženika u njenom predmetu upoznata, a na koje se pozvao i ovaj Sud u presudi.
+
+28. Imajući u vidu navedeno, u postupku koji je prethodio ovom sporu pravilno je i potpuno utvrđeno činjenično stanje i isto navodima tužbe i tijekom spora nije dovedeno u pitanje. Na isto je pravilno primijenjeno materijalno pravo, a povrede postupka na koje ukazuje tužiteljica sud nije našao.
+
+28.1. Stoga sud nije cijenio osnovanim provoditi daljnji dokazni postupak, jer su stranke spora dostavile dokumentaciju na koju se pozivaju, a saslušanjem tužiteljice na predložene okolnosti ne bi se moglo utvrditi drugačije činjenično stanje, jer su relevantne činjenice od kojih ovisi primjena prava utvrđene, a Odlukom nisu propisane iznimke od primjene imajući u vidu individualne, specifične okolnosti korisnika mjere roditelj odgojitelj.
+
+28.2. Izvođenje daljnjeg dokaznog postupka sud je cijenio nepotrebnim i neekonomičnim, usmjerenim odugovlačenju postupka, pa je u skladu s načelom učinkovitosti spora, raspravnim rješenjem prijedloge tužiteljice odbio.
+
+28.3. Okolnost što je pred Europskim sudom za ljudska prava pokrenut postupak u pravnoj stvari novčane naknade za roditelje odgojitelje, prema ocjeni suda ne dovodi do drugačije odluke u predmetu tužiteljice.
+
+28.4. Pozivanje tužiteljice na presudu suda Europskog suda za ljuska prava u predmetu Beeler protiv Švicarske, zahtjev br. 78630/12, prema ocjeni suda nije opravdano, jer je u tom predmetu utvrđeno drugačije postupanje u odnosu na podnositelja zahtjeva obzirom na spol, dakle, utvrđeno je diskriminatorno postupanje kod ukidanja mirovine za udovce, jer su udovice u usporedivoj situaciji kao podnositelj i dalje imale pravo na mirovinu. U konkretnom predmetu primjena odredaba Odluke na sve korisnike mjere roditelj odgojitelj jednaka je, te nisu od utjecaja na primjenu iste osobne okolnosti koje se odnose na spol, socijalni status, imovinske prilike i slično, stoga navode tužiteljice sud nije prihvatio osnovanima.
+
+28.5. Budući da je predmetna Odluka kroz presudu Visokog upravnog suda Republike Hrvatske, bila predmet razmatranja i pred Ustavnim sudom Republike Hrvatske, te je ista prihvaćena ustavnopravno prihvatljivom, niti pozivanje tužiteljice na pojedinačno naznačene odluke Ustavnog suda Republike Hrvatske ne dovodi do drugačije odluke.
+
+29. Osporenim rješenjem uz obrazloženje koje je dano, nije povrijeđen zakon na štetu tužiteljice, pa se to rješenje ne može ocijeniti nezakonitim.
+
+30. Razlozi ništavosti pojedinačne odluke, na koje sud, u skladu s člankom 47. stavkom 3. ZUS-a, pazi po službenoj dužnosti, nisu utvrđeni.
+
+31. Slijedom navedenog na temelju članka 116. stavka 1. ZUS-a, odlučeno je kao u izreci, pod točkom I.
+
+32. O zahtjevu tužiteljice za naknadom troškova spora odlučeno je primjenom odredbe članka 147. stavka 1. ZUS-a kojom je propisano da stranka koja izgubi spor u cijelosti snosi sve troškove spora, ako zakonom nije drukčije propisano.
+
+32.1. Stoga, kao je odbijen tužbeni zahtjev za poništavanjem osporenog rješenja, tužiteljica je izgubila spor, pa nema osnova za zaključak da bi joj opravdane troškove imao nadoknaditi tuženik.
+
+32.2. Slijedom navedenog, odlučeno je kao u izreci, pod točkom II.
+
+U Zagrebu 28. veljače 2025.
+
+Sutkinja
+
+Mirjana Harapin
+
+Uputa o pravnom lijeku:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog suda u dovoljnom broju primjeraka za sud i sve stranke u sporu, u roku od 15 dana od dana dostave presude.
+
+Dna:
+
+1. Odvjetnik Martin Sherri, [adresa] Zagreb, Kordunska 1
+
+2. Grad Zagreb, Gradonačelnik, [adresa] Zagreb, Trg Stjepana Radića 1
+
+3. U spis
