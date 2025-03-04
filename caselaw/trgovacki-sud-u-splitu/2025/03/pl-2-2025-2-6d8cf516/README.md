@@ -1,0 +1,11 @@
+# Pl-2/2025-2, Trgovački sud u Splitu, 4.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6d8cf516-6f3f-416a-902b-99475010bd56
+- Court: Trgovački sud u Splitu
+- Decision date: 2025-03-04
+- Publication date on source: 2026-06-18
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: Pl - Upisnik za platne naloge
+
+Text is the anonymised text as published by the official court-practice portal.
