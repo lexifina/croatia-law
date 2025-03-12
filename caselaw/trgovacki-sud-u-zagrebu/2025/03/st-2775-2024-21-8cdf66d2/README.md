@@ -1,0 +1,11 @@
+# St-2775/2024-21, Trgovački sud u Zagrebu, 12.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8cdf66d2-98e6-4ebf-a6f8-b078e28d66eb
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-03-12
+- Publication date on source: 2025-04-15
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
