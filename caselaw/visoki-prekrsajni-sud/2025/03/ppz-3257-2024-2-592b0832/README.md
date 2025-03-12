@@ -1,0 +1,12 @@
+# Ppž-3257/2024-2, Visoki prekršajni sud Republike Hrvatske, 12.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=592b0832-8dbd-4875-a6ca-eae1a9180121
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-03-12
+- Publication date on source: 2025-07-02
+- ECLI: ECLI:HR:VPS:2025:3959
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
