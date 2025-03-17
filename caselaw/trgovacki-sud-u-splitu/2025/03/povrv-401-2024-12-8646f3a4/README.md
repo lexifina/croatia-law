@@ -1,0 +1,11 @@
+# Povrv-401/2024-12, Trgovački sud u Splitu, 17.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8646f3a4-cca8-424c-bdb7-5dd93f2d4e7c
+- Court: Trgovački sud u Splitu
+- Decision date: 2025-03-17
+- Publication date on source: 2025-04-16
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
