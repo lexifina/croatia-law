@@ -1,0 +1,11 @@
+# Gž Ovr-703/2024-2, Županijski sud u Splitu, 17.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b4c128f0-acb4-4d57-9369-f36bcc042cad
+- Court: Županijski sud u Splitu
+- Decision date: 2025-03-17
+- Publication date on source: 2025-04-17
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
