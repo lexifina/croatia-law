@@ -1,0 +1,12 @@
+# Revd-441/2025-2, Vrhovni sud Republike Hrvatske, 19.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0245b07b-be88-4b21-8280-a1bc0c19a5ac
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2025-03-19
+- Publication date on source: 2025-09-25
+- ECLI: ECLI:HR:VSRH:2025:1692
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
