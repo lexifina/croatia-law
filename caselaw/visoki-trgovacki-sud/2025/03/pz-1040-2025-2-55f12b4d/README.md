@@ -1,0 +1,12 @@
+# Pž-1040/2025-2, Visoki trgovački sud Republike Hrvatske, 20.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=55f12b4d-892e-4de1-9e6a-8e408005a2c6
+- Court: Visoki trgovački sud Republike Hrvatske
+- Decision date: 2025-03-20
+- Publication date on source: 2025-06-16
+- ECLI: ECLI:HR:VTS:2025:939
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Pž upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
