@@ -1,0 +1,12 @@
+# Ppž-3770/2024-2, Visoki prekršajni sud Republike Hrvatske, 20.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=31227741-3c19-4af5-a64d-c9c89980b208
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-03-20
+- Publication date on source: 2025-05-05
+- ECLI: ECLI:HR:VPS:2025:2372
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
