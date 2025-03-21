@@ -1,0 +1,11 @@
+# P-243/2024-14, Trgovački sud u Zagrebu, 21.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=26e0b632-d3c6-4a02-afc2-b63a1d8a293e
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-03-21
+- Publication date on source: 2025-04-16
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
