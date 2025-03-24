@@ -1,0 +1,11 @@
+# Gž R-56/2025-2, Županijski sud u Puli - Pola, 24.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6a66e8d4-d1af-479b-be80-3b9e16003db7
+- Court: Županijski sud u Puli - Pola
+- Decision date: 2025-03-24
+- Publication date on source: 2025-07-28
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
