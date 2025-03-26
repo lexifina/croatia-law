@@ -1,0 +1,11 @@
+# Gž-756/2025-2, Županijski sud u Splitu, 26.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=294ac634-0622-4218-be3f-2f03aee211d0
+- Court: Županijski sud u Splitu
+- Decision date: 2025-03-26
+- Publication date on source: 2025-05-07
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
