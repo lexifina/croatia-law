@@ -1,0 +1,11 @@
+# Us I-1189/2023-12, Upravni sud u Splitu, 27.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2dfab993-285b-4fe7-ad55-010ab6002b5c
+- Court: Upravni sud u Splitu
+- Decision date: 2025-03-27
+- Publication date on source: 2025-04-27
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
