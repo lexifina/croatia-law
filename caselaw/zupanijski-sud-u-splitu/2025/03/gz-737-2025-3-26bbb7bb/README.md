@@ -1,0 +1,11 @@
+# Gž-737/2025-3, Županijski sud u Splitu, 28.3.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=26bbb7bb-a7bc-4da0-b3b1-bd49eef4d846
+- Court: Županijski sud u Splitu
+- Decision date: 2025-03-28
+- Publication date on source: 2025-05-09
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
