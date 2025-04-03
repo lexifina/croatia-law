@@ -1,0 +1,12 @@
+# Ppž-6024/2024-2, Visoki prekršajni sud Republike Hrvatske, 3.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e3ee7324-3b0a-4fd2-a2ee-857d543af582
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-04-03
+- Publication date on source: 2026-07-23
+- ECLI: ECLI:HR:VPS:2025:12895
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
