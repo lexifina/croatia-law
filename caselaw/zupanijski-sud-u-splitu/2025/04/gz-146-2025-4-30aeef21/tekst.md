@@ -1,0 +1,35 @@
+Republika Hrvatska
+
+Županijski sud u Splitu
+
+Split, Gundulićeva 29a
+
+Poslovni broj: Gž-146/2025-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Županijski sud u Splitu, po sutkinji Sonji Meštrović, u pravnoj stvari tužitelja EU iz [adresa], OIB [osobni identifikacijski broj], kojeg zastupa punomoćnica EUČ, odvjtnica iz Vinkovaca, protiv tuženice ŽUČ, iz [adresa], OIB [osobni identifikacijski broj], koju zastupa punomoćnik Hrvoje Banić, odvjetnik u Vinkovcima, a radi ovrhe – spora, odlučujući o žalbi tužitelja protiv presude Općinskoga suda u Vinkovcima, poslovni broj P- 174/2024-6 od 29. listopada 2024., 3. travnja 2025.,
+
+r i j e š i o j e
+
+Ovaj sud proglašava se nenadležnim za postupanje u ovoj pravnoj stvari i predmet se vraća Općinskom sudu u Vinkovcima, na daljnje postupanje.
+
+Obrazloženje
+
+1. Ovome sudu je 20. siječnja 2025. dodijeljen u rad elektroničnom nasumičnom dodjelom uz primjenu odgovarajućeg algoritma sukladno Sudskom poslovniku (»Narodne novine«, broj 37/14., 49/14., 8/15., 35/15., 123/15., 45/16., 29/17., 33/17., 34/17., 57/17., 101/18., 119/18., 81/19., 128/19., 39/20., 47/20., 138/20., 147/20., 70/21., 99/21., 145/21., 23/22., 12/23., 122/23. i 55/24.) spis Općinskoga suda u Vinkovcima poslovni broj P-174/2024 povodom žalbe tužitelja protiv presude tog suda poslovni broj P-174/2024-6 od 29. listopada 2024.
+
+2. Uvidom u spis uočeno je da se radi o postupku koji je već bio u rješavanju povodom izjavljene žalbe pred Županijskim sudom u Rijeci (listovi 24-27 spisa).
+
+3. Odredbom članka 5. stavkom 1. Zakona o područjima i sjedištima sudova („Narodne novine“, broj: 67/18. i 21/22.), propisano je da će se predmeti iz članaka 3. i 4. ovoga Zakona županijskim sudovima dodjeljivat u rad elektroničkom nasumičnom dodjelom, primjenom odgovarajućeg algoritma, sukladno odredbama pravilnika kojim se uređuje rad u informacijskom sustavu u uporabi na sudu, dok je stavkom 2. ovoga članka, propisano da iznimno od stavka 1. ovoga članka, ako je povodom žalbe odluka ukinuta, predmet se, u slučaju ponovne žalbe, dodjeljuje istom županijskom sudu.
+
+4. Budući da su se u konkretnom slučaju ispunile pretpostavke iz citirane odredbe, potrebno je da Općinski sud u Vinkovcima primljenu žalbu proslijedi nadležnom Županijskom sudu u Rijeci.
+
+5. S obzirom na navedeno, odlučeno je kao u izreci ovoga rješenja.
+
+Split, 3. travnja 2025.
+
+S U T K I N J A
+
+Sonja Meštrović
