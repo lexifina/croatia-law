@@ -1,0 +1,11 @@
+# St-543/2024-8, Trgovački sud u Rijeci, 4.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1abe8629-d1f9-4675-8aea-2913fc11fe21
+- Court: Trgovački sud u Rijeci
+- Decision date: 2025-04-04
+- Publication date on source: 2025-04-20
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
