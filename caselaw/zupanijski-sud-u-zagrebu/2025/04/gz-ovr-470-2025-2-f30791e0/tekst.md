@@ -1,0 +1,47 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj: Gž Ovr-470/2025-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, po sucu toga suda Željki Rožić Kaleb, kao sucu pojedincu, u pravnoj stvari ovrhovoditelja E.ON Energija d.o.o., Capraška ulica 6, Zagreb, OIB: 81103558092, zastupanog po punomoćniku Tihomiru Zecu, odvjetniku u Odvjetničkom društvu Zec i partneri d.o.o. sa sjedištem u Osijeku, protiv ovršenika DAM – PROJEKT d.o.o., Trg Johna Fitzgeralda Kennedyja 6 B, Zagreb, OIB: 99874959749, radi ovrhe, odlučujući o žalbi ovrhovoditelja izjavljenoj protiv rješenja Općinskog građanskog suda u Zagrebu, poslovni broj Ovrv- 103401/2024-2 od 6. prosinca 2024., 4. travnja 2025.,
+
+r i j e š i o j e
+
+I Odbija se kao neosnovana žalba ovrhovoditelja E.ON Energija d.o.o. i potvrđuje rješenje Općinskog građanskog suda u Zagrebu, poslovni broj Ovrv- 103401/2024-2 od 6. prosinca 2024. u pobijanom dijelu pod točkom II. izreke.
+
+II Odbija se ovrhovoditelj E.ON Energija d.o.o. sa zahtjevom za naknadu troška parničnog postupka u povodu žalbe.
+
+Obrazloženje
+
+1. Prvostupanjskim rješenjem naloženo je ovršeniku naknaditi ovrhovoditelju trošak postupka u iznosu od 93,75 eura sa zateznim kamatama (točka I izreke), te je odbijen zahtjev ovrhovoditelja za naknadu troška postupka u iznosu od 62,50 eura (točka II izreke).
+
+2. Protiv ovog rješenja žali se ovrhovoditelj u dijelu pod točkom II izreke zbog svih žalbenih razloga iz čl. 353. st. 1. Zakona o parničnom postupku („Narodne novine“, broj 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 2/07., 84/08., 96/09., 123/08., 57/11., 148/11., 25/13., 89/14., 70/19., 80/22., 114/22. i 155/23.; dalje: ZPP), u svezi s odredbom čl. 21. st. 1. Ovršnog zakona ("Narodne novine" br. 112/12., 25/13., 93/14., 55/16., 73/17., 131/20., 114/22., 6/24., dalje OZ) s prijedlogom, rješenje preinačiti a podredno ukinuti, uz naknadu troška parničnog postupka u povodu žalbe.
+
+3. Žalba je neosnovana.
+
+4. Prvostupanjski sud utvrđuje kako ovrhovoditelju ne pripada pravo na naknadu troška pribave potvrde pravomoćnosti i ovršnosti jer nije dokazao da mu je nastao predmetni trošak odnosno, nije priložio svoj podnesak na temelju kojeg zahtjeva ovaj trošak.
+
+5. Odredbom čl. 283. st. 1. OZ propisano je da će javni bilježnik, bez zahtjeva ovrhovoditelja staviti potvrdu pravomoćnosti i ovršnosti na rješenje o ovrsi koje je donio ako u roku od 15 dana od isteka roka za prigovor ne zaprimi prigovor a st. 4. istog članka propisano je da će rješenje o ovrsi s potvrdom o pravomoćnosti i ovršnosti javni bilježnik dostaviti ovrhovoditelju.
+
+6. Stoga zatraženi trošak pribave potvrde pravomoćnosti i ovršnosti na rješenje o ovrsi nije ovrhovoditelju niti nastao. Potvrda pravomoćnosti i ovršnosti je potrebna da bi ovrhovoditelj mogao prisilno ostvariti svoju tražbinu međutim, da bi se trošak njezine pribave priznao on mora i nastati. U konkretnom slučaju ovrhovoditelj nije dokazao da mu je taj trošak doista i nastao.
+
+7. Postojanje potvrde pravomoćnosti i ovršnosti samo po sebi ne znači da je ovrhovoditelju nastao i trošak, niti to proizlazi iz pravnog shvaćanja Vrhovnog suda na koje se ovrhovoditelj poziva. U svom pravnom shvaćanju Vrhovni sud navodi da ovrhovoditelj ima pravo naknade troška „za radnju pribave klauzule pravomoćnosti i ovršnosti u tom postupku“, a u konkretnom slučaju ovrhovoditelj nije dokazao da je poduzeo i jednu radnju za njezinu pribavu niti to proizlazi iz stanja spisa. Također bitno je napomenuti da su, sukladno čl. 10. st. 1. ZPP stranke dužne uz što manje troškova provesti postupak i odredba čl. 283. st. 1. OZ idu za tim da se troškovi ovrhe smanje i da se nastoji da trošak provedbe ovrhe bude manji od glavnice i kamata.
+
+8. Nije sporno da se postupak izvansudske ovrhe ne može s uspjehom pokrenuti i voditi bez pravomoćnog i ovršnog rješenja o ovrsi no kako ovrhovoditelj žalbom ne spori da je primio rješenje o ovrsi javnog bilježnika s potvrdom pravomoćnosti i ovršnosti i prema ocjeni ovoga suda nije postojala potreba vršiti izvid i zahtijevati izdavanje potvrde pravomoćnosti i ovršnosti rješenja o ovrsi na temelju vjerodostojne isprave. Stoga je suprotno žalbenim navodima ovrhovoditelja, pravilno sud prvog stupnja odbio zahtjev ovrhovoditelja za naknadu troškova ovršnog postupka naime pribave pravomoćnosti i ovršnosti ovršne isprave.
+
+9. Slijedom iznijetog nisu ostvareni žalbeni razlozi koje ovrhovoditelj ističe, kao niti razlozi na koje ovaj sud pazi po službenoj dužnosti, pa je primjenom odredbe čl. 380. toč. 2. ZPP odlučeno kao u izreci.
+
+10. Ovrhovoditelju nisu priznati troškovi žalbenog postupka budući da sa žalbom nije uspio, sukladno čl. 154. st. 1. ZPP u svezi s čl. 166. st. 1. ZPP i čl. 21. st.1. OZ, zbog čega je odlučeno kao pod točkom II izreke ovog rješenja.
+
+U Zagrebu 4. travnja 2025.
+
+Sudac:
+
+Željka Rožić Kaleb
