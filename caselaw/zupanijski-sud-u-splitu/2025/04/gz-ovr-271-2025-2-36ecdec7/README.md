@@ -1,0 +1,11 @@
+# Gž Ovr-271/2025-2, Županijski sud u Splitu, 7.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=36ecdec7-e4a8-4dae-8bb4-6a0e70fea42c
+- Court: Županijski sud u Splitu
+- Decision date: 2025-04-07
+- Publication date on source: 2025-05-16
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
