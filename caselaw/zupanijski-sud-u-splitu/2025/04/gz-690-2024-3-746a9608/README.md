@@ -1,0 +1,11 @@
+# Gž-690/2024-3, Županijski sud u Splitu, 9.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=746a9608-063b-4c09-944c-39a858c3f552
+- Court: Županijski sud u Splitu
+- Decision date: 2025-04-09
+- Publication date on source: 2025-05-28
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
