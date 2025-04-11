@@ -1,0 +1,11 @@
+# P-2462/2024-5, Trgovački sud u Zagrebu, 11.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6ef20313-7dcd-446d-aeb1-ff675c4a1fc6
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-04-11
+- Publication date on source: 2025-04-27
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
