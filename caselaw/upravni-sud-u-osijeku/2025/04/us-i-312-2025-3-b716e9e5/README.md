@@ -1,0 +1,11 @@
+# Us I-312/2025-3, Upravni sud u Osijeku, 14.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b716e9e5-dab8-44e8-b692-8caa2087fa78
+- Court: Upravni sud u Osijeku
+- Decision date: 2025-04-14
+- Publication date on source: 2025-05-01
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
