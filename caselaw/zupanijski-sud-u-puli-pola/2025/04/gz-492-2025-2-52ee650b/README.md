@@ -1,0 +1,11 @@
+# Gž-492/2025-2, Županijski sud u Puli - Pola, 14.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=52ee650b-6888-4e40-864e-9950aaf4c9bd
+- Court: Županijski sud u Puli - Pola
+- Decision date: 2025-04-14
+- Publication date on source: 2025-07-31
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
