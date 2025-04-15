@@ -1,0 +1,93 @@
+Republika Hrvatska
+
+Županijski sud u Vukovaru
+
+Poslovni broj: Gž-511/2022-4
+
+Vukovar, Županijska 33
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Vukovaru, u vijeću sastavljenom od sudaca toga suda Krešimira Biljana, kao predsjednika vijeća, te Marijane Žulj Jakovljević kao sutkinje izvjestiteljice i članice vijeća i Ivice Raguža kao člana vijeća, u pravnoj stvari tužitelja ĆG, OIB [osobni identifikacijski broj], [adresa], zastupanog po punomoćnici Albini Dlačić, odvjetnici iz Zagreba, protiv tuženika Porsche Mobiliti d.o.o., OIB 36514183925, Zagreb, Velimira Škorpika 21, zastupanog po punomoćnicima iz Odvjetničkog društva Stefanović i Vrdelja iz Zagreba, radi utvrđenja ništetnosti i isplate, odlučujući o žalbi tuženika izjavljenoj protiv presude Općinskog suda u Novom Zagrebu, poslovni broj P-680/2019-30 od 21. ožujka 2022., na sjednici vijeća održanoj dana 15. travnja 2025.
+
+p r e s u d i o j e
+
+I. Odbija se žalba tuženika tuženika Porsche Mobiliti d.o.o. kao neosnovana te se potvrđuje presuda Općinskog suda u Novom Zagrebu, poslovni broj P-680/2019- 30 od 21. ožujka 2022.
+
+II. Odbija se, kao neosnovan, zahtjev tuženika Porsche Mobiliti d.o.o. za naknadu troškova žalbenog postupka.
+
+Obrazloženje
+
+1. Prvostupanjskom presudom Općinskog suda u Novom Zagrebu, poslovni broj P-680/2019-30 od 21. ožujka 2022. presuđeno je:
+
+" I. Utvrđuje se da su ništetne odredbe čl. III. Ugovora o kreditu br. 02171 koji je sklopljen 13. svibnja 2008. između tuženika Porsche mobiliti d.o.o., Zagreb Velimira Škorpika 21, OIB 36514183925 i tužitelja ĆG, [adresa], OIB [osobni identifikacijski broj], a u svezi s odredbom točke 5. Uvjeta kojima je ugovorena valuta uz koju je vezana glavnica švicarski franak, a u odnosu na koju tuženik nije tužitelja u cijelosti informirao o svim potrebnim parametrima bitnim za donošenje valjane odluke utemeljene na potpunoj obavijesti.
+
+II. Nalaže se tuženiku Porsche mobiliti d.o.o., Zagreb, Velimira Škorpika 21, OIB 36514183925, isplatiti tužitelju ĆG, [adresa], OIB [osobni identifikacijski broj], na ime nepripadnog plaćenog iznosa, ukupan iznos od 33.288,22 kn, zajedno sa zateznim kamatama koje teku: na iznos od 56,61 kn od 12. studenog 2008. na iznos od 85,79 kn od 9. prosinca 2008. na iznos od 30,18 kn od 10. siječnja 2009. na iznos od 169,41 kn od 11. veljače 2009. na iznos od 180,18 kn od 11. ožujka 2009. na iznos od 121,50 kn od 10. travnja 2009. na iznos od 138,34 kn od 12. svibnja 2009. na iznos od 143,79 kn od 10. lipnja 2009. na iznos od 117,16 kn od 11. srpnja 2009. na iznos od 120,35 kn od 10. rujna 2009. na iznos od 112,36 kn od 10. rujna 2009. na iznos od 112,39 kn od 14. listopada 2009. na iznos od 98,46 kn od 15. studenog 2009. -na iznos od 126,49 kn od 11. prosinca 2009. na iznos od 117,74kn od 12. siječnja 2010. na iznos od 149,44 kn od 10. veljače 2010. na iznos od 160,71 kn od 11. ožujka 2010. na iznos od 169,80 kn od 13. travnja 2010. na iznos od 187,64 kn od 12. svibnja 2010. na iznos od 220,68 kn od 8. lipnja 2010. na iznos od 243,14 kn od 10. srpnja 2010. na iznos od 278,55 kn od 12. kolovoza 2010. na iznos od 298,77 kn od 11. rujna 2010. na iznos od 326,64 kn od 13. listopada 2010. na iznos od 316,32 kn od 12. studenog 2010. na iznos od 331,70 kn od 11. prosinca 2010. na iznos od 406,84 kn od 11. siječnja 2011. na iznos od 403,56 kn od 10. veljače 2011. na iznos od 399,38 kn od 11. ožujka 2011. na iznos od 436,86 kn od 12. travnja 2011. na iznos od 390,96 kn od 7. svibnja 2011. na iznos od 435,19 kn od 11. lipnja 2011. na iznos od 508,10 kn od 12. srpnja 2011. na iznos od 615,10 kn od 10. kolovoza 2011. na iznos od 686,86 kn od 10. rujna 2011. na iznos od 553,49 kn od 11. listopada 2011. na iznos od 505,33 kn od 10. studenog 2011. na iznos od 505,89 kn od 13. prosinca 2011. na iznos od 541,75 kn od 12. siječnja 2012. na iznos od 574,13 kn od 21. veljače 2012. na iznos od 580,74 kn od 14. ožujka 2012. na iznos od 566,65 kn od 12. travnja 2012. na iznos od 561,22 kn od 10. svibnja 2012. na iznos od 579,68 kn od 9. lipnja 2012. na iznos od 581,11 kn od 12. srpnja 2012. na iznos od 567,00 kn od 11. kolovoza 2012. na iznos od 556,62 kn od 11. rujna 2012. na iznos od 518,57 kn od 10. listopada 2012. na iznos od 565,76 kn od 7. studenog 2012. na iznos od 571,63 kn od 15. prosinca 2012. na iznos od 566,49 kn od 17. siječnja 2013. na iznos od 510,72 kn od 16. veljače 2013. na iznos od 536,48 kn od 19. ožujka 2013. na iznos od 541,38 kn od 18. travnja 2013. na iznos od 570,77 kn od 11. svibnja 2013. na iznos od 507,39 kn od 11. lipnja 2013. na iznos od 511,76 kn od 10. srpnja 2013. na iznos od 520,49 kn od 13. kolovoza 2013. na iznos od 516,21 kn od 12. rujna 2013. na iznos od 532,91 kn od 12. listopada 2013. na iznos od 547,81 kn od 13. studenog 2013. na iznos od 548,65 kn od 12. prosinca 2013. na iznos od 566,90 kn od na iznos od 548,70 kn od 18. veljače 2014. na iznos od 573,61 kn od 12. ožujka 2014. na iznos od 588,61 kn od 8. travnja 2014. na iznos od 576,26 kn od 8. svibnja 2014. na iznos od 556,04 kn od 17. lipnja 2014. na iznos od 561,55 kn od 10. srpnja 2014. na iznos od 577,06 kn od 19. kolovoza 2014. na iznos od 584,39 kn od 17. rujna 2014. na iznos od 584,97 kn od 10. listopada 2014. na iznos od 595,74 kn od 11. studenog 2014. na iznos od 612,42 kn od 6. prosinca 2014. na iznos od 612,38 kn od 17. siječnja 2015. na iznos od 578,03 kn od 17. veljače 2015. na iznos od 577,98 kn od 18. ožujka 2015.na iznos od 577,98 kn od 15. travnja 2015. na iznos od 577,98 kn od 12. svibnja 2015.pa sve do isplate i to po stopi od 14% godišnje od 1. siječnja 2008. do 30. lipnja 2011., od 1. srpnja 2011. do 31. srpnja 2015. po stopi od 12% godišnje, a od 1. kolovoza 2015. po stopi koja se određuje za svako polugodište, uvećanjem kamatne stope na stanje kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotnih poena, sve u roku od 15 dana.
+
+III. Nalaže se tuženiku naknaditi tužitelju parnični trošak u iznosu od 11.983,00 kn zajedno sa zateznim kamatama koje teku od 21. ožujka 2022. do isplate, po stopi koja se određuje za svako polugodište, uvećanjem kamatne stope na stanje kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotnih poena, sve u roku od 15 dana. "
+
+2. Protiv navedene presude tuženik je pravodobno podnio žalbu zbog bitne povrede odredaba parničnog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava. Navodi, kako je prvostupanjski sud počinio bitne povrede iz čl. 354. st. 2. t.11. Zakona o parničnom postupku (Narodne novine broj 53/91, 91/92, 112/99, 129/00, 88/01, 117/03, 88/05,2/07, 84/08, 96/08, 123/08, 57/11, 25/13, 89/14, 70/19, 80/22, 114/22, 155/23 u daljnjem tekstu ZPP). Predlaže preinačiti pobijanu presudu i odbaciti, odnosno odbiti tužbeni zahtjev u cijelosti te obvezati tužitelja na plaćanje parničnog troška. Podredno, tuženik predlaže ukinuti pobijanu presudu i predmet vratiti na ponovni postupak.
+
+3. U odgovoru na žalbu tužitelj predlaže odbiti žalbu tuženika i potvrditi prvostupanjsku presudu.
+
+4. Žalba tuženika nije osnovana.
+
+5. Ispitujući prvostupanjsku presudu, postupak koji je prethodio i žalbene navode tuženika, ovaj sud je utvrdio kako prvostupanjski sud prilikom donošenja presude nije počinio koju od bitnih povreda odredaba parničnog postupka iz čl. 354. st. 2. ZPP, na koje drugostupanjski sud pazi po službenoj dužnosti u smislu odredbe članka 365. st. 2. ZPP-a.
+
+6. Prvostupanjski sud nije počinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. t. 11. ZPP-a na koje povrede se poziva tuženik u žalbi iz razloga što su u pobijanoj presudi navedeni jasni razlozi o odlučnim činjenicama, a o odlučnim činjenicama ne postoji proturječnost između onoga što se u razlozima presude navodi o sadržaju isprava i zapisnika i samih tih isprava ili zapisnika. Dakle, pobijana presuda nema nedostataka zbog kojih se ne bi mogla ispitati njezina zakonitost i pravilnost.
+
+7. Prvostupanjski sud je pravilno primijenio odredbu čl. 8. ZPP jer je na temelju savjesne i brižljive ocjene svakog dokaza koji je bio relevantan za ovaj postupak, kao i svih dokaza zajedno, potpuno i istinito utvrdio sve činjenice o kojima ovisi osnovanost tužbenog zahtjeva.
+
+8. Predmet spora je utvrditi ima li tužitelj pravo na isplatu preplaćenih iznosa s osnove ništetnih ugovornih odredaba, odnosno je li odredba Ugovora o kreditu kojim je ugovorena valutna klauzula nepoštena, a time i ništetna.
+
+9. U prvostupanjskom postupku, izvedenim dokazima, utvrđeno je:
+
+- da je tužitelj realizirao Ugovor o kreditu kod tuženika dana 13. svibnja 2008. za iznos od 21.194,27 CHF s rokom vraćanja od 84 mjeseca
+
+- da se kredit otplaćivao plaćanjem u kunama prema prodajnom tečaju za devize Raiffeisenbank Austria d.d. za CHF
+
+- da je odredba Ugovora o kreditu kojom je ugovorena valutna klauzula ništetna
+
+- da je tužitelj za vrijeme otplate kredita, na temelju ništetne odredbe o valutnoj klauzuli, platio više 33.288,22 kn, stoga tužitelj ima pravo na isplatu temeljem čl. 1111. i čl. 1115. Zakona o obveznim odnosima (Narodne novine 35/05 u daljnjem tekstu ZOO).
+
+10. Ovakve zaključke prvostupanjskog suda i posljedično tome primjenu materijalnog prava, koja su utemeljena na pravilno utvrđenom činjeničnom stanju (čl. 8. ZPP) u cijelosti prihvaća i ovaj drugostupanjski sud, obzirom da isto nije dovedeno u dvojbu ni žalbom tuženika, a za svoja utvrđenja prvostupanjski sud je dao jasne i na zakonu osnovane razloge.
+
+11. Suprotno žalbenim navodima tuženika, prvostupanjski sud nije direktno primijenio utvrđenja po kolektivnoj presudi na konkretan predmet već je smatrao kako su pravna shvaćanja zauzeta u presudama donesenim u kolektivnom sporu u postupku " Potrošač" primjenjiva i na prava interese tužitelje kao potrošača iz razloga što su navedena pravna shvaćanja utemeljena na Direktivi Vijeća 93/13 EEZ od 05. travnja 1993. o nepoštenim uvjetima u potrošačkim ugovorima (u daljnjem tekstu Direktiva) te odredbama Zakona o zaštiti potrošača. Međutim kako je prvostupanjski sud pravilno primijenio odredbe Zakona o zaštiti potrošača (Narodne novine broj 79/07 i 127/07) u konkretnom slučaju, nisu od odlučnog značaja žalbeni navodi tuženika.
+
+12. Suprotno žalbenim navodima, prvostupanjski sud je provodio dokazni postupak jer je proveo sve dokaze koje su stranke predložile tijekom postupka, a na okolnosti savjesnog postupanja tuženika prilikom zasnivanja predmetnog ugovornog odnosa.
+
+13. Neosnovano tuženik prigovara zaključku suda o ništetnosti odredbe o valutnoj klauzuli jer je prvostupanjski sud pravilno ocijenio kako je ugovorna odredba o valutnoj klauzuli nepoštena pa posljedično tome i ništetna.
+
+14. Naime, uvjeti nepoštenja ugovornih odredbi regulirani su čl. 96. i 97. Zakona o zaštiti potrošača, kojim je propisano kako se ugovorna odredba o kojoj se nije pojedinačno pregovaralo smatra nepoštenom ako suprotno načelu savjesnosti i poštenja uzrokuje značajnu neravnotežu u pravima i obvezama ugovornih strana na štetu potrošača, s tim da se smatra da se o pojedinačnoj ugovornoj odredbi nije pojedinačno pregovaralo ako je ta odredba bila unaprijed formulirana od strane trgovca te zbog toga potrošač nije imao utjecaja na njezin sadržaj, poglavito ako se radi o odredbi unaprijed formuliranog standardnog ugovora trgovca, dok je čl. 102. st. 1. Zakona o zaštiti potrošača propisano kako je nepoštena ugovorna odredba ništetna.
+
+15. Također su odredbom čl. 3. st. 1. Direktive, a koja Direktiva je implementirana u zakonodavstvo Republike Hrvatske, regulirani nepošteni uvjeti u potrošačkim ugovorima te se smatra nepoštenom ona jednostrana određena klauzula koja suprotno načelu savjesnosti i poštenja prouzroči značajnu neravnotežu u pravima i obvezama ugovornih strana na štetu potrošača.
+
+16. Prema tome, opća klauzula nepoštenosti obuhvaća tri glavna kriterija i to da ugovorna odredba mora biti takva da se o njoj nije pojedinačno pregovaralo, mora postojati značajna neravnoteža u stranačkim pravima i obvezama i mora se protiviti načelu savjesnosti i poštenja.
+
+17. U konkretnom slučaju, nije bilo sporno da je predmetni Ugovor o kreditu unaprijed formuliran od strane trgovca zbog čega vrijedi zakonska presumpcija da se o pojedinačnoj odredbi nije pregovaralo te je na tuženiku da obori navedenu zakonsku presumpciju i da dokaže kako se o spornim odredbama pregovaralo, što tuženik nije učinio. Međutim, iako je tuženik na navedene okolnosti predložio saslušanje svjedoka VG koji je bio prodajni savjetnik za prodaju vozila u Auto centru Štasni, iz iskaza svjedoka nije utvrđeno kako se o spornim odredbama pregovaralo. Prvostupanjski sud je pravilnom ocjenom dokaza prema čl. 8. ZPP utvrdio kako se isti ne mogu uzeti u obzir iz razloga što navedeni svjedok nije pregovarao s tužiteljem, a također pravilnom ocjenom dokaza prvostupanjski sud je prihvatio iskaz tužitelja jer je iskaz tužitelja bio u suglasnosti sa materijalnom dokumentacijom i provedenim dokazima. Koje će činjenice uzeti kao dokazane odlučuje prvostupanjski sud prema svom uvjerenju na temelju savjesne i brižljive ocjene svakog dokaza zasebno i svih dokaza zajedno, a i na temelju rezultata cjelokupnog postupka. Tuženik je u žalbi ocjenjivao izvedene dokaze, odnosno iskaz svjedoka VG i tužitelja što nije tuženikova ovlast. To je ovlast prvostupanjskog suda kojim se on koristio na način i u granicama određenim čl. 8. ZPP pa zbog toga nije osnovan žalbeni razlog bitne povrede odredaba parničnog postupka iz čl. 354. st. 1. u vezi s čl. 8. ZPP.
+
+18. Uz navedeno, ispunile su se i ostale pretpostavke radi utvrđenja sporne odredbe nepoštenom na način da je između stranaka postojala značajna neravnoteža u stranačkim pravima i obvezama koja se protivila načelu savjesnosti i poštenja realizacijom predmetnog ugovornog odnosa. Navedeno se očitovalo u tome da je tužitelj bio u neravnopravnom položaju prema tuženiku jer tuženik nije tužitelja kao potrošača u cijelosti informirao o svim potrebnim parametrima bitnim za donošenje valjane odluke utemeljene na potpunoj obavijesti pa navedeno nije moglo biti razumljivo ne samo prosječnom potrošaču, već i svakom potrošaču, a i ista formulacija nije bila niti odrediva sukladno odredbi čl. 269. ZOO.
+
+19. Takvo postupanje tuženika uzrokovalo je neravnotežu u pravima i obvezama stranaka i to na štetu tužitelja jer su predmet i cijena bitni elementi ugovora. Prema tome, tužitelj, kao potrošač, prilikom sklapanja ugovora nije bio informiran na jasan i transparentan način o valutnoj klauzuli, već je omogućeno tuženiku kao drugoj, jačoj ugovornoj strani da ugovori valutnu klauzulu, a da se pritom ne ostavlja mogućnost tužitelju kao drugoj i slabijoj ugovornoj strani, potrošaču, da utječe na bilo koji način te u sporazumu s tuženikom utvrđuje uvjete, način i kriterije promjene valutne klauzule. Naime, tužitelj je imao samo mogućnost odustati od sklapanja ponuđenog ugovora, a ne promijeniti spornu odredbu. Međutim, valutna klauzula s valutom CHF predstavljala je povećani rizik za tužitelja, a koji rizik se ubrzo i realizirao uslijed čega je došlo do značajnog povećanja iznosa anuiteta kredita u odnosu na početni. Tužitelj nije mogao razumjeti ni predvidjeti ekonomske posljedice koje za njega proizlaze, a tuženik nije upoznao tužitelja da je rizik sklapanja ugovora sa valutnom klauzulom CHF neusporedivo veći u odnosu na rizik u valutnoj klauzuli u EUR. Pri tome nije od odlučnog značaja, u konkretnom slučaju, odluka Suda Europske unije u predmetu broj C-186/16 jer je za utvrđenje ništetnosti jedino relevantno bilo da tužitelj nije mogao pregovarati te da nije bio informiran o svim rizicima koje on sklapanjem predmetnog Ugovora prihvaća. Za razliku od tužitelja tuženik je kao kreditna institucija imao stručno znanje te je mogao predvidjeti posljedice sklapanja konkretnog Ugovora o kreditu. Sve navedeno ukazuje kako je predmetna ugovorna odredba nepoštena.
+
+20. Iako je valutna klauzula dopuštena temeljem odredbe čl. 22. ZOO., predmetna odredba Ugovora o kreditu nije izuzetna od primjene Direktive stoga se ne može isključiti, ispitivanje njezine nepoštenosti. U konkretnom slučaju predmetni Ugovor o kreditu sadrži odredbu kojom je sav rizik tečajnih razlika prebačen na tužitelja, kao korisnika kredita, pa je iz navedenog razloga jasno kako sporna Ugovorna odredba unosi neravnotežu u pravima i obveza stranaka, a na štetu korisnika kredita stoga takva odredba ne može biti odraz dispozitivne odredbe iz čl. 22. st. 1. ZOO.
+
+21. Imajući u vidu da je valuta predmet ugovora te da je to bitan element Ugovora o kreditu, pravilno je prvostupanjski sud utvrdio kako je sporna odredba ugovora nepoštena, odnosno ništetna temeljem čl. 102. st. 1. Zakona o zaštiti potrošača pa da slijedom toga, tužitelj ima pravo na isplatu temeljem čl. 1111. ZOO.
+
+22. Pravilno je prvostupanjski sud cijenio neosnovanim i istaknuti prigovor zastare, u kojem dijelu je prvostupanjski sud također pravilno primijenio materijalno pravo, a suprotno navodima u žalbi tuženika. Prema shvaćanju Građanskog odjela Vrhovnog suda Republike Hrvatske broj Su-IV-47/20 od 30. siječnja 2020. godine zastarni rok u slučaju restitucijskog zahtjeva prema kojem su ugovorne strane dužne vratiti jedna drugoj sve ono što su primile na temelju ništetnog ugovora, odnosno u slučaju zahtjeva iz čl. 323. st. 1. ZOO/05 (čl. 104. st. 1. ZOO/91) kao posljedice utvrđenja ništetnosti ugovora, počinje teći od dana pravomoćnosti sudske odluke kojom je utvrđena ili na drugi način ustanovljena ništetnost ugovora.
+
+23. U konkretnom slučaju, zastara zahtjeva za isplatu s osnove izvršenih uplata na temelju nepoštene ugovorne odredbe o kreditu nije još ni počela teći jer je ima smatrati kako ista počinje teći donošenjem pobijane odluke.
+
+24. Odluka o troškovima postupka je zakonita po osnovi, a tako i po visini sve temeljem čl. 154. st. 1. ZPP. Tuženik je u cijelosti izgubio u postupku pa je dužan tužitelju naknaditi troškove postupka. Prvostupanjski sud je pravilno priznao troškove postupka prema Tarifi o nagradama i naknadi troškova za rad odvjetnika (Narodne novine broj 142/12, 103/14,118/14, 107/15 i 37/22), a za što je dao jasne i prihvatljive razloge.
+
+25. Tuženiku nije priznat trošak sastava žalbe jer sa istom nije uspio (čl.166. st. 1. ZPP u vezi s čl. 154. st. 1. ZPP) pa je odlučeno kao pod točkom II. izreke.
+
+26. Slijedom navedenog, temeljem čl. 368. st. 1. ZPP-a odlučeno je kao pod točkom I. izreke.
+
+Vukovar, 15.travnja 2025.
+
+Predsjednik vijeća
+
+Krešimir Biljan
