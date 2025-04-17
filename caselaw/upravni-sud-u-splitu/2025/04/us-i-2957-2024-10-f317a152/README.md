@@ -1,0 +1,11 @@
+# Us I-2957/2024-10, Upravni sud u Splitu, 17.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f317a152-9ae9-4386-8ac4-5d6a111dcbc9
+- Court: Upravni sud u Splitu
+- Decision date: 2025-04-17
+- Publication date on source: 2025-05-14
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
