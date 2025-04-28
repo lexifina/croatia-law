@@ -1,0 +1,11 @@
+# Us I-651/2025-4, Upravni sud u Splitu, 28.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=97d017c6-8874-4c05-b944-82b4598506b8
+- Court: Upravni sud u Splitu
+- Decision date: 2025-04-28
+- Publication date on source: 2025-05-15
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
