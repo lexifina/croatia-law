@@ -1,0 +1,11 @@
+# Gž-142/2024-3, Županijski sud u Velikoj Gorici, 29.4.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=15e9e79a-f6b3-4f48-b180-701e24ef3f92
+- Court: Županijski sud u Velikoj Gorici
+- Decision date: 2025-04-29
+- Publication date on source: 2025-06-13
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
