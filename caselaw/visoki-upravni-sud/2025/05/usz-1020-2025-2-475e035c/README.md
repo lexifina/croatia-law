@@ -1,0 +1,11 @@
+# Usž-1020/2025-2, Visoki upravni sud Republike Hrvatske, 7.5.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=475e035c-2e36-4cbb-bdf2-c4d83414b7f6
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2025-05-07
+- Publication date on source: 2026-09-18
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
