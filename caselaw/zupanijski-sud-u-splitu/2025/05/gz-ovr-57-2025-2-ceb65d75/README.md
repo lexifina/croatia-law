@@ -1,0 +1,11 @@
+# Gž Ovr-57/2025-2, Županijski sud u Splitu, 14.5.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ceb65d75-44ac-4ac4-bb4a-421863258026
+- Court: Županijski sud u Splitu
+- Decision date: 2025-05-14
+- Publication date on source: 2025-06-10
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
