@@ -1,0 +1,11 @@
+# Gž-2348/2024-4, Županijski sud u Zagrebu, 23.5.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=fef2b0d4-cc00-4b3e-8626-73afdb1e7304
+- Court: Županijski sud u Zagrebu
+- Decision date: 2025-05-23
+- Publication date on source: 2025-07-30
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
