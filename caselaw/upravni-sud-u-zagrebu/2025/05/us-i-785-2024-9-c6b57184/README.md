@@ -1,0 +1,11 @@
+# Us I-785/2024-9, Upravni sud u Zagrebu, 26.5.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c6b57184-0323-4e65-9b05-b05d1bb981fd
+- Court: Upravni sud u Zagrebu
+- Decision date: 2025-05-26
+- Publication date on source: 2025-06-11
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
