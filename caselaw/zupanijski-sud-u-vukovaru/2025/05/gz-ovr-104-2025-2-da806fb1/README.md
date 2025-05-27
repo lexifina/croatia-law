@@ -1,0 +1,11 @@
+# Gž Ovr-104/2025-2, Županijski sud u Vukovaru, 27.5.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=da806fb1-1e3a-4716-9f83-a1279b6634f6
+- Court: Županijski sud u Vukovaru
+- Decision date: 2025-05-27
+- Publication date on source: 2026-11-19
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
