@@ -1,0 +1,11 @@
+# P-481/2025-4, Trgovački sud u Zagrebu, 27.5.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4acf57ad-f421-4094-9ca2-602ab61e096a
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-05-27
+- Publication date on source: 2025-06-12
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
