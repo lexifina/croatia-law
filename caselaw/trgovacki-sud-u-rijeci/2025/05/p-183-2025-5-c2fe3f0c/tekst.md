@@ -1,0 +1,39 @@
+Republika Hrvatska
+
+Trgovački sud u Rijeci
+
+Rijeka, Zadarska 1 i 3
+
+Poslovni broj: P-183/2025-5
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Trgovački sud u Rijeci, po sutkinji Tamari Jugo Smoljanović, u parničnom predmetu tužitelja Bulpop d.o.o. Čakovec, Ulica Ivana Mažuranića 2, OIB: 08579270411, kojeg zastupa punomoćnik Josip Konjevod, odvjetnik u Zagrebu, Ilica 36 protiv tuženika 3. MAJ brodogradilište d.d. Rijeka, Liburnijska 3, OIB: 86167814130, kojeg zastupa stečajni upravitelj Loris Rak iz Rijeke, Zagrebačka 18, radi isplate 65.623,25 EUR s kamatom, izvan ročišta, 27. svibnja 2025.
+
+r i j e š i o j e
+
+I. Utvrđuje se prekid postupka u ovoj pravnoj stvari jer su nad tuženikom nastupile pravne posljedice otvaranja stečajnog postupka.
+
+II. Pripremno ročište zakazano za 4. lipnja 2025. u 10,30 sati otkazuje se kao bespredmetno.
+
+Obrazloženje
+
+1. Rješenjem Trgovačkog suda u Rijeci poslovni broj St-153/2025-16 od 21. svibnja 2025. otvoren je stečajni postupak nad tuženikom. Odredbom čl. 212. st. 1. t. 5. Zakona o parničnom postupku (dalje: ZPP-a, "Narodne novine" broj 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 2/07. -Odluka USRH, 84/08., 96/08., 123/08., 57/11., 25/13., 89/14., 70/19., 80/22., 114/22. i 155/23.) propisano je da se parnični postupak prekida kada nastupe pravne posljedice otvaranja stečajnog postupka.
+
+2. Eventualno rješenje o nastavku postupka donijet će se ako za to budu ispunjene pretpostavke iz čl. 269. Stečajnog zakona (dalje: SZ-a, "Narodne novine" broj 71/15., 104/17., 36/22. i 27/24.). Slijedom navedenog, na temelju citiranih zakonskih odredbi, sud je donio odluku kao u t. I. izreke rješenja.
+
+3. Odluka o odgodi ročišta temelji se na čl. 116. st. 3. ZPP-a (t. II. izreke rješenja).
+
+Rijeka, 27. svibnja 2025.
+
+Sutkinja
+
+Tamara Jugo Smoljanović
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv t. I. ovog rješenja stranka može podnijeti žalbu u roku od 15 (petnaest) dana od dana primitka rješenja. Žalba se podnosi ovom sudu, a o žalbi odlučuje Visoki trgovački sud Republike Hrvatske u Zagrebu (čl. 378. st. 1. te čl. 381. 1. st. 1. i čl. 348. st. 1. ZPP-a).
+
+Protiv t. II. ovog rješenja žalba nije dopuštena (čl. 116. st. 3. ZPP-a).
