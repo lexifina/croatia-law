@@ -1,0 +1,11 @@
+# Us I-495/2024-12, Upravni sud u Rijeci, 29.5.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0e496c43-c0c5-44b1-baa5-137959f82b0c
+- Court: Upravni sud u Rijeci
+- Decision date: 2025-05-29
+- Publication date on source: 2025-06-14
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
