@@ -1,0 +1,11 @@
+# St-127/2025-8, Trgovački sud u Rijeci, 3.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=fa1c74c7-4c87-4706-a14c-778df5c5c8c7
+- Court: Trgovački sud u Rijeci
+- Decision date: 2025-06-03
+- Publication date on source: 2025-06-22
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
