@@ -1,0 +1,11 @@
+# Us I-1753/2024-4, Upravni sud u Rijeci, 4.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=773c86ca-3002-43ec-a839-cb34593797b2
+- Court: Upravni sud u Rijeci
+- Decision date: 2025-06-04
+- Publication date on source: 2025-06-22
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
