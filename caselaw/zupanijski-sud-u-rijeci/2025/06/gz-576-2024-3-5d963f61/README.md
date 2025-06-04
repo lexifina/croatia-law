@@ -1,0 +1,11 @@
+# Gž-576/2024-3, Županijski sud u Rijeci, 4.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5d963f61-d977-4e8d-b776-7237f7deb76e
+- Court: Županijski sud u Rijeci
+- Decision date: 2025-06-04
+- Publication date on source: 2025-07-22
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
