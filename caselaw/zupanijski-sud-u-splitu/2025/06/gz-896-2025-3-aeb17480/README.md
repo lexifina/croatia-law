@@ -1,0 +1,11 @@
+# Gž-896/2025-3, Županijski sud u Splitu, 5.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=aeb17480-ea93-468e-b1d2-120af8f88f35
+- Court: Županijski sud u Splitu
+- Decision date: 2025-06-05
+- Publication date on source: 2025-07-25
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
