@@ -1,0 +1,11 @@
+# Gž Ovr-93/2025-2, Županijski sud u Vukovaru, 6.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=52f73c07-77ce-4b61-99e0-0e171bf79942
+- Court: Županijski sud u Vukovaru
+- Decision date: 2025-06-06
+- Publication date on source: 2026-11-19
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
