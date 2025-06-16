@@ -1,0 +1,11 @@
+# Gž Ovr-172/2025-3, Županijski sud u Osijeku, 16.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=fafb36d4-00b3-4a49-a8a7-8bb1e434eed1
+- Court: Županijski sud u Osijeku
+- Decision date: 2025-06-16
+- Publication date on source: 2026-01-02
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
