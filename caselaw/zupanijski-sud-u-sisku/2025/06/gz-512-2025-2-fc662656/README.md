@@ -1,0 +1,11 @@
+# Gž-512/2025-2, Županijski sud u Sisku, 16.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=fc662656-3976-4806-95c8-f8003d92fa78
+- Court: Županijski sud u Sisku
+- Decision date: 2025-06-16
+- Publication date on source: 2025-07-07
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
