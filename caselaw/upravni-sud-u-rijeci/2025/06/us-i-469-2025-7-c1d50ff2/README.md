@@ -1,0 +1,11 @@
+# Us I-469/2025-7, Upravni sud u Rijeci, 26.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c1d50ff2-a2e3-4daa-8cf8-a08e40493352
+- Court: Upravni sud u Rijeci
+- Decision date: 2025-06-26
+- Publication date on source: 2025-07-14
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
