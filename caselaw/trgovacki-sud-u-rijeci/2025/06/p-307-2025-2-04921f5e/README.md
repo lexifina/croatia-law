@@ -1,0 +1,11 @@
+# P-307/2025-2, Trgovački sud u Rijeci, 26.6.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=04921f5e-09c6-4297-b587-96a187ed69e2
+- Court: Trgovački sud u Rijeci
+- Decision date: 2025-06-26
+- Publication date on source: 2025-07-12
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
