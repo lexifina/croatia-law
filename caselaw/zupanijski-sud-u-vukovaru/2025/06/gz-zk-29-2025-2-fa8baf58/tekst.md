@@ -1,0 +1,57 @@
+Republika Hrvatska
+
+Županijski sud u Vukovaru
+
+Poslovni broj: Gž Zk-29/2025-2
+
+Vukovar, Županijska 33
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Županijski sud u Vukovaru, po sutkinji Marijani Žulj Jakovljević kao sucu pojedincu, u zemljišnoknjižnom predmetu predlagatelja Ipsum nekretnine d.o.o., OIB: 76741744831, Zagreb, Miramarska 26, zastupan po punomoćniku Zvonimiru Raiću, odvjetniku iz Zagreba, radi otvaranja pojedinačnog zemljišnoknjižnog ispravnog postupka, odlučujući o žalbi predlagatelja izjavljenoj protiv rješenja Općinskog suda u Zadru, poslovni broj Z-11115/2023-3 od 05. rujna 2023., dana 27. lipnja 2025.
+
+r i j e š i o j e
+
+Uvažava se žalba predlagatelja Ipsum nekretnine d.o.o. kao osnovana, te se ukida rješenje Općinskog suda u Zadru, poslovni broj Z-11115/2023-3 od 05. rujna 2023. i predmet vraća na ponovno odlučivanje.
+
+Obrazloženje
+
+1. Pobijanim rješenjem odbijen je prijedlog predlagatelja Ipsum nekretnine d.o.o. za otvaranje pojedinačnog ispravnog postupka na nekretninama upisanima u zk. ul. br. [broj ZK uloška] k. o. [katastarska općina], te je određena zabilježba odbijenog prijedloga predlagatelja.
+
+2. Pravovremeno podnesenom žalbom predlagatelj Ipsum nekretnine d.o.o. pobija rješenje navodeći kako je predlagatelj u spis dostavio isprave iz kojih je vidljivo kako je uredno ispunio obvezu plaćanja cjelokupne kupoprodajne cijene predmetnih nekretnina. Usprkos pravovremenom i uredno plaćenom iznosu kupoprodajne cijene, predloženik do danas nije izdao tabularnu ispravu predlagatelja, odnosno nije dozvolio opravdati ishođenu predbilježbu prava vlasništva. Predlaže, preinačiti prvostupanjsko rješenje i usvojiti prijedlog predlagatelja.
+
+3. Žalba predlagatelja Ipsum nekretnine d.o.o. je osnovana.
+
+4. Ispitujući pobijano rješenje i postupak koji mu je prethodio kao i žalbene navode predlagatelja ovaj sud je utvrdio kako pred prvostupanjskim sudom nisu počinjene bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. (Narodne novine broj 53/91, 91/92, 112/99, 129/00, 88/01, 117/03, 88/05,2/07, 96/08, 84/08, 123/08, 57/11, 25/13, 89/14, 70/19, 80/22, 114/22, 155/23 u daljnjem tekstu ZPP), a koji se primjenjuje temeljem čl. 99. st. 2. Zakona o zemljišnim knjigama (Narodne novine broj 63/19 i 128/22 u daljnjem tekstu ZZK), na koje povrede drugostupanjski sud pazi po službenoj dužnosti na temelju odredbe čl. 365. st. 2. ZPP-a.
+
+5. Međutim, predlagatelj osnovano u žalbi ukazuje na pogrešan pravni pristup prvostupanjskog suda u primjeni materijalnog prava.
+
+6. Predlagatelj je 11. travnja 2023. podnio prijedlog radi provođenja pojedinačnog ispravnog postupka na nekretninama upisanim u kat. čest. [katastarska čestica], draga šuma, površine 4611 m² , kat. čest. [katastarska čestica], draga, maslinik, površine 1663 m², kat. čest. [katastarska čestica], livade, pašnjak, površine 2435 m², zk.č.br. 699, livade, pašnjak, površine 3523 m² kat. čest. [katastarska čestica], strana, maslinik, površine 623 m² , kat. čest. [katastarska čestica], strana, šuma, površine 153 m², kat. čest. [katastarska čestica], [adresa], pašnjak, površine 199 m², sve upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina], kat. čest. [katastarska čestica], [adresa], pašnjak, površine 55 m², upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina], kat. čest. [katastarska čestica], livade , pašnjak, površine 997 m², upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina], kat. čest. [katastarska čestica], kupinovac, pašnjak, površine 651 m², upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina], kat. čest. [katastarska čestica], kupinovac, pašnjak, površine 945 m², upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina], kat. čest. [katastarska čestica], barušinovac, pašnjak, površine 1309 m², upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina], kat. čest. [katastarska čestica], gnojine, pašnjak, površine 1477 m², upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina] i to sve u suvlasničkom udjelu uknjiženog u korist MB, OIB [osobni identifikacijski broj], [adresa]. U prijedlogu predlagatelj navodi kako su 18. srpnja 2022. u svojstvu kupca i predloženik u svojstvu prodavatelja zaključili kupoprodajni ugovor, a kojim ugovorom je predloženik na predlagatelja prenio vlasništvo nekretnina. Točkom 14.1. navedenog ugovora je bilo određeno kako će predlagatelj isplatiti predloženiku kupoprodajnu cijenu predmetnih nekretnina najkasnije u roku od pet dana od dana sklapanja tog ugovora. Točkom 17. navedenog ugovora određeno je kako će predloženik izdati i dostaviti predlagatelju tabularnu ispravu odmah po primitku uplate kupoprodajne cijene predmetnih nekretnina, a 20. srpnja 2022. predlagatelj je u cijelosti isplatio kupoprodajnu cijenu predmetnih nekretnina. Nadalje, predlagatelj navodi kako je temeljem navedenog ugovora određena predbilježba prava vlasništva u korist predloženika. Međutim, kako predloženik do trenutka donošenja rješenja o predbilježbi prava vlasništva niti općenito do dana pisanja prijedloga, nije bio u mogućnosti pristupiti javnom bilježniku radi ovjere svog potpisa glede tabularne isprave, a uslijed zdravstvenih problema, predlagatelj predlaže provesti pojedinačni ispravni postupak u cilju ishođenja opravdanja navedene predbilježbe prava vlasništva, odnosno uknjižbe prava vlasništva u korist predlagatelja.
+
+7. Prvostupanjski sud je odbio prijedlog predlagatelja za otvaranje pojedinačnog ispravnog postupka. U obrazloženju svoje odluke prvostupanjski sud navodi kako nije osnovan prijedlog radi otvaranja postupka jer su zakonskim odredbama iz čl. 66. 67. i 68. ZZK propisana pravna sredstva kojima se opravdava predbilježba prava vlasništva, stoga ne postoji opravdani razlog za provođenje pojedinačnog ispravnog postupka.
+
+8. Predmet ovog postupka je prijedlog predlagatelja radi provođenja pojedinačnog ispravnog postupka, a u slučaju kada je određena predbilježba prava vlasništva u korist predlagatelja.
+
+9. Odredbom čl. 208. st. 1. ZZK propisano je kako se pojedinačni ispravni postupak provodi kada postoji opravdani razlog, dok je st. 3. istog članka propisano kako opravdani razlog za vođenje pojedinačnog ispravnog postupka postoji kad je nekom ispravom učinjeno vjerojatnim da nekoj osobi pripada pravo koje nije u njezinu korist upisano i zbog čijeg bi upisa trebalo ispraviti određene zemljišnoknjižne upise, a radi se o pravu koje prema odredbama istoga zakona može biti predmet zemljišnoknjižnog upisa. Prema odredbi čl. 209. st. 4. ZZK predlagatelj je dužan prijedlogu priložiti isprave iz kojih proizlazi opravdanost pokretanja pojedinačnog ispravnog postupka, odnosno isprave kojima on dokazuje osnovanost prijedloga (npr. isprave o prijenosu ili osnivanju knjižnih prava u korist podnositelja prijedloga koje ne ispunjavaju sve pretpostavke za valjanost tabularne isprave, izvaci iz katastra zemljišta o posjedniku nekretnine, javno ovjerovljene izjave zemljišnoknjižnog vlasnika ili njegovih nasljednika kojima se potvrđuje pravo predlagatelja i sl.). Gotovo identično propisuje i čl. 109. st. 4. Pravilnika o unutarnjem ustroju, vođenju zemljišnih knjiga i obavljanju drugih poslova u zemljišnoknjižnim odjelima sudova - Zemljišnoknjižnog poslovnika (Narodne novine broj 81/97, 109/02, 123/02, 153/02, 14/05, 60/10, 55/13 i 63/19) prema kojem prijedlogu treba priložiti isprave iz kojih proizlazi opravdanost pokretanja pojedinačnog ispravnog postupka, tj. javne ili javno ovjerovljene isprave kojima se dokazuje osnovanost prijedloga (npr. isprave o prijenosu ili osnivanju knjižnih prava u korist podnositelja prijedloga koje ne ispunjavaju sve pretpostavke za valjanost tabularne isprave, izvadci iz katastra zemljišta o posjedniku nekretnine, javno ovjerovljene izjave zemljišnoknjižnog vlasnika ili njegovih nasljednika kojima se potvrđuje pravo predlagatelja i sl.).
+
+10. Slijedom zakonskih odredbi iz čl. 208. i 209. ZZK proizlazi da se prijedlogu za otvaranje pojedinačnog ispravnog postupka može udovoljiti kada predlagatelj ima pravni interes i opravdani razlog za vođenje takvog postupka, a kao dokaz u pravcu postojanja takvih pretpostavki može služiti isprava o prijenosu ili osnivanju knjižnih prava.
+
+11. U konkretnom slučaju predlagatelj je predbilježen kao suvlasnik prava vlasništva na predmetnim nekretninama temeljem kupoprodajnog ugovora sklopljenog između VB kao prodavatelja i predlagatelja kao kupca dana 18. srpnja 2022. Odredbom čl. 17. kupoprodajnog ugovora je bilo ugovoreno kako će istovremeno sa sklapanjem toga ugovora prodavatelj izdati posebno javnobilježnički ovjerenu ispravu kojom potvrđuje primitak cjelokupne kupoprodajne cijene te kojima dozvoljava kupcu ishoditi uknjižbu prava vlasništva glede predmetne nekretnine, a koju ispravu je prodavatelj dužan predati kupcu najkasnije u roku od pet dana od dana od kad kupac izvrši uplate sukladno točkama 14.1. i 14. 3. ugovora. Interes za podnošenje prijedloga za otvaranje pojedinačnog ispravnog postupka predlagatelj obrazlaže činjenicom kako prodavatelj nije postupio po čl. 17. kupoprodajnog ugovora i nije izdao tabularnu ispravu predlagatelju jer nije bio u mogućnosti pristupiti javnom bilježniku radi ovjere svog potpisa uslijed zdravstvenih problema.
+
+12. Iz činjeničnog supstrata prijedloga predlagatelja, kao i priloženih isprava, a protivno zaključku prvostupanjskog suda, proizlazi da su predlagatelji dokazali opravdani interes za vođenje pojedinačnog ispravnog postupka, a koji je propisan odredbom čl. 208. st. 3. ZZK.
+
+13. Naime, opravdani razlog za vođenje pojedinačnog ispravnog postupka postoji kad je nekom ispravom učinjeno vjerojatnim da nekoj osobi pripada pravo koje nije u njezinu korist upisano i zbog čijeg bi upisa trebalo ispraviti određene zemljišnoknjižne upise, a radi se o pravu koje prema odredbama ovoga Zakona može biti predmet zemljišnoknjižnog upisa stoga razlozi prvostupanjskog suda za odbijanje prijedloga predlagatelja da je predlagatelj trebao koristiti pravna sredstva kojima se opravdava predbilježba prava vlasništvu nemaju uporišta u odredbi čl. 208. st. 3. ZZK.
+
+14. S obzirom na pogrešan pravni pristup u primjeni materijalnog prava prvostupanjski sud je pogrešno ocijenio isprave, odnosno opravdani interes predlagatelja za otvaranje pojedinačnog ispravnog postupka.
+
+15. Prema pravnom stavu ovoga suda, predlagatelj je ovlašten podnijeti prijedlog za otvaranje pojedinačnog ispravnog postupka temeljem ugovora o kupoprodaji i potvrdi o plaćenoj kupoprodajnoj cijeni. Naime, otvaranje pojedinačnog ispravnog postupka ne znači ujedno i prihvaćanje prijedloga za uknjižbu prava vlasništva već znači da predlagatelj ima pravni interes da se postupak otvori te je bilo potrebno otvoriti pojedinačni ispravni postupak i nakon provedenog postupka odlučiti o tome je li zahtjev predlagatelja za upis prava suvlasništva na suvlasničkom dijelu prodavatelja osnovan, odnosno jesu li ispunjeni uvjeti za opravdanje predbilježbe u smislu odredbe članka 66. ZZK.
+
+16. Slijedom navedenog, ovaj sud je primjenom čl. 380. t. 3. ZPP, a u vezi s čl. 99. st. 2. ZZK uvažio žalbu predlagatelja, ukinuo pobijano rješenje i predmet vratio prvostupanjskom sudu na ponovno odlučivanje. U ponovljenom postupku, prvostupanjski sud će vodeći računa o razlozima ovog rješenja, ponovno ocijeniti priložene isprave u svrhu ocjene opravdanosti razloga za otvaranje pojedinačnog ispravnog postupka primjenom mjerodavnog materijalnog prava i donijeti novu zakonitu odluku.
+
+Vukovar, 27. lipnja 2025.
+
+Sutkinja
+
+Marijana Žulj Jakovljević
