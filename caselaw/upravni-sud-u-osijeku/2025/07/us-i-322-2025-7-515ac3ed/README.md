@@ -1,0 +1,11 @@
+# Us I-322/2025-7, Upravni sud u Osijeku, 1.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=515ac3ed-e5ff-4c4c-aae0-adbe154f5144
+- Court: Upravni sud u Osijeku
+- Decision date: 2025-07-01
+- Publication date on source: 2026-07-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
