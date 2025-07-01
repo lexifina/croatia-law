@@ -1,0 +1,49 @@
+Republika Hrvatska
+
+Županijski sud u Splitu
+
+Split,Gundulićeva29a
+
+Poslovni broj: Kž-186/2025-5
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Županijski sud u Splitu, u vijeću sastavljenom od sudaca ovog suda Damira Romca, kao predsjednika vijeća, Marie Majić i Nevena Cambja, kao članova vijeća, uz sudjelovanje sudske savjetnice Ive Mihanović, kao zapisničarke, u kaznenom predmetu protiv okrivljenog AŽ, zbog kaznenog djela iz članka 243. stavka 1., 3. i 4. u svezi s člankom 34. Kaznenog zakona ("Narodne novine" br. 125/11, 144/12, 56/15, 61/15, 101/17, 118/18, 126/19, 84/21, 114/22 i 36/24– dalje u tekstu: KZ/11) i kaznenog djela iz članka 118. stavka 1. u svezi s člankom 34. KZ/11, odlučujući o žalbi okrivljenika podnesenoj protiv rješenja Općinskog suda u Splitu poslovnog broja Kov-305/2025 od 2. lipnja 2025., u sjednici održanoj 1. srpnja 2025.,
+
+r i j e š i o j e
+
+Odbija se žalba okrivljenog AŽ kao neosnovana.
+
+Obrazloženje
+
+1. Pobijanim rješenjem Općinski sud u Splitu, na temelju članka 344. stavka 4. u svezi s člankom 86. Zakona o kaznenom postupku ("Narodne novine" br. 152/08, 76/09, 80/11, 121/11, 91/12-Odluka USRH, 143/12, 56/13, 145/13, 152/14, 70/17, 126/19, 130/20, 80/22, 36/24 i 36/25 dalje u tekstu ZKP/08), pod točkom I. izdvojio je dijelove službene zabilješke Policijske uprave splitsko dalmatinske, Policijske Postaje Solin od 11. kolovoza 2024., koji počinju riječima "U obavljenom razgovoru", a završavaju riječima "a dalje se ne sjeća", u kojoj je sadržano obavijesno kazivanje svjedoka JŽ, dio službene zabilješke koji započinje riječima "s kojim je obavljen", a završava riječima "sve što on zna" u kojem je sadržano obavijesno kazivanje svjedoka EŽ i dio službene zabilješke koji započinje riječima "koji navodi", a završava riječima „pozvao 112" u kojem je sadržano obavijesno kazivanje svjedoka FŽ (list 318 spisa), preko kojih dijelova će se po pravomoćnosti rješenja zalijepiti neprozirni papir kako se službena zabilješka u tome dijelu ne bi mogla razgledati ni koristiti u postupku.
+
+1.1. Nadalje pod točkom II. rješenja odbijeni su kao neosnovani prijedlozi okrivljenika da se iz spisa kao nezakoniti dokazi izdvoje zapisnik Policijske uprave splitsko dalmatinske, Službe općeg kriminaliteta broja K-107/25 o zaprimanju kaznene prijave oštećenika – žrtve GŽ od 6. veljače 2025. (listovi 4-6 spisa), DVD-R na kojem je pohranjen audio zapis dojave oštećenika – žrtve GŽ centru 112 i policiji (omot 104 spisa), zapisnik o očevidu Policijske uprave splitsko dalmatinske, Sektora kriminalističke policije, Službe za očevide i kriminalističku tehniku broja K- 107/25 od 6. veljače 2025. s izjavom o pristanku na uzimanje uzorka biološkog materijala radi molekularno genetske analize od oštećenika žrtve GŽ (list 117-121 spisa), zapisnik o DKT pretrazi Policijske uprave splitsko dalmatinske, Sektora kriminalističke policije, Službe za očevide i kriminalističku tehniku broja K- 107/25 od 13. veljače 2025. (listovi 125-126 spisa), zapisnik o daktiloskopskom ispitivanju Policijske uprave splitsko dalmatinske, Sektora kriminalističke policije, Službe za očevide i kriminalističku tehniku broja K-107/25 od 14. veljače 2025. (list 127-128 spisa), nalaz i mišljenje stalnog sudskog vještaka dr. Antonija Alujevića, mr. sc., specijaliste patološke anatomije i specijaliste sudske medicine (listovi 136-138 spisa), zapisnik o ispitivanju oštećenika – žrtve GŽ od 17. travnja 2025. (listovi 291-293 spisa), otpusno pismo Kliničko bolničkog centra Split, Klinike za neurokirurgiju od 12. kolovoza 2024. na ime ĐŽ, uz medicinsku dokumentaciju (listovi 360-365 spisa), zapisnik o očevidu Policijske uprave splitsko dalmatinske, Službe za očevide i kriminalističku tehniku broja K-167/24 od 11. kolovoza 2024.(listovi 378-380 spisa), kriminalističko tehničko izvješće Policijske uprave splitsko dalmatinske, Službe za očevide i kriminalističku tehniku broja K- 167/24 od 11. kolovoza 2024. (listovi 384-385 spisa), zapisnik o ispitivanju svjedoka EŽ od 14. studenog 2024. (listovi 405-406 spisa), zapisnik o ispitivanju svjedoka FŽ od 15. studenog 2024. (listovi 407-409 spisa), nalaz i mišljenje stalnog sudskog vještaka dr. Antonija Alujevića, mr. sc.,specijaliste patološke anatomije i specijaliste sudske medicine (listovi 423-430 spisa).
+
+2. Protiv ovog rješenja, u odnosu na točku II. žalbu je podnio okrivljeni AŽ osobno i po branitelju Ivanu Topiću, odvjetniku u Splitu i to zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, „pogrešne primjene materijalnog prava i povrede postupovnih odredbi“, pri čemu se očigledno rješenje pobija zbog žalbenih osnova povrede kaznenog zakona i bitne povrede odredaba kaznenog postupka, s prijedlogom da se pobijano rješenje ukine i predmet uputi prvostupanjskom sudu na ponovno odlučivanje, no kako se te dvije žalbe međusobno podudaraju i nadopunjuju ocijenjene su kao jedinstvena žalba okrivljenika.
+
+3. Na temelju članka 495. u svezi s člankom 474. stavkom 1. ZKP/08 spis je dostavljen Županijskom državnom odvjetništvu u Splitu, kojeg je po obavljenom razmatranju vratilo ovom sudu na daljnje postupanje.
+
+4. Pobijajući rješenje u točki II. izreke okrivljenik navodi kako je rješenje nepotpuno te nije pravilno obrazloženo stoga "što nije uopće odlučeno o svim prijedlozima obrane, a ti prijedlozi da su se sastojali od toga ne samo da se odrede određeni dokazi kao nezakoniti, već i o tome da se odluči o zamjeni istražnog zatvora za izvršenje istražnog zatvora u kući, odnosno da se okrivljeniku odredi liječenje u Specijalnoj bolnici Kalos". Nadalje, u žalbi se navodi kako sud nije uopće odlučio niti obrazložio okrivljenikov prijedlog da se "optužnica odbaci, odnosno da se ista vrati Općinskom državnom odvjetništvu na doradu". I konačno, u žalbi se navodi kako "sud ničim nije obrazložio kako i na koji način je optužnica na zakonu osnovana, ako se u istu dodaje još jedan događaj, a ta dva događaja nisu ni na koji način povezani".
+
+5. U odnosu na odluku prvostupanjskog suda o odbijanju prijedloga da se kao nezakoniti izdvoje iz spisa dokazi predloženi od strane okrivljenika, u žalbi navedeni osporava samo odluku prvostupanjskog suda u odnosu na iskaze svjedoka, a posebice oštećenog-žrtve GŽ. Tako se u žalbi ističe "na koji način je moguće da oštećenik GŽ u jednoj izjavi pred policijom daje jedan iskaz, a zatim kada daje iskaz pred Općinskim državnim odvjetništvom tada daje sasvim drugačiji iskaz", a da to onda ne može biti zakoniti dokaz, kao što ne može biti zakoniti dokaz i zbog toga što prilikom ispitivanja svjedoka ni okrivljenik niti njegovi branitelji "nisu bili pozvani“ tijekom provođenja tih dokaznih radnji.
+
+6. Dakle, većina žalbenih navoda okrivljenika odnose se na činjenicu što prvostupanjski sud nije odlučio o njegovom prijedlogu da mu se ukine istražni zatvor i odredi istražni zatvor u domu i na činjenicu što prvostupanjski sud nije odlučio o osnovanosti optužnice. No, takvi žalbeni navodi ne dovode u pitanje pravilnost i zakonitost pobijanog rješenja jer se rješenjem prvostupanjskog suda odlučivalo samo o prijedlogu okrivljenika za izdvajanje nezakonitih dokaza, kao što je sud po službenoj dužnosti odlučio i o izdvajanju dijela nezakonitih dokaza navedenih pod točkom I.
+
+6.1. Opreza radi ukazuje se okrivljeniku kako je sud pravilno postupio u smislu članka 351. stavka 1. ZKP/08 te je prvo odlučio o njegovom prijedlogu za izdvajanje nezakonitih dokaza, a na koju odluku, prema članku 351. stavku 3. ZKP/08, stranke imaju pravo žalbe višem sudu i po pravomoćnosti rješenja kojim je odlučeno o prijedlogu za izdvajanje nezakonitih dokaza vijeće će odlučiti o osnovanosti optužnice u smislu članka 354. ZKP/08.
+
+6.2. U odnosu na žalbene navode okrivljenika o tome kako sud nije odlučio o njegovom prijedlogu ukidanjem istražnog zatvora skreće se pozornost okrivljeniku kako takav prijedlog nije iznesen niti u odgovoru na optužnicu niti na sjednici optužnog vijeća.
+
+7. Žalbeni navodi kojima se ukazuje na nezakonitost dokaza u vidu zapisnika o ispitivanju svjedoka oštećenika-žrtve GŽ ne dovode ni u najmanju sumnju pravilnost odluke prvostupanjskog suda jer okolnost što je oštećeni žrtva različito iskazivao prilikom provođenja dokazne radnje ispitivanjem u nadležnoj policijskoj postaji i pred državnim odvjetnikom ne utječe na zakonitost te radnje, već je takav žalbeni navod usmjeren na pobijanje vjerodostojnosti iskaza oštećenika-žrtve, a o čemu će odlučiti prvostupanjski sud na raspravi, ako bude potvrđena optužnica.
+
+8. Što se tiče žalbenih navoda kako su nezakoniti svi oni dokazi koji se odnose na ispitivanje svjedoka tijekom provođenja istrage na koje nije pozvan okrivljenik niti njegovi branitelji, valja istaknuti kako prema odredbama članaka 286., 287., 288., 289. ZKP/08 koje propisuju način provođenja dokazne radnje ispitivanja svjedoka, nije propisana obveza državnog odvjetnika, kao tijela koje provodi istragu, da o provođenju dokazne radnje ispitivanja svjedoka mora obavijestiti okrivljenika ili njegovog branitelja. U fazi istrage državni odvjetnik prikuplja dokaze kako bi utvrdio postoje li uvjeti za podizanje optužnice ili ne protiv počinitelja kaznenog djela, a tek na raspravi pred sudom se izvode dokazi i tada će okrivljenik imati prigodu ispitati svjedoke optužbe, propitkivati njihovu vjerodostojnost i predlagati dokaze za koje smatra da mu idu u prilog, ako optužnica bude potvrđena i zakazana rasprava. Zbog toga je ispravno prvostupanjski sud odlučio kad je odbio prijedlog okrivljenika da se iz spisa predmeta kao nezakoniti dokazi izdvoje zapisnici o ispitivanju svjedoka EŽ, FŽ i oštećenika-žrtve GŽ.
+
+9. Kako su žalbeni navodi okrivljenika neosnovani, a nije utvrđena ni jedna povreda zakona propisana člankom 494. stavkom 4. ZKP/08, tako je žalbu okrivljenika AŽ bilo potrebno odbiti kao neosnovanu na temelju članka 494. stavka 3. točke 2. ZKP/08.
+
+Split,1. srpnja 2025.
+
+Predsjednik vijeća
+
+Damir Romac
