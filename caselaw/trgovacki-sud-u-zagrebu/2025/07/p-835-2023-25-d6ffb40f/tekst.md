@@ -1,0 +1,77 @@
+Republika Hrvatska
+
+Trgovački sud u Zagrebu
+
+Trg Johna Fitzgeralda Kennedyja 11, Zagreb
+
+P-835/2023-25
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Trgovački sud u Zagrebu, po sucu pojedincu Sandi Jeromeli, u pravnoj stvari tužitelja: HŽ Putnički prijevoz d.o.o., Strojarska cesta 11, Zagreb, OIB: 80572192786, protiv tuženika: Croatia osiguranje d.d., Zagreb, Vatroslava Jagića 33, OIB: 26187994862, kojeg zastupa Mate Kačan, odvjetnik iz Zagreba, Ilica 116, radi naknade štete, nakon zaključene javne i glavne rasprave 3. lipnja 2025. u prisutnosti punomoćnika tužitelja i tuženika, danom objave 2. srpnja 2025.
+
+p r e s u d i o j e
+
+I. Nalaže se tuženiku da tužitelju na ime naknade štete isplati iznos od 1.757,51 EUR zajedno sa zakonskom zateznom kamatom koje teče od 13. rujna 2022. do 31. prosinca 2022. po stopi koja se određuje za svako polugodište uvećanjem prosječne kamatne stope Hrvatske narodne banke na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za 3 postotna poena, za razdoblje od 1. siječnja 2023. do 29. prosinca 2023. po stopi koja se određuje, za svako polugodište, uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za 3 postotna poena, a od 30. prosinca 2023. do isplate, po stopi koja se određuje, za svako polugodište, uvećanjem referentne stope za 3 postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, u roku od 15 dana.
+
+II. Odbija se tužitelj sa potraživanjem zateznih kamata na iznos glavnice od 1.757,51 Eura za razdoblje 9. veljače 2022. do 12. rujna 2022., kao neosnovan.
+
+III. Nalaže se tuženiku da tužitelju naknadi troškove parničnog postupka u iznosu od 1.382,72 EUR zajedno sa zakonskom zateznom kamatom koje teče od dana donošenja presude 2. srpnja 2025. do isplate, po stopi koja se određuje za svako polugodište uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je objavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotna poena, u roku od 15 dana.
+
+Obrazloženje
+
+1. Tužitelj u tužbi navodi da je dana 7. svibnja 2021. na pruzi L102, između kolodvora Savski Marof i Kumrovec u KM 0+913 na željezničko - cestovnom prijelazu „Pliva“ koji je osiguran polubranicima, došlo do udara cestovnog vozila u vlak broj 8087. Vozilo marke Mercedes, registarskih oznaka [registarska oznaka] udarilo je u navedeni vlak iako su branici koji sprečavaju prolaz cestovnih vozila bili spušteni a u trenutku štetnog događaja bilo je osigurano policom osiguranja od automobilske ugovorenom kod tuženika, broj police [broj police]. Uslijed štetnog događaja oštećeno je željezničko vozilo EMV 6 111 010, koje je u vlasništvu tužitelja, a za popravak istog tužitelj je, prema računu broj 979-P01- 1 izdanom od strane društva Tehnički servisi željezničkih vozila, platio iznos od 66.209,83 kn bez PDV-a. Zbog navedenog štetnog događaja tužitelj je dana 13. rujna 2022. uputio tuženiku odštetni zahtjev. Tuženik je po osnovi ispostavljenog odštetnog zahtjeva tužitelju djelomično naknadio štetu uplatama koje su izvršene u dva obroka i to dana 10. veljače 2023. tuženik je uplatio 5.640,72 Eura (nesporni dio štete) i dana 27. ožujka 2023. tuženik je uplatio 1.389,32 Eura ili ukupno na ime popravka željezničkog vozila uplatio je iznos od 7.030,04 Eura. Tuženik dopisom, broj zahtijeva: 62 AO 6371 2021 navodi da je izvršio obračun štete i nudi isplatu naknade štete za popravak umanjeno za 20% zbog amortizacije dijelova koji se mijenjaju. Trošak popravka željezničkog vozila tužitelj je platio 66.209,83 kn bez PDV-a ili 8.787,55 Eura i drži da je predmetni račun ispostavljen u skladu s utrošenim materijalom i sukladno utrošenom vremenu i dana 9. veljače 2022. izvršio je plaćanje predmetnog računa u cijelosti. Stoga tuženik nije tužitelju naknadio ukupno nastalu štetu, odnosno istu je umanjio za iznos od 1.757,51 Eura koji iznos tužitelj potražuje u ovom sporu.
+
+2. Tuženik u odgovoru na tužbu priznaje nastanak štetnog događaja opisan u tužbi, odgovornost svog osiguranika i da je osiguravatelj navedenog vozila odnosno da je pasivno legitimiran. Osporava visinu tužbenoga zahtjeva i tijek zateznih kamata. Ne spori da je u mirnom postupku tužitelju isplatio ukupni iznos od 7.030,04 EUR na ime naknade imovinske štete, slijedom čega tuženik ističe kako je u cijelosti ispunio svoju zakonsku obvezu i podmirio nastalu štetu. Osporava da bi tužitelj imao pravo na naknadu štete u visini kako je naznačeno u tužbi i tužbenom zahtjevu jer je po stručnim službama utvrdio opseg i visinu štete i shodno tome isplatio nesporni iznos u mirnom postupku. Tuženik je umanjio troškove popravka za 20 % i to zbog stanja oštećenih površina (loš lak, korozija i sl.), stanja dijelova koji se mijenjaju te eksploatacije.
+
+3. Tužitelj u daljnjem tijeku postupka u bitnom navodi da tuženik ničime ne dokazuje da da su oštećeni dijelovi bili loši i već eksploatirani a dostavljene fotografije uz odgovor na tužbu to ne dokazuju. Predmetno vozilo na dan štetnog događaja bilo je u potpunosti ispravno i u stanju sudjelovati u željezničkom prometu te se redovito podvrgavalo kontrolama i servisima u ovlaštenim radionicama pa je tako i popravak izvršen u ovlaštenoj radionici.
+
+4. Odredbom članka 219. stavka 1. i članka 7. stavka 1. Zakona o parničnom postupku (''Narodne novine'' broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07 - odluka Ustavnog suda Republike Hrvatske, 84/08, 123/08, 57/11, 25/13, 28/13, 89/14 - odluka Ustavnog suda Republike Hrvatske i 70/19, dalje u tekstu: ZPP) propisano je da je svaka stranka dužna iznijeti činjenice i predložiti dokaze na kojima temelji svoj zahtjev ili kojim pobija navode ili dokaze protivnika.
+
+5. Sukladno odredbi članka 8. ZPP-a temeljem savjesne i brižljive ocjene svakog dokaza posebno i svih dokaza zajedno, kao i na temelju rezultata cjelokupnog postupka, sud je utvrdio da je tužbeni zahtjev osnovan u cijelosti u odnosu na potraživanje iznosa glavnice.
+
+6. Tijekom dokaznog postupka sud je izveo dokaze uvidom u dokumentaciju koja prileži spisu i proveo je željezničko vještačenje po Mladenu Nikšiću vještaku za željeznički promet i vozila na okolnost visine štete odnosno opravdanosti ispostavljenog računa br. 979-P01-1 od 31. prosinca 2021. u iznosu od 66.209,83 kn bez PDV-a.
+
+7. Predmet spora je potraživanje iznosa od 1.757,51 EUR temeljem računa broj 979-P01-1 od 31. prosinca 2021. koje je izdalo tužitelju društvo Tehnički servisi željezničkih vozila u iznosu od 66.209,83 kn bez PDV-a a temeljem obavljene usluge popravka oštećenog željezničkog vozila EMV 6 111 010.
+
+8. Nije sporna između stranaka dinamika nastanka štetnog događaja, odgovornost i pasivna legitimacija odnosno nije sporno da je dana 7. svibnja 2021. na pruzi L102, između kolodvora Savski Marof i Kumrovec, u KM 0+913 na željezničko - cestovnom prijelazu „Pliva“, osiguran polubranicima, vozilo marke Mercedes, registarskih oznaka [registarska oznaka], osigurano kod tuženika, udarilo u vlak broj 8087.
+
+9. Nesporno je i da je tuženik u mirnom postupku tužitelju isplatio ukupni iznos od 7.030,04 EUR na ime naknade imovinske štete ali je sporno da li je time tužitelju naknadio štetu u cijelosti obzirom da tuženik smatra da troškove popravka treba umanjiti za 20% zbog stanja oštećenih površina (loš lak, korozija i sl.), stanja dijelova koji se mijenjaju te eksploatacije.
+
+10. Tuženik spori i tijek zateznih kamata koje tužitelj potražuje na iznos glavnice.
+
+11. Uvidom u račun 979-P01-1 od 31. prosinca 2021. (list 6 spisa) koje je izdalo tužitelju društvo Tehnički servisi željezničkih vozila sud je utvrdio da glasi na uslugu popravka oštećenog željezničkog vozila EMV 6 111 010 u iznosu od 46.200,00 kn i trošak materijala u iznosu od 20.009,83 kn odnosno ukupno 66.209,83 kn bez PDV-a.
+
+12. Uvidom u nalaz i mišljenje vještaka Mladena Nikšić od 17. ožujka 2025. (list 83- 91 spisa) sud je utvrdio da je vještak izvršio uvid u dokumentaciju koja prileži spisu i to: prijava o izvanrednom događaju I-D (list 4-5 spisa), predmetni račun (list 6 spisa), narudžbenica br. 4600013562 (list 7 spisa), ponuda broj 469/21 (list 8-11 spisa), radni nalog br. 041462738 (list 12 spisa), zapisnik o defektaži oštećenog vozila (list 13-14 spisa), radni zadatak br. 87 (list 15-16 spisa), prijava štete (list 17 spisa), komisijski zapisnik o ustanovljivanju i procjeni štete na teret ukupnih troškova štete (list 18-20 spisa), povjerenstveni zapisnik (list 21-22 spisa), izvještaj tehničke kontrole (list 23-24 spisa), te fotografije oštećenja na vlaku (list 42-53 spisa). Vještak napominje da spisu predmeta ne prileži policijski zapisnik o očevidu, situacijski plan niti fotoelaborat policijskog očevida. Što se tiče predmetnog elektromotornog vlaka pored njegovog opisa i osnovnih tehničkih podataka vještak se pozvao na Uputu za održavanje vučnih vozila u kojoj su navedene vrste i ciklusi kontrolnih pregleda i popravaka vučnih vozila te proizlazi da mjesečni kontrolni pregledi obavljaju se svakih 30 dana ili nakon prijeđenih 20000 km a predmetni vlak bio je na posljednjem mjesečnom pregledu 21. travnja 2021. dakle u odnosu na štetni događaj od 7. svibnja 2021. to je bilo 16 dana prije, dakle unutar propisanih rokova za kontrolni pregled. Što se tiče redovnih popravaka, isti se obavljaju sukladno Pravilniku o željezničkim vozilima (NN br. 121/15) a iz Zapisnika o predaji vučnog vozila razvidno je da je isto bilo na redovnom popravku 21. rujna 2011. odnosno na dan nastanka štetnog događaja 7. svibnja 2021. bio je unutar najvećeg dozvoljenog razmaka između uzastopnih obavljanja održavanja najviše razine koja iznosi 12 godina. S obzirom na sve navedeno vještak zaključuje da je predmetni vlak u trenutku nastanka štetnog događaja bio redovito održavan i u tehnički ispravnom stanju. Nadalje, što se tiče utvrđivanja visine štete u vidu troškova popravka, vještak navodi da su u Zapisniku o defektaži detaljno navedeni radovi koje je potrebno obaviti za popravak nastalih oštećenja po štetnom događaju, da su radovi popisani po broju norma sati, jediničnoj mjeri i potrebnoj količini za obavljanje pojedinih radnih operacija kao i da su navedeni rezervni dijelovi, sklopovi i komponente koje je potrebno zamijeniti, kao i materijal za popravak oštećenja na vlaku. Sav potreban materijal naveden je po identifikacijskom broju, jediničnoj mjeri i potrebnim količinama. S obzirom da troškovi materijala obuhvaćaju rezervne dijelove, sklopove i komponente koje je potrebno zamijeniti ali i materijal za popravak oštećenja na vlaku, to smatra da ukupni troškovi materijala u iznosu od 20.009,83 kn odgovaraju oštećenjima nastalim u štetnom događaju. Što se tiče rada na popravku vlaka vještak daje mišljenje da isti odgovara vrstama i obujmu oštećenja, da iznosi 308 radnih sata po cijeni radnog sata od 150,00 kn sukladno Ugovoru sklopljenom između tužitelja i društva Tehnički servisi željezničkih vozila te da su opravdani troškovi rada u iznosu od 46.200,00 kn. Slijedom navedenog vještak smatra da su opravdani troškovi po navedenom ispostavljenom računu u iznosu od 66.209,83 kn/8.787,56 EUR (bez PDV-a) odnosno 82.762,29 kn/10.984,45 EUR ( s PDV-om). Što se tiče smanjenja troškova popravka na ime amortizacije za 20% prema mišljenju vještaka, navedeno nije prihvatljivo iz razloga što je cijena radnog sata od 150,00 kn unaprijed određena Ugovorom i ne može se smanjivati a da se na troškove potrošnog materijala (autolak, valjak, rezna ploča, kistovi, autokit, razrjeđivač i dr.) ne primjenjuje amortizacija jer to nije dugotrajna imovina. Novi sklopovi, rezervni dijelovi i komponente koji su ugrađeni umjesto uništenih dijelova, neophodni za sigurno i ispravno prometovanje zamjenjuju uništene dijelove i ne predstavljaju dodatno ulaganje koje bi moglo biti amortizirano prema mišljenju vještaka.
+
+13. Sud je u cijelosti prihvatio nalaz i mišljenje vještaka koje je detaljno obrazloženo, stručno i logično. Tuženik nije imao prigovora na isti dok ga je tužitelj prihvatio u cijelosti te su se stranke suglasile da se vještak ne saslušava usmeno.
+
+14. Slijedom navedenog proizlazi da tužitelj osnovano potražuje preostali iznos od 1.757,51 EUR sukladno čl. 1085. st. 1. Zakona o obveznim odnosima (dalje ZOO) i čl. 11. Zakona o obveznim osiguranjima u prometu (Narodne novine br. 151/2005, 36/2009, 75/2009, 76/2013, 152/2014 i 155/2023, dalje ZOOP) te da nije osnovan prigovor tuženika kojim osporava visinu tužbenog zahtjeva i da nema mjesta umanjenju troškova popravka s naslova amortizacije pa je odlučeno kao u točki I. izreke.
+
+15. Što se tiče potraživanja zateznih kamata i njihovog tijeka iz spisa predmeta proizlazi da je tužitelj otklonio štetu prije podnošenja tužbe i plaćanjem troškova popravka dana 9. veljače 2022. (list 25 spisa) nastala mu je šteta, da je uputio tuženiku dana 13. rujna 2022. odštetni zahtjev u kojem gaje poslao da uplati iznos od 66.209,83 kn u roku od 15 dana od zaprimanja zahtjeva.
+
+16. Sukladno čl. 12. st. 5. i 6. ZOOP-a odgovorni osiguratelj dužan je isplatiti iznos naknade štete iz obrazložene ponude odnosno nesporni iznos naknade štete iz utemeljenog odgovora kao predujam u roku od 15 dana od dana slanja obrazložene ponude ili utemeljenog odgovora, a najkasnije u roku od 60 od dana primitka odštetnog zahtjeva. U slučaju neizvršenja obveze isplate naknade štete ili nespornog iznosa naknade štete, u roku iz stavka 5. ovoga članka, oštećena osoba uz dužni iznos naknade štete, odnosno uz dužni nesporni iznos naknade štete ima pravo i na isplatu iznosa kamate, i to od dana podnošenja odštetnog zahtjeva.
+
+17. Kako tuženik nije platio tužitelju u cijelosti po odštetnom zahtjevu za koji tuženik nije osporio da ga je zaprimio 13. rujna 2022., to je tuženik na utuženi iznos glavnice dužan platiti i zatezne kamate od dana podnošenja odštetnog zahtjeva 13. rujna 2022. i to po stopi propisanoj za ostale odnose (čl. 29. st. 2. ZOO) pa je odlučeno kao u točki I. izreke. Obzirom da je tužitelj zatražio zatezne kamate od 9. veljače 2022., to je odbijen za razdoblje od 9. veljače 2022. do 12. rujna 2022. kao u točki II. izreke.
+
+18. Obzirom da je tužitelj uspio u ovom sporu, to mu je sukladno čl. 154. st. 1. ZPP- a priznat trošak sudske pristojbe na tužbu i na presudu u iznosu od po 66,36 EUR, kao i trošak plaćenog vještačenja u iznosu od 1.250,00 EUR odnosno ukupno 1.382,72 EUR, kako je odlučeno u točki III. izreke.
+
+U Zagrebu, 2. srpnja 2025.
+
+Sudac:
+
+Sanda Jeromela
+
+Uputa o pravnom lijeku:
+
+Protiv ove odluke stranke mogu izjaviti žalbu u roku od 15 dana od dostave pisanog otpravka odluke odnosno od dana objave odluke ukoliko uredno pozvana stranka nije pristupila na ročište za objavu. Žalba se podnosi ovom sudu a o žalbi odlučuje Visoki trgovački sud Republike Hrvatske. Presuda u sporovima male vrijednosti u odnosu na odluku po tužbi može se pobijati samo zbog bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 1., 2., 4., 5., 6., 8., 9., 10. i 11. ZPP-a i zbog pogrešne primjene materijalnog prava ( čl. 467. st. 1. ZPP-a).
+
+DNA:
+
+1. tužitelju uz nalog o plaćanju sudske pristojbe na presudu u iznosu od 66,36 EUR
+
+2. tuženiku po odvj.
+
+3. kal. 60 dana
