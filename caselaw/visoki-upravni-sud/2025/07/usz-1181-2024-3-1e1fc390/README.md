@@ -1,0 +1,11 @@
+# Usž-1181/2024-3, Visoki upravni sud Republike Hrvatske, 3.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1e1fc390-4da8-4555-a93a-bbda34d3e422
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2025-07-03
+- Publication date on source: 2026-05-04
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
