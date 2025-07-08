@@ -1,0 +1,11 @@
+# Gž-1152/2024-4, Županijski sud u Puli - Pola, 8.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=099baa5d-5abf-4d76-b0a2-0074e8692355
+- Court: Županijski sud u Puli - Pola
+- Decision date: 2025-07-08
+- Publication date on source: 2025-12-01
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
