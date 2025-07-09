@@ -1,0 +1,81 @@
+Republika Hrvatska
+
+Županijski sud u Zadru
+
+Zadar, Ulica plemića Borelli 9
+
+Poslovni broj: Gž R-45/2025-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zadru, u vijeću sastavljenom od sudaca Sanje Prosenice, predsjednice vijeća, Eugena Škunce, člana vijeća i suca izvjestitelja i Marine Tante, članice vijeća, u pravnoj stvari tužitelja ABC, [adresa], [osobni identifikacijski broj], zastupanog po zakonskom zastupniku, a on po punomoćniku Velimiru Slovačeku, odvjetniku u Odvjetničkom društvu Ostović, Rakušić & Slovaček d.o.o., Osijek, Reisnerova 34, protiv tuženika NŠ iz [adresa], OIB: [osobni identifikacijski broj], zastupanog po punomoćnici Nedi Brčić, odvjetnici u Vinkovcima, Glagoljaška 16/1, radi naknade štete, odlučujući o žalbi tužitelja protiv presude Općinskog suda u Vinkovcima, Stalna služba u Županji poslovni broj Pr-27/2020-49 od 18. travnja 2025., u sjednici vijeća održanoj 9. srpnja 2025.,
+
+p r e s u d i o j e
+
+I Odbija se žalba tužitelja ABC, [adresa] kao neosnovana i potvrđuje presuda Općinskog suda u Vinkovcima, Stalne službe u Županji poslovni broj Pr- 27/2020-49 od 18. travnja 2025. u dijelu pod toč. I. i II. izreke.
+
+II Odbija se zahtjev tužitelja da mu tuženik NŠ naknadi trošak žalbe, kao neosnovan.
+
+III Odbija se zahtjev tuženika da mu tužitelj naknadi trošak odgovora na žalbu, kao neosnovan.
+
+Obrazloženje
+
+1. Uvodno označenom presudom suda prvog stupnja je suđeno:
+
+»I. Odbija se tužitelj s tužbenim zahtjevom koji glasi:
+
+"Nalaže se tuženiku NŠ, OIB: [osobni identifikacijski broj], da tužitelju ABC, [adresa], [osobni identifikacijski broj], isplati ukupan iznos od 33.801,34 eura, od čega po osnovi obične štete iznos od 29.817,99 eura te iznos od 3.981,68 eura po osnovi izmakle dobiti, zajedno sa zakonskom zateznom kamatom koja na ukupan iznos teče od 17. svibnja 2019. godine kao dana nastanka štete pa sve do isplate po stopi koja se određuje za svako polugodište u visini prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu, uvećane za 3 postotna poena, kao i da naknadi tužitelju sve troškove prouzročene ovom parnicom, a sve to u roku od 15 dana, pod prijetnjom ovrhe."
+
+II. Nalaže se tužitelju ABC, [adresa], [osobni identifikacijski broj], da tuženiku NŠ iz [adresa], OIB: [osobni identifikacijski broj], na ime troškova parničnog postupka isplati iznos od 11.375,00 eura (jedanaesettisućatristosedamdesetpeteura) u roku od 15 dana sa zakonskom zateznom kamatom od 18. travna 2025. u visini stope koju je Europska središnja banka primijenila na svoje posljednje operacije refinanciranja koje je objavila prvog kalendarskog dana tekućeg polugodišta sa uvećanjem kamatne stope za tri postotna poena, sve u roku od 15 dana.
+
+III. Odbija se tuženik sa zatraženim troškom preko dosuđenog iznosa do zatraženog iznosa od 12.500,00 eura.«.
+
+2. Protiv navedene presude u dijelu pod toč. I. i II. izreke, žalbu je izjavio tužitelj zbog bitne povrede odredaba paničnog postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava uz prijedlog da se žalba uvaži, presuda u pobijanom dijelu preinači na način da se usvoji tužbeni zahtjev tužitelja uz naknadu parničnog troška, kao i troška sastava žalbe.
+
+3. U odgovoru na žalbu tuženik je osporio žalbene navode tužitelja s prijedlogom da se žalba odbije kao neosnovana i potvrdi prvostupanjska presuda u dijelu pod toč. I. i II. izreke te traži trošak sastava odgovora na žalbu.
+
+4. Žalba nije osnovana.
+
+5. Po ocjeni ovog drugostupanjskog suda, sud prvog stupnja nije počinio bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. Zakona o parničnom postupku ("Narodne novine", broj 148/11. - službeni pročišćeni tekst, 25/13., 89/14. i 70/19.; dalje ZPP), koji se ovdje primjenjuje na temelju odredbe čl. 107. st. 1. Zakona o izmjenama i dopunama Zakona o parničnom postupku ("Narodne novine", broj 80/22.) na koju u žalbi ukazuje tužitelj, budući da presuda u pobijanom dijelu ima razloga o odlučnim činjenicama, a o odlučnim činjenicama ne postoji proturječnost između onoga što se u razlozima presude navodi o sadržaju isprava i zapisnika o iskazima danim u postupku i samih tih isprava i zapisnika, slijedom čega se ista može ispitati.
+
+5.1. Prvostupanjski sud, nadalje, nije počinio niti bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. toč. 2., 4., 8., 9., 13. i 14. ZPP, na koje ovaj drugostupanjski sud pazi po službenoj dužnosti, temeljem čl. 365. st. 2. istog Zakona.
+
+6. Predmet spora je zahtjev tužitelja da mu tuženik naknadi štetu u ukupnom iznosu od 33.801,34 eura i to iznos od 29.817,99 eura s osnove obične štete i iznos od 3.981,68 eura sve sa pripadajućom zakonskom zateznom kamatom po osnovi izmakle dobiti koja je nastala 17. svibnja 2019. prevrtanjem rovokopača zbog nestručnog rukovanja tuženika istim te da je te prigode postupao s krajnjom nepažnjom prema odredbi čl. 107. st. 1. Zakona o radu ("Narodne novine", broj 93/14., 127/17., 98/19., 151/22. i 64/23.; dalje ZR).
+
+7. Prvostupanjski sud je cijeneći izvedene dokaze, sukladno odredbi čl. 8. ZPP, utvrdio da je tuženik kritične prigode upravljajući predmetnim rovokopačem i obavljajući radove spuštanja oplate u rov, nakon čega se rovokopač prevrnuo, nije postupao sa namjerom da prouzrokuje predmetnu štetu, a niti sa krajnjom nepažnjom, te da nije odgovoran za nastali štetni događaj i počinjenu štetu na rovokopaču pa da tužitelj nije dokazao postojanje zakonskih pretpostavki iz čl. 107. st. 1. ZR da mu tuženik naknadi predmetnu štetu. U obrazloženju je naveo da unatoč nalazu i mišljenju stalnog sudskog vještaka Dražena Jeđuda da tuženik nije postupao po pravilima struke, što je dovelo do prevrtanja stroja, kritične prigode tuženik nije postupao s namjerom niti krajnjom nepažnjom kada je obavljao posao sa rovokopačem budući je tuženik slijedećeg dana te u daljnjem narednom periodu do prestanka radnog odnosa tuženika kod tužitelja izvodio radne operacije s bagerima, a da je prema iskazu saslušanog svjedoka ŠŠ, koji je sporne prigode bio poslovođa tuženiku i kontrolirao njegov rad, naveo da je vidio kako tuženik kritične zgode obavlja posao sa rovokopačem što je bilo kao i svaki drugi dan, odnosno da je dobro rukovao istim, tako da on kao poslovođa nije imao primjedbi na njegov rad. I saslušani svjedok PŠ, koji je kritične prigode bio grupovođa tuženiku, naveo je da je tuženik cijelog dana radio poslove sa bagerom te da je on, kao nadređena osoba tuženiku, smatrao da tuženik jako dobro radi tog dana te nije bilo potrebe da ga upozori da nešto nije u redu, a da on misli da je splet nesretnih okolnosti doveo do prevrtanja bagera.
+
+8. Među strankama nije sporno da je tuženik bio u radnom odnosu kod tužitelja na poslovima rukovoditelja građevinskim strojevima od 14. travnja 2015. do pred kraj 2019. kada je odlukom tužitelja prestao ugovor o radu tuženiku, jer je tuženik tužitelju otkazao ugovor o radu. Nadalje, nije sporno da je 17. svibnja 2019. došlo do predmetnog štetnog događaja prevrtanja stroja rovokopača kojim je u tom trenutku upravljao tuženik.
+
+9. Sporno je u ovoj fazi postupka da li je kritične prigode upravljajući rovokopačem tuženik postupao s krajnjom nepažnjom, odnosno sporna je njegova odgovornost za nastanak štetnog događaja i visina štete.
+
+10. Pravilno je prvostupanjski sud, i po ocjeni ovog drugostupanjskog suda, na naprijed pravilno utvrđeno činjenično stanje primijenio materijalno pravo kada je odbio tužbeni zahtjev tužitelja kao neosnovan u toč. I. izreke.
+
+11. Odredbom čl. 107. st. 1. ZR propisano je da radnik koji na radu ili u vezi s radom namjerno ili zbog krajnje nepažnje uzrokuje štetu poslodavcu, dužan je štetu naknaditi.
+
+12. Krajnju nepažnju u konkretnoj pravnoj stvari treba tumačiti imajući u vidu da li je štetnik, ovdje tuženik, kritične prigode, obavljajući predmetne radove sa rovokopačem točkašem, postupao s pažnjom kojom bi postupao svaki prosječan čovjek, dakle da se radi o nerazumnom ponašanju osobe, odnosno podrazumijeva se zanemarivanje one pažnje koja se očekuje od svakog prosječnog čovjeka, a ne radi se o nepažnji stručnjaka za te poslove (nepažnja profesionalca).
+
+13. Mišljenje je ovog drugostupanjskog suda da pri ocjeni o tome da li je tuženik kritične prigode postupao s krajnjom nepažnjom treba cijeniti sve okolnosti štetnog događaja, vrijeme i mjesto događaja, opasnosti kojima je radnik izložen u izvršavanju radnog zadatka, okolnosti koje su prethodile štetnom događaju, postupke svih sudionika štetnog događaja prije i tijekom štetnog događaja, potrebno stručno znanje te trenutno stanje radnika.
+
+14. Dakle, u konkretnoj pravnoj stvari, po ocjeni ovog drugostupanjskog suda, tuženik koji je izvodio radove spuštanja oplate u rov rukujući sa radnim strojem nije postupao sa krajnjom nepažnjom pa isti nije niti odgovoran za nastanak štetnog događaja i nastale štete. Upravo iz iskaza saslušanog svjedoka KŠ, koji je u trenutku nastanka štetnog događaja bio poslovođa i kontrolirao rad tuženika, proizlazi da je do predmetnog štetnog događaja, a zbog otežanog pristupa mjestu spuštanja oplate, kao i zbog urušavanja rova, rovokopač nije postavljen idealno za spuštanje oplate, ali da koliko se sjeća tom prilikom je tuženik pravilno postavio rovokopač za iskapanje, a da daska, koja treba uvijek biti ispred u smjeru spuštanja oplate, bila je iza, a trebala je biti naprijed. Nadalje, naveo je da je vidio kako je 17. svibnja 2019. tuženik obavljao posao sa rovokopačem tako da može reći da je tuženik radio kao i svaki drugi dan, u stvari da je dobro radio tako da on kao poslovođa nije imao primjedbi na način tuženikovog rada. Isto tako, je naveo da on prije prevrtanja bagera nije primijetio da tuženik nešto pogrešno radi. Istakao je, a u odnosu na mjesto događaja, da su sa desne strane ulice bili kablovi za električnu energiju, da tuženik nije tom prilikom smio sa rovokopačem doći niti blizu do tek ugrađenog okna (šahta), jer bi ga oštetio, pa se upravo iz tog razloga morao bočno pomjeriti uz sam rov, a nakon što se pomjerio uz rov da je došlo do prevrtanja bagera. Da tuženik nije postupao s krajnjom nepažnjom kritične prigode, proizlazi iz iskaza saslušanog svjedoka ĐŠ koji je u iskazu, u bitnom, naveo da je tuženik kritične prigode imao nesretnu okolnost što je oplata bila u rovu tako da nije imao oslonca. U iskazu je naveo da ako nema mjesta za okrenuti bager da je onda to problem. U uskim ulicama dođe do situacije da bager tipa točkaš i tipa gusjeničar ne mogu jedan drugome pomoći, jer ne mogu međusobno komunicirati, a on da je vidio mjesto nezgode te utvrdio da u ovom slučaju bager tipa gusjeničar i bager tipa točkaš nisu mogli jedan drugome dodati oplatu, jer je ulica bila uska. I svjedok PŠ je u iskazu naveo da je 17. svibnja 2019. bio na gradilištu i vidio kako je došlo do prevrtanja predmetnog bagera kojim je upravljao tuženik, a do prevrtanja je došlo jer je prevagnula oplata, ali da ne zna zašto je došlo do prevaganja oplate. Naveo je da je tuženik sa svojim bagerom točkašem mogao obaviti posao, jer je ulica bila nešto šira, a da je tuženik taj dan cijelo vrijeme do prevrtanja stroja polagao oplate u istom položaju u kojem je bio, obzirom da nije bilo potrebe da se okreće bagerom. Kritične prigode da je bio dio grupe radnika na mjestu grupovođe te nadređen tuženiku, te je smatrao da je tuženik jako dobro radio tog dana i nije smatrao potrebnim da ga upozori niti da nešto nije u redu, a da je po njegovom mišljenju tuženik kritične prigode radnu operaciju izvodio na siguran način i uobičajeni način rada kod tužitelja. I saslušani svjedok BŠ je u iskazu, u bitnom, naveo da po njegovoj procjeni je tuženik sa bagerom došao na mjesto u kojem se trebao nalaziti, te da je moguće da je strojem naišao i na zatrpani dio rova, a iz iskustva mu je poznato da je moguće da u dubini rova, rov bude čvrsto zatrpan, a površinski sloj da bude još uvijek nedovoljno nabijen, što je moglo destabilizirati stroj i dovesti do prevrtanja. Zakonski zastupnik tužitelja HŠ je u iskazu naveo da nije bio očevidac samog događaja te je napomenuo da je na radilištu zbog prisutnosti podzemnih voda od korita rijeke Save teren bio vlažan tako da pretpostavlja da je rov od kojeg su se polagale cijevi bio vlažan te se na oplate zalijepilo blato i stvorio vakum. Tuženik je u svom iskazu naveo da je na predmetnom stroju radio otprilike tri mjeseca, ali ne svakog dana, a na predmetnom gradilištu je sa tim strojem radio oko mjesec dana svaki dan, a na spuštanju oplata u rov je radio dva do tri tjedna. Naveo je, da je radnu operaciju vršio uvijek na isti način, a do štetnog događaja ništa mu nije ukazivalo da bi pri takvim radnim operacijama došlo do prevrtanja stroja, a ni poslovođa DŠ ni grupovođa PŠ, mu nisu ukazivali da ne radi dobro. Istako je da je predmetni radni stroj kritične zgode pozicirao na jedini mogući način s obzirom na izgled ulice i raspored kablova električne energije ulične rasvjete, tako da nije niti mogao zadnju dasku pozicionirati ispred stroja, a da on od radnje kritične zgode nije odustao, jer je takve radnje do tada vršio dva tjedna u kontinuitetu. Misli da bi do prevrtanja došlo i da je letva bila naprijed i uključena kao stabilizator.
+
+15. U konkretnoj pravnoj stvari, nije od značaja za zakonitost pobijane presude navod tužitelja iz žalbe da je tuženik nepropisno upravljao rovokopačem, jer da nije stabilizirao stroj pa da je njegovom nepažnjom u rukovanju nastao štetni događaj što je utvrđeno provedenim vještačenjem iz kojeg nalaza i mišljenja vještaka Dražena Jeđuda proizlazi da zbog izostanka pravilne stabilizacije je došlo do prevrtanja radnog stroja, ovo stoga što je vještak u svom iskazu naveo da nalaz i mišljenje temelji na fotografijama iz sudskog spisa (list 10-23), a da mu nije naloženo provođenje rekonstrukcije događaja, pa kada bi se provela rekonstrukcija događaja te kada bi se stranke na mjestu događaja usuglasile o točnom položaju radnog stroja i položaju te dubini spuštanja oplate u trenutku prevrtanja stroja, moglo bi se na tehnički pouzdan način utvrditi fizikalne veličine koje su u trenutku događaja djelovale na stroj. Nadalje, vještak je naveo da osoba prosječnog znanja o radnim strojevima, odnosno osoba koja nije stručno osposobljena za posao rukovatelja radnim strojem, ne mora znati da se daska koristi za stabilizaciju stroja. Također, iz iskaza stalnog sudskog vještaka proizlazi da je položaj krana procijenjen na temelju fotografija u spisu da se ne može egzaktno utvrditi položaj stroja i udaljenost ruke krana, odnosno gdje točno završava ruka krana u odnosu na oplatu, a što je od značaja za utvrđenje iz kojeg razloga je došlo do prevrtanja stroja. Dakle, pravilno je prvostupanjski sud utvrdio da tuženik kritične prigode nije postupao iz krajnje nepažnje te da zbog toga nije odgovoran za nastanak štetnog događaja i nastale štete.
+
+16. Nadalje, neosnovan je navod tužitelja iz žalbe da je prvostupanjski sud pogrešno primijenio materijalno pravo kada je odbio zahtjev tužitelja za naknadu obične štete te za štetu nastalu zbog izmakle dobiti, ovo stoga što je u postupku utvrđeno da tuženik nije odgovoran za nastanak štetnog događaja i nastale štete.
+
+17. Pravilno je prvostupanjski sud primijenio materijalno pravo iz čl. 154. st. 1. i 151. st. 3. ZPP kao i Tarifu o nagradama i naknadi troškova za rad odvjetnika ("Narodne novine", broj 138/23.) kada je naložio tužitelju da tuženiku naknadi trošak parničnog postupka u iznosu od 11.375,00 eura sa pripadajućom zakonskom zateznom kamatom.
+
+18. Kako tužitelj nije uspio u postupku povodom žalbe ne pripada ga trošak žalbenog postupka pa je taj zahtjev valjalo odbiti kao neosnovan.
+
+19. Zahtjev tuženika za naknadu troška sastava odgovora na žalbu nije osnovan, jer taj trošak nije bio potreban za vođenje parnice (čl. 155. st. 1. ZPP).
+
+20. Slijedom navedenog, valjalo je temeljem čl. 368. st. 1. ZPP odbiti žalbu tužitelja kao neosnovanu i potvrditi prvostupanjsku presudu u dijelu pod toč. I. i II. izreke.
+
+21. U nepobijanom dijelu pod toč. III. izreke, prvostupanjska presuda ostaje neizmijenjena.
+
+U Zadru, 9. srpnja 2025.
+
+Predsjednica vijeća
+
+Sanja Prosenica
