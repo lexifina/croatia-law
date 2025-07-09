@@ -1,0 +1,11 @@
+# Gž-940/2025-3, Županijski sud u Rijeci, 9.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=86f56775-56c8-4bd8-99b5-c01e4f36c76f
+- Court: Županijski sud u Rijeci
+- Decision date: 2025-07-09
+- Publication date on source: 2025-09-09
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
