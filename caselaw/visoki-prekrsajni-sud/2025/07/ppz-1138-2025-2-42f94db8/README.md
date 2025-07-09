@@ -1,0 +1,12 @@
+# Ppž-1138/2025-2, Visoki prekršajni sud Republike Hrvatske, 9.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=42f94db8-2032-463b-8a4c-868924c9fd62
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-07-09
+- Publication date on source: 2025-11-13
+- ECLI: ECLI:HR:VPS:2025:7984
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
