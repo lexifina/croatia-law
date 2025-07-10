@@ -1,0 +1,11 @@
+# Us I-898/2024-7, Upravni sud u Splitu, 10.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c953163b-4cb1-450b-b353-1c68cf8f16f0
+- Court: Upravni sud u Splitu
+- Decision date: 2025-07-10
+- Publication date on source: 2025-09-25
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
