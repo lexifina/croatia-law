@@ -1,0 +1,89 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U RIJECI
+
+[adresa] G 5
+
+Poslovni broj: Us I-473/2025-15
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Rijeci, po sutkinji Mariji Renner Jakovljević, uz sudjelovanje zapisničara Vanje Vidakovića, u upravnom sporu kojeg je pokrenuo tužitelj GR, (OIB: [osobni identifikacijski broj]) iz [adresa]., na adresi u [adresa], zastupan po opunomoćenici Matei Bojanić Kožul, odvjetnici u Rijeci, Pomerio 9/I, protiv tuženika Ministarstva unutarnjih poslova, (OIB:36162371878), Policijske uprave primorsko-goranske, Policijske postaje Crikvenica, Crikvenica, Kralja Tomislava 8, uz sudjelovanje zainteresirane osobe Oris catering d.o.o., (OIB: 11167796105) [adresa], radi izdavanja dozvole za boravak i rad u Republici Hrvatskoj, 10 . srpnja 2025.,
+
+p r e s u d i o j e
+
+I. Odbija se tužbeni zahtjev tužitelja radi poništenja rješenja tuženika Ministarstva unutarnjih poslova, Policijske uprave primorsko-goranske, Policijske postaje Crikvenica, KLASA: UP/I-216-02/24-09/117492, URBROJ: 511-09-27-25-23 od 20. ožujka 2025.
+
+II. Odbija se zahtjev tužitelja za nadoknadu troška upravnog spora.
+
+Obrazloženje
+
+1. Osporavanim rješenjem tuženika Ministarstva unutarnjih poslova, Policijske uprave primorsko-goranske, Policijske postaje Crikvenica, KLASA: UP/I-216-02/24- 09/117492, URBROJ: 511-09-27-25-23 od 20. ožujka 2025., u točki 1. izreke, odbijen je zahtjev poslodavca ORIS CATERING d.o.o. za ugostiteljstvo i turizam, sa sjedištem u [adresa], na adresi [adresa], za izdavanje dozvole za boravak i rad u Republici Hrvatskoj, za ovdje tužitelja, rođenog **.**.1992. u mjestu [adresa]., Ukrajina, državljanina Ukrajine, po zanimanju djelatnik, dok je u točki 2. izreke rješenja određeno da je tužitelj, nositelj putne isprave Ukrajine broj FX653055, izdane u Ukrajini, 18. listopada 2019., s rokom valjanosti do 18. rujna 2029., dužan dragovoljno napustiti EGP, u roku od 7 dana računajući od dana izvršnosti rješenja kojim mu prestaje zakoniti boravak. U točki 3. izreke rješenja određeno je, da je tužitelj dužan prilikom napuštanja EPG-a, rješenje predati policijskom službeniku na graničnom prijelazu ili diplomatskoj misiji odnosno konzularnom uredu Republike Hrvatske, nakon napuštanja EGP-a., a u točki 4. izreke rješenja određeno je, da ako tužitelj ne izvrši rješenje u roku iz točke 2. izreke, prisilno će se udaljiti iz EGP-a, sukladno čl. 203. st. 2. tč. 1. Zakona o strancima ("Narodne novine" 133/20, 114/22, 151/22 i 40/25; u nastavku teksta ZS).
+
+2. Osporavajući zakonitost rješenja tuženika Ministarstva unutarnjih poslova, Policijske uprave primorsko-goranske, Policijske postaje Crikvenica, KLASA: UP/I- 216-02/24-09/117492, URBROJ: 511-09-27-25-23 od 20. ožujka 2025., tužitelj je podnio tužbu, koja je kod ovog Suda zaprimljena 25. travnja 2025., a u kojoj je tužitelj u bitnome naveo, da je osporavano rješenje tuženika nezakonito, jer u postupku koji je prethodio ovom upravnom sporu nije provedena sveobuhvatna, individualizirana i proporcionalna ocjena pravnog statusa tužitelja unutar Europske unije, sukladno obvezujućim normama prava Unije i nacionalnog zakonodavstva, tvrdeći da tužitelj posjeduje zakonito prijavljen boravak te važeću radnu dozvolu Savezne Republike Njemačke, države članice Europske unije i članice EGP-a, gdje živi, radi i uredno plaća porez, a njegova integracija u Njemačkoj u društvu i gospodarstvu je potvrđena kroz niz dokumentiranih činjenica. Tužitelj da tamo ima stalno prebivalište i zdravstveno je osiguran te uredno izvršava sve građanske i radne obveze pa u tom kontekstu da naložena mjera udaljenja, predstavlja ozbiljan oblik miješanja u ostvarivanje njegovih prava na slobodno kretanje i boravak i rad unutar Europske unije, koja su zajamčena čl. 45. Povelje Europske unije o temeljnim pravima te člancima 20. i 21. Ugovora o funkcioniranju Europske unije.
+
+3. Nastavno, tužitelj navodi da se tuženik nije očitovao niti je razmotrio činjenicu da bi izvršenjem mjere udaljenja došlo do direktnog i nepopravljivog prekida zakonitog boravka i radnog angažmana u Njemačkoj i time bi se zadiralo u stečena prava tužitelja. Ističe da u konkretnom slučaju nije provedena ni odgovarajuća procjena rizika od narušavanja prava koja proizlaze iz čl. 8. Europske konvencije za zaštitu ljudskih prava i temeljnih sloboda, prava na poštivanje privatnog i obiteljskog života, jer bi udaljenjem iz EGP-a, tužitelj bio doveden u situaciju prekida svakodnevnog života i prava koja su proizašla iz zakonitog boravka u Njemačkoj, uključujući pravo na rad, stanovanje i zdravstvenu skrb. Naposljetku, tužitelj je naveo da je državljanin Ukrajine koja se od 24. veljače 2022. nalazi u stanju kontinuiranog i široko rasprostranjenog oružanog sukoba, nakon što je Ruska Fedracija krenula u vojnu invaziju, a sukobi i dalje traju i uključuju sve veće civilne gubitke slijedom čega bi izvršenje osporavanog rješenja tuženika bilo protivno ne samo temeljnim ljudskim pravima, već i načelima međunarodne zaštite i zabrane prisilnog vraćanja, zajamčenim međunarodnim konvencijama i pravom EU, jer se tužitelj ne može vratiti u Ukrajinu bez stvarne i neposredne opasnosti za svoj život, zdravlje i osobnu sigurnost.
+
+4. Stoga je tužitelj na okolnosti iz tužbe predložio svoje saslušanje, dok je u tužbenom zahtjevu predložio da se poništi osporavano rješenje tuženika od 20. ožujka 2025., uz nadoknadu troška upravnog spora.
+
+5. Tužitelj je u tužbi podnio i prijedlog za određivanje odgodnog učinka tužbe, kao i prijedlog za izdavanje privremene mjere, sukladno čl. 42. Zakona o upravnim sporovima ("Narodne novine" br. 36/24; u nastavku teksta ZUS), a o kojim prijedlozima je odlučeno po primitku očitovanja tuženika o istima, izvanraspravnim rješenjem Suda od 22. svibnja 2025., na način da je u točki I. izreke odbijen prijedlog tužitelja za određivanje odgodnog učinka tužbe, a u točki II. izreke odbijen je prijedlog tužitelja za izdavanje privremene mjere, oba do pravomoćnog okončanja ovog upravnog spora, uz obrazloženje pobliže navedeno u tom rješenju. Protiv navedenog rješenja Suda tužitelj je 6. lipnja 2025. izjavio žalbu, koja je izvan raspravnim rješenjem Suda od 9. lipnja 2025. otpremljena tuženiku i zainteresiranoj osobi.
+
+6. Tuženik je u odgovoru na tužbu zaprimljenim kod ovog Suda 9. lipnja 2025., u bitnome naveo, da u cijelosti ostaje kod svih navoda iznesenih u obrazloženju osporavanog rješenja, jer tužitelj ne ispunjava zakonske pretpostavke iz čl. 59. st. 1. tč. 7. ZS-a, pa je tuženik odgovarajući na tužbene navode tužitelja predložio, da se tužbeni zahtjev tužitelja odbije kao neosnovan.
+
+7. U ovom upravnom sporu 3. srpnja 2025. održano je ročište za raspravu u prisutnosti zamjenice opunomoćenice tužitelja i službene osobe tuženika pa je strankama u skladu s odredbom čl. 6. ZUS-a dana mogućnost izjasniti se o svim zahtjevima i navodima te činjeničnim ii pravnim pitanjima odlučnim za rješavanje ovog upravnog spora. Na istom ročištu za raspravu stranke su u cijelosti ostale kod svih svojih navoda iznesenih u tijeku upravnog spora, nakon čega je odbijen dokazni prijedlog tužitelja za njegovim saslušanjem, kao i dokazni prijedlog tužitelja da se od nadležnih tijela Republike Njemačke pribavi podatak o zakonitom boravku tužitelja u Republici Njemačkoj, jer izvođenje istog nije bili nužno niti odlučno za rješavanje ovog upravnog spora kraj činjeničnog stanja utvrđenog u postupku koji je prethodio ovom upravnom sporu. Na istom ročištu za raspravu izveden je dokaz uvidom u dokumentaciju koja prileži spisu predmeta upravnog spora, kao i u onu koja prileži spisu predmeta upravnog postupka te je rasprava zaključena.
+
+8. Uvidom u dokumentaciju koja prileži spisu predmeta upravnog spora, kao i u onu koja prileži spisu predmeta upravnog postupka utvrđeno je, da je ovdje osporavano rješenje tuženika od 20. ožujka 2025. doneseno u izvršenju presude ovog suda posl. br. Us I-1058/24 od 11. listopada 2024., kojom je u tč. I. izreke bilo poništeno rješenje tuženika Ministarstva unutarnjih poslova, Policijske uprave primorsko- goranske, Policijske postaje Crikvenica, od 7. listopada 2024. i predmet je bio vraćen tuženiku na ponovni postupak, uz nadoknadu troška upravnog spora tužitelju, obzirom da činjenično stanje nije bilo potpuno utvrđeno, vezano za tvrdnju opunomoćenice tužitelja da tužitelj uživa zaštitu Republike Njemačke, o čemu je u spis dostavila knjižicu, slijedom čega je predmet vraćen tuženiku na ponovan postupak sukladno čl. 117. st. 1. ZUS-a, kako bi utvrdio navedenu odlučnu činjenicu.
+
+9. Uvidom u dokumentaciju koja prileži spisu upravnog spora i postupka utvrđeno je, da je poslodavac tužitelja (ovdje zainteresirana osoba) 4. svibnja 2024. podnio zahtjev za izdavanje tužitelju dozvole za boravak i rad u Republici Hrvatskoj, da je po izvršenoj provjeri u kaznenoj i prekršajnoj evidenciji Ministarstva pravosuđa i uprave utvrđeno, da je tužitelj evidentiran u kaznenoj evidenciji te da je pravomoćnom presudom Općinskog suda u Rijeci poslovni broj K-388/2022 od 3. svibnja 2022. osuđen na uvjetnu kaznu zatvora u trajanju od 6 mjeseci uz rok kušnje od dvije godine radi počinjenja kaznenog djela iz članka 325. stavka 1. KZ/11, javno poticanje na nasilje i mržnju. Nadalje, proizlazi, da je tužitelj presudom Općinskog suda u Crikvenici, Stalna služba u Senju, Prekršajni odjel poslovni broj Pp-285/2022 od 20. lipnja 2022. kažnjen novčanom kaznom u prekršajnom postupku radi počinjenja prekršaja iz članka 54. stavka 3. ZSZD-a, a nakon čega je tuženik donio ovdje osporavano rješenje pozivom na odredbu čl. 59. stavak 1. točke 7. ZS-a.
+
+10. Na temelju razmatranja svih činjeničnih i pravnih pitanja, Sud je utvrdio da tužbeni zahtjev tužitelja nije osnovan.
+
+11. Člankom 5. stavkom 3. ZS-a propisano je, da je državljanin treće zemlje dužan za vrijeme kretanja i boravka u Republici Hrvatskoj pridržavati se zakona i propisa te odluka državnih tijela Republike Hrvatske.
+
+12. Člankom 57. stavkom 1. točkom 7. ZS-a propisano je, da se privremeni boravak odobrava državljaninu treće zemlje koji namjerava boraviti ili boravi u [adresa] u svrhu rada, a stavkom 2. da se privremeni boravak u svrhu rada iz stavka 1. točke 7. toga članka izdaje kao dozvola za boravak i rad.
+
+13. Člankom 59. stavkom 1. ZS-a propisano je, da će se državljaninu treće zemlje odobrit privremeni boravak ako 1. dokaže svrhu privremenog boravka, 2. ima valjanu stranu putnu ispravu, 3. ima sredstva za uzdržavanje, 4. ima zdravstveno osiguranje, 5. uz zahtjev za odobrenje prvog privremenog boravka priloži dokaz da nije pravomoćno osuđen za kaznena djela iz matične države ili države u kojoj je boravio duže od godine dana neposredno prije dolaska u Republiku Hrvatsku, osim ako je upućeni radnik odnosno student, istraživač ili osoba premještena unutar društva koja se koristi mobilnošću iz druge države članice EGP-a, 6. nema zabranu ulaska u Republiku Hrvatsku i boravka u Republici Hrvatskoj ili izdano upozorenje u SIS-u u svrhu zabrane ulaska, 7. ne predstavlja opasnost za javni poredak, nacionalnu sigurnost ili javno zdravlje.
+
+14. Člankom 90. stavkom 1. ZS-a propisano je, da zahtjev za izdavanje dozvole za boravak i rad može podnijeti državljanin treće zemlje sukladno članku 58. toga Zakona ili poslodavac u policijskoj upravi odnosno policijskoj postaji prema mjestu namjeravanog boravka ili rada državljanina treće zemlje ili sjedištu poslodavca.
+
+15. Među strankama ovoga spora sporno je, zadovoljava li tužitelj uvjete za odobrenje za boravak i rad u Republici Hrvatskoj iz članka 59. stavka 1. točke 7. ZS- a, odnosno predstavlja li opasnost za javni poredak, nacionalnu sigurnost ili javno zdravlje, kao i zakonitost točke 2. izreke osporavanog rješenja.
+
+16. Iz prethodno citiranih zakonskih odredbi i odlučnih činjenica utvrđenih u ovome sporu proizlazi da je tuženik ispravno postupio odbivši zahtjev poslodavca tužitelja za izdavanjem dozvole za boravak i rad tužitelja.
+
+17. Poslodavac tužitelja podnio je zahtjev za izdavanjem dozvole za boravak i rad tužitelja, a koja dozvola se izdaje za privremeni boravak u svrhu rada sukladno članku 57. stavku 1. točki 7 i st. 2. ZS-a. Za ishođenje privremenog boravka stranac mora kumulativno ispuniti uvjete propisane člankom 59. stavkom 1. ZS-a, između ostalog, ne smije predstavljati opasnost za javni poredak, nacionalnu sigurnost ili javno zdravlje (st. 7.), a koji uvjet tužitelj ne ispunjava. Naime, tužitelj je pravomoćno kazneno osuđivan presudom Općinskog suda u Rijeci poslovni broj K-388/2022 od 3. svibnja 2022. i prekršajno kažnjavan presudom Općinskog suda u Crikvenici, Stalne službe u Senju, Prekršajni odjel poslovni broj Pp-285/2022 od 20. lipnja 2022., radi čega predstavlja opasnost za javni poredak Republike Hrvatske. Nadalje, kaznena osuđivanost i prekršajna kažnjavanost tužitelja ukazuju na izravno kršenje članka 5. st. 3. ZS-a, sukladno kojem je državljanin treće zemlje dužan za vrijeme kretanja i boravka u Republici Hrvatskoj pridržavati se svih zakona i propisa. S obzirom da je iz prethodno navedenog razvidno, da tužitelj predstavlja opasnost za javni poredak Republike Hrvatske, nije ispunjen uvjet iz članka 59. stavka 1. točke 7. ZS-a te je stoga pravilno i zakonito tuženik postupio odbivši zahtjev za izdavanje odobrenja za boravak i rad tužitelju.
+
+18. S tim u svezi, ukazuje se tužitelju da je uvidom u boravišnu iskaznicu ishodovanu u Saveznoj Republici Njemačkoj, razvidno, da je ista bila važeća do 4. ožujka 2024. odnosno nevažeća u trenutku podnošenja zahtjeva za izdavanje dozvole za boravak i rad u Republici Hrvatskoj. Time je tuženik kao javnopravno tijelo u cijelosti postupilo po pravnom shvaćanju i uputi iz gore citirane presude ovog suda poslovnog broja Us I-1058/2024 od 11. listopada 2024., odnosno glede propisane obveze utvrđivanja činjenica i materijalne istine potrebnih za rješavanje ove upravne stvari. Također, valja napomenuti tužitelju da je predmet ovog upravnog spora ocjena zakonitosti rješenja tuženika 20. ožujka 2025. koje je doneseno na temelju činjenica koje je tuženik utvrdio u postupku koji je prethodio ovom upravnom sporu, dakle u postupku prije donošenja ovdje osporavanog rješenja pa za ishod ovog upravnog spora nije relevantno jesu li se činjenice nakon donošenja osporavanog rješenja promijenile, odnosno ima li tužitelj sada zakoniti boravak u Republici Njemačkoj, jer ga nije imao u trenutku donošenja osporavanog rješenja. Podredno, valja odgovoriti tužitelju da je na tužitelju teret dokaza da dokaže da je prije donošenja osporavanog rješenja imao odobren zakoniti boravak u Republici Njemačkoj dostavljanjem isprave o tome, a koju činjenicu nije dokazao.
+
+19. Nastavno, ukazuje se tužitelju, da je prije donošenja rješenja kojim se odbija zahtjev poslodavca tužitelja za izdavanje dozvole za boravak i rad, tužitelju se pružila mogućnost da se izjasni o svim činjenicama i okolnostima bitnim za rješavanje ove upravne stvari, sukladno čl. 30. Zakona o općem upravnom postupku ("Narodne novine" 47/09, 110/21; u nastavku teksta ZUP), te su mu putem opunomoćenice poslana dva poziva radi saslušanja, od čega se opunomoćenica ispričala zbog spriječenosti za jedan poziv, a na drugi se nije odazvala niti opravdala nedolazak.
+
+20. Na navode tužitelja iz tužbe kojima ističe da bi prisilno udaljavanje tužitelja s prostora EGP-a bilo protivno temeljnim ljudskim pravima, valja odgovoriti tužitelju da su takvi navodi u potpunosti neosnovani, jer vraćanje u Ukrajinu bez stvarne opasnosti za život i osobnu sigurnosti nije sporno, ali isto nije niti određeno i izrečeno u osporavanom rješenju.
+
+21. Naime, tuženik u osporavanom rješenju nigdje ne navodi da se isti mora nužno vratiti u matičnu zemlju, već da mora napustiti područje EGP-a u roku navedenom u točki 2. izreke rješenja, a sukladno tome ne postoji niti rizik za njegov život ili sigurnost, jer tužitelj ima mogućnost povratka u bilo koju treću zemlju u koju mu je dopušten ulazak, uključujući i zemlje koje nisu u ratnom stanju.
+
+22. Sukladno odredbama ZS-a, a imajući u vidu sve navedeno, odlučeno je o dragovoljnom napuštanju EGP-a u roku od 7 dana računajući od dana izvršnosti rješenja o odbijanju zahtjeva za izdavanje dozvole za boravak i rad tužitelju, kao primjerenim rokom za napuštanje EGP-a, a sve imajući u vidu da je tuženik, uvidom u Nacionalni informacijski sustav za upravljanje državnom granicom, utvrdio, da tužitelj ima evidentiran zadnji izlaz 30. ožujka 2022., te zadnji ulazak u RH 29. prosinca 2022., a tuženik je tužitelju uručio osporavano rješenje 26. ožujka 2025. te sukladno prethodno navedenom, tužitelj je u nezakonitom boravku, sukladno čl. 183. st. 1. tč. 2. ZS-a, te time ne poštuje institucije i pravni poredak Republike Hrvatske.
+
+23. Ishod ovog spora nije zapreka da tužitelj, u budućem razdoblju, uredi svoj status stranca u Republici Hrvatskoj kada bude ispunjavao točno propisane pretpostavke.
+
+24. Naposljetku, napominje se činjenica da je ovdje zainteresirana osoba "Oris catering" d.o.o. dostavio podnesak tuženiku 25. veljače 2025. u kojem je zatražio obustavu postupka vezano za podneseni zahtjev za izdavanje dozvole za boravak i rad tužitelju pa se i iz tog razloga osporavano rješenje tuženika ocjenjuje zakonitim.
+
+25. Stoga je, na temelju čl. 116. st. 1. ZUS-a, valjalo odlučiti kao u izreci ove presude.
+
+U Rijeci 10. srpnja 2025.
+
+Sutkinja
+
+Marija Renner Jakovljević
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog Suda, u roku od 15 dana od dana dostave presude. Žalba odgađa izvršenje pobijane presude.
+
+Dostaviti:
+
+- opunomoćenici tužitelja Mateji Bojanić Kožul, odvjetnici u Rijeci, Pomerio 9/I
+
+-tuženiku Ministarstvu unutarnjih poslova, Policijskoj upravi Primorsko-goranskoj,
+
+Policijskoj postaji Crikvenica, Crikvenica, Kralja Tomislava 85a
