@@ -1,0 +1,49 @@
+Republika Hrvatska
+
+Županijski sud u Karlovcu
+
+Karlovac
+
+Kž-336/2025-10
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Karlovcu u vijeću sastavljenom od sudaca Dubravke Rudelić, predsjednice vijeća, te Elme Kaleb Mamić i Jasmine Štrucelj, članova vijeća, uz sudjelovanje Gordane Mikšić, zapisničarke, u kaznenom predmetu protiv okrivljenika ŠIŠ, zbog kaznenog djela iz članka 314. stavka 2. u vezi stavka 1. Kaznenog zakona („Narodne novine“ br. 125/11., 144/12., 56/15., 61/15., 101/17., 118/18., 126/19., 84/21., 114/22., 114/23., 36/24. -dalje: KZ/11.), odlučujući o žalbi okrivljenika, podnesenoj protiv presude Općinskog suda u Splitu od 26. ožujka 2025., broj K-44/2025, u sjednici vijeća održanoj 10. srpnja 2025., u odsutnosti u javnom dijelu Županijskog državnog odvjetnika u Karlovcu, a u prisutnosti okrivljenika i branitelja okrivljenika Franje Ćuka, odvjetnika u Splitu u zamjeni za branitelja Hrvoja Bralića, odvjetnika u Splitu
+
+p r e s u d i o je
+
+Odbija se žalba okrivljenika kao neosnovana i potvrđuje prvostupanjska presuda.
+
+Obrazloženje
+
+1. Prvostupanjskom presudom Općinskog suda u Splitu, broj K-44/2025 od 26. ožujka 2025., okrivljeni ŠIŠ proglašen je krivim zbog kaznenog djela protiv javnog reda – prisila prema službenoj osobi iz članka 314. stavka 2. u vezi stavka 1. KZ/11. te je osuđen na kaznu zatvora u trajanju od jedne godine i dva mjeseca time da mu je na temelju članka 57. KZ/11. izrečena djelomična uvjetna osuda na način da će se dio kazne na koju je osuđen u trajanju od osam mjeseci izvršiti, dok se preostali dio kazne u trajanju od šest mjeseci neće izvršiti ukoliko okrivljenik u roku provjeravanja od dvije godine ne počini neko novo kazneno djelo. Na temelju odredbe čl. 54. KZ/11. okrivljeniku ŠIŠ se u izrečenu kaznu zatvora uračunava vrijeme od kada mu je oduzeta sloboda od 19. studenoga 2024. pa nadalje. Na temelju članka 153. stavak 1. i 158. stavak 2. ZKP/08. oštećenik ŠI, OIB: [osobni identifikacijski broj], upućen je u parnicu radi ostvarivanja imovinskopravnog zahtjeva. Okrivljenik je na temelju članka 148. stavka 1. u svezi s člankom 145. stavkom 2. točkama 1. i 6. ZKP/08. dužan naknaditi troškove kaznenog postupka u ukupnom iznosu od 1.200,01 eura u roku od 15 dana od pravomoćnosti presude.
+
+2. Protiv te presude žalbu je pravovremeno podnio okrivljenik po branitelju Hrvoju Braliću, odvjetniku u Splitu, zbog bitne povrede odredaba kaznenog postupka, povrede kaznenog zakona, pogrešno utvrđenog činjeničnog stanja i odluke o kazni, s prijedlogom da se pobijana presuda ukine i vrati na ponovni postupak i odluku.
+
+3. Na temelju članka 474. stavak 1. Zakona o kaznenom postupku („Narodne novine“ broj 152/08., 76/09., 80/11., 91/12. – Odluka Ustavnog suda, 143/12., 56/13. i 145/13., 152/14., 70/17., 126/19., 130/20., 80/22., 36/24. i 72/25. – dalje: ZKP/08.) spis je dostavljen Županijskom državnom odvjetništvu.
+
+4. Postupajući po zahtjevu branitelja okrivljenika, na temelju članka 475. stavak 1. ZKP/08., o sjednici su izvješteni okrivljenik i branitelj jer su to zahtijevali. Sjednica je na temelju članka 475. stavka 3. ZKP/08. održana u odsutnosti uredno pozvanog Županijskog državnog odvjetnika, a u prisutnosti okrivljenika i branitelja okrivljenika Franje Ćuka, odvjetnika u Splitu u zamjeni za branitelja Hrvoja Bralića, odvjetnika u Splitu.
+
+5. Žalba okrivljenika je neosnovana.
+
+6. Žalitelj ističe da je pobijana presuda nepravilna i nezakonita, da pod točkom 19. obrazloženja uopćeno samo navodi stupanj krivnje okrivljenika bez da se očitovao da je okrivljeni kritičnog dana postupao u tzv. putativnoj nužnoj obrani, za što žalitelj iznosi vlastite zaključke u cilju prikazivanja postupanja okrivljenika po članku 31. KZ/11. čime bi bila isključena protupravnost. Međutim, suprotno žalbenim navodima pobijana presuda nema 19 točaka obrazloženja već 17.1., a stupanj krivnje okrivljenika prvostupanjski sud obrazlaže pod točkom 12. pobijane presude pri čemu navodi da je okrivljeni kazneno djelo počinio s neizravnom namjerom, da je bio svjestan obilježja kaznenog djela na koje je pristao, da je bio ubrojiv i raspravno sposoban što je potvrdio i vještak na što se osvrće pod točkom 9. pobijane presude da se nije radilo o nikakvoj nužnoj obrani pa time ni prekoračenju granica nužne obrane za što je dao jasne i dostatne razloge koje u cijelosti prihvaća ovo vijeće. U konkretnom slučaju analizom provedenih dokaza pravilno je prvostupanjski sud izveo zaključak o svjesnom postupanju okrivljenika. Također iz nalaza vještaka proizlazi da okrivljeni nije bio u stanju straha jakog intenziteta kako to žalitelj pokušava prikazati jer za to nije bilo ni unutarnjih razloga ni racionalnog vanjskog razloga, stoga nema afektivne pogođenosti ni počinjenja kaznenog djela o stanju prepasti ili izazivanja straha iz drugog razloga. Sama činjenica da je došlo do naglog buđenja iz sna mogla je prouzročiti kratkotrajnu dezorijentiranost ali nije bila presudna niti utjecala na ubrojivost okrivljenika.
+
+7. Daljnji žalbeni navodi da je prvostupanjski sud propustio utvrditi i obrazložiti na temelju čega je okrivljenik mogao znati da se radi o postupanju policijskih službenika su neosnovani s obzirom da je to nedvojbeno proizašlo iz iskaza policijskih službenika ŠI i PI, čije iskaze je prvostupanjski sud pravilno ocijenio. Naime, okrivljeniku je policijski službenik u civilu, ŠI obratio se i na hrvatskom i na engleskom jeziku pri čemu mu je pokazao i policijsku značku dok je okrivljeni sjedio na zidu s kapuljačom na glavi i privukao mu pozornost kao sumnjiva osoba kojoj je i prišao u cilju uvida njegove osobne isprave radi utvrđivanja identiteta, a što predstavlja obavljanje službene radnje u okviru policijskih ovlasti dok je u neposrednoj blizini bio policijski službenik PI koji je bio u službenoj policijskoj uniformi. Dakle, iz navedenog je pravilno utvrđeno od strane prvostupanjskog suda i bez proturječja obrazloženo da je okrivljeni bio svjestan da se radi o policijskom službeniku, a ne o huliganima, na koji način pokušava umanjiti vlastitu odgovornost što je pravilno prvostupanjski sud otklonio.
+
+8. Nadalje, neosnovani su žalbeni navodi da je zbog nepribavljanja video snimke nadzornih kamera mjesta događaja počinjena bitna povreda odredaba kaznenog postupka iz članka 468. stavka 2. i 3. ZKP/08. jer da je time grubo povrijeđeno pravo na pravično suđenje i povrijeđeno pravo na obranu. Naime, konkretan dokazni prijedlog obrana je predložila na raspravi 12. veljače 2025. (list 203 spisa) te ponovno 12. ožujka 2025. (list 269 spisa) no od dokaznog prijedloga obrana je odustala 21. ožujka 2025. (na listu 280 spisa) pa se onda ne može ni pozivati na povredu prava obrane ni da bi time bilo povrijeđeno pravo okrivljenika na pravično suđenje. Neovisno o prijedlogu stranaka za izvođenje dokaza sud je vezan obvezom svestranog raspravljanja stvari i po mišljenju ovog vijeća taj dokaz nije prikladan budući iz iskaza policijskih službenika proizlazi da mjesto događaja nije pokriveno video nadzorom.
+
+9. Žalbeni navodi da je okrivljeni neosuđivana osoba mlađe životne dobi pa da mu je stoga trebalo primijeniti blažu kaznu su neosnovani budući je prvostupanjski sud za odluku o kazni pravilno utvrdio sve okolnosti. Uzeo je u obzir korektno držanje okrivljenika pred sudom, njegovu nekažnjavanost dok mu otegotnih okolnosti nije našao. Kako je svrha kažnjavanja izraziti društvenu osudu zbog počinjenog kaznenog djela, jačati povjerenje građana u pravni poredak utemeljen na vladavini prava, utjecati na okrivljenika i sve druge da ne čine kaznena djela kroz jačanje svijesti o pogibeljnosti činjenja kaznenih djela i o pravednosti kažnjavanja kao i omogućiti počinitelju ponovno uključivanje u društvo, izrečena kazna zatvora u trajanju od jedne godine i dva mjeseca te na temelju članka 57. KZ/11. djelomična uvjetna osuda na način da će se izvršiti osam mjeseci kazne zatvora dok se šest mjeseci neće izvršiti ako okrivljeni u roku provjeravanja dvije godine ne počini novo kazneno djelo je kazna koja će ostvariti svrhu kažnjavanja koja obuhvaća četiri cilja, retribuciju, generalnu prevenciju u pozitivnom i negativnom obliku odnosno stvorit će povjerenje u djelovanje represivnog aparata, a imat će i odvraćajući učinak da nitko ne čini kaznena djela. Ujedno ostvarit će i specijalnu prevenciju u odnosu na okrivljenika da više ne čini kaznena djela te na njegovu resocijalizaciju.
+
+10. Također su neosnovani žalbeni navodi da je okrivljenika trebalo osloboditi troškova kaznenog postupka. Naime, neovisno o tome što je okrivljeni nezaposlen, strani je državljanin koji očito ima sredstava za putovanja budući je iz [adresa] došao u Republiku Hrvatsku, u [adresa], gdje je i počinio predmetno kazneno djelo pa je pravilno prvostupanjski sud ga obvezao na plaćanje troškova kaznenog postupka koji se odnosi na troškove sudskomedicinskog vještačenja te paušalni trošak koji je primjeren duljini trajanja postupka, broju održanih ročišta i broju poduzetih radnji suda koji iznos je utvrđen u okviru iznosa određenih Rješenjem o određivanju paušalnog iznosa za troškove kaznenog postupka ("Narodne novine" broj 145/11).
+
+11. Posebno se napominje prvostupanjskom sudu postupati sukladno odredbama Sudskog poslovnika (cjelovite brojeve, podbrojeve na pismenima i odlukama) te na potrebu potpunog i ispravnog citiranja zakona na način da je potrebno u presudi navesti puni naziv zakona koji se primjenjuje i Narodne novine u kojima je objavljen, te uobičajenu skraćenicu zakona koja se onda koristi kroz daljnji dio teksta odluke (dopis Vrhovnog suda Republike Hrvatske od 3. veljače 2016., broj Su-IV k-21/16-10).
+
+12. Kako žalba okrivljenika nije osnovana, a pri ispitivanju pobijane presude po službenoj dužnosti nisu utvrđene povrede iz članka 476. stavka 1. ZKP/08., na temelju članka 482. ZKP/08. je presuđeno kao u izreci.
+
+U Karlovcu 10. srpnja 2025.
+
+Predsjednica vijeća
+
+Dubravka Rudelić
