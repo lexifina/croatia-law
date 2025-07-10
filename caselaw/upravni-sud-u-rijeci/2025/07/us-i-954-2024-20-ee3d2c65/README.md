@@ -1,0 +1,11 @@
+# Us I-954/2024-20, Upravni sud u Rijeci, 10.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ee3d2c65-5689-4814-9fb0-b417ce741482
+- Court: Upravni sud u Rijeci
+- Decision date: 2025-07-10
+- Publication date on source: 2025-08-07
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
