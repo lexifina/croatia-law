@@ -1,0 +1,67 @@
+REPUBLIKA HRVATSKA
+
+ŽUPANIJSKI SUD U SLAVONSKOM BRODU
+
+STALNA SLUŽBA U POŽEGI
+
+Sv. Florijana 2, Požega
+
+Poslovni broj: Gž-440/2025-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Slavonskom Brodu, Stalna služba u Požegi, po sutkinji toga suda Branki Ribičić, kao sucu pojedincu, u pravnoj stvari tužitelja UN, OIB: [osobni identifikacijski broj], Pfarrstr. 24, Ernsgaden, Njemačka, zastupanog po punomoćniku Dariju Čaji, odvjetniku iz Kaštel Kambelovca, protiv tuženika CN, OIB: [osobni identifikacijski broj], [adresa], zastupanog po punomoćniku Anti Rajčiću, odvjetniku u Splitu, radi naknade štete, rješavajući žalbu tuženika protiv presude Općinskog suda u Splitu broj Pn-101/2018-76 od 10. ožujka 2025., dana 11. srpnja 2025.,
+
+p r e s u d i o j e
+
+I. Žalba tuženika odbija se kao neosnovana, te se potvrđuje presuda Općinskog suda u Splitu broj Pn-101/2018-76 od 10. ožujka 2025.
+
+II. Tužitelj se odbija sa zahtjevom za naknadu troška odgovora na žalbu, kao neosnovanim.
+
+Obrazloženje
+
+1. Presudom suda prvog stupnja suđeno je:
+
+I Nalaže se tuženiku CN, OIB: [osobni identifikacijski broj], [adresa], da u roku od 15 dana isplati tužitelju UN, OIB: [osobni identifikacijski broj], Pfarrstr. 24, Ernsgaden, Njemačka, iznos od 1.121,51 EUR (slovima: tisuću stotinu dvadeset jedan euro pedeset jedan cent) sa zateznom kamatom koja na navedeni iznos teče od 15.veljače 2018. pa do isplate, po stopi koja se do 31.prosinca 2022. određuje za svako polugodište uvećanjem prosječne kamatne stope na stanja kredita odobrenih za razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena, od 1. siječnja 2023. do 29. prosinca 2023. po stopi koja se određuje za svako polugodište uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotna poena, a od 30. prosinca 2023. do dana isplate po stopi koja se određuje za svako polugodište uvećanjem referentne stope (koja referentna stopa je kamatna stopa koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granična kamatna stopa proizašla iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije refinanciranja Europske središnje banke) za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine.
+
+II Nalaže se tuženiku u roku od 15 naknaditi tužitelju parnični trošak u iznosu od 3.493,94 EUR (slovima: tri tisuće četiri stotine devedeset tri eura devedeset četiri centa), sa zateznom kamatom koja teče od 10.ožujka 2025. pa do isplate, po stopi koja se određuje za svako polugodište uvećanjem referentne stope (koja referentna stopa je kamatna stopa koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granična kamatna stopa proizašla iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije refinanciranja Europske središnje banke) za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine.
+
+2. Pravodobno izjavljenom žalbom prvostupanjsku presudu pobija tuženik zbog svih žalbenih razloga sa prijedlogom da se žalba usvoji i preinači pobijana presuda na način da se odbije tužbeni zahtjev u cijelosti, uz obvezu tužitelja na naknadu parničnog troška, podredno da se pobijana presuda ukine i predmet vrati prvostupanjskom sudu na ponovno raspravljanje i odluku.
+
+2.1. U sadržaju žalbe tuženi u bitnome ponavlja činjenične navode iz tužbe i odgovora na tužbu, ističe da se tužitelj javio na hitni kirurški prijem KBC Split 18. veljače 2015. u 16,40 sati, a da se sporni događaj zbio 17. veljače 2015. godine u 02,00 sati, da je u tom razdoblju tužitelj mogao ozljede koje navodi u tužbi zadobiti na nekom drugom mjestu i u sukobu sa nekom drugom osobom, da je tužitelj samo u 2014. godini bio četiri puta pravomoćno osuđen zbog prekršaja propisanih Zakonom o prekršajima protiv javnog reda i mira, dakle zbog istih prekršaja za koji je zajedno sa tuženikom proglašen krivim u prekršajnom postupku vođenim kod Prekršajnog suda u Splitu, Stalne službe u Trogiru broj Pp J-585/15, da sve to ukazuje na opravdanost prigovora da tužitelj dana 17. veljače 2015. nije zadobio ozljede zbog kojih traži naknadu štete, da i iz iskaza svjedoka GN proizlazi da nije primijetio da su tužitelj i tuženi bili krvavi od posljedice tuče. Ističe da su pravomoćnom presudom Prekršajnog suda u Splitu, Stalna služba u Trogiru br. Pp J- 585/15 od 20. travnja 2016., tužitelj i tuženik proglašeni krivima, što su na javnom mjestu tučom remetili javni red i mir, da je u činjeničnom opisa prekršaja navedeno da se radi o događaju koji se je zbio na ulazu u stambenu zgradu u [adresa] na adresi [adresa], te da je tužiteljevim bijegom prema svome stanu prestao incident na javnom mjestu, tako da ono što se događalo unutar zgrade nije bilo predmet navedenog prekršajnog postupka, pa da se navedena presuda može koristiti u dokazne svrhe samo na okolnost događanja ispred zgrade, a ne i na događanja unutar zgrade. Zaključno da iz dokaza provedenih u postupku nije sa sigurnošću utvrđeno da je tužitelj ozljede zadobio u događaju koji se je zbio dana 17. veljače 2015. godine u 02,00 sati, niti je sa sigurnošću utvrđena uzročno-posljedična veza između navedenih ozljeda i radnji tuženika kritične prigode.
+
+3. U odgovoru na žalbu tužitelj osporava navode žalbe i predlaže žalbu kao neosnovanu odbiti. Traži trošak odgovora na žalbu.
+
+4. Žalba nije osnovana.
+
+5. Ovaj drugostupanjski sud je ispitao pobijanu presudu u granicama razloga navedenih u žalbi, te pazeći po službenoj dužnosti na žalbene razloge iz članka 365. stavak 2. Zakona o parničnom postupku (Narodne novine br. 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07-Odluka USRH, 84/08, 96/08-Odluka USRH, 123/08, 57/11, 25/13, 28/13, 89/14, 70/19, 80/22, 114/22, 155/23 dalje: ZPP), nije našao da bi bila počinjena neka od bitnih povreda postupka na koje se pazi po službenoj dužnosti.
+
+6. Navodima žalbe nije dovedeno u sumnju po prvostupanjskom sudu utvrđeno činjenično stanje, jer svoju odluku prvostupanjski sud nije temeljio samo uvidom spis Prekršajnog suda u Splitu, Stalne službe u Trogiru posl. broj 18 Pp J-585/15 u kojemu su tužitelj i tuženik pravomoćnom presudom proglašeni krivim što su na javnom mjestu 17. veljače 2015 oko 02,00 h u [adresa] na ulazu u zgradu na adresi [adresa] narušavali javni red i mir, nego i provedbom drugih dokaza i to uvidim u medicinsku dokumentaciju tužitelja, u presliku knjige protokola HKP KBC-a Split, saslušanjem svjedoka JN i GN, te tužitelja, kao i na nalazu medicinskog vještaka.
+
+7. Iz iskaza svjedoka GN u bitnome proizlazi da je bio u jednom kafiću u [adresa] sa JN i tuženikom, njezinim tadašnjim dečkom, da je tuženik nazvao tužitelja, bivšeg dečka JN, da su se oni preko mobitela svađali, da su nakon toga njih troje otišli do zgrade gdje živi tužitelj, da je tuženik pozvao tužitelja da siđe, što da je tužitelj u početku odbijao, međutim kada je tuženik počeo lupati u vrata i prijetiti tužitelj je sišao dolje i oni su se potukli šakama, da nije vidio tko je prvi započeo niti da je netko bio krvav, da se tužitelj htio vratiti u svoj stan, da je tuženik otišao za njim, da svjedok ne zna što se u stanu događalo, jer on i JN nisu ulazili u stan tužitelja.
+
+7.1. Iz iskaza tužitelja u bitnome proizlazi da ga je jedne večeri na mobitel zvao tuženik prijetio mu i govorio da će ga ubiti, da su došli do njegovog stana, da je tuženik lupao šakama i nogama po glavnim ulaznim vratima zgrade, da se tužitelj uplašio da će mu zbog tog gazda otkazati stan pa se spustio i otvorio glavna vrata, da je tada tuženik nasrnuo na njega udarajući ga šakama po licu i glavi, obujmio ga je oko vrata, da se on uspio okrenuti i početi trčati prema stanu, da su za njim su potrčali tuženik, JN i GN, da dolaskom do svog stana nije uspio zatvoriti vrata stana, te je tuženik nasrnuo unutar stana na tužitelja i počeo ga ponovno udarati šakama po licu nosu i vratu, da se JN samo smijuljila, dok je GN pokušao smiriti situaciju, da ih je nekako uspio izgurati iz stana, da je drugi dan ustao sav natečen, te je otišao prvo prijateljici i nakon toga na hitni prijem.
+
+7.2. Iz iskaza svjedokinje JN proizlazi da se u određenom periodu zabavljala tužiteljem i tuženikom, ali se sa njima ne viđa dugi niz godina, da se ne sjeća što se dogodilo 17.veljače 2015., osim da su u kafiću u Okrugu zajedno sjedili ona, tuženik i GN, da je tužitelj bio dosta nasilan prema njoj dok su bili u vezi i da je inače prijeke naravi.
+
+8. Osnovano je prvostupanjski sud smatrao da je tuženik isključivo odgovoran za nastanak štetnog događaja, pa samim time i štetu koja je tužitelju nastala, obzirom da je tuženik kritične zgode došao pred zgradu u kojoj stanuje tužitelj, da je galamio i lupao u vrata, te kada je tužitelj izišao ispred zgrade, zadao mu više udaraca, da se tužitelj povlačio natrag u stan, da je tuženik krenuo za njim te mu i u stanu zadao više udaraca u glavu i vrat.
+
+9. Prema odredbi članka 1045. stavak 1. Zakona o obveznim odnosima („Narodne novine“, broj: 35/05, 41/08, 125/11, 78/15, 29/18, 126/21, 114/22, 156/22, 155/23, nadalje: ZOO), tko drugome prouzroči štetu dužan ju je naknaditi, ako ne dokaže da je šteta nastala bez njegove krivnje.
+
+10. Iz nalaza i mišljenja medicinskog vještaka, koji je u svom nalazu nedvojbeno otklonio sve prigovore tuženika glede vjerodostojnosti medicinske dokumentacije, proizlazi da je tužitelj 17. veljače 2015. zadobio ozljede označene kao udarci ili kontuzije, da se javio na hitni kirurški prijem sutradan 18. srpnja 2015., kada je zabilježeno da su ozljede nanesene dan prije od strane poznate mu osobe, te su nabrojene dijagnoze: udarac u glavu u području sljepoočne regije lijevo, sumnje na prijelom nosne kosti, udarac u područje lica i istegnuće vratnih mišića, zatim je navedeno da je tužitelj događaj rekonstruirao u cijelosti, negirao mučninu, da nije imao vrtoglavicu niti je povraćao, da su vratni mišići bili bolni i napeti pri palpaciji, a pokretljivost otežana i ograničena, da se u tom prvom nalazu bilježi i kako je imao krvne podljeve lijevo sljepoočno, zatim oko očiju i u području nosa. Tužitelju su napravljene rendgenske snimke lubanjskih kostiju uključivo i zatiljne kosti, kostiju nosa, kostiju lica i vratne kralježnice u dva smjera, postavljen je imobilizacijski okovratnik, preporučeno mu je mirovanje, te da uzima tablete protiv bolova i za ublažavanje mišićne napetosti. Istog dana da je tužitelj upućen na pregled kod specijaliste ORL, koji je zabilježio kako je piramida nosa čvrsta, te da nema kliničkih znakova prijeloma nosnih kostiju. Medicinski vještak je ocijenio da je tužitelj zbog svih udaraca i istegnuća vratnih struktura mogao trpjeti bol u jakom stupnju jedan dan, u srednjem stupnju pet dana, i u blagom stupnju tri tjedna, da je tužitelj u punom obimu reduciranih životnih aktivnosti bio tjedan dana, a zatim još dva tjedna u polovičnom obimu (50%) te da nema trajnih posljedica niti naruženosti. Dok je nosio okovratnik u trajanju 8-10 dana, bila mu je potrebna pomoć i njega od jednog sata dnevno za osobne potrebe i u vidu pripomoći pri održavanju osobne higijene, da je tužitelj doživio primarni strah jačeg intenziteta u trajanju od 3-5 minuta , da se zatim primarni strah prolongirao u srednjem stupnju još otprilike 20-25 minuta, a potom je slijedio sekundarni strah u srednjem stupnju, koji je trajao otprilike 2 dana, a iza sekundarni strah u blažem stupnju koji je potrajao još dva tjedna. U svom nalazu medicinski vještak se posebno očitovao na po tuženiku sporni nalaz o prijemu na hitni kirurški prijem i datum tog nalaza koji je priložen uz tužbu, u kojemu je označen datum 18. srpnja 2014. u 19,34 sati, dok se štetni događaj dogodio 17. veljače 2015. te je naveo da je radiološki nalaz kada su obavljena višestruka snimanja od 18. veljače 2015., a i nalaz specijaliste ORL također je od 18. veljače 2015. te da se u istima suglasno navode dijagnoze kakve su i u prvom specijalističkom nalazu gdje je zapisan sporni datum 18. srpnja 2014, te da je i protokolu Hitnog kirurškog prijema zabilježen pod rednim brojem 4088 datum 18. veljače 2015., pa smatra da je na prvom nalazu očito omaškom ispisan krivi datum.
+
+11. Stoga je prvostupanjski sud pravilnom primjenom materijalnog prava, temeljem odredbe članka 1095 stavak 1. ZOO-a i članka 1100. stavak 2. ZOO-a tužitelju dosudio pravičnu novčanu naknadu za povredu prava osobnosti zbog trpljenja fizičkih boli i straha, te za tuđu njegu i pomoć, a žalbenim navodima tuženik visinu dosuđenog iznosa i ne osporava.
+
+12. Tužitelju koji je uspio u sporu osnovano su temeljem članka 154. stavak 1. ZPP-a dosuđeni i parnični troškovi koji se žalbom posebno ne osporavaju.
+
+13. Ovaj sud nije dosudio tužitelju troškove sastava odgovora na žalbu, jer je ocijenio da isti nije bio potreban u ovom postupku povodom izjavljene žalbe, a temeljem članka 166. st. 1. u svezi sa člankom 155. ZPP-a.
+
+14. Radi svega iznesenog odlučeno je kao u izreci.
+
+U Požegi, 11. srpnja 2025.
+
+Sutkinja
+
+Branka Ribičić
