@@ -1,0 +1,63 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U ZAGREBU
+
+Avenija Dubrovnik 6, Zagreb
+
+Poslovni broj: Us I-2576/2025-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Zagrebu, po sutkinji Željki Babarović, uz sudjelovanje Valentine Lukinec Galović, zapisničarke, u postupku radi sudske kontrole zakonitosti ograničenja kretanja stranca smještajem u Prihvatni centar za strance, stranca PT, državljanina Albanije, rođenog **.**.1989., dana 11. srpnja 2025. godine,
+
+p r e s u d i o j e
+
+Potvrđuje se rješenje Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave zagrebačke, Policijske postaje Dugo Selo, Klasa: UP/I-216-01/25- 03/7, Urbroj: 511-19-38-25-45 od 10. srpnja 2025. godine.
+
+Obrazloženje
+
+1. Ovaj sud je dana 11. srpnja 2025. godine zaprimio od Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave zagrebačke, Policijske postaje Dugo Selo rješenje Klasa: UP/I-216-01/25-03/7, Urbroj: 511-19-38-25-45 od 10. srpnja 2025. godine radi sudske kontrole zakonitosti ograničenja kretanja temeljem čl. 135. st. 4. Zakona o strancima (Narodne novine broj 130/11, 74/1., 69/17, 46/18, 66/19 i 53/20; dalje: ZoS).
+
+2. Citiranim rješenjem strancu PT, državljaninu Albanije, određen je smještaj u Prihvatnom centru za strance na najkraće vrijeme mogući rok, a najduže do 1 (jednog) mjeseca.
+
+3. Čl. 131. st. 1. ZoS propisano je da se u svrhu ograničenja slobode kretanja, radi osiguranja prisilnog udaljenja i povratka, državljanina treće zemlje može smjestiti u centar ako se prisilno udaljenje i povratak ne može osigurati blažim mjerama. U smislu čl. 131. st. 2. ZoS smještaj u centru može trajati samo najkraće vrijeme koje je potrebno za prisilno udaljenje i dok su u tijeku aktivnosti radi prisilnog udaljenja koje se izvršavaju s dužnom pažnjom. Nadalje, čl. 133. st. 1. ZoS propisano je da se državljanina treće zemlje može smjestiti u centar do šest mjeseci ako postoji rizik od izbjegavanja obveze napuštanja Europskog gospodarskog prostora (dalje: EGP), odnosno Republike Hrvatske sukladno članku 102. stavku 2. i 3. ZoS.
+
+4. Sukladno čl. 133. st. 2. ZoS okolnosti koje mogu ukazivati na postojanje rizika od izbjegavanja su, između ostalog, da: državljanin treće zemlje nema ispravu o identitetu ili putnu ispravu, državljanin treće zemlje nema osiguran smještaj, državljanin treće zemlje nema prijavljen boravak, da je državljanin treće zemlje izjavio da neće izvršavati ili da će onemogućavati izvršenje mjera za osiguranje povratka, državljanin treće zemlje ne posjeduje dovoljno financijskih sredstava, da je državljanin treće zemlje nezakonito ušao u EGP odnosno Republiku Hrvatsku, prethodno ponašanje državljanina treće zemlje ukazuje da bi mogao izbjegavati izvršenje obveze napuštanja EGP-a odnosno Republike Hrvatske.
+
+5. Sukladno članku 133. stavku 3. ZoS smatra se da postoji rizik od izbjegavanja obveze napuštanja EGP-a odnosno Republike Hrvatske ako je, između ostalog, državljanin treće zemlje ušao u EGP odnosno Republiku Hrvatsku prije isteka zabrane ulaska i boravka.
+
+6. Iz podataka spisa proizlazi da je rješenjem Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave zagrebačke, Policijske postaje Dugo Selo, Klasa: UP/I-216-04/25-01/30, Urbroj: 511-19-38-25-42 od 10. srpnja 2025. godine stranac BT protjeran iz Republike Hrvatske, te je dužan napustiti Europski gospodarski prostor (EGP), zabranjuje mu se ulazak i boravak u EGP-u u trajanju od dvije godine od dana prisilnog udaljenja iz Republike Hrvatske te je određeno da će prisilno udaljiti u državu njegovog podrijetla, Albaniju ili uz njegov pristanak u drugu treću zemlju.
+
+7. Rješenjem Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave zagrebačke, Policijske postaje Dugo Selo rješenje Klasa: UP/I-216-01/25- 03/7, Urbroj: 511-19-38-25-45 od 10. srpnja 2025. godine koje je predmet sudske kontrole, određeno je da se stranac PT smješta u Prihvatni centar za strance Ministarstva unutarnjih na najkraće vrijeme mogući rok, a najduže do 1 (jednog) mjeseca. Prema navodima rješenja prisilno udaljenje stranca ne može se osigurati primjenom blaže mjere u smislu čl. 132. st.1. ZoS (načelo razmjernosti).
+
+8. Iz zapisnika o saslušanju stranca PT ispitanog uz pomoć prevoditelja za albanski jezik proizlazi da je Republiku Hrvatsku ušao 09.07.2025. g. zajedno sa svojim sunarodnjakom NT nezakonito iz Bosne i Hercegovine. Imali su vodiča za kojeg ne zna nikakve podatke ali pretpostavlja da je državljanin Bosne i Hercegovine, a komunicirali su na engleskom jeziku. Granicu su prešli u blizini mjesta Nova Gradiška, gdje su se zatim uputili na kolodvor i kupili kartu za vlak do Zagreba, no izašli su u Dugom Selu na kolodvoru jer su tamo preko Booking aplikacije rezervirali smještaj. Nakon nekog vremena došli su na terasu u kafić koji je u sklopu tog objekta smještaja, gdje je nedugo nakon došla policija i uhitila ih je. Svjestan je toga da ima zabranu određenu zabranu od druge države članice EGP-a pa je zato htio nezakonito doći do Italije gdje bi radio. Izjavio je i da nema osiguran smještaj u Republici Hrvatskoj, nema putnih isprava, nema financiijskih srdstava te ne namjerava dragovoljno napustiti Republiku Hrvatsku, odnosno EGP, niti se ž e li vratiti u zemlju podrijetla.
+
+9. U odnosu na postojanje rizika od izbjegavanja obveze napuštanja EGP-a, iz podataka spisa i relevantnog činjeničnog stanja proizlazi da stranac PT u [adresa] nema osiguran smještaj gdje bi mogao boraviti niti ima prijavljen boravak, na područje Republike Hrvatske je ušao nezakonito, nema dostatnih novčanih sredstava te prethodno ponašanje, kao i njegove izjave, ukazuju da bi mogao izbjegavati izvršenje obveze napuštanja EGP-a. Osim toga, stranac je stupio na područje EGP-a dok za njega važi zabrana ulaska i boravka u državama članicama EGP-a. Ove okolnosti, koje su u bitnom izložene kao relevantne i u predmetnom rješenju o smještaju od 10. srpnja 2025. godine, u svoj ukupnosti i temeljem čl. 133. st. 2. al. 1., 2., 3., 4., 8., 10. i 11. ZoS te čl. 133. st. 3. al. 7. ZoS opravdavaju zaključak da na strani PT postoji rizik od izbjegavanja obveze napuštanja EGP-a, odnosno Republike Hrvatske.
+
+10. U odnosu na mogućnost da se ista svrha (provedba prisilnog udaljenja i povratka) ostvari blažom mjerom od primijenjene mjere smještaja u centar, ocjena je suda da nema mjesta primjeni blaže mjere u smislu čl. 131. st. 1. u svezi čl. 132. ZoS. Iz relevantnih činjenica proizlazi da stranac nema financijskih sredstava, niti ima adresu (nekretninu) na kojoj bi boravio u [adresa]. Kada se ima u vidu izloženo, to je ocjena suda da je primjena blažih mjera u konkretnom slučaju isključena, a što je pravilno utvrđeno i predmetnim rješenjem o smještaju od 10. srpnja 2025. godine.
+
+11. Određeni rok ograničenja slobode kretanja na najkraće vrijeme koje je potrebno za prisilno udaljenje i dok su u tijeku aktivnosti radi prisilnog udaljenja, a najdulje do jedenog (1) mjeseca je prema ocjeni suda nužan za postizanje zakonom propisne svrhe i razmjeran naravi potrebe za ograničenjem u konkretnom slučaju, imajući u vidu da je to razumno vrijeme za organiziranje vraćanja u matičnu državu odnosno provedbu ręadmisije, posebice obzirom na činjenicu da je potrebno izvršiti dodatne provjere identiteta i osigurati odgovarajuće putne isprave za stranca.
+
+12. Slijedom izloženog, sud je potvrdio rješenje o smještaju stranca PT u Prihvatni centar za strance te je valjalo temeljem 135. stavak 4. ZoS u svezi članka 12. stavak 1. ZUS) odlučiti kao u izreci.
+
+U Zagrebu 11. srpnja 2025.
+
+Sutkinja:
+
+Željka Babarović
+
+Uputa o pravnom lijeku:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog suda, u dovoljnom broju primjeraka za sud i sve stranke u sporu (četiri primjerka), u roku od 15 dana od dana dostave ove presude.
+
+Dna:
+
+1. stranac PT, Prihvatni centar za strance, Obedišće Ježevsko, Slavka
+
+Kolara 82, [adresa] Dugo Selo
+
+2. Ministarstvo unutarnjih poslova Republike Hrvatske, Policijska uprava zagrebačka, Policijska postaja Dugo Selo, Antuna Mihanovića 2, [adresa] Dugo Selo
+
+3. U spis
