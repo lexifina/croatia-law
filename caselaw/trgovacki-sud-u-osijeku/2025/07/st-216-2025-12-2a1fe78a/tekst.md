@@ -1,0 +1,67 @@
+Republika Hrvatska
+
+Trgovački sud u Osijeku
+
+Osijek, Zagrebačka 2
+
+Poslovni broj: St-216/2025-12
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Osijeku, po sucu Dubravki Kuveždić, povodom prijedloga FINANCIJSKE AGENCIJE, Regionalni centar Osijek Jegerova 3, OIB 85821130368 za otvaranje stečajnog postupka nad dužnikom PR LIM j.d.o.o. za limarske radove i ostale usluge, Osijek, Dubrovačka 69, MBS [matični broj subjekta], OIB 12530958965, 14. srpnja 2025.,
+
+r i j e š i o j e
+
+I. OTVARA SE stečajni postupak nad dužnikom PR LIM j.d.o.o. za limarske radove i ostale usluge, Osijek, Dubrovačka 69, MBS [matični broj subjekta], OIB 12530958965.
+
+II. Za stečajnog upravitelja imenuje se Ivan Hudoletnjak, Ivanec, Jezerski put 26, OIB [osobni identifikacijski broj].
+
+III. ZAKLJUČUJE SE stečajni postupak nad dužnikom PR LIM j.d.o.o. za limarske radove i ostale usluge, Osijek, Dubrovačka 69, MBS [matični broj subjekta], OIB 12530958965 .
+
+IV. Nalaže se stečajnom upravitelju u roku u roku od 15 dana od dana primitka ovog rješenja, očitovati se o predaju arhivske građe stečajnog dužnika.
+
+V. Ovo rješenje objavit će se na mrežnim stranicama e-oglasna ploča suda, a nakon pravomoćnosti dostaviti registru radi brisanja dužnika iz registra pravnih osoba.
+
+Obrazloženje
+
+1. Predlagatelj FINA RC Osijek podnijela je ovome sudu 22. travnja 2025. prijedlog za otvaranje stečajnog postupka nad PR LIM j.d.o.o. Osijek temeljem odredbe članka 110. stav 1. Stečajnog zakona.
+
+2. U prijedlogu navodi da na dan 18. travnja 2025. dužnik u Očevidniku redoslijeda osnova za plaćanje ima evidentirane neizvršene osnove za plaćanje u neprekinutom razdoblju u trajanju od 120 dana za ukupni iznos od 34.647,92 eura u koji iznos je uračunata i kamata i naknada FINE za provedbe ovrhe na novčanim sredstvima dužnika. Nadalje navodi da dužnik ima jednog zaposlenog radnika, da na dan 22.4.2025.. dužnik u Jedinstvenom registru računa ima otvoren račun i oročenih novčana sredstva kod Zagrebačke banke d.d.
+
+3. U smislu članka 5. Stečajnog zakona („Narodne novine“ broj 71/2015., 104/2017., 36/2022. i 27/2024., dalje SZ-a) stečajni postupak se može otvoriti ako sud utvrdi postojanje stečajnog razloga. Stečajni razlozi su: nesposobnost za plaćanje i prezaduženost.
+
+4. Budući prijedlog ne sadrži podatke o imovini dužnika, stečajnoj masi nad kojom je potrebno provoditi stečajni postupak nad dužnikom je pokrenut prethodni postupak radi utvrđivanja uvjeta za otvaranje stečajnog postupka, tijekom kojeg je za privremenog stečajnog upravitelja imenovan Ivan Hudoletnjak iz Ivaneca sa zadatkom da ispita postojanje stečajnih razloga, mogu li se imovinom dužnika pokriti troškovi stečajnog postupka, te kakvi su izgledi za nastavak poslovanja dužnika.
+
+5. Na ročištu radi rasprave o uvjetima za otvaranje stečajnog postupka nad dužnikom održanom 10. lipnja 20225. u odsutnosti uredno pozvanog predlagatelja FINE izvršen je uvid u priloženu dokumentaciju i to: prijedlog od 18. travnja 2025., povijesni izvadak iz sudskog registra, Izviješće privremenog stečajnog upravitelja od
+
+9. svibnja 2025. sa prilozima.
+
+6. Iz izviješća privremenog stečajnog upravitelja je vidljivo da z.z dužnika živi u [adresa] i s istim nije stupio u kontakt. Iz javno dostupnih podataka je utvrdio da dužnik nije evidentiran kao vlasnik nekretnina, pokretnina, vozila, nije podnosio GFI za 2024. Prema bilanci na dan 31.12.2023. dužnik je imao evidentiranu kratkotrajnu imovinu u iznosu od 2.479,61 eura koja se odnosi na kratkotrajnu financijsku imovinu u iznosu od 1.800,00 eura i novac u banci i blagajni u iznosu od 679,23 eura. Kratkoročne obveze su u iznosu od 847,75 eura.
+
+7. Na temelju podataka navedenih u izvješću, privremeni stečajni upravitelj je mišljenja da je stečajni dužnik nesposoban za plaćanje i prezadužen, te budući da su kod dužnika ispunjeni stečajni razlozi predviđeni člankom 5. SZ-a, a dužnik nema imovine ni za namirenje stečajnog postupka, predlaže sukladno članku 132. SZ-a donošenje rješenja o otvaranju i zaključenju stečajnog postupka nad dužnikom.
+
+8. Kako je tijekom prethodnog postupka utvrđeno da imovina koja bi ušla u stečajnu masu nije dovoljna ni za namirenje troškova postupka, sukladno članku 132. stav 1. SZ-a sud je rješenjem poslovni broj St-216/2025 od 10. lipnja 2025., koje je objavljeno na e-oglasnoj ploči suda, pozvao osobe koje imaju pravni interes da se provede stečajni postupak nad dužnikom na solidarnu uplatu iznosa od 2.247,50 eura, u roku od 15 dana, na ime predujma za pokriće troškova kako prethodnog tako i otvorenog stečajnog postupka. Istim rješenjem pozvane osobe upozorene su da će sud, ukoliko ne uplate predujam, donijeti odluku o otvaranju i zaključenju stečajnog postupka. U tom slučaju stečajni postupak neće se provesti i na odgovarajući će se način primijeniti odredbe članka 286. do 292. SZ-a. Na gore navedeni upućeni poziv na uplatu predujma nije se odazvao nitko iz kruga osoba zainteresiranih za vođenje stečajnog postupka nad dužnikom.
+
+9. Budući da stečajni dužnik nema imovine iz koje bi se mogli podmiriti niti troškovi stečajnog postupka, temeljem članka 132. stav 2. SZ-a riješeno je kao u izreci rješenja.
+
+10. Za stečajnog upravitelja dužnika sukladno odredbi članka 85. stav 2. SZ-a imenovan je Ivan Hudoletnjak iz Ivaneca, sa liste stečajnih upravitelja koji je rješenjem o pokretanju prethodnog postupka imenovan privremenim stečajnim upraviteljem.
+
+Osijek, 14. srpnja 2025.
+
+Zapisničar:
+
+Sudac:
+
+Darija Miličević
+
+Dubravka Kuveždić
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja može nezadovoljna
+
+stranka izjaviti žalbu VTS RH u Zagrebu,
+
+putem ovoga suda, pismeno u roku od 8 dana.
