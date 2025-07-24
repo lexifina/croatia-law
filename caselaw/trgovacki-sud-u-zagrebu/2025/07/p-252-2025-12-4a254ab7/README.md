@@ -1,0 +1,11 @@
+# P-252/2025-12, Trgovački sud u Zagrebu, 24.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4a254ab7-3be1-487c-aaae-058761230636
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-07-24
+- Publication date on source: 2026-01-08
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
