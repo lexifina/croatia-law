@@ -1,0 +1,41 @@
+Republika Hrvatska
+
+Trgovački sud u Osijeku
+
+Osijek, Zagrebačka 2
+
+Poslovni broj: St-253/2025-6
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Osijeku, po sutkinji Željki Matijević, u stečajnom predmetu povodom zahtjeva Financijske agencije, Regionalnog centra Osijek, L. Jägera 3, OIB: 85821130368 za provedbu skraćenog stečajnog postupka nad dužnikom THE FIRMA jednostavno društvo s ograničenom odgovornošću za usluge, OIB: 99476886652, MBS: [matični broj subjekta], Ulica Vladimira Nazora 64, Belišće, 29. srpnja 2025.,
+
+r i j e š i o j e
+
+I. Otvara se skraćeni stečajni postupak nad stečajnim dužnikom THE FIRMA j.d.o.o. za usluge, OIB: 99476886652, MBS: [matični broj subjekta], Vladimira Nazora 64, Belišće.
+
+II. Za stečajnog upravitelja imenuje se Matko Ljuban, OIB: [osobni identifikacijski broj], Hrvatskih iseljenika 3, Zagreb.
+
+III. Zaključuje se skraćeni stečajni postupak nad stečajnim dužnikom THE FIRMA j.d.o.o. za usluge, OIB: 99476886652, MBS: [matični broj subjekta], Vladimira Nazora 64, Belišće.
+
+IV. Ovo rješenje objavit će se na mrežnoj stranici e-Oglasna ploča sudova i dostaviti registru nadležnom za dužnika, a nakon pravomoćnosti ovog rješenja, dužnik će se brisati iz sudskog registra .
+
+Obrazloženje
+
+1. Trgovački sud u Osijeku je 19. svibnja 2025. zaprimio zahtjev Financijske agencije, Regionalnog centra Osijek, za provedbu skraćenog stečajnog postupka nad stečajnim dužnikom THE FIRMA j.d.o.o. za usluge.
+
+2. Odredbom čl. 428. Stečajnog zakona (Narodne novine, broj: 71/15, 104/17, 36/22 i 27/24; u daljnjem tekstu SZ) propisano je da će sud provesti skraćeni stečajni postupak nad pravnom osobom ako su ispunjene sljedeće pretpostavke: ako nema zaposlenih, ako u Očevidniku redoslijeda osnova za plaćanje ima evidentirane neizvršene osnove za plaćanje u neprekinutom razdoblju od 120 dana i ako nisu ispunjene pretpostavke za pokretanje drugog postupka radi brisanja iz sudskog registra.
+
+3. Kako su ispunjene pretpostavke iz citirane odredbe SZ-a, Trgovački sud u Osijeku je objavio Oglas na mrežnoj stranici e-Oglasna ploča sudova sukladno članku 430. SZ-a, kojim su pozvane osobe za zastupanje stečajnog dužnika po zakonu da sudu u roku od 15 dana od dana objave Oglasa dostave javnobilježnički ovjerovljeni prokazni popis imovine i obveza na propisanom obrascu te su ujedno pozvani vjerovnici da najkasnije u roku od 45 dana od dana objave Oglasa predlože otvaranje stečajnog postupka nad stečajnim dužnikom, pod prijetnjom nastupanja pravnih posljedica iz članka 431. SZ-a.
+
+4. Budući da protekom roka od 45 dana vjerovnici, a niti osobe ovlaštene za zastupanje dužnika, nisu postupili po pozivu suda, kod stečajnog dužnika utvrđen je stečajni razlog iz čl. 5. st. 2. SZ-a – nesposobnost za plaćanje te je sukladno članku 431. st. 1. i 2. SZ-a po službenoj dužnosti riješeno kao u izreci.
+
+U Osijeku 29. srpnja 2025.
+
+Sutkinja
+
+Željka Matijević
+
+Pouka o pravnom lijeku: protiv ovog rješenja može se izjaviti žalba Visokom trgovačkom sudu u Zagrebu, putem ovoga suda u roku od osam dana.
