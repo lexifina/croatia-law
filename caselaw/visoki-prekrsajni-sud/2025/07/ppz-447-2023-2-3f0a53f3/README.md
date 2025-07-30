@@ -1,0 +1,12 @@
+# Ppž-447/2023-2, Visoki prekršajni sud Republike Hrvatske, 30.7.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3f0a53f3-a8a9-4814-be9c-016a746a1210
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-07-30
+- Publication date on source: 2025-10-24
+- ECLI: ECLI:HR:VPS:2025:7372
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
