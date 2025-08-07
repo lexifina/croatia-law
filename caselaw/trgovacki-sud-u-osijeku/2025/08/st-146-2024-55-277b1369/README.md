@@ -1,0 +1,11 @@
+# St-146/2024-55, Trgovački sud u Osijeku, 7.8.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=277b1369-bc87-4714-b567-49560dbc518c
+- Court: Trgovački sud u Osijeku
+- Decision date: 2025-08-07
+- Publication date on source: 2025-08-23
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
