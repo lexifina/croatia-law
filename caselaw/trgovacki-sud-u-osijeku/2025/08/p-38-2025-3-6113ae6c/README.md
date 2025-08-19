@@ -1,0 +1,11 @@
+# P-38/2025-3, Trgovački sud u Osijeku, 19.8.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6113ae6c-3601-48fd-8271-fecda593709f
+- Court: Trgovački sud u Osijeku
+- Decision date: 2025-08-19
+- Publication date on source: 2025-09-04
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
