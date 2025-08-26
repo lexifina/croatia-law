@@ -1,0 +1,11 @@
+# Us I-1575/2025-2, Upravni sud u Rijeci, 26.8.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4545771d-747f-46f9-9856-1895c3a05b8c
+- Court: Upravni sud u Rijeci
+- Decision date: 2025-08-26
+- Publication date on source: 2025-09-11
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
