@@ -1,0 +1,11 @@
+# Us I-4308/2024-6, Upravni sud u Zagrebu, 27.8.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b678483c-6694-4bfc-99a7-6899eda29796
+- Court: Upravni sud u Zagrebu
+- Decision date: 2025-08-27
+- Publication date on source: 2025-09-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
