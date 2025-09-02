@@ -1,0 +1,11 @@
+# St-1273/2025-11, Trgovački sud u Zagrebu, 2.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=39f4f1a2-7e83-425c-b51c-9e7b9346620c
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-09-02
+- Publication date on source: 2025-09-18
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
