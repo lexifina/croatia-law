@@ -1,0 +1,11 @@
+# Us I-1138/2025-4, Upravni sud u Rijeci, 11.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9a35eff7-e759-4811-a194-2f4aa0814353
+- Court: Upravni sud u Rijeci
+- Decision date: 2025-09-11
+- Publication date on source: 2025-10-08
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
