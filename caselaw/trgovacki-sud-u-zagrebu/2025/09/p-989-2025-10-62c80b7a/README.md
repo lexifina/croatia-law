@@ -1,0 +1,11 @@
+# P-989/2025-10, Trgovački sud u Zagrebu, 15.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=62c80b7a-636f-44c6-b1af-d067731b9ce2
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-09-15
+- Publication date on source: 2025-10-07
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
