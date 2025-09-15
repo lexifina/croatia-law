@@ -1,0 +1,11 @@
+# Gž-3483/2025-2, Županijski sud u Zagrebu, 15.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8cfd5a12-c494-477e-a36d-b61cb4e94b6e
+- Court: Županijski sud u Zagrebu
+- Decision date: 2025-09-15
+- Publication date on source: 2025-11-29
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
