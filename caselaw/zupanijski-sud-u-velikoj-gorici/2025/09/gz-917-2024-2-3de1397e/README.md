@@ -1,0 +1,11 @@
+# Gž-917/2024-2, Županijski sud u Velikoj Gorici, 16.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3de1397e-5116-4c23-8ea9-e09b3add6021
+- Court: Županijski sud u Velikoj Gorici
+- Decision date: 2025-09-16
+- Publication date on source: 2025-11-03
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
