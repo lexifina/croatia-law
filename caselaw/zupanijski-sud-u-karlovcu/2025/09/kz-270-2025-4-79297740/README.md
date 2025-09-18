@@ -1,0 +1,11 @@
+# Kž-270/2025-4, Županijski sud u Karlovcu, 18.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=79297740-261e-4968-bef6-3340ed857135
+- Court: Županijski sud u Karlovcu
+- Decision date: 2025-09-18
+- Publication date on source: 2025-10-08
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Kž - Upisnik za drugostupanjske kaznene predmete
+
+Text is the anonymised text as published by the official court-practice portal.
