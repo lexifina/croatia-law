@@ -1,0 +1,11 @@
+# Us I-5711/2023-4, Upravni sud u Zagrebu, 19.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=66d3a382-534e-4073-a53f-84e0bc497850
+- Court: Upravni sud u Zagrebu
+- Decision date: 2025-09-19
+- Publication date on source: 2025-10-08
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
