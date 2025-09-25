@@ -1,0 +1,11 @@
+# Usž-2781/2025-2, Visoki upravni sud Republike Hrvatske, 25.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1641e5b2-7293-4c93-b29c-85cedcebc0f8
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2025-09-25
+- Publication date on source: 2026-08-26
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
