@@ -1,0 +1,11 @@
+# Gž-156/2023-3, Županijski sud u Sisku, 25.9.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0d20c78a-c5e7-41cf-93f3-aa34226157cf
+- Court: Županijski sud u Sisku
+- Decision date: 2025-09-25
+- Publication date on source: 2025-10-16
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
