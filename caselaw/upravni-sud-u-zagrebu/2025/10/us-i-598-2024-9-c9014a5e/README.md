@@ -1,0 +1,11 @@
+# Us I-598/2024-9, Upravni sud u Zagrebu, 3.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c9014a5e-68c3-4ff0-a8de-32c701e34b52
+- Court: Upravni sud u Zagrebu
+- Decision date: 2025-10-03
+- Publication date on source: 2025-11-09
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
