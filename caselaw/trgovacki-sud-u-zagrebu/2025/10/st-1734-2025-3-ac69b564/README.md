@@ -1,0 +1,11 @@
+# St-1734/2025-3, Trgovački sud u Zagrebu, 6.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ac69b564-1a88-4590-b618-1d86caedbb2d
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-10-06
+- Publication date on source: 2025-10-22
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
