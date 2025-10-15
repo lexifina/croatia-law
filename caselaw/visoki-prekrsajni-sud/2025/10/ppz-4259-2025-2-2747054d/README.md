@@ -1,0 +1,12 @@
+# Ppž-4259/2025-2, Visoki prekršajni sud Republike Hrvatske, 15.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2747054d-4fa2-4b10-92a4-f9bc9b8dcf00
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-10-15
+- Publication date on source: 2025-12-09
+- ECLI: ECLI:HR:VPS:2025:8871
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
