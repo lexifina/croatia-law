@@ -1,0 +1,11 @@
+# Gž-349/2025-4, Županijski sud u Sisku, 16.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ac8f9133-0534-440c-9326-3798516d4460
+- Court: Županijski sud u Sisku
+- Decision date: 2025-10-16
+- Publication date on source: 2025-11-27
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
