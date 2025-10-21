@@ -1,0 +1,12 @@
+# Revd-199/2025-2, Vrhovni sud Republike Hrvatske, 21.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3695a517-c281-43cf-9265-474b30583dad
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2025-10-21
+- Publication date on source: 2026-03-12
+- ECLI: ECLI:HR:VSRH:2025:5469
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
