@@ -1,0 +1,53 @@
+REPUBLIKA HRVATSKA
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj: Ppž-9558/2025
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki prekršajni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Katice Lučić, kao predsjednice vijeća te Ivane Bosnić-Kovačić i Jasne Momirović, kao članica vijeća, uz sudjelovanje više sudske savjetnice Ivane Vorel Mikša, kao zapisničarke, u prekršajnom predmetu protiv okrivljenika ĆC, radi prekršaja iz čl. 216. st. 3. Zakona o sigurnosti prometa na cestama (Narodne novine broj: 67/08., 48/10., 74/11., 80/13., 158/13., 92/14., 64/15., 108/17., 70/19., 42/.20, 85/22., 114/22., 133/23.,145/24.), odlučujući o prigovoru okrivljenika protiv prekršajnog naloga Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave splitsko-dalmatinske, Policijske postaje Brač, klasa: 211-07/25-1/17103, urbroj: 511-12-25-25-1 od 9. rujna 2025., na sjednici vijeća održanoj 21. listopada 2025.,
+
+p r e s u d i o j e
+
+I. Odbija se prigovor okrivljenika ĆC kao neosnovan, te se prekršajni nalog potvrđuje.
+
+II. Na temelju čl. 138. st. 2. toč. 3.c) Prekršajnog zakona (Narodne novine broj: 107/07., 39/13., 157/13., 110/15., 70/17., 118/18. i 114/22.) okrivljenik ĆC obvezan je naknaditi paušalni iznos troškova žalbenog postupka u iznosu od 30,00 eura (trideset eura) u roku od 30 (trideset) dana od dana primitka ove presude.
+
+Obrazloženje
+
+1. Pobijanim prekršajnim nalogom Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave splitsko-dalmatinske, Policijske postaje Brač, klasa: 211-07/25-1/17103, urbroj: 511-12-25-25-1 od 9. rujna 2025., okrivljenik ĆC proglašen je krivim da je, na način činjenično opisan u izreci, počinio prekršaj iz čl. 216. st. 3. Zakona o sigurnosti prometa na cestama, za koji mu je izrečena novčana kazna u iznosu od 1.320,00 eura koju je dužan platiti u roku osam dana od dana pravomoćnosti prekršajnog naloga, uz pogodnost plaćanja dvije trećine izrečene kazne. Uz kaznu, okrivljenik je na ime troškova prekršajnog postupka dužan naknaditi iznos od 66,36 eura.
+
+2. Istim prekršajnim nalogom, na temelju čl. 58. Prekršajnog zakona, okrivljeniku je izrečena zaštitna mjera zabrane upravljanja motornim vozilom „AM“ kategorije u trajanju od tri mjeseca.
+
+3. Okrivljenik je protiv navedenog prekršajnog naloga pravodobno podnio prigovor zbog izrečene novčane kazne, slijedom čega je Visoki prekršajni sud Republike Hrvatske (dalje u tekstu: Sud), temeljem čl. 238. st. 11. Prekršajnog zakona, o prigovoru odlučivao odgovarajućom primjenom odredaba Prekršajnog zakona o žalbenom postupku.
+
+4. Prigovor nije osnovan.
+
+5. Ispitujući pobijani prekršajni nalog u smislu odredbe čl. 202. st. 1. Prekršajnog zakona, uz ocjenu navoda iz prigovora, ovaj Sud je utvrdio da nisu povrijeđene odredbe prekršajnog materijalnog prava na štetu okrivljenika niti su počinjene bitne povrede postupka na koje ovaj Sud pazi po službenoj dužnosti, kao i da nije nastupila zastara prekršajnog progona.
+
+6. Okrivljenik u prigovoru priznaje počinjenje prekršaja, navodi da je polaznik autoškole, do sada nije prekršajno kažnjavan, te da je novčana kazna u izrečenom iznosu za njega previsoka odnosno istu nije u mogućnosti platiti budući da je nezaposlen. Iz navedenih razloga predlaže izricanje mjere upozorenja ili ublažavanje novčane kazne.
+
+7. Razmatrajući odluku prvostupanjskog tijela o izrečenoj novčanoj kazni, ovaj Sud smatra da je navedena odluka pravilna i zakonita te da izrečena novčana kazna nije prestroga. Naime, za predmetni je prekršaj zakonom propisana novčana kazna od 1.320,00 do 2.650,00 eura pa novčana kazna u iznosu od 1.320,00 eura izrečena okrivljeniku predstavlja najnižu zakonom propisanu mjeru kazne za predmetni prekršaj. Ovaj Sud je stava kako je navedena kazna primjerena težini i opasnosti djela, stupnju krivnje okrivljenika i svrsi kažnjavanja iz čl. 32. Prekršajnog zakona.
+
+8. Uz navedeno, okrivljenik u prigovoru nije dokumentirao razloge koje bi ovaj Sud mogao razmotriti kao naročite izražene olakotne okolnosti koje bi opravdale primjenu instituta ublažavanja kazne u smislu čl. 37. Prekršajnog zakona, slijedom čega je ovaj Sud, cijeneći jačinu ugrožavanja zaštićenog dobra i stupanj pogibeljnosti, kao i to da su vrlo izraženi zahtjevi generalno preventivnog djelovanja, otklonio mogućnost primjene instituta ublažavanja kazne, odnosno okrivljeniku nije ublažio novčanu kaznu, jer se opća svrha prekršajnopravnih sankcija iz čl. 6. Prekršajnog zakona te svrha kažnjavanja iz čl. 32. Prekršajnog zakona ne bi mogle postići blažim kažnjavanjem. Prijedlog okrivljenika da se novčana kazna zamijeni opomenom nije na zakonu osnovan, budući da je prema odredbi 43. Prekršajnog zakona, opomenu kao mjeru upozorenja moguće primijeniti isključivo prema počinitelju prekršaja za koji je propisana kao jedina kazna novčana kazna do 663,61 eura, što u konkretnom predmetu nije slučaj.
+
+9. Odluka o paušalnom iznosu troškova postupka temelji se na odredbi čl. 138. st. 2. toč. 3.c Prekršajnog zakona, koja propisuje da troškovi prekršajnog postupka obuhvaćaju paušalni iznos troškova prekršajnog postupka Visokog prekršajnog suda Republike Hrvatske kada je donio odluku kojom je pravomoćno utvrđena prekršajna odgovornost okrivljenika, ako je odlučivao o redovnom pravnom lijeku tužitelja i okrivljenika ili samo okrivljenika. Stoga je paušalna svota određena vrlo blizu donje granice okvira paušalne svote određene Rješenjem o određivanju paušalnog iznosa za troškove prekršajnog postupka (Narodne novine, broj 18/13.), a s obzirom na manju složenost i kraće trajanje postupka.
+
+10. Slijedom navedenog, na temelju čl. 205. Prekršajnog zakona, odlučeno je kao u izreci ove presude.
+
+Zagreb, 21. listopada 2025.
+
+Zapisničarka
+
+Predsjednica vijeća
+
+Ivana Vorel Mikša, v. r.
+
+Katica Lučić, v. r.
+
+Presuda se dostavlja Ministarstvu unutarnjih poslova Republike Hrvatske, Policijskoj upravi splitsko-dalmatinskoj, Policijskoj postaji Brač, u 3 otpravka: za spis i okrivljenika.
