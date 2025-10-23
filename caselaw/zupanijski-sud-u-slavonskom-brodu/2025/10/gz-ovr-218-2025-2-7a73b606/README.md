@@ -1,0 +1,11 @@
+# Gž Ovr-218/2025-2, Županijski sud u Slavonskom Brodu, 23.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7a73b606-e579-4c3d-b4a3-1544c31a1d52
+- Court: Županijski sud u Slavonskom Brodu
+- Decision date: 2025-10-23
+- Publication date on source: 2025-11-17
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
