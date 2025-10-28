@@ -1,0 +1,11 @@
+# Gž-3884/2022-11, Županijski sud u Zagrebu, 28.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f1cf74bd-f645-41a6-b019-3e0b57e175ec
+- Court: Županijski sud u Zagrebu
+- Decision date: 2025-10-28
+- Publication date on source: 2026-06-05
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
