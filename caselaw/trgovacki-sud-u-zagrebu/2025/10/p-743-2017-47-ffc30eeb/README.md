@@ -1,0 +1,11 @@
+# P-743/2017-47, Trgovački sud u Zagrebu, 29.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ffc30eeb-46a1-44b0-bef4-df5e926ddbe6
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2025-10-29
+- Publication date on source: 2025-11-14
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
