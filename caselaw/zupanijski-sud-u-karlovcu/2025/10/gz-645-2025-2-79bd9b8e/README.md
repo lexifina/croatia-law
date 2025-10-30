@@ -1,0 +1,11 @@
+# Gž-645/2025-2, Županijski sud u Karlovcu, 30.10.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=79bd9b8e-0150-4543-9b26-11943bb38c0a
+- Court: Županijski sud u Karlovcu
+- Decision date: 2025-10-30
+- Publication date on source: 2025-11-19
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
