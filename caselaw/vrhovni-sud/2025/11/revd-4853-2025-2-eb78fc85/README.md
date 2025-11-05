@@ -1,0 +1,12 @@
+# Revd-4853/2025-2, Vrhovni sud Republike Hrvatske, 5.11.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=eb78fc85-ce5a-4c61-9b2a-bc73bb3fa88f
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2025-11-05
+- Publication date on source: 2026-07-01
+- ECLI: ECLI:HR:VSRH:2025:5844
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
