@@ -1,0 +1,11 @@
+# Gž-1551/2024-4, Županijski sud u Splitu, 5.11.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9ed1fd30-fba8-4ac4-a536-ad40c9bbc8da
+- Court: Županijski sud u Splitu
+- Decision date: 2025-11-05
+- Publication date on source: 2026-04-03
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
