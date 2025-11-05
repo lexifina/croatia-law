@@ -1,0 +1,12 @@
+# Ppž-1266/2023-2, Visoki prekršajni sud Republike Hrvatske, 5.11.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a6e610f5-a258-4754-b04f-f15c64eb1750
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-11-05
+- Publication date on source: 2025-12-24
+- ECLI: ECLI:HR:VPS:2025:9523
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
