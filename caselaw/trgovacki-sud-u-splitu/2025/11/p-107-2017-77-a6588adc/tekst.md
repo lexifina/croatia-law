@@ -1,0 +1,81 @@
+Poslovni broj: P-107/2017-77
+
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U SPLITU
+
+Split, Sukoišanska 6
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Splitu, sudac Paško Bačić, u pravnoj stvari tužiteljice ŠS iz [adresa], OIB: [osobni identifikacijski broj], koju zastupa punomoćnik Emil Šeparović, odvjetnik u Splitu, Mažuranićevo šetalište 2, protiv tuženika DALMA d.d. u stečaju Split, Kopilica 5, OIB: 64479860853, kojeg zastupaju punomoćnice Meri Blaslov Pavasović i Ecija Kuljiš Bajić, odvjetnice u Splitu, Ćiril Metodova 38, radi isplate, 13. studenog 2025.
+
+r i j e š i o j e
+
+Odbacuje se tužba tužiteljice ŠS protiv tuženika Dalme d.d. u stečaju Split.
+
+Obrazloženje
+
+1. Ukupno 53 tužitelja (fizičke osobe), između kojih i tužiteljica ŠS, podnijeli su ovom sudu 11. listopada 2010. tužbu protiv tri tuženika i to 1. tuženika Dalme d.d. Split, 2. tuženika Hrvatskog fonda za privatizaciju (sada Centar za restrukturiranje i prodaju), Zagreb te 3. tuženika Republike Hrvatske. U podnesenoj tužbi, tužitelji su postavili dva tužbena zahtjeva. Tako je u točki I. postavljen tužbeni zahtjev radi utvrđenja da su ništave i bez učinka prema društvu Dalma Mješovita roba d.d. Split, tri akta i to: 1. Odluka upravnog odbora prvotuženikovog pravnog prednika od 10. siječnja 1994. o pretvorbi Poslovnog sustava Dalma Holding Split u dioničko društvo, 2. Rješenje Hrvatskog fonda za privatizaciju Zagreb broj: 01-02/92-06/816 od 10. prosinca 1993. kojim se daje suglasnost društvenom poduzeću Dalma Holding Split na provedbu pretvorbe, 3. rješenje Trgovačkog suda u Splitu broj Fi-5273/94 od 27. svibnja 1994. kojim je izvršen upis promjene vlasnika Dalme Mješovita roba d.d. kojim je prvotuženik upisan kao jedini vlasnik/osnivač-dioničar Dalme Mješovita roba d.d. Split. Alternativnim zahtjevom predloženo je da sud utvrdi kako je Dalma d.d. Split nastala u postupku pretvorbe Poslovnog sustava Dalma Holding Split kao pravni sljednik poduzeća Dalma mješovita roba d.d., Split.
+
+2. Točkom II. tužbenog zahtjeva postavljenog u tužbi, tužitelji su postavili zahtjev za solidarnu isplatu od tuženika iznosa koji su im priznati u stečajnom postupku nad stečajnim dužnikom Dalma Mješovita roba d.d. u stečaju, Split, sukladno rješenju Trgovačkog suda u Splitu poslovni broj St-34/06 od 10. listopada 2007. sa zateznim kamatama od 4. svibnja 2007. do isplate. U odnosu na tužiteljicu ŠS, u točki II. tužbenog zahtjeva je postavljen zahtjev za isplatu iznosa od 45.144,38 kn sa zateznim kamatama koje teku od 4. svibnja 2007. do isplate. Predmetna tužba je zaprimljena kod ovog suda pod poslovnim brojem P-2030/2010. Tužbu je u ime svih tužitelja, kao njihov punomoćnik, podnio MS iz Nezavisnog sindikata Dalma holding, Kaštel Stari, a koji je naknadno dostavio obavijest da više ne zastupa tužitelje u ovoj pravnoj stvari.
+
+3. U odgovorima na tužbu, tuženici su u cijelosti osporili tužbu i tužbeni zahtjev tužitelja te su također istakli prigovor stvarne nenadležnosti ovog suda u odnosu na točku II. tužbenog zahtjeva.
+
+4. Budući da je nakon toga dio tužitelja odustao od podnesene tužbe, odnosno povukao tužbu, kao i s obzirom na istaknute prigovore stvarne nenadležnosti ovog suda u odnosu na točku II. tužbenog zahtjeva od strane tuženika, odlučeno je razdvojiti predmet u odnosu na pojedine točke tužbenog zahtjeva te je u odnosu na točku II. tužbenog zahtjeva i to u odnosu na ukupno 34 tužitelja, između kojih i tužiteljicu ŠS, predmet razdvojen i zaveden pod novi poslovni broj P-107/2017, dok se u odnosu na točku I. tužbenog zahtjeva predmet nastavio voditi pod poslovnim brojem P-2030/2010. Nakon toga, rješenjem poslovni broj P-107/2017-1 od 5. lipnja 2017. ovaj sud se oglasio stvarno nenadležnim za postupanje po tužbi tužitelja u odnosu na točku II. tužbenog zahtjeva te je odlučeno da će se po pravomoćnosti tog rješenja spis ustupiti Općinskom sudu u Splitu, kao stvarno i mjesno nadležnom sudu.
+
+5. Protiv navedenog rješenja ovog suda poslovni broj P-107/2017-1 od 5. lipnja 2017. žalbu je podnijela samo tužiteljica ŠS iz [adresa], a povodom koje žalbe je rješenjem Visokog trgovačkog suda Republike Hrvatske poslovni broj PŽ- 5647/2021-3 od 28. siječnja 2022. naprijed navedeno rješenje ovog suda ukinuto samo u odnosu na tu tužiteljicu te je predmet u tom dijelu vraćen ovom sudu na ponovan postupak.
+
+6. U odnosu na preostale tužitelje iz ovog spisa, osim u odnosu na tužiteljice LS iz [adresa], OIB [osobni identifikacijski broj] i GS iz [adresa], OIB [osobni identifikacijski broj] za koje utvrđen prekid postupka jer su iste u međuvremenu umrle, rješenje ovog suda poslovni broj P-107/2017-1 od 5. lipnja 2017. je postalo pravomoćno.
+
+7. Ovdje valja navesti da je za vrijeme trajanja ovog parničnog postupka nad tuženikom Dalma d.d., rješenjem ovog suda poslovni broj St-156/2012 od 22. siječnja 2020., otvoren stečajni postupak.
+
+8. Tužiteljica ŠS je podneskom od 12. listopada 2022. izjavila da povlači tužbu u ovom predmetu u odnosu 2. tuženika Centar za restrukturiranje i prodaju i 3. tuženika Republiku Hrvatsku, pa je stoga rješenjem ovog suda poslovni broj P-107/2017-62 od 6. listopada 2023., a sukladno odredbama članka 193. stavak 1. i 2. Zakona o parničnom postupku (Narodne novine broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13, 89/14, 70/19, 80/22, 114/22 i 155/23, dalje ZPP), utvrđeno da je tužiteljica ŠS povukla tužbu u odnosu na navedene tuženike, a to rješenje je u međuvremenu postalo pravomoćno.
+
+9. Slijedom naprijed navedenog, u ovom predmetu je preostalo odlučiti o zahtjevu tužiteljice ŠS prema tuženiku Dalmi d.d. u stečaju i to u odnosu na zahtjev iz točke II. tužbenog zahtjeva.
+
+10. U daljnjem tijeku ovog postupka, a koji se s obzirom na naprijed navedeno nastavio voditi između tužiteljice ŠS i tuženika Dalme d.d. u stečaju, podneskom od 6. prosinca 2024. tuženik je, između ostalog, naveo da je tužiteljica ŠS prijavila tražbinu iz ovog postupka u stečajnom postupku nad tuženikom, a koja tražbina tužiteljice da je osporena rješenjem Trgovačkog suda u Splitu poslovni broj St-156/2012 od 5. lipnja 2020. te da je stoga tužiteljica upućena u roku od osam dana od dostave odluke pokrenuti parnicu radi utvrđenja osporene tražbine. Nadalje, tuženik je naveo da je rok od osam dana za pokretanje parnice, a prema odredbi članka 178. stavak 6. Stečajnog zakona (Narodne novine broj 44/96, 29/99, 129/00, 123/03, 82/06, 116/10, 25/12, 133/12 i 45/13, dalje SZ), koji se ovdje primjenjuje, prekluzivan te da protekom istog prestaje i samo pravo koje je trebalo biti predmetom sudske zaštite. Ista pravna posljedica da nastupa i u slučaju kada o osporenoj tražbini već teče parnica u postupku koji je pokrenut prije otvaranja stečajnog postupka, a što da je upravo ovdje slučaj, sve sukladno članku 179. SZ-a. S obzirom na to da tužiteljica ŠS nije pravovremeno zatražila nastavak ove parnice, to da je na njenoj strani nastupila prekluzija ostvarivanja prava u odnosu na postavljeni tužbeni zahtjev u ovom parničnom postupku, a radi čega je tuženik predložio odbaciti tužbu tužiteljice kao nedopuštenu.
+
+11. U podnesku od 22. siječnja 2025. tužiteljica je navela da tuženik nije dostavio dokaze na okolnost kada je tužiteljica primila rješenje o upućivanju na parnicu, niti dokaze kada je tužiteljica podnijela, ili trebala podnijeti, prijedlog za nastavak parnice, a da nije nastupila prekluzija. Stoga, tvrdnje tuženika da je na strani tužiteljice nastupila prekluzija ostvarivanja prava u odnosu na postavljeni tužbeni zahtjev u ovom parničnom postupku da se temelje na pretpostavkama i nagađanjima, bez dokaza i razloga o odlučnim činjenicama. Tužiteljica je nadalje navela, a obzirom na činjenicu da je ista prijavila predmetnu tražbinu u stečajnom postupku nad tuženikom, koja tražbina je osporena od strane stečajnog upravitelja, da je podneskom od 5. prosinca 2024. uredila svoj tužbeni zahtjev, a koji zahtjev da dodatno uređuje u odnosu na trošak postupka tim podneskom. Dakle, podnescima od 5. prosinca 2024. i 22. siječnja 2025., tužiteljica je navela da uređuje tužbeni zahtjev kojim traži, pod točkom I. zahtjeva, da se utvrdi osnovanom njena tražbina u iznosu od 14.411,60 EUR/108.584,18 kn, kao tražbina I. isplatnog reda, dok je pod točkom II. zahtjeva tužiteljica predložila obvezati tuženika da joj u roku od petnaest dana naknadi troškove ovog postupka zajedno s pripadajućima zakonskim zateznim kamatama koje teku od presuđenja do isplate.
+
+12. Tuženik je ustrajao u svom prijedlogu za odbačaj tužbe, navodeći da je rješenje ovog suda poslovni broj St-156/2012 od 8. lipnja 2020., kojim je osporena tražbina tužiteljice, oglašeno na mrežnim stranicama suda te da je isto postalo pravomoćno još u lipnju 2020., a na tužiteljici da je teret dokaza da je prijedlog za nastavak postupka podnesen pravovremeno.
+
+13. S obzirom na naprijed iznesene navode stranaka, izvršen je uvid u stečajni spis ovog suda pod poslovnim brojem St-156/2012, a uvidom u koji spis je utvrđeno da je, povodom prijedloga vjerovnika ČS iz [adresa] od 21. kolovoza 2012., rješenjem ovog suda poslovni broj St-156/2012 od 22. siječnja 2020. otvoren stečajni postupak nad tuženikom, kao stečajnim dužnikom. Nadalje, utvrđeno je da je tužiteljica ŠS u tom stečajnom postupku prijavila svoju tražbinu u ukupnom iznosu od 108.584,18 kn, a koju tražbinu tužiteljice je u cijelosti osporila stečajna upraviteljica tuženika. Rješenjem ovog suda poslovni broj St-156/2012-50 od 8. lipnja 2020., pod točkom IV. izreke, utvrđeno da je tražbina tužiteljice ŠS u iznosu od 108.584,18 kn osporena i to kao tražbina vjerovnika drugog višeg isplatnog reda. Nadalje, pod točkom V. izreke navedenog rješenja od 8. lipnja 2020., vjerovnici osporenih tražbina iz točke III. i IV. izreke upućeni su, u roku od osam dana od dana dostave tog rješenja, pokrenuti parnicu protiv stečajnog dužnika radi utvrđenja osporene tražbine, uz upozorenje da će se smatrati da je vjerovnik odustao od prava na vođenje parnice ako ne pokrene parnicu u navedenom roku. Iz sadržaja stečajnog spisa nije razvidno da je to rješenje dostavljeno tužiteljici osobno. Međutim, razvidno je da je naprijed navedeno rješenje ovog suda od 8. lipnja 2020. objavljeno na e- Oglasnoj ploči sudova istog dana kada je i doneseno, dakle 8. lipnja 2020.
+
+14. S tim u svezi, navodi se da je odredbama članka 12. stavak 1. Stečajnog zakona (Narodne novine broj 71/15, 104/17, dalje SZ/15), a koje odredbe se sukladno članku 441. tog Stečajnog zakona primjenjuju i na postupke u tijeku, propisano da se sudska pismena dostavljaju objavom pismena na mrežnoj stranici e-Oglasna ploča sudova, ako tim zakonom nije drukčije određeno, kao i da se dostava smatra obavljenom istekom osmoga dana od dana objave pismena na mrežnoj stranici e- Oglasna ploča sudova. Nadalje, prema stavku 2. tog članka, objava pismena na mrežnoj stranici e-Oglasna ploča sudova smatra se dokazom da je dostava obavljena svim sudionicama i onima za koje taj zakon propisuje posebnu dostavu.
+
+15. Prema tome, istekom osmog dana od dana objave rješenja ovog suda poslovni broj St-156/2012-50 od 8. lipnja 2020. na e-Oglasnoj ploči sudova, ima se smatrati da je to rješenje dostavljeno svim sudionicima stečajnog postupka pa tako i tužiteljici, kao vjerovniku čija je tražbina osporena tim rješenjem. Dakle, ima se smatrati da je tužiteljici navedeno rješenje dostavljeno 16. lipnja 2020.
+
+16. Da je tužiteljica upoznata sa sadržajem naprijed navedenog rješenja od 8. lipnja 2020., odnosno da joj je to rješenje dostavljeno putem objave na e-Oglasnoj ploči sudova, osim činjenice objave tog rješenja na e-Oglasnoj ploči sudova, razvidno je i iz činjenice da je tužiteljica ŠS, zastupana po odvjetnici Mariji Brčić kao punomoćnici, protiv tog rješenja pravovremeno podnijela žalbu 23. lipnja 2020. Ta žalba tužiteljice je djelomično odbačena i djelomično odbijena rješenjem Visokog trgovačkog suda Republike Hrvatske poslovni broj Pž-2929/2020-2 od 12. kolovoza 2020. te je tim rješenjem potvrđeno navedeno rješenje ovog suda u pobijanom dijelu. To rješenje Visokog trgovačkog suda Republike Hrvatske dostavljeno je punomoćnici tužiteljice 10. rujna 2020. te je isto rješenje objavljeno je na e-Oglasnoj ploči sudova 4. rujna 2020., a zbog čega se ima smatrati da je to rješenje dostavljeno svim sudionicima stečajnog postupka 12. rujna 2020. (istekom osmog dana od njegove objave na e- Oglasnoj ploči sudova).
+
+17. Odredbom članka 70. stavak 1. SZ-a propisano je da su stečajni vjerovnici osobni vjerovnici dužnika koji u vrijeme otvaranja stečajnoga postupka imaju koju imovinsko-pravnu tražbinu prema njemu. Nakon otvaranja stečajnog postupka nad tuženikom, tužitelj kao stečajni vjerovnik, može svoju tražbinu ostvarivati samo u stečajnom postupku (članak 96. SZ-a) i to podnošenjem prijave tražbine stečajnom upravitelju (članak 173. stavak 1. SZ-a). Parnica koju je tužitelj pokrenuo prije otvaranja stečajnog postupka može se nastaviti ako je na ispitnom ročištu tražbina osporena i ako je tužitelj (stečajni vjerovnik) upućen na parnicu (članak 178. i članak 179. SZ-a).
+
+18. Odredbama članka 178. stavak 1. SZ-a propisano je da ako je stečajni upravitelj osporio tražbinu, stečajni sudac će vjerovnika uputiti na parnicu protiv stečajnog dužnika radi utvrđivanja osporene tražbine. Prema članku 178. stavak 6. SZ- a, ako osoba koja je upućena na parnicu ne pokrene parnicu u roku od 8 dana od primitka rješenja o upućivanju na parnicu, smatrat će se da je odustala od prava na vođenje parnice, a žalba izjavljena protiv rješenja o upućivanju u parnicu bez utjecaja je na rok iz ovoga stavka.
+
+19. Nadalje, prema odredbi članka 179. SZ-a, ako je u vrijeme otvaranja stečajnog postupka već pokrenut parnični postupak o tražbini pred državnim ili arbitražnim sudom, postupak radi utvrđivanja tražbine nastavit će se preuzimanjem te parnice. Prijedlog za nastavak parnice može staviti vjerovnik čija je tražbina osporena, u roku od 8 dana od primitka rješenja o upućivanju u parnicu. Ako vjerovnik osporene tražbine koji je upućen na parnicu ne predloži nastavak parnice u tom roku, smatrat će se da je odustao od prava na vođenje parnice.
+
+20. Dakle, vjerovnik čija je tražbina osporena na ispitnom ročištu dužan je prijedlog za nastavak parnice podnijeti u roku od osam dana od dana kada mu je dostavljena odluka (rješenje) o upućivanju na parnicu, a taj rok je prekluzivne naravi te je isti procesna pretpostavka od čijeg postojanja zavisi dopustivost daljnjeg vođenja parničnog postupka radi utvrđenja osnovanom osporene tražbine u smislu odredbe članka 179. SZ-a.
+
+21. U konkretnom slučaju, u vrijeme otvaranja stečajnog postupka nad tuženikom Dalma d.d. u stečaju ova parnica je već bila u tijeku, a tužiteljica je tražbinu prema tuženiku iz ovog postupka prijavila u stečajnom postupku nad tuženikom, što između stranaka nije ni sporno. Isto tako nije sporno ni da je prijavljena tražbina tužiteljice u cijelosti osporena te da je tužiteljica rješenjem ovog suda poslovni broj St- 156/2012-50 od 8. lipnja 2020. upućena na parnicu radi utvrđivanja osporene tražbine i to u roku od osam dana od dana dostave tog rješenja. Budući da je tužiteljici to rješenje od 8. lipnja 2020. dostavljeno 16. lipnja 2020., to je stoga zadnji dan prekluzivnog roka od osam dana za podnošenje prijedloga za nastavak parnice bio 24. lipnja 2020. S obzirom na to da tužiteljica u navedenom roku nije podnijela prijedlog za nastavak ove parnice u odnosu na tuženika Dalmu d.d. u stečaju, to je stoga tužbu tužiteljice u odnosu na tog tuženika trebalo odbaciti kao nedopuštenu (tako i Visoki trgovački sud Republike Hrvatske u rješenju broj Pž-9367/2013-3 od 13.11.2013.).
+
+22. Slijedom naprijed navedenog, a sukladno odredbama članka 282. stavak 1. i članka 288. stavak 2. ZPP-a u vezi s člankom 179. SZ-a, odlučeno je kao u izreci ovog rješenja.
+
+U Splitu 13. studenog 2025.
+
+Sudac
+
+Paško Bačić
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja dopuštena je žalba Visokom trgovačkom sudu Republike Hrvatske u Zagrebu. Žalba se podnosi putem ovog suda, pisano u tri primjerka, u roku od osam dana od dana dostave pisanog otpravka ovog rješenja.
+
+Dna:
+
+- tužiteljici po punomoćniku
+
+- tuženiku po punomoćniku
+
+- u spis
