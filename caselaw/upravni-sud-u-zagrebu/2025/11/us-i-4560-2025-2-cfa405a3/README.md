@@ -1,0 +1,11 @@
+# Us I-4560/2025-2, Upravni sud u Zagrebu, 19.11.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=cfa405a3-827c-4f0f-86cc-7f04030aecc7
+- Court: Upravni sud u Zagrebu
+- Decision date: 2025-11-19
+- Publication date on source: 2025-12-06
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
