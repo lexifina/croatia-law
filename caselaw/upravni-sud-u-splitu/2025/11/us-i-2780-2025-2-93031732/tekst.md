@@ -1,0 +1,57 @@
+Poslovni broj: Us I-2780/2025-2
+
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U SPLITU
+
+Split, Put Supavla 1
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Splitu, po sutkinji Danijeli Čipčić Buzov, uz sudjelovanje zapisničarke Vesne Maslov, u postupku radi sudske kontrole zakonitosti ograničenja slobode kretanja smještajem u Tranzitni prihvatni centar za strance Trilj, državljanina treće zemlje ID, rođenog **.**.1995., državljanina Pakistana, bez održavanja rasprave, 20. studenog 2025.
+
+p r e s u d i o j e
+
+Potvrđuje se rješenje Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave splitsko-dalmatinske, Sektora za granicu, Tranzitni prihvatni centar za strance Trilj, Klasa: UP/I-216-03/25-05/1, Urbroj: 511-12-42-1-25-4 od 17. studenog 2025.
+
+Obrazloženje
+
+1. Rješenjem Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave splitsko-dalmatinske, Policijske uprave splitsko-dalmatinske, Sektora za granicu, Tranzitni prihvatni centar za strance Trilj, Klasa: UP/I-216-03/25-05/1, Urbroj: 511-12-42-1-25-4 od 17. studenog 2025. donesenim po službenoj dužnosti, državljaninu treće zemlje ID, rođenom **.**.1995. u mjestu Punjab, državljanin Pakistana, bez putnih isprava, određuje se produljenje smještaja u Tranzitnom prihvatnom centru za strance Trilj (dalje: Centar) na vrijeme do prisilnog udaljenja iz Republike Hrvatske, a najduže do 2 (dva) mjeseca računajući od dana isteka prethodnog rješenja o ograničenju slobode kretanja smještajem u Centar.
+
+2. Navedeno rješenje je radi sudske kontrole zakonitosti s pratećom dokumentacijom dana 17. studenog 2025. dostavljeno ovome sudu u smislu odredbe članka 216. Zakona o strancima (Narodne novine, broj 133/20, 114/22, 151/22, 40/25; dalje Zakon o strancima).
+
+3. Iz spisa proizlazi da je rješenjem Policijske uprave zadarske, PP Zadar, Klasa: UP/I-1216-04/25-01/3791, Urbroj: 511-18-07-25-2 od 19. rujna 2025. državljanin treće zemlje ID, državljanin Pakistana smješten u Centar na vrijeme od najdulje dva mjeseca, a koje rješenje je potvrđeno presudom ovog suda poslovni broj Us I-2375/2025-2 od 3. listopada 2025.
+
+4. Odredbom članka 216. stavka 1. Zakona o strancima propisano je da rješenje o smještaju u centar donosi, po službenoj dužnosti, Ministarstvo putem nadležne policijske uprave odnosno policijske postaje.
+
+4.1. Stavkom 2. istog članka ovog Zakona propisano je da Ministarstvo u sjedištu, po službenoj dužnosti, donosi rješenje o produljenju smještaja iz stavka 1. ovoga članka.
+
+4.1. Stavkom 6. istog članka propisano je da će Ministarstvo, odmah po donošenju rješenja iz stavka 2. ovoga članka, dostaviti upravnom sudu spise predmeta o produljenju smještaja, a upravni sud će u roku od pet dana od dana dostave spisa predmeta donijeti odluku kojom se rješenje o produljenju smještaja ukida ili potvrđuje.
+
+5. Iz obrazloženja rješenja o produljenju smještaja kao i podataka spisa predmeta razvidno je da su od strane Centra poduzete aktivnosti radi prisilnog udaljenja i povratka s dužnom pažnjom, i to da je dana 23. 9.2025. od Odjela za dubinski postupak u Zagrebu zatražena provjera preko otiska prstiju s ciljem utvrđivanja identiteta i podudarnosti sa drugom državom članicom, da li je negdje zatražena međunarodna zaštita ili pokrenut drugi postupak a sve sa svrhom prisilnog udaljenja imenovanog sa područja RH i EGP-a. Nadalje, razvidno je da je Centar putem e-maila obaviješten kako nema podudaranja s drugom državom članicom, dok je u RH evidentirano 12 HR podudaranja (tzv. hitova), što znači da je ista osoba registrirana 12 puta u RH i to pod različitim identitetima od 2023.
+
+6. Imajući u vidu činjenice koje proizlaze iz podataka spisa i obrazloženja kontroliranog rješenja, primjenjujući citirane odredbe Zakona, u konkretnom slučaju, po ocjeni ovoga Suda, postoji osnov za produljenje smještaja imenovanog stranog državljanina u Centru zbog okolnosti koje dovode do nemogućnosti provođenja postupka udaljenja do isteka prethodnog rješenja o smještaju (19. studenog 2025.).
+
+7. Određeni rok prisilnog smještaja do okončanja predmetnog postupka prisilnog udaljenja za dva (2) mjeseca računajući od dana isteka prethodnog rješenja o ograničenju slobode kretanja smještajem u Centar, Sud smatra primjerenim okolnostima konkretnog slučaja i sukladnim odredbama članka 212. stavak 2. i 214. stavak 1. Zakona o strancima, kako bi se osigurala zakonom propisana svrha razmjerna naravi potrebe za ograničenjem slobode.
+
+8. Slijedom navedenog, na temelju odredbe članka 216. stavka 4. i 6. Zakona o strancima i članka 12. stavka 2. točke 5. Zakona o upravnim sporovima (Narodne novine, broj: 36/24), odlučeno je kao u izreci.
+
+U Splitu 20. studenog 2025.
+
+S U T K I N J A
+
+Danijela Čipčić Buzov
+
+UPUTA O PRAVNOM LIJEKU
+
+Protiv ove presude dopuštena je žalba u roku 15 dana od dana primitka pisanog otpravka presude, u dovoljnom broju primjeraka za sud i sve stranke u sporu, putem ovog suda, pisano, za Visoki upravni sud Republike Hrvatske (članak 126. ZUS-a).
+
+DNA:
+
+-državljaninu treće zemlje ID, rođenom **.**.1995., državljaninu Pakistana, putem Tranzitnog prihvatnog centra za strance Trilj, Trilj, Kristine Šušnjare 4, uz popratni dopis;
+
+-Ministarstvu unutarnjih poslova Republike Hrvatske, Policijska uprava splitsko- dalmatinska, Sektora za granicu, Tranzitni prihvatni centar za strance Trilj,
+
+- U spis.
