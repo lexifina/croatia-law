@@ -1,0 +1,12 @@
+# Ppž-10065/2025-2, Visoki prekršajni sud Republike Hrvatske, 20.11.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0ade9794-a00f-42d7-9a75-0f6bd942a6fe
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2025-11-20
+- Publication date on source: 2025-12-30
+- ECLI: ECLI:HR:VPS:2025:9938
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
