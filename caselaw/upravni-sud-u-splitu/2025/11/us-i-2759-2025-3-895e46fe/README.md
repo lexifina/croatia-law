@@ -1,0 +1,11 @@
+# Us I-2759/2025-3, Upravni sud u Splitu, 25.11.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=895e46fe-5197-494e-a572-9d0f0d8bd376
+- Court: Upravni sud u Splitu
+- Decision date: 2025-11-25
+- Publication date on source: 2025-12-11
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
