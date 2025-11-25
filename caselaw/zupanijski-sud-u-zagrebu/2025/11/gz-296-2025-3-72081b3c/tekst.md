@@ -1,0 +1,95 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj Gž-296/2025-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, u vijeću sastavljenom od sudaca toga suda, predsjednika vijeća Slavice Garac, suca izvjestitelja i člana vijeća Diane Preglej te člana vijeća Gabriele Topić Kordej, u pravnoj stvari tužitelja BK iz [adresa], OIB [osobni identifikacijski broj], kojeg zastupa punomoćnik Jurica Kvartuč, odvjetnik u Zadru, protiv tuženika Zagrebačke banke d.d. Zagreb, Trg bana Josipa Jelačića 10, OIB:92963223473, kojeg zastupaju punomoćnici GK, Sanja Porobija i Margita Kiš Kapetanović, odvjetnici iz Odvjetničkog društva Porobija & Porobija u Zagrebu, radi utvrđenja i isplate, odlučujući o žalbi tuženika protiv presude Općinskog suda u Zadru poslovni broj P-1589/2019-46 od 6. studenoga 2024., u sjednici vijeća održanoj dana 25. studenoga 2025.,
+
+p r e s u d i o j e
+
+I Preinačuje se presuda Općinskog suda u Zadru poslovni broj P- 1589/2019-46 od 6. studenoga 2024., i to:
+
+- na način da se tužbeni zahtjev za isplatu iznosa od 14.965,35 eura sa zatraženim zateznim kamatama koje teku od dana svakog pojedinačno navedenog iznosa pa do isplate, odbija kao neosnovan,
+
+- pod točkom II izreke na način da se zahtjev tužitelja za naknadu parničnog troška u iznosu od 5.193,88 eura, odbija kao neosnovan, te odlučuje da svaka stanka snosi svoje troškove postupka.
+
+II Odbija se zahtjev tuženika za naknadu troška žalbenog postupka, kao neosnovan.
+
+Obrazloženje
+
+1. Presudom suda prvog stupnja je pod točkom I. izreke naloženo tuženiku isplatiti tužitelju iznos od 14.965,35 eura sa zatraženim zateznim kamatama koje teku od dana svakog pojedinačno navedenog iznosa pa do isplate, u roku 15 dana. Pod točkom II. izreke je naloženo tuženiku naknaditi tužitelju parnični trošak u iznosu od 5.193,88 eura sa zateznom kamatom tekućom od dana donošenja prvostupanjske presude pa do isplate po stopi koja se određuje za svako polugodište uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotna poena, odnosno po stopi utvrđenoj člankom 29. Zakona o obveznim odnosima, u roku od 15 dana.
+
+2. Protiv navedene presude u cijelosti žali se tuženik zbog svih zakonskih razloga iz odredbe čl. 353. st. 1. Zakona o parničnom postupku („Narodne novine“, br. 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 84/08, 96/08, 123/08, 57/11, 25/13, 28/13, 89/14, 70/19, 80/22, 114/22 i 153/23 - dalje: ZPP) te predlaže preinačiti presudu i odbiti tužbeni zahtjev u cijelosti, uz naknadu parničnih troškova tuženiku kao i troška žalbenog postupka (sastava žalbe i sudske pristojbe na žalbu).
+
+3. Odgovor na žalbu nije podnesen.
+
+4. Žalba tuženika je osnovana.
+
+5. Predmet spora je zahtjev tužitelja za isplatu razlike u anuitetima kredita po osnovi promjenjive stope redovne kamate i tečaja CHF, u odnosu na početno ugovorenu stopu redovne kamate i tečaja CHF važećem na dan korištenja kredita sa zateznim kamatama, kao i zahtjev za naknadu parničnih troškova sa zateznim kamatama.
+
+6. Suprotno žalbenim navodima, pobijana presuda sadrži jasne razloge o odlučnim činjenicama i može se ispitati, izreka presude je razumljiva i ne proturječi sama sebi ili razlozima presude, te ne postoji proturječnost između onoga što se u razlozima presude navodi o sadržaju isprava i samih tih isprava, pa nije počinjena bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. t. 11. ZPP-a na koju se poziva tuženik. Također nisu počinjene ni bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. t. 2, 4, 8, 9, 13. i 14. ZPP-a na koje ovaj sud pazi po službenoj dužnosti temeljem odredbe čl. 365. st. 2. ZPP-a.
+
+7. Nije sporno da su tužitelj (korisnik kredita / potrošač) i tuženik (kreditor / trgovac) dana 3. srpnja 2007. sklopili Ugovor o namjenskom kreditu broj [broj kredita] kojim je tuženik odobrio kredit u kunskoj protuvrijednosti iznosa od 131.939,00 CHF, za kupnju stana (čl. 6. Ugovora) te na rok vraćanja od 30 godina (čl. 3. Ugovora), s promjenjivom stopom redovne kamate po jednostranoj odluci banke (čl. 2. st. 1. Ugovora); da je 1. veljače 2016. između stranaka sklopljen Dodatak Ugovoru o kreditu (izvršena konverzija kredita u eure – iznos nedospjele glavnice na 30. rujan 2015. je 112.930,65 CHF, a po provedbi konverzije 70.358,39 eura) te je u čl. 2.4. Dodatka navedeno da je korisnik kredita suglasan s izračunom konverzije kredita.
+
+8. Nadalje, Ugovorom o namjenskom kreditu je ugovorena promjenjiva kamatna stopa od 4,40% te je ugovoreno da je kamatna stopa promjenjiva u skladu s promjenama tržišnih uvjeta, da iz iskaza tužitelja proizlazi da je tužitelj sredstvima kredita kupio stan od 42 m2 u kojemu i sada živi, a u kojem stanu nije nikada obavljao nikakve poslovne djelatnosti, tako da tužitelj, u smislu čl. 3. Zakona o zaštiti potrošača ("Narodne novine" br. 96/03 – dalje: ZZP/03) ima svojstvo potrošača.
+
+9. U presudama zaštite kolektivnih interesa i prava potrošača (Visoki trgovački sud Republike Hrvatske broj Pž-7129/2013-4 od 13. lipnja 2014., Vrhovni sud Republike Hrvatske broj Revt-249/2014 od 9. travnja 2015. u odnosu na ugovaranje promjenjive stope redovne kamate, Trgovački sud u Zagrebu broj P-1401/2012 od 4. srpnja 2013., Visoki trgovački sud Republike Hrvatske broj Pž-6632/2017-10 od 14. lipnja 2018., Vrhovni sud Republike Hrvatske broj Rev-2221/2018 od 3. rujna 2019. u odnosu na valutu CHF), stranka kojih je bio i tuženik, a kojom je između ostalog obuhvaćeno razdoblje sklapanja potrošačkih ugovora od 1. lipnja 2004. – 31. prosinca 2008. pravomoćno je presuđeno:
+
+- da su u razdoblju od 10. rujna 2003. do 31. prosinca 2008., a koja povreda traje i nadalje, tužene banke povrijedile kolektivne interese i prava potrošača, korisnika kredita sklapanjem ugovora o kreditima, koristeći u istima ništetne i nepoštene ugovorne odredbe u ugovorima o potrošačkom kreditiranju-ugovorima o kreditima, na način da je ugovorena redovna kamatna stopa koja je tijekom postojanja obveze po ugovorima o krediti promjenjiva u skladu s jednostranom odlukom tuženika i drugim internim aktima banke, a da prije sklapanja i u vrijeme sklapanja ugovora kao trgovac i korisnici kreditnih usluga kao potrošači nisu pojedinačno pregovarali i ugovorom utvrdili egzaktne parametre i metodu izračuna tih parametara koji utječu na odluku o promjeni stope ugovorene kamate, a što je imalo za posljedicu neravnotežu u pravima i obvezama ugovornih strana utemeljenoj na jednostranom povećanju kamatnih stopa, a sve na štetu potrošača, na koji način je tuženik postupao suprotno odredbama tada važećeg ZZP-a, a nastavno važećim ZZP-a, te ZOO-a,
+
+- da su odredbe ugovora o valutnoj klauzulu u CHF nepoštene i ništetne jer da su te odredbe svih banaka bile nerazumljive za klijente (klijentima nisu na valjan način objašnjenje posljedice i doseg takvih ugovornih odredbi po klijenta kao potrošača) i da su tužene banke kao trgovci bili svjesni rizika po korisnike kredita kao potrošače zbog ugovaranja glavnice u valuti CHF, da ugovorom nisu utvrđeni egzaktni parametri, a što da je imalo za posljedicu neravnotežu u pravima i obvezama ugovorni strana.
+
+10. Prema ocjeni suda prvog stupnja ništetne su ugovorne odredbe sadržane u Ugovoru o namjenskom kreditu glede promjenjive kamatne stope i valutne klauzule u CHF, jer prije sklapanja i u vrijeme sklapanja ugovora tuženik i tužitelj nisu pojedinačno pregovarali i ugovorom utvrdili egzaktne parametre i metode izračuna, što je imalo za posljedicu neravnotežu u pravima i obvezama ugovornih strana utemeljenoj na jednostranom povećanju kamatnih stopa, a što jasno proizlazi i iz iskaza samog tužitelja BK danog na ročištu 20. prosinca 2023. (list 205- 206 spisa).
+
+11. Opisana utvrđenja i zaključke prvostupanjskog suda prihvaća i ovaj sud drugog stupnja, a tuženik iste nije uspio dovesti u sumnju svojim žalbenim navodima.
+
+12. Odredbom čl. 502.c ZPP-a je propisano da se fizičke i pravne osobe mogu u posebnim parnicama za naknadu štete pozvati na pravno utvrđenje iz presude kojom će biti prihvaćeni zahtjevi iz tužbe iz čl. 502.a st. 1. ZPP-a da su određenim postupanjem povrijeđeni ili ugroženi zakonom zaštićeni kolektivni interesi i prava osoba koje je tužitelj ovlašten štititi, u kojem će slučaju sud biti vezan za ta utvrđenja u parnici u kojoj će se ta osoba na njih pozvati.
+
+13. U skladu s odredbom čl. 118. Zakona o zaštiti potrošača iz 2014. („Narodne novine“ br. 41/14, 110/15 i 14/19 - dalje: ZZP/14) – koji je bio na snazi u vrijeme kad je presuda Trgovačkog suda u Zagrebu postala pravomoćna – odluka suda donesena u postupku za zaštitu kolektivnih interesa potrošača iz čl. 106. st. 1. ovog zakona u smislu postojanja povrede propisa zaštite potrošača iz čl. 106. st. 1. ZZP/14 obvezuje ostale sudove u postupku koji je potrošač osobno pokrenuo radi naknade štete koja mu je uzrokovana postupanjem tuženika.
+
+Identično je bilo propisano i ranijim Zakonom o zaštiti potrošača ("Narodne novine", br. 79/07., 125/07., 75/09., 79/09., 89/09., 133/09., 78/12. i 56/13 – dalje: ZZP/07) – koji je bio na snazi u vrijeme podnošenja kolektivne tužbe – tj. u čl. 138.a kojim je propisano da odluka suda donesena u postupku za zaštitu kolektivnih interesa potrošača iz čl. 131. st. 1. ovoga zakona u smislu postojanja povrede propisa zaštite potrošača iz čl. 131. st 1. ZZP/07 obvezuje sudove u postupku koji potrošač osobno pokrene radi naknade štete koja mu je uzrokovana postupanjem tuženika.
+
+14. Nadalje, prema pravilima iz odredaba čl. 19.a–19.f Zakona o potrošačkom kreditiranju („Narodne novine“, br. 75/2009, 112/12, 143/13, 147/13, 9/15, 78/15, 102/15, 52/16, 128/22 i 156/23 – dalje: ZPK) o konverziji kredita, koja korespondiraju sa istim pravilima sadržanim u odredbama čl. 375.a–357.f Zakona o kreditnim institucijama („Narodne novine“, br. 159/13, 19/15, 102/15, 15/18, 70/2019, 47/20, 47/20, 146/20, 151/22 i 145/24 – dalje: ZKI) konverzija kredita denominiranog u CHF u kredit denominiran u EUR i kredita denominiranog u kunama s valutnom klauzulom u CHF u kredit denominiran u kunama s valutnom klauzulom u EUR, podrazumijeva konverziju kredita radi promjene valute, odnosno valutne klauzule u kojoj je denominiran i provodi se na način da se položaj potrošača s kreditom denominiranim u CHF izjednači s položajem u kojem bi bio da je koristio kredit denominiran u EUR, a položaj potrošača s kreditom denominiranim s valutnom klauzulom u CHF izjednači s položajem u kojem bi bio da je koristio kredit denominiran u kunama s valutnom klauzulom u EUR (članak 19.b ZPK-a), izračunom propisanim odredbom članka 19.c ZPK-a, te ostale uvjete određene člankom 19.d i člankom 19.e ZPK-a.
+
+15. Odredbom čl. 3. st. 2. Zakona o zaštiti potrošača („Narodne novine“, broj: 19/2022. i 59/2023 – dalje: ZZP/22), jednako kao i čl. 4. st. 2. ZZP/14 je propisano da se na obveznopravni odnos između potrošača i trgovca primjenjuju odredbe propisa kojima se uređuje obveznopravni odnosi.
+
+16. Iz navedenih propisa proizlazi da su odredbama ZPK-a i ZKI-a postavljeni temelji za rješavanje problema kredita denominiranih u CHF i kredita denominiranih u kunama s valutnom klauzulom u CHF, da oba Zakona uređuju istu vrstu odnosa, s time što je stupanjem na snagu ZID ZKI/15 samo proširen krug ovlaštenika i na adresate koji nisu obuhvaćeni odredbama ZID ZPK/15, odnosno određen sadržaj, način i učinci konverzije kredita, te primjena odredbi propisa kojima se uređuju obveznopravni odnosi na sve obveznopravne odnose između potrošača i trgovca koji nisu uređeni posebnim zakonima.
+
+17. Općim propisima sadržanim u odredbama ZOO-a je određeno, između ostalog, da sudionici u prometu slobodno uređuju obvezne odnose, a ne mogu ih uređivati suprotno Ustavu Republike Hrvatske, prisilnim propisima i moralu društva (čl. 2.), da ih mogu urediti i drugačije nego što je odredbama ZOO-a određeno (čl. 11.), da obveze prestaju suglasnošću volja sudionika u obveznom odnosu (čl. 160. st. 1.), da se prestankom glavne obveze gase i druga sporedna prava (čl. 160. st. 2.) i da su odredbe propisa kojima se, djelomično ili u cijelosti, određuje sadržaj ugovora, sastavni dijelovi tih ugovora (čl. 248. st. 2.).
+
+18. U ovoj pravnoj stvari nije sporno da je između tužitelja kao korisnika kredita i tuženika kao kreditora sklopljen 1. veljače 2016. Dodatak Ugovoru o kreditu, da je tim Dodatkom suglasno regulirana konverzija kredita denominiranog u kunama s valutnom klauzulom CHF u kredit denominiran u kunama s valutnom klauzulom EUR, prema kojoj glavnica kredita 30. rujna 2015. iznosi 70.358,39 eura, te da je u skladu s čl. 19.c st. 1. t. 3. ZID ZPK-a otplatni plan iz Osnovnog ugovora u CHF zamijenjen novim otplatnim planom.
+
+19. Sagledavajući u bitnome nesporne okolnosti konkretnog slučaja u smislu naprijed navedenih propisa, a imajući pri tome u vidu i da su ZID ZPK/15 i ZID ZKI/15 povodom više prijedloga za pokretanje postupka za ocjenu suglasnosti tih Zakona s Ustavom, koji nisu prihvaćeni, razmatrani pred Ustavnim sudom Republike Hrvatske (rješenje broj U-I-3685/2015 od 4. travnja 2017. i druga – „Narodne novine“ br. 39/2017), i da je odredbom čl. 19.a st. 2. ZPK-a određeno da se odredbe Glave IV.a (Konverzija kredita denominirana u CHF i denominirane u kunama s valutnom klauzulom u CHF) primjenjuje na kredite denominirane u CHF i denominirane u kunama s valutnom klauzulom u CHF, bez obzira na vrstu i namjenu, u kojem dužnikova obveza iz kredita ili obveza vraćanja primljenog nastala zbog prestanka ugovora nije ispunjena ili prisilno ostvarena, treba zaključiti da tuženik nije dužan vratiti tužitelju svotu koju potražuje u ovom postupku.
+
+20. Naime, suglasnom voljom stranaka iskazanom u Dodatku od 1. veljače 2016., sastavni dio kojeg je i Plan otplate, restrukturirane su međusobne obveze stranaka, u skladu sa odredbama ZPK-a i postignuta svrha konverzije regulirana člankom 19.b stavkom 2. ZPK-a - položaj tužitelja kao potrošača izjednačen je s položajem u kojem bi bio da je koristio kredit denominiran u kunama s valutnom klauzulom EUR.
+
+21. Imajući na umu da je predmetni Dodatak Ugovoru o kreditu sklopljen na temelju (prisilnog) propisa koji je uspješno prošao test ocjenjivanja ustavnosti u ustavnosudskom postupku, valja zaključiti da njegove odredbe obvezuju stranke jer nemaju elemenata koji bi im davali obilježje nepoštenosti i imali za posljedicu njegovu ništetnost (tako i Rev-637/2019-2 od 15. studenoga 2022.).
+
+22. U pogledu pravnih učinaka konverzije izvršene predmetnim Dodatkom Ugovoru o kreditu, treba kazati da, sukladno odredbi čl. 19.c st. 1. ZID ZPK/15, konverzija kredita podrazumijeva konverziju radi promjene valute, odnosno valutne klauzule u kojoj je denominiran i da se provodi na način da se položaj potrošača s kreditom denominiranim u CHF izjednači s položajem u kojem bi bio da je koristio kredit denominiran u EUR, a položaj potrošača s kreditom denominiranim u kunama s valutnom klauzulom u CHF izjednači s položajem u kojem bi bio da je koristio kredit denominiran u kunama s valutnom klauzulom, što je inače načelo konverzije kredita u skladu s odredbom članka 19.b ZID ZPK/15, a upravo to je u konkretnom slučaju i učinjeno.
+
+23. Primjenom pravila o konverziji i načinu njezina izračuna uspostavljena je narušena ravnoteža između korisnika kredita kao potrošača i banke kao kreditora zamjenom nepoštenih ugovornih odredaba kredita za CHF novim ugovornim odredbama, pri čemu je od odlučnog značenja i da je potrošač, u skladu s odredbom članka 19.d ZID ZPK/15, informiran o posljedicama konverzije i da je, u skladu s odredbom članka 19.e ZID ZPK/15, imao mogućnost izbora prihvaćanja ili neprihvaćanja konverzije.
+
+24. Tužitelj koja je kao korisnik kredita (potrošač) prihvatio konverziju na temelju ZID ZPK/15 zaključenjem Dodatka Ugovoru o kreditu s tuženikom kao kreditorom (trgovcem), nema pravo na povrat više plaćenih iznosa po osnovi ništetne odredbe o načinu promjene kamatne stope ugovorne (redovne) kamate i valutne klauzule iz kredita denominiranog u kunama s valutnom klauzulom u CHF u kredit denominiran u kunama s valutnom klauzulom u EUR zato što izračun konverzije kredita iz čl. 19.c ZID ZPK/15 st. 1. uključuje te uplate.
+
+25. Kako su provedenom konverzijom 2016., u skladu sa ZPK-a, koju je tužitelj prihvatio, neutralizirani štetni učinci problematičnih (nepoštenih / ništetnih) odredbi iz Ugovora o kreditu iz 2006., to je na temelju suglasne volje sudionika u obveznom odnosu, u smislu odredbe čl. 160. st. 1. ZOO-a u vezi s čl. 3. st. 2. ZZP/22 prestala obveza tuženika kao kreditora (trgovca) prema tužiteljici kao potrošaču i korisnici kredita na postupanje prema ništetnim (nepoštenim) ugovornim odredbama o načinu promjene ugovorene stope redovne kamate iz konvertiranog (izvornog) kredita uz valutnu klauzulu CHF i njihovim posljedicama (podudarno sa shvaćanjem iskaznim u odluci Vrhovnog suda Republike Hrvatske broj Rev-637/2019-2 od 15. studenoga 2022.), kojom suglasnom voljom ugovornih strana je u biti isključeno pravo tužitelja na povrat više plaćenih iznosa po osnovi ništetne odredbe o načinu promjene stope redovne (ugovorene) kamate i valute CHF iz kredita denominiranog u kunama s valutnom klauzulom u CHF u kredit denominiran u kunama s valutnom klauzulom u EUR, a što zakonom nije zabranjeno.
+
+26. Zbog tih razloga je ocjena drugostupanjskog suda da na strani tuženika (trgovca) nije došlo do stjecanja bez osnove na teret tužitelja (potrošača), pa nastavno tome tužiteljici ne pripada pravo po zahtjevu za novčano potraživanje usmjereno protiv tuženika, slijedom čega je na temelju odredbe čl. 373. t. 3. ZPP-a valjalo preinačiti pobijanu presudu pod točkom I. izreke te odbiti tužbeni zahtjev u tom dijelu i odlučiti kao u točki I, alineja 1. izreke ove presude.
+
+27. U odnosu na odluku o troškovima postupka treba reći kako je predmet spora zaštita tužitelja kao potrošača i slabije ugovorne strane protiv tuženika kao jače strane u njihovim međusobnim odnosima, da je tužiteljev neuspjeh u parnici posljedica neustaljene sudske prakse, pa je u skladu s odredbom o troškovima i principima na kojima se temelje, svrsishodno, racionalno i pravedno u okolnostima konkretnog slučaja odlučiti da svaka stranka snosi svoje troškove (čl. 154. st. 4. ZPP- a), uključujući i trošak žalbe i sudske pristojbe na žalbu, zbog čega je i u tom dijelu preinačena prvostupanjska presuda te odbijen zahtjev tužitelja za naknadu parničnog troška i odlučeno da svaka stranka snosi svoje troškove postupka, te je i tuženikov zahtjev za naknadu troška žalbenog postupka odbijen kao neosnovan.
+
+27.1. Svako drugačije tumačenje pravila o troškovima u okolnostima kao što su predmetne bilo bi suprotno ustavnom i konvencijskom pravu na pošteno suđenje, odnosno u dosegu ograničavanja prava potrošača da štiti svoja prava pred sudom.
+
+28. Slijedom svega navedenoga i na temelju odredbe čl. 373. t. 3. ZPP-a je odlučeno kao u izreci ove presude.
+
+U Zagrebu 25. studenoga 2025.
+
+Predsjednik vijeća:
+
+Slavica Garac
