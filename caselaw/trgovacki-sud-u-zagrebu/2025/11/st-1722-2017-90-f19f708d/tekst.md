@@ -1,0 +1,63 @@
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U ZAGREBU
+
+Zagreb, Trg Johna Fitzgeralda Kennedyja 11
+
+St-1722/2017-90
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Zagrebu, po sutkinji Nikolini Dorić Hadžisejdić, u stečajnom postupku nad dužnikom VILKOBOR d.o.o. u stečaju, OIB: 38638464640, Kraljevec na Sutli, Pušave 2, 27. studenog 2025.,
+
+r i j e š i o j e
+
+I Zaključuje se stečajni postupak nad dužnikom VILKOBOR d.o.o. u stečaju, OIB: 38638464640, Kraljevec na Sutli, Pušave 2.
+
+II Ovo rješenje s osnovom zaključenja stečajnog postupka objavit će na e- oglasnoj ploči Trgovačkog suda u Zagrebu.
+
+III Nakon pravomoćnosti rješenje će se dostaviti sudskom registru ovog suda radi brisanja dužnika iz registra.
+
+Obrazloženje
+
+1. Rješenjem ovog suda poslovni broj St-1722/2017-12 od 25. listopada 2019. otvoren je stečajni postupak nad dužnikom.
+
+2. Stečajni upravitelj je sukladno odluci skupštine vjerovnika pristupio unovčenju imovine koja je činila stečajnu masu prema odredbi čl. 229. („Narodne novine“ br. 71/15, 104/17 i 36/22 dalje: SZ). Nakon unovčenja cjelokupne imovine stečajnog dužnika, dostavio je sudu završni račun s prijedlogom završne diobe.
+
+3. U završnom računu stečajni upravitelj zatražio je od suda suglasnost za završnu diobu sadržanu u okviru obrasca završnog diobnog popisa. U navedenom podnesku, odnosno završnom (diobnom) popisu, stečajni upravitelj predložio je završnu diobu radi namirenja razlučnog vjerovnika Republike Hrvatske, Ministarstva financija, Porezne uprave s 8,66 % odnosno s iznosom od 467,74 EUR.
+
+4. Sud je zaključkom dao suglasnost stečajnom upravitelju na provedbu završne diobe u skladu s odredbom čl. 282. st. 2. SZ-a, odredio da su završni račun stečajnog upravitelja i završni diobni popis objavljeni na mrežnoj stranici e- Oglasna ploča suda (čl. 95. st. 4. SZ-a), te odredio završno ročište vjerovnika (čl. 283. st. 1. SZ-a), uz objavu dnevnog reda na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu.
+
+5. Do završnog ročišta nije pristigao niti jedan pisani prigovor na završni diobni popis koji je uredno objavljen na e-Oglasnoj ploči. Na završnom ročištu, stečajna upraviteljica Martina Križanić je izložila završni račun stečajnog dužnika, a koji je sastavio prethodni stečajni upravitelj Stjepan Kugler koji je u međuvremenu preminuo te je navela da je u cijelosti suglasna s izrađenim završnim računom.
+
+6. S obzirom na to da je unovčena cjelokupna imovina stečajnog dužnika i provedeno završno ročište u skladu s čl. 283. SZ-a, kao i na to da je stečajni upravitelj proveo završnu diobu, to je primjenom odredbe čl. 286. SZ-a, kojom je propisano da će odmah nakon okončanja završne diobe sud donijeti rješenje o zaključenju stečajnog postupka, odlučeno kao u točki I izreke ovog rješenja.
+
+7. Odluka o objavi rješenja na e-oglasnoj ploči suda iz točke II izreke ovog rješenja donesena je primjenom odredbe čl. 286. st. 2. SZ-a, a odluka o dostavi rješenja sudskom registru iz točke III izreke ovog rješenja primjenom odredbe čl. 286. st. 3. SZ-a.
+
+Zagreb, 27. studenog 2025.
+
+Sutkinja:
+
+Nikolina Dorić Hadžisejdić
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja može se izjaviti žalba Visokom trgovačkom sudu RH u roku 8 dana od dostave rješenja. Žalba se podnosi putem ovog suda u 2 primjerka. Dostava se smatra obavljenom istekom osmoga dana od dana objave ovog rješenja na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu (čl. 12. st. 1. SZ).
+
+DNA:
+
+1. stečajni upravitelj
+
+2. stečajna pisarnica
+
+3. Porezna uprava Zagreb
+
+4. ŽDO Zagreb
+
+5. e-oglasna ploča
+
+6. sudski registar, po pravomoćnosti
+
+7. Fina
