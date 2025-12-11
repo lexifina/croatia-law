@@ -1,0 +1,11 @@
+# Gž-2402/2025-2, Županijski sud u Zagrebu, 11.12.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7c144fd4-c145-437e-807a-8ad456d045ad
+- Court: Županijski sud u Zagrebu
+- Decision date: 2025-12-11
+- Publication date on source: 2026-06-12
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
