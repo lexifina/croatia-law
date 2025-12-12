@@ -1,0 +1,11 @@
+# Us I-251/2024-4, Upravni sud u Rijeci, 12.12.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f087ddc7-66f0-476e-9c31-adcc9de050c4
+- Court: Upravni sud u Rijeci
+- Decision date: 2025-12-12
+- Publication date on source: 2025-12-28
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
