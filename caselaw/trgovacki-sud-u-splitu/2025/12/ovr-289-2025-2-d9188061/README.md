@@ -1,0 +1,11 @@
+# Ovr-289/2025-2, Trgovački sud u Splitu, 16.12.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=d9188061-caf1-49c5-aac5-9b7a89366447
+- Court: Trgovački sud u Splitu
+- Decision date: 2025-12-16
+- Publication date on source: 2026-01-01
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ovr - Upisnik za ovrhu
+
+Text is the anonymised text as published by the official court-practice portal.
