@@ -1,0 +1,47 @@
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U PAZINU
+
+Dršćevka 1, 52000 Pazin
+
+St-360/2025-21
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Trgovački sud u Pazinu, po stečajnom sucu Ivanu Dujiću, po prijedlogu predlagatelja Financijske agencije, OIB: 85821130368, Regionalni centar Rijeka, Podružnica Pula, Giardini 5, radi otvaranja stečajnog postupka nad dužnikom FUARCE j.d.o.o. Umag – Umago, Ulica Tribje – Via Tribie 23, OIB: 47943491204, MBS: [matični broj subjekta], 16. prosinca 2025.
+
+r i j e š i o j e
+
+I Obustavlja se stečajni postupak nad dužnikom FUARCE j.d.o.o. Umag – Umago, Ulica Tribje – Via Tribie 23, OIB: 47943491204, MBS: [matični broj subjekta].
+
+II Nalaže se dužniku da u roku od osam dana predlagatelju naknadi troškove podnošenja prijedloga za otvaranje stečajnog postupka u iznosu od 23,23 eura, na račun Financijske agencije broj [broj bankovnog računa], model HR05, poziv na broj 7524005-47943491204.
+
+III Nalaže se Financijskoj agenciji postupiti sukladno odredbi čl. 112. st. 4. Stečajnog zakona i izdati nalog za oslobođenje sredstava zaplijenjenih za predujam za namirenje troškova stečajnoga postupka.
+
+Obrazloženje
+
+1. Uvidom u FINA-in Očevidnik neizvršenih osnova za plaćanje od 16. prosinca 2025. (str. 39 spisa) utvrđeno je da je na računima i novčanim sredstvima dužnika na dan izdavanja potvrde evidentirano 0 dana neprekinute blokade te da nema neizvršenih osnova za plaćanje u Očevidniku redoslijeda osnova za plaćanje. Stoga je sud, uvidom u tu potvrdu, utvrdio da je dužnik do završetka prethodnoga postupka postao sposoban za plaćanje (čl. 6. Stečajnog zakona, dalje: SZ) te je, temeljem čl. 128. st. 9. SZ-a, odlučio kao u točki I izreke.
+
+2. Temeljem čl. 128. st. 9. SZ-a i čl. 3. Pravilnika o vrsti i visini naknade troškova Financijske agencije u predstečajnom postupku i o visini naknade troška Financijske agencije za podnošenje prijedloga za otvaranje stečajnog postupka, naloženo je dužniku da predlagatelju naknadi troškove podnošenja prijedloga za otvaranje stečajnog postupka u iznosu od 23,23 eura (točka II izreke).
+
+3. Temeljem čl. 112. st. 4. SZ-a odlučeno je kao u točki III izreke.
+
+U Pazinu, 16. prosinca 2025.
+
+Sudac
+
+Ivan Dujić
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja dopuštena je žalba Visokom trgovačkom sudu Republike Hrvatske. Žalba se podnosi putem ovog suda u dovoljnom broju primjeraka za sud i protivnu stranu u roku od osam dana od dostave rješenja, a dostava se smatra obavljenom istekom osmog dana od dana objave rješenja na mrežnoj stranici e- Oglasna ploča sudova (čl. 12. st. 1. Stečajnog zakona).
+
+DNA:
+
+- e-Oglasna ploča sudova 8 dana, uz FINA-in Očevidnik neizvršenih osnova za plaćanje od 16. prosinca 2025. (str. 39 spisa),
+
+- FINA RC Rijeka,
+
+- dužnik.
