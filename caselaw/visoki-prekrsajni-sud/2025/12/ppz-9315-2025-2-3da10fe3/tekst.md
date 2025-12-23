@@ -1,0 +1,69 @@
+Republika Hrvatska
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj:Ppž-9315/2025
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki prekršajni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Maria Soljačića kao predsjednika vijeća, te i Marjane Rajić i Tomislava Tomašića kao članova vijeća, uz sudjelovanje višeg sudskog savjetnika - specijalista Željka Kudrića, kao zapisničara, u prekršajnom postupku protiv okrivljenice US, zbog prekršaja iz članka 199. stavak 2. i stavak 8. Zakona o sigurnosti prometa na cestama ("Narodne novine", broj: 67/2008, 48/2010, 74/2011, 80/2013, 92/2014, 64/2015, 108/2017, 70/2019, 42/2020, 85/2022, 114/2022, 133/2023, 145/2024), odlučujući o prigovoru okrivljenice podnesenim protiv prekršajnog naloga Ministarstva unutarnjih poslova, Policijske uprave osiječko-baranjske, Postaje prometne policije Osijek, Klasa: 211-07/25-01/18440, Urbroj: 511-07-31-25-1 od 28. rujna 2025., na sjednici vijeća održanoj 23. prosinca 2025.,
+
+p r e s u d i o j e
+
+I. Odbija se prigovor okrivljenice US kao neosnovan i potvrđuje se pobijani prekršajni nalog.
+
+II. Na temelju članka 139. stavka 3., u svezi s člankom 138. stavkom 2. točkom 3.c) Prekršajnog zakona („Narodne novine“, broj: 107/2007., 39/2013., 157/2013., 110/2015., 70/2017., 118/2018. i 114/2022.), okrivljenica je obvezna naknaditi paušalni iznos troškova žalbenog postupka u iznosu od 20,00 (dvadeset) eura, u roku od 15 (petnaest) dana od primitka pisanog otpravka ove presude, pod prijetnjom izvršenja.
+
+Obrazloženje
+
+1. Pobijanim prekršajnim nalogom okrivljenica US proglašena je krivom i kažnjena novčanom kaznom u iznosu od 1.320,00 eura, zbog prekršaja iz članka 199. stavak 2. i 8. Zakona o sigurnosti prometa na cestama, činjenično opisan u izreci prekršajnog naloga.
+
+2. Istim prekršajnim nalogom, na temelju članka 58. Prekršajnog zakona, okrivljenici je izrečena zaštitna mjera zabrane upravljanja motornim vozilom „B“ kategorije u trajanju od 3 mjeseca.
+
+3. Okrivljenica je obvezna na naknadu troškova prekršajnog postupka u iznosu od 76,98 eura.
+
+4. Protiv navedenog prekršajnog naloga okrivljenica je pravodobno podnijela prigovor zbog izrečene novčane kazne i zaštitne mjere. Predlaže da se iz razloga navedenih u prigovoru, isti prihvati.
+
+5. S obzirom da je prigovor podnesen iz osnove čl. 237. st. 1. t. 2. Prekršajnog zakona, Visoki prekršajni sud Republike Hrvatske, sukladno odredbi čl. 238. st. 11. Prekršajnog zakona, o prigovoru je odlučivao odgovarajućom primjenom odredaba Prekršajnog zakona o žalbenom postupku.
+
+6. Prigovor nije osnovan.
+
+7. Visoki prekršajni sud Republike Hrvatske, kao drugostupanjski sud, na temelju čl. 202. st. 1. Prekršajnog zakona, ispitivao je pobijani prekršajni nalog iz osnova i razloga iz kojih se on pobija prigovorom, kao i po službenoj dužnosti. Pritom nije utvrđeno da postoje razlozi zbog kojih okrivljenica pobija prekršajni nalog, a niti su utvrđene povrede na koje ovaj sud, sukladno gore navedenoj zakonskoj odredbi, pazi po službenoj dužnosti.
+
+8. Okrivljenica u prigovoru ističe da prekršaj ne poriče i svjesna je svoje greške, ali moli smanjenje novčane kazne i ukidanje zaštitne mjere, budući do sada nije kažnjavana. Student je i ima minimalna primanja ostvarena radom preko student servisa, nije u stanju podmiriti izrečenu novčanu kaznu u punom iznosu. Za ostvarivanje novčanih primanja neophodno joj je potreban automobil, s obzirom da živi 15 km od radnog mjesta pa moli za ne oduzimanje vozačke dozvole ili umanjivanje trajanja oduzimanja vozačke ili odgode roka oduzimanja iste za vrijeme obavljanja poslova preko student servisa, odnosno trajanja školovanja.
+
+9. U odnosu na navod prigovora kojim se ističe nekažnjavanost, treba navesti da članak 5. Ustava Republike Hrvatske obvezuje sve građane na poštivanje pravnog poretka te da se radi o očekivanoj okolnosti kod svakog građanina, zbog čega se, po stavu ovog suda, navedena okolnost ne može smatrati naročito izraženom olakotnom okolnosti koja bi opravdala primjenu instituta ublažavanja kazne i ukidanje zaštitne mjere i u konkretnom slučaju je našla dovoljno odraza u izrečenoj novčanoj kazni u visini zakonom propisanog posebnog minimuma te duljini trajanja izrečene mjere u zakonom propisanom trajanju. Identično je i s okolnosti priznanja počinjenja prekršaja koje također ne može opravdati ublažavanje kazne i ukidanje zaštitne mjere.
+
+10. Razmotrivši odluku o izrečenoj novčanoj kazni, ovaj sud smatra da je izrečena novčana kazna od 1.320,00 eura primjerena stupnju krivnje, opasnosti djela i svrsi kažnjavanja iz članka 32. Prekršajnog zakona.
+
+11. Naime za predmetni prekršaj zakonom je propisana novčana kazna od 1.320,00 do 2.650,00 eura, pa novčana kazna u iznosu od 1.320,00 eura predstavlja novčanu kaznu propisanu u zakonom propisanom minimalnom iznosu za predmetni prekršaj.
+
+12. Imajući na umu da je za predmetni prekršaj zakonom propisana novčana kazna u visini od 1.320,00 do 2.650,00 eura ili kazna zatvora do 60 dana, te cijeneći okolnosti počinjenja prekršaja i težinu počinjenog prekršaja, koja se ogleda i u tome što je sam zakonodavac procijenio i predvidio da se za taj prekršaj može izreći, osim novčane, i kazna zatvora, i s time povezanu jačinu ugrožavanja zaštićenog dobra i stupanj pogibeljnosti, kao i to da su vrlo izraženi i zahtjevi generalno preventivnog djelovanja, u konkretnom slučaju nema osnove za ublažavanje izrečene novčane kazne, jer se opća svrha prekršajnopravnih sankcija iz članka 6. Prekršajnog zakona i svrha kažnjavanja iz članka 32. Prekršajnog zakona ne bi mogla postići blažim kažnjavanjem, kako se to sugerira u prigovoru.
+
+13. Ispitujući potom odluku o izrečenoj zaštitnoj mjeri, ovaj drugostupanjski sud smatra da inkriminirano ponašanje okrivljenice, (upravljanje motornim vozilom pri koncentraciji od 1,65 g/kg alkohola u organizmu) takvo ugrožavanje ostalih sudionika u prometu da upućuje na opasnost od budućeg ugrožavanja sigurnosti prometa. Stoga je izrečena zaštitna mjera u konkretnom slučaju nužna zbog otklanjanja okolnosti koje poticajno djeluju na počinjenje predmetnog prekršaja i dodatno će preventivno djelovati na buduće ponašanje okrivljenice. Imajući na umu prethodno navedeno, okolnost koja se ističe u prigovoru i o neophodnosti posjedovanja vozačke dozvole zbog poslovnih obveza i školovanja, osim što nije dokazano, nije od utjecaja na osnovanost i pravilnost odluke prvostupanjskog tijela o primjeni zaštitne mjere u konkretnom slučaju. Dapače, ovaj sud smatra da su navedena okolnost bila razlog više da se okrivljenica u prometu ponaša sukladno zakonskim propisima.
+
+14. Duljina trajanja izrečene mjere od tri mjeseca, u okviru zakonom propisanog raspona od jednog mjeseca do dvije godine, dakle u visini blizu zakonom propisanog minimuma trajanja, a imajući na umu koncentraciju alkohola od 1,65 g/kg i s tim povezanu jačinu ugrožavanja zaštićenog dobra, i više je nego primjerena težini počinjenog prekršaja i opasnosti ponavljanja istog te je u skladu s načelom razmjernosti propisanim u čl. 51.a Prekršajnog zakona.
+
+15. Potrebno je istaknuti da okrivljenica okolnosti koje navodi u prigovoru zbog odluke o izrečenoj novčanoj kazni i zaštitnoj mjeri nije ničim dokumentirala, a što je bila dužna učiniti sukladno članku 237. stavak 2. Prekršajnog zakona.
+
+16. Stoga, nije bilo osnove za prihvaćanje prigovora okrivljenice.
+
+17. Kako je odredbom članka 138. stavka 2. točke 3. podtočke c) Prekršajnog zakona propisano da troškovi prekršajnog postupka obuhvaćaju i paušalni iznos troškova prekršajnog postupka Visokog prekršajnog suda Republike Hrvatske kada je donio odluku kojom je pravomoćno utvrđena prekršajna odgovornost okrivljenika, ako je odlučivao o žalbi okrivljenika, to je na temelju članka 139. stavka 3. Prekršajnog zakona, obvezana okrivljenica na naknadu paušalnog iznosa troškova drugostupanjskog prekršajnog postupka u iznosu od 20,00 eura, uzimajući u obzir složenost i duljinu postupka.
+
+18. Slijedom navedenog, na temelju čl. 238. st. 11. u vezi sa čl. 205. Prekršajnog zakona, odlučeno je kao u izreci ove presude.
+
+U Zagrebu 23. prosinca 2025.
+
+Zapisničar :
+
+Predsjednik vijeća:
+
+Željko Kudrić, v. r.
+
+Mario Soljačić, v.r.
+
+Presuda se dostavlja Ministarstvu unutarnjih poslova, Policijskoj upravi osiječko-baranjskoj, Postaji prometne policije Osijek, u 4 otpravka: za spis, okrivljenika i tužitelja.
