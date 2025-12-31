@@ -1,0 +1,11 @@
+# Povrv-100/2025-4, Trgovački sud u Bjelovaru, 31.12.2025.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=248b766c-1782-4fa9-a22b-cdb5d7c78567
+- Court: Trgovački sud u Bjelovaru
+- Decision date: 2025-12-31
+- Publication date on source: 2026-01-16
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
