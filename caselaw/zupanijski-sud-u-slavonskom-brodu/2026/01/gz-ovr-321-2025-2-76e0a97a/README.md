@@ -1,0 +1,11 @@
+# Gž Ovr-321/2025-2, Županijski sud u Slavonskom Brodu, 7.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=76e0a97a-6368-4adb-ae58-995f6b986b92
+- Court: Županijski sud u Slavonskom Brodu
+- Decision date: 2026-01-07
+- Publication date on source: 2026-02-03
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
