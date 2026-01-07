@@ -1,0 +1,11 @@
+# Povrv-35/2025-7, Trgovački sud u Splitu, 7.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=91167ef6-f6a5-4e57-a11b-28a911f2ad2c
+- Court: Trgovački sud u Splitu
+- Decision date: 2026-01-07
+- Publication date on source: 2026-01-23
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
