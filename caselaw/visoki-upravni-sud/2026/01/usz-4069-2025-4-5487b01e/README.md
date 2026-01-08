@@ -1,0 +1,11 @@
+# Usž-4069/2025-4, Visoki upravni sud Republike Hrvatske, 8.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5487b01e-bcb1-4af5-8e69-7de44f39303d
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2026-01-08
+- Publication date on source: 2026-09-09
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
