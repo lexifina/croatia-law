@@ -1,0 +1,11 @@
+# P-63/2025-22, Trgovački sud u Zadru, 9.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e33c6099-bb09-4253-af52-ea27d61bd4c3
+- Court: Trgovački sud u Zadru
+- Decision date: 2026-01-09
+- Publication date on source: 2026-01-25
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
