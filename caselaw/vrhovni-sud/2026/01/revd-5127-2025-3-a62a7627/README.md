@@ -1,0 +1,12 @@
+# Revd-5127/2025-3, Vrhovni sud Republike Hrvatske, 13.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a62a7627-d2e8-49c8-8383-a461a35312bc
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2026-01-13
+- Publication date on source: 2026-08-18
+- ECLI: ECLI:HR:VSRH:2026:684
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
