@@ -1,0 +1,11 @@
+# Ovrv-17/2026-2, Trgovački sud u Splitu, 16.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3a53933d-be31-4a1b-ab6f-53e840bb76b4
+- Court: Trgovački sud u Splitu
+- Decision date: 2026-01-16
+- Publication date on source: 2026-02-01
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: Ovrv - Upisnik za ovrhu
+
+Text is the anonymised text as published by the official court-practice portal.
