@@ -1,0 +1,11 @@
+# Gž Zk-346/2025-2, Županijski sud u Zagrebu, 20.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=780b914b-9def-4c13-b019-26c3ba33dc25
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-01-20
+- Publication date on source: 2026-07-11
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Zk - Upisnik za drugostupanjske zemljišnoknjižne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
