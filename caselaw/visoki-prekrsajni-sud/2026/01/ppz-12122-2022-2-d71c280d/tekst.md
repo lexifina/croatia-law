@@ -1,0 +1,51 @@
+REPUBLIKA HRVATSKA
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj: Ppž-12122/2022
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki prekršajni sud Republike Hrvatske u vijeću sastavljenom od sutkinje Kristine Gašparac Orlić, predsjednice vijeća, te sudaca Gordane Korotaj i Roberta Završkog, članova vijeća, uz sudjelovanje sudske savjetnice Nine Lukić, zapisničarke, u prekršajnom postupku protiv okr. IJ, zbog prekršaja iz čl. 54. st. 3. u vezi st. 1. t. 1. Zakona o suzbijanju zlouporabe droga („Narodne novine“, broj 107/01., 87/02., 163/03., 141/04., 40/07., 149/09., 84/11., 80/13. i 39/19.), odlučujući o žalbi okrivljenika, podnesenoj protiv presude Općinskog suda u Slavonskom Brodu od 18. listopada 2022., broj: 33. SB Pp-1669/2022-4, u sjednici vijeća održanoj 21. siječnja 2026.,
+
+p r e s u d i o j e
+
+I. Odbija se žalba okr. IJ kao neosnovana i potvrđuje se prvostupanjska presuda.
+
+II. Na temelju čl. 138. st. 2. t. 3.c) Prekršajnog zakona („Narodne novine“, 107/07., 39/13., 157/13., 110/15., 70/17., 118/18. i 114/22.), okr. IJ je obvezan naknaditi paušalni iznos troškova žalbenog postupka 50,00 EUR (pedeset eura), u roku 30 dana od primitka ove presude.
+
+Obrazloženje
+
+1. Pobijanom prvostupanjskom presudom Općinskog suda u Slavonskom Brodu od 18. listopada 2022., broj: 33. SB Pp-1669/2022-4, proglašen je krivim okr. IJ da je, na način činjenično opisan u izreci pobijane presude, počinio prekršaj iz čl. 54. st. 3. u vezi st. 1. t. 1. Zakona o suzbijanju zlouporabe droga, za koji mu je izrečena novčana kazna 5.000,00 kuna / 663,61 eura, koju je dužan platiti u roku 30 dana od pravomoćnosti presude, uz pogodnost plaćanja dvije trećine izrečene novčane kazne, obvezan je na naknadu troškova prekršajnog postupka 120,00 kuna / 15,93 eura te je, na temelju čl. 64. Zakona o suzbijanju zlouporabe droge, izrečena mjera oduzimanja 2,32 g droge marihuane.
+
+2. Protiv te presude, žalbu je podnio okrivljenik osobno zbog odluke o izrečenoj novčanoj kazni, s prijedlogom da se žalba prihvati.
+
+3. Žalba nije osnovana.
+
+4. Visoki prekršajni sud Republike Hrvatske, kao drugostupanjski sud, na temelju čl. 202. st. 1. Prekršajnog zakona, ispitivao je pobijanu prvostupanjsku presudu iz osnova i razloga iz kojih se ona pobija žalbom, kao i po službenoj dužnosti. Pritom nije utvrđeno da postoje razlozi zbog kojih okrivljenik pobija prvostupanjsku presudu, a niti su utvrđene povrede na koje ovaj sud, sukladno navedenoj zakonskoj odredbi, pazi po službenoj dužnosti.
+
+5. Okrivljenik u žalbi navodi da je kriv za počinjenje prekršaja, da je nezaposlen i nije prekršajno osuđivan za takve prekršaje, da se svrha kažnjavanja može ispuniti i manjom novčanom kaznom zbog brojnih olakotnih okolnosti, da će se plaćanjem izrečene novčane kazne ugroziti njegova egzistencija, kao i egzistencija njegove obitelji, ističe da je bez imovine i da živi s bolesnim roditeljima u istom domaćinstvu te ističe činjenicu poskupljenja troškova života.
+
+6. Razmotrivši odluku o prekršajnopravnoj sankciji, ovaj sud smatra da su okolnosti koje, u smislu općeg pravila o izboru vrste i mjere kazne iz čl. 36. Prekršajnog zakona, utječu da kazna bude lakša ili teža za počinitelja dostatno vrednovane pa njihova preocjena nije potrebna. Okrivljenik nije podnio dokaze o činjenici da je njegovo imovno stanje toliko loše da pruža osnovu za primjenu instituta ublažavanja kazne, na kojoj činjenici temelji svoju žalbu. Pritom treba naglasiti da je za prekršaj za koji je okrivljenik proglašen krivim zakonom propisana novčana kazna od 5.000,00 do 20.000,00 kuna ili kazna zatvora u trajanju do 90 dana, pa izrečena novčana kazna predstavlja, prije svega, blažu vrstu propisane kazne, a osim toga i najnižu zakonom propisanu novčanu kaznu za predmetni prekršaj. Što se tiče okolnosti okrivljenikove neosuđivanosti, koja se također ističe u žalbi, ovaj sud smatra da ista ne može biti temelj za primjenu instituta ublažavanja kazne, jer čl. 5. Ustava Republike Hrvatske obvezuje sve građane na poštivanje pravnog poretka pa se, stoga, radi o očekivanoj okolnosti kod svakog građanina, a ne naročito izraženoj olakotnoj okolnosti koja bi opravdala primjenu instituta ublažavanja kazne.
+
+7. Slijedom navedenog te cijeneći jačinu ugrožavanja zaštićenog dobra i stupanj pogibeljnosti, koja se ogleda u činjenici da je okrivljenik posjedovao drogu marihuanu u količini višestruko većoj od količine koja je uobičajeno potrebna za jedan tzv. joint, kao i to da su vrlo izraženi zahtjevi generalno preventivnog djelovanja, otklonjena je mogućnost primjene instituta ublažavanja kazne, jer se opća svrha prekršajnopravnih sankcija iz čl. 6. Prekršajnog zakona i svrha kažnjavanja iz čl. 32. Prekršajnog zakona ne bi mogla postići blažim kažnjavanjem, kako se to sugerira u žalbi.
+
+8. Paušalni iznos troškova žalbenog postupka temelji se na odredbi čl. 138. st. 2. t. 3.c) Prekršajnog zakona, koja propisuje da troškovi prekršajnog postupka obuhvaćaju paušalni iznos troškova prekršajnog postupka Visokog prekršajnog suda Republike Hrvatske kada je donio odluku kojom je pravomoćno utvrđena prekršajna odgovornost okrivljenika, ako je odlučivao o redovnom pravnom lijeku tužitelja i okrivljenika ili samo okrivljenika. Paušalna je svota, u skladu s čl. 138. st. 3. Prekršajnog zakona određena u okvirima propisanim Rješenjem o određivanju paušalnog iznosa za troškove prekršajnog postupka („Narodne novine“, broj 18/13.) u rasponu od 100,00 do 5.000,00 kuna (odnosno odgovarajući iznos u eurima sukladno fiksnom tečaju konverzije), a s obzirom na složenost i trajanje postupka, te imovno stanje okrivljenika. Naime, u spisu nema podataka da bi okrivljenik bio lošeg imovnog stanja ili nesposoban za rad pa ovaj sud smatra da plaćanjem troška žalbenog postupka 50,00 EUR-a, dakle u visini neznatno iznad minimalno mogućeg iznosa paušalne svote, neće biti dovedeno u pitanje njegovo uzdržavanje.
+
+9. Slijedom navedenog, na temelju čl. 205. Prekršajnog zakona, odlučeno je kao u izreci ove presude.
+
+Zagreb, 21. siječnja 2026.
+
+Zapisničarka:
+
+Predsjednica vijeća:
+
+Nina Lukić, v.r.
+
+Kristina Gašparac Orlić,v.r.
+
+Presuda se dostavlja Općinskom sudu u Slavonskom Brodu u 3 ovjerena prijepisa za spis, okrivljenika i tužitelja.
