@@ -1,0 +1,11 @@
+# Gž-522/2023-2, Županijski sud u Sisku, 22.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f106aa1b-e2b0-428c-8b7f-d37759dee136
+- Court: Županijski sud u Sisku
+- Decision date: 2026-01-22
+- Publication date on source: 2026-09-15
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
