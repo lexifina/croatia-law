@@ -1,0 +1,11 @@
+# Gž R-215/2025-2, Županijski sud u Zagrebu, 23.1.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=93caad7e-1da6-4fec-84ce-04ec83e20109
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-01-23
+- Publication date on source: 2026-05-23
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
