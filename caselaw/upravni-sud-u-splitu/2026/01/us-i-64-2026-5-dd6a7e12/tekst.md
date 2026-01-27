@@ -1,0 +1,45 @@
+Republika Hrvatska
+
+Upravni sud u Splitu
+
+Split, Put Supavla 1
+
+Poslovni broj: Us I-64/2026-5
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Upravni sud u Splitu, po sucu Jakši Marušiću, u upravnom sporu tužitelja RG, OIB: [osobni identifikacijski broj], [adresa], protiv tuženika Dječjeg vrtića Pčelica Vrgorac, OIB: 43731615840, Vrgorac, Matice Hrvatske 13, zbog šutnje uprave, 27. siječnja 2026.
+
+r i j e š i o j e
+
+Upravni spor se obustavlja.
+
+Obrazloženje
+
+1. Tužitelj je 13. siječnja 2026. ovom sudu podnio tužbu zbog propuštanja tuženika da u zakonom propisanom roku odluči o prigovoru tužitelja.
+
+2. Podneskom od 21. siječnja 2026. tužitelj je obavijestio sud da povlači tužbu u konkretnom predmetu s obzirom na to da je tuženik naknadno donio rješenje, čime je šutnja uprave prestala.
+
+3. Člankom 101. stavkom 1. Zakona o upravnim sporovima (Narodne novine, broj 36/24. - dalje: ZUS) propisano je da tužitelj može povući tužbu sve do zaključenja rasprave, a kad se rasprava ne vodi, do donošenja odluke suda, pri čemu se povlačenje tužbe ne može opozvati. Stavkom 3. propisano je da se u slučaju povlačenja tužbe spor obustavlja.
+
+4. Budući da je tužitelj povukao tužbu u ovom upravnom sporu, trebalo je, na temelju članka 106. stavka 1. točke 2. u vezi s člankom 101. stavkom 1. ZUS-a, spor rješenjem obustaviti.
+
+5. S obzirom na navedeno, odlučeno je kao u izreci ovog rješenja.
+
+U Splitu 27. siječnja 2026.
+
+Sudac
+
+Jakša Marušić
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog Suda u roku od 15 (petnaest) dana od dana dostave ovog rješenja.
+
+DNA: - tužitelju
+
+- tuženiku, uz podnesak o povlačenju tužbe
+
+- u spis.
