@@ -1,0 +1,11 @@
+# Usž-4812/2025-4, Visoki upravni sud Republike Hrvatske, 5.2.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=c97d51c1-2ee8-4131-bbd2-b1d1e7b6303b
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2026-02-05
+- Publication date on source: 2026-08-27
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
