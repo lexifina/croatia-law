@@ -1,0 +1,47 @@
+REPUBLIKA HRVATSKA
+
+ŽUPANIJSKI SUD U VELIKOJ GORICI
+
+Ulica Hrvatske bratske zajednice broj 1
+
+Poslovni broj: Kž-58/2026-4
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Županijski sud u Velikoj Gorici, kao drugostupanjski sud, u vijeću sastavljenom od sutkinja Gordane Paljevec kao predsjednice vijeća te Ivane Dubravke Kovačević i Marije Garačić-Turković kao članica vijeća, uz sudjelovanje Slavice Horvačić kao zapisničarke, u kaznenom predmetu protiv okrivljenog ČB, zbog kaznenog djela iz članka 230. stavka 1. Kaznenog zakona ("Narodne novine" broj 125/11., 144/12., 56/15. i 61/15. – ispravak, 101/17., 118/18., 126/19., 84/21. i 114/22. – dalje: KZ/11.), odlučujući o žalbi okrivljenog ČB, podnesenoj protiv rješenja Općinskog suda u Novom Zagrebu od 16. siječnja 2026. broj Kov-18/2026, o produljenju istražnog zatvora nakon podignute optužnice, u sjednici održanoj 12. veljače 2026.,
+
+r i j e š i o j e
+
+Odbija se žalba okrivljenog ČB kao neosnovana.
+
+Obrazloženje
+
+1. Pobijanim rješenjem Općinskog suda u Novom Zagrebu, nakon podignute optužnice protiv okrivljenog ČB, zbog kaznenog djela iz članka 230. stavka 1. KZ/11., pod točkom I. izreke, na temelju članka 127. stavka 4. i članka 131. stavka 1. Zakona o kaznenom postupku ("Narodne novine" broj 152/08., 76/09., 80/11., 121/11. – pročišćeni tekst, 91/12. – Odluka Ustavnog suda Republike Hrvatske, 143/12., 56/13., 145/13., 152/14., 70/17., 126/19. – Odluka i Rješenje Ustavnog suda Republike Hrvatske, 80/22., 36/24. i 72/25. – dalje: ZKP/08.), produljen je istražni zatvor protiv okrivljenika, iz osnove u članku 123. stavku 1. točki 3. ZKP/08. Pod točkom II. izreke, okrivljeniku se u istražni zatvor uračunava vrijeme uhićenja i vrijeme provedeno u istražnom zatvoru od 18. prosinca 2025. pa nadalje.
+
+2. Protiv ovog rješenja žalbu je podnio okrivljeni CB putem branitelja Gorana Jedlička, odvjetnika u Zagrebu, bez izričitog navođenja žalbenih osnova, s prijedlogom pobijano rješenje ukinuti, odnosno istražni zatvor zamijeniti mjerama opreza.
+
+3. Spis je, sukladno članku 474. stavku 1. u vezi s člankom 495. ZKP/08., prije dostave sutkinji izvjestiteljici, bio dostavljen Županijskom državnom odvjetništvu u Velikoj Gorici.
+
+4. Žalba nije osnovana.
+
+5. Nasuprot prigovorima žalitelja, prvostupanjski sud je pravilno utvrdio sve činjenice koje su odlučne za daljnju primjenu mjere istražnog zatvora protiv okrivljenika iz osnove u članku 123. stavku 1. točki 3. ZKP/08. Za odluku su izloženi jasni, određeni i dostatni razlozi, kako oni koji se odnose na postojanje osnovane sumnje, kao opće pretpostavke iz članka 123. stavka 1. ZKP/08. za primjenu mjere istražnog zatvora, tako i u odnosu na postojanje posebne pretpostavke za daljnju primjenu mjere istražnog zatvora iz članka 123. stavka 1. točke 3. ZKP/08. Također, protivno navodima žalbe, sud prvog stupnja je pravilno zaključio da se utvrđena iteracijska opasnost može prevenirati isključivo mjerom istražnog zatvora te kako nije prihvatljivo zamijeniti je blažim mjerama predviđenim odredbama ZKP/08., odnosno mjerama opreza. Izložene razloge u cijelosti prihvaća i ovo vijeće, jer su valjani i dostatno konkretizirani.
+
+6. Protivno žalbenim navodima, prvostupanjski sud je pravilno utvrdio i valjano obrazložio da osnovana sumnja, kao opća pretpostavka za primjenu mjere istražnog zatvora iz članka 123. stavka 1. ZKP/08., proizlazi iz podignute optužnice te prikupljenih dokaza na kojima se optužnica temelji, a na koje se pravilno poziva i prvostupanjski sud u pobijanom rješenju. Te razloge prihvaća i ovaj sud jer su dovoljni i odgovarajući. Samim time, prema ocjeni i ovog drugostupanjskog suda, ispunjena je opća pretpostavka za primjenu mjere istražnog zatvora iz članka 123. stavka 1. ZKP/08. Stoga, paušalni žalbeni prigovori kojima žalitelj osporava postojanje osnovane sumnje, ponavljajući navode okrivljenikove obrane te upirući na nepostojanje materijalnih dokaza o pojedinim segmentima inkriminiranog događaja, uz problematiziranje postojanja bitnih obilježja terećenog kaznenog djela, nisu od utjecaja na pravilan zaključak prvostupanjskog suda o postojanju osnovane sumnje. Naime, u ovom stadiju postupka, za odlučivanje o postojanju pretpostavki za primjenu mjere istražnog zatvora dovoljan je odgovarajući stupanj osnovane sumnje da je okrivljenik počinio kazneno djelo za koje se tereti u ovom postupku, koji je u konkretnom slučaju ostvaren. O iznesenim prigovorima žalitelja, vodit će se računa tijekom daljnjeg kaznenog postupka, kao što će i odluka o kaznenopravnoj odgovornosti i stupnju krivnje okrivljenika, pa tako i o vjerodostojnosti i značaju izvedenih dokaza, biti u nadležnosti raspravnog suda.
+
+7. Pravilno je prvostupanjski sud utvrdio opravdanost za daljnju primjenu mjere istražnog zatvora protiv okrivljenika iz osnove u članku 123. stavku 1. točki 3. ZKP/08., a za svoje je zaključke izložio valjane razloge.
+
+7.1. Postojanje konkretne i razborito predvidive iteracijske opasnosti na strani okrivljenika, koja se ne može s uspjehom otkloniti primjenom blažih mjera, prvostupanjski sud pravilno nalazi u okrivljenikovoj ranijoj kaznenoj osuđivanosti. Naime, razvidno je da je okrivljenik presudom Općinskog suda u Splitu od 13. prosinca 2020. broj K-1160/2019, koja je pravomoćna 3. ožujka 2020., proglašen krivim zbog kaznenog djela krađe te je osuđen na kaznu zatvora u trajanju jedne godine, uvjetno na tri godine, a zatim i presudom Općinskog suda u Dubrovniku od 13. ožujka 2023. broj K-226/2019, koja je pravomoćna 5. travnja 2023., proglašen je krivim zbog kaznenog djela iz članka 236. stavka 2. KZ/11. te je osuđen na kaznu zatvora u trajanju jedne godine, uvjetno na pet godina. Vidljivo je, dakle, da je riječ o kaznenim djelima kojima je obilježje koristoljublje, što je karakteristika i kaznenog djela koje se okrivljeniku aktualno stavlja na teret. Ove okolnosti, a imajući u vidu i pravilno utvrđenje suda prvog stupnja da je sada terećeno kazneno djelo okrivljenik počinio za vrijeme trajanja uvjetne osude iz ranije presude, upućuju na činjenicu da niti ranije osude zbog počinjenih kaznenih djela, a tako niti izrečene kazne, nisu utjecale na okrivljenika da svoje postupke uskladi s društvenim normama. Naprotiv, njegovo protupravno ponašanje se nastavilo te se okrivljenik sada ponovno javlja osnovano sumnjiv u počinjenje kaznenog djela. Sve navedene okolnosti, u svojoj ukupnosti i međusobnoj povezanosti te uzimajući u obzir njihovu kakvoću, brojnost i značenje, upućuju na znatnu upornost i kriminalnu volju okrivljenika te njegovu odlučnost u protupravnom postupanju, a stoga i na opravdanost za daljnju primjenu mjere istražnog zatvora iz osnove u članku 123. stavku 1. točki 3. ZKP/08.
+
+7.2. Stoga nije u pravu žalitelj kada paušalno tvrdi da bi se svrha istražnog zatvora mogla postići mjerama opreza iz članka 98. stavka 2. točaka 3. i 6. ZKP/08.
+
+8. Zato je, protivno žalbenim prigovorima, sud prvog stupnja pravilno utvrdio da je opravdano produljenje mjere istražnog zatvora protiv okrivljenika iz osnove u članku 123. stavku 1. točki 3. ZKP/08., radi otklanjanja konkretne i razborito predvidive iteracijske opasnosti utvrđene na njegovoj strani. Ista se svrha, imajući na umu kvalitetu i značaj svih navedenih okolnosti, za sada, ne bi mogla ostvariti niti jednom od blažih mjera predviđenih odredbama ZKP/08., pa tako niti nekom od mjera opreza, kako to žalitelj predlaže, a što je pravilno otklonio i prvostupanjski sud.
+
+9. Slijedom izloženog, a budući da žalbenim prigovorima nije dovedena u pitanje zakonitost i pravilnost pobijanog rješenja, a niti su pobijanim rješenjem ostvarene povrede na koje ovaj sud, sukladno članku 494. stavku 4. ZKP/08., pazi po službenoj dužnosti, pri čemu nije utvrđeno da bi bio povrijeđen kazneni zakon na štetu okrivljenika, to je na temelju članka 494. stavka 3. točke 2. ZKP/08. odlučeno kao u izreci ovog rješenja.
+
+Velika Gorica, 12. veljače 2026.
+
+Predsjednica vijeća:
+
+Gordana Paljevec
