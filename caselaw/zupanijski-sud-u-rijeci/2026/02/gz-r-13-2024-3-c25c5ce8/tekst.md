@@ -1,0 +1,99 @@
+Republika Hrvatska
+
+Poslovni broj Gž R-13/2024-3
+
+Županijski sud u Rijeci
+
+Žrtava fašizma 7
+
+51000 Rijeka
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Županijski sud u Rijeci, u vijeću sastavljenom od sutkinja Lidije Oštarić Pogarčić predsjednice vijeća, Branke Ježek Mjedenjak članice vijeća i sutkinje izvjestiteljice te Nataše Peršić Brleković članice vijeća, u pravnoj stvari tužitelja UI OIB: [osobni identifikacijski broj], [adresa], zastupanog po punomoćniku Mirku Kovaču, odvjetniku u Zagrebu, protiv tuženika Zavod za hitnu medicinu Krapinsko-zagorske županije, Krapina, Dr. Mirka Crkvenca 1, OIB: 17813384799, zastupanog po ravnatelju RI dipl. iur., radi isplate, odlučujući o žalbi tuženika, izjavljenoj protiv presude Općinskog suda u Zlataru, Stalna služba u Krapini, poslovni broj Pr-1/2020 od 31. listopada 2023., u sjednici vijeća održanoj 20. veljače 2026.
+
+r i j e š i o j e
+
+Uvaženjem žalbe tuženika ukida se presuda Općinskog suda u Zlataru, Stalna služba u Krapini, poslovni broj Pr-1/2020 od 31. listopada 2023. u točki I izreke te se u tom dijelu predmet vraća sudu prvog stupnja na ponovno suđenje.
+
+Obrazloženje
+
+1. Presudom suda prvog stupnja u točki I izreke naloženo je tuženiku da tužitelju u roku od 15 dana, na ime razlike plaće, isplati iznos od 2.200,29 eur / 16.578,08 kn zajedno sa pripadajućom zakonskom zateznom kamatom preciziranom u stopi i tijeku na pojedinačne mjesečne iznose, izuzev zakonskih zateznih kamata na iznos poreza na dohodak i prireza porezu na dohodak kao i da tužitelju plati troškove postupka u iznosu od 1.318,93 eur / 9.937,50 kn dok je u točki II izreke odbijen je kao neosnovan preostali dio zahtjeva tužitelja za naknadu troškova postupka.
+
+2. Protiv presude sadržane u točki I izreke žalbu podnosi tuženik pozivajući se na sve žalbene razloge iz članka 353. stavak 1. Zakona o parničnom postupku ("Narodne novine“ broj: 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 2/07., 84/08., 123/08., 57/11., 148/11., 25/13., 28/13., 89/14., 70/19., 80/22., 114/22., 155/23. i 146/25. - dalje ZPP) s prijedlogom da se presuda u pobijanom dijelu ukine i predmet vrati sudu prvog stupnja na ponovno suđenje, podredno da se preinači.
+
+3. Odgovor na žalbu nije podnesen.
+
+4. Žalba je osnovana.
+
+5. Predmet spora je zahtjev tužitelja za isplatu razlike manje isplaćene plaće za razdoblje od mjeseca prosinca 2014. do mjeseca svibnja 2018. na ime dodatka za otežane uvjete rada, dodatka za iznimnu odgovornost za život i zdravlje pacijenata i to za odrađene prekovremene sate te naknada plaće za prekovremeni rad odrađen u dane blagdana i neradnih dana i razlika naknade plaće za vrijeme korištenja godišnjeg odmora i privremene nesposobnosti za rad.
+
+6. U provedenom postupku sud prvog stupnja je utvrdio da je tužitelj u relevantnom razdoblju bilo zaposlen kod tuženika na radnom mjestu liječnika odnosno doktora medicine, da mu je rad bio organiziran na način da je učestalo radio prekovremeno te da je tuženik tužitelju u utuženom razdoblju isplatio umanjene plaće na način da mu nije plaćao dodatak za otežane uvjete rada na osnovnu plaću za vrijeme prekovremenog rada, iako je tužitelj cijelo vrijeme radio u otežanim uvjetima, da mu nije plaćao dodatak za iznimnu odgovornost za život i zdravlje pacijenata na osnovnu plaću za vrijeme prekovremenog rada, iako je tužitelj cijelo vrijeme radio kao liječnik i imao iznimnu odgovornost za život i zdravlje pacijenata, nadalje da je tuženik rad tužitelja odrađen u dane blagdana i neradnih dana koji su padali u dane od ponedjeljka do petka evidentirao kao redovan rad te da je u svezi s time prilikom obračuna naknade plaće za vrijeme korištenja godišnjeg odmora i privremene nesposobnosti za rad, uzimao kao prosjek prethodno isplaćene plaće umanjene za neisplaćene navedene dodatke i prekovremene radne sate odrađene u dane blagdana.
+
+7. Prvostupanjski sud je provedenim financijskim vještačenjem utvrdio da razlika neisplaćenog dijela plaće u relevantnom razdoblju po navedenim osnovama iznosi ukupno 2.200,29 eur / 16.578,08 kn pa prihvaća kao osnovan tužbeni zahtjev u toj visini, sve sa pripadajućim zakonskim zateznim kamatama (osim zakonskih zateznih kamata na iznos poreza na dohodak i prireza porezu na dohodak) primjenom relevantnih odredbi Kolektivnog ugovora za djelatnost zdravstva i zdravstvenog osiguranja („Narodne novine“ broj: 143/13. i 96/15. - dalje KU/13) te nastavno odredbi Kolektivnog ugovora za djelatnost zdravstva i zdravstvenog osiguranja („Narodne novine“ broj: 29/18., 35/19., 78/19, 92/19. i 65/20. - dalje KU/18), zatim relevantnih odredbi Temeljnog kolektivnog ugovora za službenike i namještenike u javnim službama („Narodne novine“ broj: 141/12. - dalje TKU/12) i Temeljnog kolektivnog ugovora za službenike i namještenike u javnim službama („Narodne novine“ broj: 128/17., 47/18., 123/19. i 66/20. - dalje TKU/17), zatim relevantnih odredbi Zakona o radu („Narodne novine“ broj: 93/14., 127/17. i 98/19. – dalje), Zakona o blagdanima, spomendanima i neradnim danima u Republici Hrvatskoj („Narodne novine" broj: 33/96., 96/01., 13/02., 112/05., 59/06., 55/08., 74/11. i 130/11. - dalje ZB) te Zakona o obveznim odnosima („Narodne novine“ broj: 35/05., 41/08., 125/11., 78/15. i 29/18. - dalje ZOO), dok o naknadi troškova postupka odlučuje primjenom članka 154. stavak 1. ZPP-a i članka 155. ZPP-a.
+
+7.1. Pritom sud prvog stupnja smatra da je u konkretnom slučaju tužitelj bio ovlašten postaviti „stupnjevitu tužbu“ radi čega je trebalo najprije udovoljiti manifestacijskom zahtjevu. Sud je dalje otk lonio kao neosnovan prigovor tuženika da bi se Sporazumom o prestanku Ugovora o radu tužitelj odrekao novčanih potraživanja iz radnog odnosa, s obrazloženjem da tužitelj u tom trenutku nije znao za takva potraživanja niti je istim Sporazumom utvrđeno da je tuženik kao poslodavac izvršio sve obveze koje proizlaze iz sklopljenog Ugovora o radu. Osim toga, nije prihvaćen niti tuženikov prigovor zastare potraživanja pozivom na članak 139. ZR-a u vezi s prijelaznom odredbom članka 232. stavak 2. ZR -a, uz utvrđenje da ni za jedan mjesečni iznos plaće nije protekao petogodišnji zastarni rok do dana podnošenja tužbe.
+
+8. U donošenju pobijanog dijela presude nije počinjena niti jedna od bitnih procesnih povreda iz članka 354. stavak 2. ZPP-a, na koje ovaj sud pazi po službenoj dužnosti u smislu članka 365. stavak 2. ZPP-a pa tako niti apsolutno bitna povreda postupka iz članka 354. stavak 2. točka 11. ZPP-a, na koju se neosnovano upire sadržajem žalbe tuženika budući da pobijana presuda nije nerazumljiva, u istoj su izneseni jasni i neproturječni razlozi o odlučnim činjenicama koji ne proturječe stanju u spisu te ih je moguće valjano pravno ispitati.
+
+9. U žalbenoj fazi postupka i nadalje je sporna pravna osnova zahtjeva tužitelja kojim se potražuje isplata neplaćenog dijela bruto plaće s osnova dodatka za otežane uvjete rada, dodatka za iznimnu odgovornost za život i zdravlje pacijenata , odnosno način obračuna tih dodataka, zatim naknada plaće za prekovremeni rad ostvaren na dane državnih praznika i blagdana te u svezi s tim i naknade plaće za vrijeme korištenja godišnjeg odmora i privremene nesposobnosti za rad.
+
+10. Nisu osnovani žalbeni navodi tuženika da tužitelj za prekovremeni rad ima pravo samo na dodatak za prekovremeni rad sukladno odredbi članka 51. KU/13 odnosno članka 49. KU/18. U tom pravcu je prvostupanjski sud pravilno primijenio materijalno pravo kada je ocijenio da tužitelj, kada mu kolektivni ugovor daje istodobno pravo na isplatu više različitih dodataka, ima pravo na isplatu kumulativno svih dodataka po osnovama članka 57. i članka 59. KU/13 te članka 54. stavak 2. TKU/12 odnosno iz članka 55. i članka 57. KU/18 te članka 53. stavak 2. TKU/17, dakle, dodatka za iznimnu odgovornosti za život i zdravlje ljudi, dodatka za posebne uvjete rada, zajedno s dodatkom za prekovremeni rad te da isplata dodatka za prekovremeni rad ne isključuje pravo tužitelja na isplatu navedenih dodataka.
+
+11. Naime, ukoliko radnik u redovnom radnom vremenu radi u posebnim uvjetima rada i s iznimnom odgovornošću za život i zdravlje ljudi te ukoliko u istim okolnostima obavlja prekovremeni rad, onda radnik uz pravo na povećanje plaće za prekovremeni rad ima i pravo na uvećanje plaće za posebne uvjete rada i na uvećanje plaće za iznimnu odgovornost za život i zdravlje ljudi te za znanstveni stupanj i radni staž ujedno za sate prekovremenog rada.
+
+12. Navedeni zaključak sukladan je pravnom shvaćanju Vrhovnog suda Republike Hrvatske donesenom na 8. sjednici Građanskog odjela održanoj 9. prosinca 2019. zbog različite sudske prakse glede prava na uvećanje plaće za sate ostvarene u prekovremenom radu koje glasi: "Zdravstveni radnici za vrijeme važenja Kolektivnog ugovora za djelatnost zdravstva i zdravstvenog osiguranja („Narodne novine“ broj: 143/13. i 96/15. - dalje: KU) koji u redovnom radu imaju pravo na uvećanje plaće za posebne uvjete rada iz članka 57. KU i pravo na uvećanje plaće za iznimnu odgovornost za život i zdravlje ljudi iz članka 59. KU, imaju pravo na te dodatke (kumulativno) i za sate ostvarene u prekovremenom radu."
+
+13. Međutim, sporno je pitanje obračuna prekovremenih sati odrađenih na dane blagdana koji padaju u tjednu te s tim u svezi obračun mjesečnog fonda radnih sati odnosno sporno je tumačenje članka 51. stavak 10. KU/13 i članka 49. stavak 10. KU/18, kojima je određeno da redovni mjesečni fond radnih sati čine sati koje radnik treba odraditi u tekućem mjesecu na bazi 40-satnog radnog tjedna, a mjesečni fond radnih sati tvori umnožak radnih dana u tekućem mjesecu s osam sati.
+
+14. Prvostupanjski je sud u pogledu prekovremenih sati odrađenih na dane blagdana koji padaju u tjednu, za cjelokupno utuženo razdoblje prihvatio tumačenje izračuna mjesečnog fonda radnih sati u vezi sa danima blagdana izraženo u Zaključku broj 148 Zajedničkog povjerenstva za tumačenje Kolektivnog ugovora za djelatnost zdravstva i zdravstvenog osiguranja, u skladu sa čime je dao nalog vještaku knjigovodstvene struke koji je sačinio nalaz i mišljenje , na temelju kojeg je sud donio pobijanu presudu. Stajalište je prvostupanjskog suda da nema mjesta primijeni tumačenju iz Zaključka broj 153 istog povjerenstva , odnosno da tumačenje iz Zaključka 153 ne regulira na drugačiji način predmetno pitanje jer da spomenuti Zaključci broj 148 i 153 nisu u opreci te da suštinski jednako reguliraju pitanje izračuna mjesečnog fonda radnih sati.
+
+15. O tome spornom pitanju kao i domašaju tumačenja tog pitanja po Zajedničkom povjerenstvu za tumačenje Kolektivnog ugovora , izjasnio se je Vrhovni sud Republike Hrvatske odlučujući nakon dopuštenja revizije zbog pravnog pitanja koje je važno za odluku u sporu i za osiguranje jedinstvene primjene prava i ravnopravnosti svih u njegovoj primijeni, npr. u odlukama Rev-768/2021 od 27. srpnja 2021., Rev-517/2021 od 27. srpnja 2021., Rev-312/2021 od 20. srpnja 2021. i Rev- 872/21 od 31. kolovoza 2021.
+
+15.1. Prema shvaćanju toga suda izraženom u naznačenim revizijskim odlukama, obzirom na odredbu članka 19. stavak 6. KU/13 prema kojoj tumačenja povjerenstva imaju pravnu snagu i učinke kolektivnog ugovora, sud je u primjeni KU - a vezan tumačenjima Zajedničkog povjerenstva za tumačenje KU-a (tako Vrhovni sud Republike Hrvatske u odlukama broj Revr-630/2017, Revr-676/13, Revr-793/13, Revr-1515/13 i dr.). Pritom nije isključena mogućnost da sud, prema općim odredbama obveznog prava, otkloni primjenu inače obvezujućeg tumačenja, ali kao sastavnog dijela kolektivnog ugovora iz razloga što je tumačenje nemoralno, pretjerano strogo ili sl. Odredbu članka 51. stavak 10. KU/13 Zajedničko povjerenstvo za tumačenje dva puta je tumačilo.
+
+15.2. Tako su na 23. sjednici održanoj 1. srpnja 2015., s obzirom na veliki broj upita vezanih uz mjesečni fond radnih sati kada blagdan pada u radni dan, članovi povjerenstva odlučili na sve upite odgovoriti općenitim tumačenjem te su donijeli
+
+Zaključak broj 148 koji glasi:
+
+"Sukladno Kolektivnom ugovoru, mjesečni fond radnih sati tvori umnožak radnih dana (bez blagdana, subota i nedjelja) u tekućem mjesecu s 8 sati. Svi sati odrađeni iznad te satnice predstavljaju prekovremeni rad. U skladu ustavnog izjednačavanja prava radnika prema Zakonu o blagdanima i neradnim danima, kada blagdan pada u radni dan svaki radnik odrađuje manji broj sati. Poslodavac ne može radnika koji u zdravstvu radi u smjenama ili u turnusu zaduživati s većim brojem sati od radnika s 40-satnim radnim tjednom.
+
+Mjesečni fond radnih sati treba za sve radnike biti isti, bez obzira radi li samo u prvoj smjeni, smjenskom radu i turnusu ili u dežurstvu i pripravnosti. Sve što prelazi mjesečni fond radnih sati ulazi u prekovremeni rad i tako treba biti plaćen. Primjerice, s obzirom da u listopadu 2015. godine jedan blagdan pada u radni dan mjesečni fond radnih sati za taj mjesec iznosi 168 sati za sve je radnike isti neovisno u kojim oblicima rada oni rade (od ponedjeljka do petka, u smjeni, turnusu i dr.). Svaki sat rada koji radnik odradi iznad 168 sati predstavlja prekovremeni rad i treba biti plaćen." (dalje Zaključak broj 148).
+
+15.3. Zajedničko povjerenstvo za tumačenje KU-a na sjednici od 21. prosinca 2015. donijelo je Zaključak broj 153. koji glasi:
+
+"Sukladno Kolektivnom ugovoru redovni mjesečni fond radnih sati su sati koji radnik odradi u tekućem mjesecu na bazi 40-satnog radnog tjedna. Mjesečni fond radnih sati tvori umnožak radnih dana (bez subota i nedjelja) u tekućem mjesecu s 8 sati. Mjesečni fond radnih sati treba za sve radnike biti isti, bez obzira radi li se samo u prvoj smjeni, smjenskom radu i turnusu ili u dežurstvu i pripravnosti. Sve što prelazi mjesečni fond radnih sati ulazi u prekovremeni rad i tako treba biti plaćeno. Sati odrađeni prema redovitom rasporedu radnog vremena na blagdan ili neradni dan u smislu Zakona o blagdanima i neradnim danima i dan Uskrsa evidentiraju se kao redovni rad i ubrajaju u redovnu mjesečnu satnicu. Prekovremenim radom smatra se svaki sat rada duži od predviđenog rada utvrđenog dnevnim rasporedom rada, kao i svaki sat rada duži od redovnog mjesečnog fonda radnih sati. Radnik koji radi u dane blagdana, neradnih dana utvrđenim zakonom i na dan Uskrsa ima pravo na plaću uvećanu za 150% prema stvarno odrađenim satima. Svi radnici, bez obzira na oblik rada, koji ne rade na dan blagdana, neradni dan utvrđen zakonom i na dan Uskrsa, a koji pada u radni dan, imaju pravo na naknadu plaće. Ovim zaključkom stavljaju se izvan snage Zaključci broj 21, 48 i 148." (dalje Zaključak broj 153).
+
+15.4. Prema ocjeni Vrhovnog suda RH, ne nalazi se da bi, obzirom na opće odredbe obveznog prava, trebalo otkloniti primjenu navedenih tumačenja kao sastavnog dijela KU-a.
+
+15.5. Dalje je ustanovljeno da se Zaključak broj 153 u bitnom se razlikuje od Zaključka broj 148 (koji je Zaključkom broj 153 stavljen izvan snage) u tome što redovni mjesečni fond radnih sati koje radnik treba odraditi u tekućem mjesecu čini umnožak radnih dana (bez subota i nedjelja) u tekućem mjesecu i 8 sati, dok je prema ranijem Zaključku broj 148 redovni mjesečni fond radnih sati činio umnožak radnih dana (bez subota, nedjelja i blagdana) i 8 sati, te da Zaključak broj 153 o tumačenju odredbe članka 51. stavak 10. KU-a nije stavljen izvan snage.
+
+15.6. Osim toga, uzeto je u obzir što je Zajedničko povjerenstvo za tumačenje KU-a na 30. sjednici donijelo je Zaključak broj 169 koji glasi: "Zaključci Povjerenstva imaju pravnu snagu i učinke Kolektivnog ugovora od dana stupanja na snagu Kolektivnog ugovora, a izmijenjeni Zaključci Povjerenstva imaju pravnu snagu i učinke Kolektivnog ugovora od dana donošenja te izmjene".
+
+15.7. Kolektivni ugovor za djelatnost zdravstva i zdravstvenog osiguranja stupio je na snagu 1. prosinca 2013. te se tumačenje odredbe članka 51. stavak 10. KU/13 doneseno po Povjerenstvu pod brojem 148, a prema kojem mjesečni fond radnih sati čini umnožak radnih dana (bez subota, nedjelja i blagdana) i 8 sati, primjenjuje od njegova stupanja na snagu. Budući da je tumačenje iz Zaključka broj 148 izmijenjeno i stavljeno izvan snage tumačenjem iz Zaključka broj 153 dana 21. prosinca 2015., a prema kojem tumačenju redovni mjesečni fond radnih sati bi činio umnožak radnih dana (bez subota i nedjelja) i 8 sati, od dana izmjene tumačenja, dakle od 21. prosinca 2015. primjenjuje se to novo tumačenje.
+
+15.8. Prema daljnjem stajalištu Vrhovnog suda, tumačenja Kolektivnog ugovora po Zajedničkom povjerenstvu za tumačenje Kolektivnog ugovora imaju obvezujući karakter, koji predstavlja sastavni dio Kolektivnog ugovora (članka 19. stavak 6. KU/13). Odredbom članka 52. KU/13 odnosno članka 50. KU/18 određeno je da se sati odrađeni prema redovitom rasporedu radnog vremena na blagdan ili neradni dan u smislu Zakona o blagdanima i neradnim danima i dan Uskrsa, evidentiraju kao redovni rad i ubrajaju u redovnu mjesečnu satnicu. Ovisno o tome jesu li stvarno odrađeni radni sati odrađeni kroz rad u turnusima, smjenskom radu i na blagdan ili neradni dan i dr., ti sati uvećavaju se u postotcima navedenim u članku 51. KU/13 odnosno članku 49. KU/18 te ako tako obračunati mjesečni fond odrađenih sati prelazi redoviti mjesečni fond sati (koji je jednak za sve radnike), tek tada ti sati predstavljaju prekovremeni rad u smislu odredbe članka 51. stavak 9. KU/13 odnosno članka 49. stavak 9. KU/18.
+
+16. Slijedom svega proizlazi da bi osnovanost ovakvog tužbenog zahtjeva i visinu tražbine trebalo utvrditi primjenom Zaključka 148 za razdoblje do 21. prosinca 2015., odnosno od tog datuma nadalje primjenom Zaključka broj 153.
+
+17. Relevantno vrijeme iz kojeg potječe tražbina tužitelja u ovom postupku odnosi na razdoblje primijene oba navedena Zaključka, a sud prvog stupnja je o osnovanosti cjelokupne tražbine odlučio primjenom isključivo stajališta iz Zaključka broj 148 na temelju kojeg je provedeno i knjigovodstveno vještačenje radi utvrđivanja visine tražbine, te nije izrađena druga moguća varijanta u vještačkom nalazu.
+
+18. Budući da se tužbeni zahtjev temelji na djelomično neosnovanoj tvrdnji o pogrešno obračunatim mjesečnim fondovima radnih sati, a time i postojanju razlike između tako utvrđenih fondova sati i utvrđenih mjesečnih odrađenih fondova sati, pogrešno je prvostupanjski sud primijenio materijalno pravo kada je u tom dijelu za cijelo utuženo razdoblje, neovisno o različitim tumačenjima izračuna mjesečnog fonda sati, tužbeni zahtjev tužitelja ocijenio osnovanim u cijelosti.
+
+19. Slijedom navedenog, budući da zbog pogrešnog pravnog pristupa prvostupanjski sud nije osnovanost tužbenog zahtjeva u pogledu prekovremenih sati odrađenih na dane blagdana i praznika koji padaju u tjednu, za razdoblje do 21. prosinca 2015. raspravio primjenom Zaključka broj 148, a nakon 21. prosinca 2015. primjenom Zaključka broj 153, a posljedično tome je vezana i tražbina naknade za godišnji odmor te tražbina na ime gore spomenutih dodataka na plaću, tada nema uvjeta za preinaku presude.
+
+20. Stoga je presudu u pobijanom dijelu valjalo ukinuti i predmet vratiti na ponovno suđenje kako bi sud prvog stupnja u nastavku postupka postupio prema stavu iznesenom u ovoj odluci i nakon toga donio novu, zakonitu odluku o osnovanosti tužbenog zahtjeva te će u konačnoj odluci odlučiti i o troškovima postupka, uključujući i troškove žalbenog postupka sukladno članku 166. stavak 3. ZPP-a.
+
+21. Treba napomenuti da je ovome sudu prihvatljivo stajalište prvostupanjskog suda vezano za neosnovanost tuženikovih prigovora u pogledu „stupnjevite tužbe“, prigovora zastare i odricanja tužitelja od potraživanja iz radnog odnosa.
+
+22. Slijedom izloženog odlučeno je kao u izreci ovoga rješenja pozivom na članak 370. ZPP-a.
+
+23. Kao nepobijana ostaje neizmijenjena presuda suda prvog stupnja u točki II izreke.
+
+U Rijeci 20. veljače 2026.
+
+Predsjednica vijeća
+
+Lidija Oštarić Pogarčić
