@@ -1,0 +1,11 @@
+# Povrv-159/2025-3, Trgovački sud u Varaždinu, 23.2.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=182f7569-77bb-48fe-b55d-dd20698f445e
+- Court: Trgovački sud u Varaždinu
+- Decision date: 2026-02-23
+- Publication date on source: 2026-03-12
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
