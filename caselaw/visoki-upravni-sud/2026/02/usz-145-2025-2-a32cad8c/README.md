@@ -1,0 +1,11 @@
+# Usž-145/2025-2, Visoki upravni sud Republike Hrvatske, 24.2.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a32cad8c-f982-4ecf-abc8-39e62d609ec3
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2026-02-24
+- Publication date on source: 2026-09-15
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
