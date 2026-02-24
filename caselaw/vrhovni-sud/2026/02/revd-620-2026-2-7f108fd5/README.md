@@ -1,0 +1,12 @@
+# Revd-620/2026-2, Vrhovni sud Republike Hrvatske, 24.2.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7f108fd5-eb7d-4d7b-9dc7-5ca84f3ca8ff
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2026-02-24
+- Publication date on source: 2026-07-15
+- ECLI: ECLI:HR:VSRH:2026:1119
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
