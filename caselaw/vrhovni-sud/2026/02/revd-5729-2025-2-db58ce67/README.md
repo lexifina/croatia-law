@@ -1,0 +1,12 @@
+# Revd-5729/2025-2, Vrhovni sud Republike Hrvatske, 25.2.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=db58ce67-2a5c-41a5-acbc-3d522cdf437c
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2026-02-25
+- Publication date on source: 2026-09-01
+- ECLI: ECLI:HR:VSRH:2026:856
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
