@@ -1,0 +1,83 @@
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U ZAGREBU
+
+Zagreb, Trg Johna Fitzgeralda Kennedyja 11
+
+P-348/2025-18
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Trgovački sud u Zagrebu po sucu pojedincu Tini Jakupak u pravnoj stvari tužitelja Druga fundacija SPV d.o.o. OIB: 25132169807, Zagreb, Lonjička ulica 2A, zastupano po punomoćnici Doroteji Jurčić, odvjetnici u Zagrebu, protiv tuženika HRVATSKA POŠTANSKA BANKA d.d. OIB: 87939104217, Zagreb, Jurišićeva ulica 4, zastupano po punomoćniku Ivi Šućuru, odvjetniku u Zagrebu, radi utvrđenja i isplate, nakon održane glavne rasprave, zaključene 21. siječnja 2026. u prisutnosti punomoćnika tužitelja i punomoćnika tuženika, s objavom 25. veljače 2026.
+
+p r e s u d i o j e
+
+I. Utvrđuje se ništetnom odredba Ugovora o kreditu broj 312825, sklopljenog između korisnika kredita ŽO i prednika tuženika HRVATSKA POŠTANSKA BANKA d.d., Jurišićeva ulica 4, Zagreb, OIB:87939104217 od dana 1.9.2008.g. godine., sadržana u članku 5.1. Ugovora o kreditu, a koja glasi: „Naknada za odobrenje kredita: 3,5%(slovima:tricijelihpetposto) jednokratno na iznos odobrenog kredita.“
+
+II. Nalaže se tuženiku HRVATSKA POŠTANSKA BANKA d.d., Jurišićeva ulica 4, Zagreb, OIB:87939104217 platiti tužitelju Druga Fundacija SPV d.o.o., Lonjička ulica 2a, Zagreb, OIB: 25132169807, iznos od 1.869,39 EUR sa zateznom kamatom koja teče od dana 2.9.2008.g. do isplate po stopi koja se određuje sve po stopi koja se za razdoblje do 31.07.2015. g. obračunava sukladno čl. 29. st. 2. Zakona o obveznim odnosima koja se određuje uvećanjem eskontne stope HNB-a koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za 8 postotnih poena, a za razdoblje od 01.08.2015. g. do 31.12.2022.g. u visini stope određene člankom 29. Zakona o obveznim odnosima koja se za svako polugodište određuje uvećanjem prosječne kamate na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za pet postotna poena, a za razdoblje od 1.1.2023.g. do 29.12.2023.g. u visini stope određene člankom 29. Zakona o obveznim odnosima koja se za svako polugodište, određuje uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za osam postotnih poena isplate, a za razdoblje od 30.12.2023. pa do isplate u visini stope određene člankom 29. Zakona o obveznim odnosima koja se određuje, za svako polugodište, uvećanjem referentne stope za osam postotnih poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, sve u roku 15 dana.
+
+III. Nalaže se tuženiku naknaditi tužitelju parnični trošak u iznosu od 1117,63 EUR zajedno sa zakonskom zateznom kamatom koja teče od dana donošenja presude 25. veljače 2026. pa do isplate sve po stopi koja se određuje, za svako polugodište, uvećanjem referentne stope za tri postotnih poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a zadrugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, sve u roku od 15 dana.
+
+Obrazloženje
+
+1. Tužitelj je 22. siječnja 2025. podnio tužbu protiv tuženika. U tužbi je navedeno da je tuženik, odnosno prednik tuženika Volksbank d.d., dana 1.9.2008. sklopio s korisnikom kredita ŽO Ugovor o kreditu br. 312825 (dalje: 'Ugovor o kreditu'), kojim je tuženik kao kreditor odobrio korisniku kredita kredit u kunskoj protuvrijednost iznosa od 90.335,00 CHF, da je čl. 5.1. Ugovora ugovoreno je naplaćivanje naknade za obradu kredita. Predmetna naknada je od korisnika kredita naplaćena u iznosu od 14.084,92 HRK/1.869,39 EUR, da je Ugovor o kreditu tipski ugovor kojeg je sastavio tuženik te da se o toj odredbi nije pojedinačno pregovaralo i da ta odredba nije jasna i razumljiva jer iz nje ne proizlazi što konkretno ulazi u trošak obrade kreditnog zahtjeva. Navodi da je ta odredba prouzročila znatnu neravnotežu u pravima i obvezama stranaka na štetu potrošača. Navodi da su korisnik kredita i tužitelj sklopili Ugovor o ustupu/prijenosu tražbine kojim je tražbina prenesena tužitelju. Tužbenim zahtjevom tužitelj traži utvrđenje ništetnosti odredbe čl. 5.1. Ugovora o kreditu u dijelu koji se odnosi na naplatu naknade za obradu kredita i isplatu iznosa od 1.869,39 EUR s pripadajućim zateznim kamatama.
+
+2. Tuženik u odgovoru na tužbu od 20. ožujka 2025. i tijekom postupka istaknuo je prigovor zastare. Ujedno je naveo da je sporna ugovorna odredba jasna i nedvosmislena, lako uočljiva odredba te da ne uzrokuje značajnu neravnotežu u pravima i obvezama među strankama. Osporava navode tužitelja da bi navedena odredba bila ništetna. Protivi se dokaznim prijedlozima tužitelja. Tuženik je na ročištu 11. studenog 2025. priznao činjenicu visine naplaćene naknade za obradu kredita.
+
+3. Tijekom dokaznog postupka sud je pročitao obavijesti, Ugovor o ustupu/prijenosu tražbine (cesiji), Ugovor o kreditu, kreditnu dokumentaciju, ispis prometa po kreditu, potvrdu o naplaćenoj naknadi, te je izveden dokaz saslušanjem svjedoka. Tužitelj je povukao dokazni prijedlog financijskim vještačenjem nakon što je tuženik priznao spornu činjenicu - visinu naplaćene naknade.
+
+4. Sve izvedene dokaze sud je ocijenio primjenom odredbe čl. 8. Zakona o parničnom postupku ("Službeni list SFRJ" br. 4/77., 36/77., 36/80., 6/80., 69/82., 43/82., 58/84., 74/87., 57/89., 20/90., 27/90., 35/91., "Narodne novine" br. 53/91., 91/92., 112/99., 129/00., 88/01., 117/03., 88/05., 2/07., 96/08., 84/08., 123/08., 57/11., 148/11. - službeni pročišćeni tekst, 25/13., 89/14., 70/19., 80/22., 114/22., 155/23., 146/25. dalje: ZPP) te je utvrdio da je tužbeni zahtjev osnovan.
+
+5. Predmet spora je tužiteljev zahtjev za utvrđenje ništetnosti odredbe čl. 5.1. Ugovora o kreditu u dijelu koji se odnosi na naplatu naknade za obradu kredita i isplatu iznosa od 1.869,39 EUR.
+
+6. Među strankama nije sporno da su prednik tuženika i ŽO sklopili Ugovor o kreditu.
+
+7. Iz Ugovora o kreditu proizlazi da se radi o potrošačkom ugovoru jer korisnik kredita nije obrtnik, niti trgovac pojedinac, već fizička osoba koja ne obavlja registriranu djelatnost pa se radi o potrošaču sukladno odredbi čl. čl. 3. Zakona o zaštiti potrošača ("Narodne novine" broj: 96/03 – dalje u tekstu: ZZP) koji je bio na snazi u vrijeme sklapanja Ugovora o kreditu. Člankom 2. Ugovora o kreditu određeno je da je namjena kredita za adaptaciju stana u [adresa]. Iz iskaza svjedoka proizlazi da je kredit podignut za adaptaciju stana. Prema tome, sud zaključuje da se radi se o kupnji i korištenju nekretnine za osobne potrebe. Sud je prihvatio iskaz svjedoka jer je logičan i uvjerljiv te u skladu s Ugovorom o kreditu koji je u spisu, a iz niti jednog dokaza ne proizlazi da je svjedok kredit ili predmetnu nekretninu koristio u bilo kakve poslovne svrhe.
+
+8. U članku 1. Ugovora o kreditu ugovoreno je da tuženik odobrava i stavlja na raspolaganje korisniku kredita kreditu u kunskoj protuvrijednosti od 90.335,00 CHF u kunskoj protuvrijednosti.
+
+9. Uvidom u Ugovor o kreditu sud je utvrdio da je u čl. 5.1. Ugovora o kreditu uz ostalo ugovorena naknada za odobrenje kredita: jednokratno 3,50% od iznosa odobrenog kredita.
+
+10. Iz Ugovora o ustupu/prijenosu tražbine (cesiji) je utvrđeno da su ŽO i tužitelj sklopili taj Ugovor 8. lipnja 2023. Tim je Ugovorom ugovoreno da ŽO ustupa tužitelju novčanu tražbinu prema tuženiku nastalu po osnovi ništetnih odredbi Ugovora o kreditu sklopljenog između ŽON i tuženika, i to tražbinu s osnove ništetnih odredbi Ugovora o kreditu na povrat preplaćenih iznosa s naslova valute, kamata i svih plaćenih naknada.
+
+11. Tražbina iz Ugovora o ustupu potraživanja je odrediva, tj. činidba koja je predmet ustupa je odrediva, bez obzira na to što u Ugovoru o ustupu tražbine nije naveden konkretan novčani iznos. Ugovor o ustupu tražbine sadrži podatke o vjerovniku, dužniku i pravnom temelju tražbine koja se ustupa, te je vidljivo da se ustupa cjelokupna tražbina ustupitelja prema tuženiku po osnovi ništetnih odredbi predmetnog Ugovora o kreditu. Takvim naznačivanjem predmeta cesije činidba je odrediva jer je ustupljena cjelokupna tražbina, vidljivo je koja tražbina je ustupljena, a visina te tražbine se može utvrditi s obzirom na to da su stranke učinile nespornom činjenicu da je tuženik naknadu za obradu kredita u iznosu od 1869,39 EUR naplatio od korisnika kredita dana 1. rujna 2008.
+
+12. Odredbom čl. 80. st. 1. Zakona o obveznim odnosima ("Narodne novine" br. 35/05., 41/08., 125/11., 78/15., 29/18., 126/21., 114/22., 156/22., 145/23., 155/23. dalje: ZOO) propisano je da vjerovnik može ugovorom sklopljenim s trećim prenijeti na ovoga svoju tražbinu, osim one čiji je prijenos zabranjen zakonom ili koja je strogo osobne naravi, ili koja se po svojoj naravi protivi prenošenju na drugoga. Tražbina koje je predmet Ugovora o ustupu potraživanja nije strogo osobne naravi bez obzira na to što je ustupitelj potrošač sukladno čl. 3. ZZP-a, a primatelj je pravna osoba (dakle, nije potrošač). Tražbina koje je predmet ustupa je novčana tražbina, a novčane tražbine nisu strogo osobne naravi neovisno o svojstvu ustupitelja kao potrošača, niti se njihova narav protivi ustupu.
+
+13. Promjena u osobi vjerovnika ne utječe na identitet tražbine pa nije odlučno to što je ustupitelj potrošač, a primatelj nije. Identitet tražbine ustupom nije promijenjen što proizlazi iz odredbe čl. 84. st. 1. ZOO-a kojom je propisano da primatelj ima prema dužniku ista prava koja je ustupitelj imao prema dužniku do ustupanja. Dakle, novčana tražbina potrošača na temelju potrošačkog ugovora zadržava takvo svojstvo i nakon ustupa tražbine osobi koja nije potrošač. To znači da se i u odnosu tužitelja kao primatelja te tražbine i tuženika kao dužnika primjenjuju propisi koji se odnose na zaštitu potrošača kao i pravomoćna presuda donesena u kolektivnom sporu. Tužitelj ima pravo tražiti isplatu temeljem potraživanja svoga prednika budući da se ne radi o tražbini strogo osobne naravi. Ustupom tražbine nije došlo do promjene identiteta tražbine i tužitelj ima sva prava prema tuženiku koja je imao i vjerovnik ŽO. Tužitelj je aktivno legitimiran za ostvarenje svoga tužbenog zahtjeva.
+
+14. Prema utvrđenju ovoga suda, u ovom se slučaju ne radi o ustupanju tražbine iz Ugovora o kreditu, već o ustupanju tražbine po osnovi stjecanja bez osnove jer je korisnik kredita isplatio banci iznos na temelju ništetne odredbe Ugovora o kreditu. Tražbina povrata tako plaćenih iznosa sadržajno predstavlja tražbinu po osnovi stjecanja bez osnove jer se ništetna odredba ugovora smatra kao da nije niti ugovorena.
+
+15. Svjedok ŽO nije imao nikakvu mogućnost utjecati na sadržaj Ugovora o kreditu što znači niti na odredbu čije utvrđenje ništetnosti je predmet tužbenog zahtjeva. Iz navedenog iskaza kao niti iz bilo kojeg drugog dokaza u spisu ne proizlazi da se o predmetnoj odredbi pojedinačno pregovaralo ili da bi korisnik kredita imao bilo kakvu mogućnost utjecati na sadržaj te odredbe. Predmetni Ugovor o kreditu predstavlja tipski ugovor kojeg je sastavio tuženik. Korisnik kredita iz ugovorne odredbe čl. 2. Ugovora nije mogao zaključiti koji je iznos troškova jednokratne obrade kredita, niti je o tome bio informiran od strane djelatnika banke, a nije bio informiran niti o razlozima koji opravdavaju plaćanje te naknade (koje usluge i koji troškovi tu ulaze i u kojoj visini svaki od njih).
+
+16. Prema odredbi čl. 81. st. 1. ZZP-a ugovorna odredba o kojoj se nije pojedinačno pregovaralo smatra se nepoštenom ako, suprotno načelu savjesnosti i poštenja, uzrokuje značajnu neravnotežu u pravima i obvezama ugovornih strana na štetu potrošača, a prema odredbi st. 2. tog članka, smatra se da se o pojedinoj ugovornoj odredbi nije pojedinačno pregovaralo ako je ta odredba bila unaprijed formulirana od strane trgovca te zbog toga potrošač nije imao utjecaja na njezin sadržaj, poglavito ako se radi o odredbi unaprijed formuliranoga standardnog ugovora trgovca.
+
+17. Zbog toga sud utvrđuje da je odredba koja je predmet tužbenog zahtjeva za utvrđenje ništetnosti, u dijelu koji se odnosi na naplatu naknade za obradu kredita, ništetna sukladno odredbama čl. 81., 83. i 87. st. 1. ZZP-a. Međutim, ništetnost te odredbe ne povlači za sobom ništetnost cijelog ugovora jer Ugovor može opstati i bez te odredbe sukladno odredbi čl. 324. st. 1. ZOO-a.
+
+18. Prema odredbi čl. 323. st. 1. ZOO-a u slučaju ništetnosti ugovora svaka ugovorna strana dužna je vratiti drugoj sve ono što je primila na temelju takva ugovora, a ako to nije moguće, ili ako se narav onoga što je ispunjeno protivi vraćanju, ima se dati odgovarajuća naknada u novcu, prema cijenama u vrijeme donošenja sudske odluke, ako zakon što drugo ne određuje. Dakle, posljedica ništetnosti predmetne ugovorne odredbe je da svaka stranka vraća ono što je primila na temelju te odredbe, tj. svaka stranka ima pravo na povrat onog što je dala. Slijedom navedenog, obveza tuženika po osnovi ništetne odredbe dijela čl. 2. Ugovora o kreditu sukladno odredbi čl. 323. st. 1. ZOO-a je vratiti tužitelju iznos od 1869,39 EUR sa zateznom kamatom od dana isplate kredita.
+
+19. Tuženikov prigovor zastare nije osnovan. Tražbina po osnovi povrata onoga što je stranka primila na temelju ništetne odredbe zastarijeva u općem zastarnom roku od 5 godina sukladno odredbi čl. 225. ZOO-a jer za tu tražbinu nije propisan poseban zastarni rok. Zastara restitucijskog zahtjeva po osnovi ništetne odredbe o naknadi za odobrenje kredita počinje teći od pravomoćnosti presude kojom se utvrđuje ništetnost te odredbe što znači da zastara te tražbine još nije počela niti teći jer tužitelj u ovom postupku traži utvrđenje ništetnosti te odredbe (takvo stajalište zauzima Vrhovni sud Republike Hrvatske Su-IV-47/2020 od 30. siječnja 2020.).
+
+20. U odnosu na zatezne kamate prema odredbi čl. 1115. ZOO-a kad se vraća ono što je stečeno bez osnove, moraju se vratiti plodovi i platiti zatezne kamate, i to, ako je stjecatelj nepošten od dana stjecanja, a inače od dana podnošenja zahtjeva. Tuženik kao trgovac je morao znati i da je odredba o naknadi za obradu kredita ništetna jer nije dao nikakve obavijesti korisniku kredita o tome od kojih se konkretnih troškova ta naknada sastoji, niti je to vidljivo iz Ugovora o kreditu. Zbog toga, zatezne kamate teku od dana izvršenog plaćanja. Stopa zatezne kamate određena prema odredbi čl. 29. st. 2. ZOO-a za odnose izvan trgovačkih ugovora jer tražbina ne proizlazi iz trgovačkog ugovora.
+
+21. Slijedom navedenog, o tužbenom zahtjevu u dijelu koji je sud utvrdio osnovanim odlučeno je kao u točkama I. i II. izreke ove presude.
+
+22. O troškovima postupka sud je odlučivao na temelju odredbi iz čl. 154. i 155. ZPP-a te odredbi Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“, broj 138/23., 107/25. - dalje u tekstu: Tarife) imajući u vidu vrijednost predmeta spora. Kao potrebne troškove za vođenje parnice tužitelju je valjalo priznati trošak: sastav tužbe (Tbr. 7/1), sastav podneska od 28.03.2025.(Tbr. 8), pristup na ročišta 11.11.2025. i 21.01.2026. (Tbr. 9), svaka radnja 200,00 EUR, uvećano za PDV 25%, pristojbe na tužbu u iznosu od 39,21 EUR i pristojbe na presudu u iznosu od 78,42 EUR. Ukupno tužitelju je priznat parnični trošak u iznosu od 1117,63 EUR, a na troškove postupka dosuđene su zatezne kamate na temelju čl. 151. st. 3. ZPP-a, po stopi iz čl. 29. st. 2. ZPP-a koja se primjenjuje u ostalim odnosima. Slijedom iznijetog odlučeno je kao u točki III izreke.
+
+U Zagrebu, 25. veljače 2026.
+
+Sudac
+
+Tina Jakupak
+
+UPUTA O PRAVNOM LIJEKU: Protiv ove presude dopuštena je žalba Visokom trgovačkom sudu Republike Hrvatske u roku od 15 dana od dana kada se smatra da je dostava presude obavljena (za stranku koja je bila uredno obaviještena o ročištu na kojem se presuda objavljuje), odnosno u roku od 15 dana po primitku presude (za stranku koja nije bila uredno obaviještena o ročištu na kojem se presuda objavljuje), koja se podnosi putem ovog suda u dva primjerka za sud i u jednom primjerku za svaku protivnu stranku.
+
+DNA:
+
+1. tužitelju po pun – sp na presudu
+
+2. tuženiku po pun
+
+3. kal pravomoćnosti – 30 dana
