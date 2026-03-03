@@ -1,0 +1,11 @@
+# Gž Zk-199/2024-2, Županijski sud u Zagrebu, 3.3.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9e33d9ae-4748-4687-85a6-054ccc13646c
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-03-03
+- Publication date on source: 2026-07-13
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž Zk - Upisnik za drugostupanjske zemljišnoknjižne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
