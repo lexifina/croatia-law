@@ -1,0 +1,45 @@
+Republika Hrvatska
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj: Ppž-9828/2025
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Visoki prekršajni sud Republike Hrvatske u vijeću sastavljenom od sudaca ovog suda: Nediljka Bobana kao predsjednika vijeća, te Karmen Novak-Hrgović i Davorka Kučana, kao članova vijeća, uz sudjelovanje Marcele Soljačić-Prester u svojstvu više sudske savjetnice, kao zapisničarke, u prekršajnom postupku protiv okrivljenice VN, zbog prekršaja iz članka 199. stavka 7. Zakona o sigurnosti prometa na cestama („Narodne novine“, broj: 67/08, 48/10, 74/11, 80/13, 158/13, 92/14, 64/15, 89/15, 108/17, 70/19, 42/20, 85/22 i 114/22), rješavajući o prigovoru koji se prihvaća žalbom okrivljenice VN, podnesenom protiv prekršajnog naloga Policijske uprave zagrebačke, VI Policijske postaje Zagreb od 11. listopada 2025. klasa: 211-07/25-1/19197, ur. broj: 511-19-32-25-1, na sjednici vijeća održanoj 11. ožujka 2026.,
+
+r i j e š i o j e
+
+I. Na temelju članka 102. stavka 1. i članka 95. stavka 1. točke 2. Prekršajnog zakona („Narodne novine“, broj: 107/07, 39/13, 158/13, 110/15, 70/17, 118/18. i 114/22) Visoki prekršajni sud Republike Hrvatske se proglašava stvarno nenadležnim za odlučivanje o prigovoru okrivljenice VN, protiv prekršajnog naloga Policijske uprave zagrebačke, VI Policijske postaje Zagreb od 11. listopada 2025., klasa: 211-07/25-1/19197, ur. broj: 511-19-32-25-1,
+
+II. Spis predmeta će se dostaviti izdavatelju Prekršajnog naloga radi dostave spisa nadležnom Općinskom sudu u Novom Zagrebu.
+
+Obrazloženje
+
+1. Kod ovog suda zaprimljen je na odlučivanje prigovor okrivljenice VN protiv prekršajnog naloga Policijske uprave zagrebačke, VI Policijske postaje Zagreb od 11. listopada 2025. klasa: 211-07/25-1/19197, ur. broj: 511-19-32-25-1, kojim je okrivljenica proglašena krivom zbog prekršaja iz članka 199. stavka 7. Zakona o sigurnosti prometa na cestama, činjenično opisanog u izreci.
+
+2. Iz sadržaja prigovora proizlazi da okrivljenica prigovara pogrešno i nepotpuno utvrđenom činjeničnom stanju (konzumirala alkohol 5 minuta prije kontrole).
+
+3. Visoki prekršajni sud Republike Hrvatske nije stvarno nadležan za odlučivanje o navedenom prigovoru.
+
+4. Naime, člankom 95. stavka 1. točke 2. Prekršajnog zakona propisano je da je Visoki prekršajni sud RH nadležan odlučivati o prigovorima protiv prekršajnih naloga svih ovlaštenih izdavatelja kada je prigovor podnesen zbog odluke o prekršajno pravnoj sankciji, troškovima postupka, oduzimanju imovinske koristi ili oduzimanju predmeta.
+
+5. Budući u ovom predmetu okrivljenica podnosi prigovor zbog poricanja prekršaja (članak 237. stavak 1. točka 1. Prekršajnog zakona), to za odlučivanje o prigovoru nije nadležan Visoki prekršajni sud Republike Hrvatske nego općinski sud i to, u skladu sa odredbom članka 94. stavka 1. točke 1. i članka 98. stavka 1. Prekršajnog zakona, te članka 2. Zakona o područjima i sjedištima sudova („Narodne novine“ broj: 67/18 i 21/22) Općinski sud u Novom Zagrebu.
+
+6. Stoga je, na temelju članka 102. stavka 1. Prekršajnog zakona, riješeno kao u izreci.
+
+U Zagrebu 11. ožujka 2026.
+
+Zapisničarka:
+
+Predsjednik vijeća:
+
+Marcela Soljačić-Prester, v.r.
+
+Nediljko Boban v.r.
+
+Rješenje se dostavlja Policijskoj upravi zagrebačkoj, VI Policijskoj postaji Zagreb, u 3 otpravka: za okrivljenicu i tužitelja.
