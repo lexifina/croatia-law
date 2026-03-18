@@ -1,0 +1,55 @@
+Poslovni broj: Usž-537/2026-2
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sutkinja toga suda, dr. sc. Sanje Otočan, predsjednice vijeća, Mire Kovačić i Radmile Bolanča Vuković, članica vijeća, te višeg sudskog savjetnika Filipa Mihaljevića, zapisničara, u upravnom sporu tužitelja PĆ iz [adresa], OIB: [osobni identifikacijski broj], zastupan po opunomoćeniku Mati Knezoviću, odvjetniku u Zagrebu, Vrbanićeva 20, protiv tuženika Hrvatskog zavoda za mirovinsko osiguranje, Središnje službe, Zagreb, A. Mihanovića 3, OIB: 84397956623, radi šutnje uprave, odlučujući o žalbi tuženika podnesenoj protiv točke II. izreke rješenja Upravnog suda u Splitu, poslovni broj: Us I- 1607/2025-5 od 14. listopada 2025., na sjednici vijeća održanoj 18. ožujka 2026.
+
+r i j e š i o j e
+
+Žalba se odbija i potvrđuje točka II. izreke rješenja Upravnog suda u Splitu, poslovni broj: Us I-1607/2025-5 od 14. listopada 2025.
+
+Obrazloženje
+
+1. Rješenjem prvostupanjskog suda, u točki I. izreke obustavljen je upravni spor, dok je u točki II. izreke naloženo tuženiku nadoknaditi tužitelju trošak upravnog spora u iznosu od 1.250,00 eura u roku od šezdeset dana od dostave pravomoćne odluke o troškovima.
+
+2. Tuženik žalbom osporava točku II. izreke rješenja suda smatrajući da je odluka donesena protivno članku 147. Zakona o upravnim sporovima („Narodne novine“, 36/24. - dalje: ZUS). Smatra da sastavljanje tužbe po odvjetniku zbog šutnje uprave nije nužno ni opravdano jer se radi o pokretanju vrlo jednostavnog upravnog spora koji tužitelj ne može izgubiti i koji je mogao pokrenuti podnošenjem tužbe usmeno na zapisnik sudu bez ikakvih troškova. Ukazujući na članak 144. stavak 1. i članak 8. stavak 1. ZUS-a, smatra da su cilj i svrha podnošenja tužbe u ovom upravnom sporu isključivo bili naplata troškova spora, odnosno da opunomoćenik tužitelja iskorištava upravni spor kao sredstvo za stjecanje financijske koristi. Predlaže poništiti točku II. izreke rješenja i odbiti zahtjev tužitelja za naknadu troškova upravnog spora.
+
+3. Tužitelj nije dostavio odgovor na žalbu.
+
+4. Žalba nije osnovana.
+
+5. Ispitujući točku II. izreke rješenja Upravnog suda u granicama žalbenih razloga, u skladu s člankom 134. stavkom 1. u vezi s člankom 128. ZUS-a, Sud žalbene razloge ocjenjuje neosnovanima.
+
+6. Člankom 144. stavkom 1. ZUS-a propisano je da troškove spora čine opravdani izdaci učinjeni u tijeku ili u povodu spora, a stavkom 2. da troškovi spora obuhvaćaju i nagradu za rad odvjetnika i drugih osoba koji imaju pravo na zakonom propisanu naknadu.
+
+7. Prema članku 147. stavku 1. ZUS-a, stranka koja izgubi spor u cijelosti snosi sve troškove spora, ako zakonom nije drukčije propisano. Ako je spor obustavljen nakon što je tuženik postupio po tužbenom zahtjevu, tužitelj ima pravo na naknadu troškova spora (stavak 6. istog članka 147.).
+
+8. Iz obrazloženja osporenog rješenja suda i stanja sudskog spisa proizlazi da je tužitelj dana 24. lipnja 2025. podnio tužbu protiv tuženika radi šutnje uprave u kojoj je navedeno da je tuženiku 31. ožujka 2025. podnio žalbu jer prvostupanjsko tijelo nije postupilo po rješenju tuženika od 8. siječnja 2025. odnosno nije donijelo rješenje u izvršenju istoga. Tuženik je u odgovoru na tužbu naveo da je u međuvremenu doneseno rješenje KLASA: UP/II 141-02/25-01/03217521985, URBROJ: 341-99-05/3- 25-006994 od 7. listopada 2025. kojim je žalba tužitelja uvažena i naloženo Područnoj službu u Zagrebu da u roku od 30 dana donese rješenje o tužiteljevom zahtjevu za promjenu uzroka ranije utvrđene opće nesposobnosti za rad.
+
+9. Prvostupanjski sud je pozivom na članak 106. stavak 1. točku 2. ZUS-a obustavio upravni spor jer su nastupili razlozi propisani člankom 103. stavkom 1. ZUS- a, dakle da je tuženik u tijeku spora u cijelosti postupio prema tužbenom zahtjevu i odlučio o žalbi tužitelja.
+
+10. S obzirom da je sud točkom I. izreke rješenja obustavio spor, tužitelj je usp io u upravnom sporu. Stoga ima pravo na naknadu opravdanih troškova upravnog spora na temelju članka 144. stavka 1. i stavka 2. te članka 147. stavka 1. i stavka 6. ZUS- a. Prvostupanjski sud je obrazložio što smatra opravdanim troškovima u konkretnom upravnom sporu, te utvrdio obvezu tuženiku da tužitelju nadoknadi troškove upravnog spora i to zatraženi trošak sastava tužbe u iznosu od 1.250,00 eura, u skladu s Tbr. 27/1. alinejom 2. u vezi s Tbr. 46. i Tbr. 54. Tarife.
+
+11. Imajući na umu da je tužitelj tužbu podnio zbog propuštanja tuženika da u zakonom propisanom roku donese odluku o žalbi, a da je tuženik o istoj odlučio tek nakon podnošenja predmetne tužbe, pravilno je tuženiku naloženo da tužitelju naknadi zatraženi trošak ovog upravnog spora.
+
+12. Neosnovani su žalbeni navodi tuženika da se u konkretnom slučaju radi o jednostavnoj tužbi koju je tužitelj mogao podnijeti i usmeno na zapisnik. Na ocjenu opravdanosti troškova upravnog spora za sastav tužbe (članak 144. stavak 1. ZUS-a) nije od utjecaja složenost predmeta u odnosu na koji je spor pokrenut , već je li tužba podnesena u odnosu na zakonom propisani predmet upravnog spora, je li podnesena putem odvjetnika, je li u konačnici stranka uspjela u sporu i je li poduzeta radnja bila opravdana. Imajući na umu da je u konkretnom slučaju tužbom zatraženo donošenje pojedinačne odluke koja nije donesena u propisanom roku (članak 42. stavak 2. točka 2. ZUS-a), odnosno ocjena zakonitosti propuštanja tuženika da u zakonom propisanom roku odluči o redovitom pravnom lijeku tužitelja (članak 3. stavak 1. točka 3. ZUS-a), da je tužitelj iskoristio procesnu mogućnost da ga u sporu zastupa odvjetnik, da je spor zbog šutnje uprave pokrenut opravdano imajući na umu članak 121. ZUP-a i da je tužitelj uspio u sporu, to je tuženik u obvezi nadoknaditi mu opravdani trošak nastao u ovom upravnom sporu.
+
+13. Razlozi navedeni u žalbi nisu od utjecaja na drugačiju odluku ovog Suda u odnosu na troškove upravnog spora te tuženik nije doveo u sumnju zakonitost točke II. izreke osporenog rješenja prvostupanjskog suda, koje je doneseno na temelju pravilno utvrđenih činjenica te uz pravilnu primjenu materijalnog prava.
+
+14. Slijedom navedenog, trebalo je, na temelju članka 135. stavka 1. u vezi s člankom 128. ZUS-a, odlučiti kao u izreci rješenja.
+
+U Zagrebu 18. ožujka 2026.
+
+Predsjednica vijeća:
+
+dr. sc. Sanja Otočan
