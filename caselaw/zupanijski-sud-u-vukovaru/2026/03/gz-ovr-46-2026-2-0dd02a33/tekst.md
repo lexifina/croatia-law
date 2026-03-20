@@ -1,0 +1,57 @@
+Republika Hrvatska
+
+Županijski sud u Vukovaru
+
+Vukovar, Županijska 33
+
+Broj: Gž Ovr-46/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Županijski sud u Vukovaru, kao drugostupanjski sud, po sucu Vesni Vrkić Perak, kao sucu pojedincu, u ovršnom predmetu ovrhovoditelja Čistoća d.o.o. Varaždin, Ognjena Price 13, OIB: 02371889218, zastupan po OD Jelaković & Partneri j.t.d. iz Varaždina, protiv ovršenika CE iz [adresa], OIB: [osobni identifikacijski broj], radi naknade troškova izvansudske ovrhe, odlučujući o žalbi ovrhovoditelja, protiv rješenja Općinskog suda u Varaždinu, Stalna služba u Ivancu broj: Ovr-1249/2025. od 4. lipnja 2025., dana 20. ožujka 2026.,
+
+r i j e š i o j e
+
+I. Uvažava se žalba ovrhovoditelja osnovanom te se rješenje Općinskog suda u Varaždinu, Stalna služba u Ivancu broj: Ovr-1249/2025. od 4. lipnja 2025., preinačava tako da se ovrhovoditelju pored dosuđenog troška u iznosu od 49,92 EUR- a dosuđuje i daljnji trošak u iznosu od 62,50 EUR-a.
+
+II. Nalaže se ovršeniku naknaditi ovrhovoditelju trošak žalbenog postupka u iznosu od 75,77 EUR-a u roku od 8 dana.
+
+Obrazloženje
+
+1. Rješenjem Općinskog suda u Varaždinu, Stalna služba u Ivancu broj: Ovr- 1249/2025. od 4. lipnja 2025. naloženo je ovršeniku da ovrhovoditelju naknadi trošak ovršnog postupka u iznosu od 49,92 EUR-a, dok je odbijen zahtjev ovrhovoditelja u iznosu od 100,00 EUR-a.
+
+2. Protiv navedenog rješenja žalio se ovrhovoditelj zbog bitne povrede odredaba postupka i zbog pogrešne primjene materijalnog prava. Smatra da je prvostupanjski sud pogrešno odbio njegov zahtjev za naknadom troška koji se odnosi na pribavu potvrde pravomoćnosti i ovršnosti rješenja o ovrsi. Predložio je da se pobijano rješenje preinači, te mu se dosudi i nepriznati trošak u iznosu od 62,50 EUR-a, kao i trošak žalbenog postupka.
+
+3. Žalba ovrhovoditelja je osnovana.
+
+4. Ovrhovoditelj je naime podnio zahtjev za naknadom troškova postupka ovrhe, odnosno izravne naplate kod Financijske agencije u ukupnom iznosu od 149,92 EUR- a.
+
+5. Prvostupanjski sud je sada pobijanim rješenjem dosudio ovrhovoditelju trošak u iznosu od 49,92 EUR-a jer da mu sukladno odredbi članka 14. stavak 4. Ovršnog zakona („Narodne novine“, broj: 112/12., 25/13., 93/14., 55/16., 73/17. , 131/20., 114/22. i 6/24. – u nastavku teksta: OZ) pripadaju troškovi koji su bili potrebni za ovrhu, a to je trošak sastava prijedloga radi dostave rješenja o ovrsi Financijskoj agenciji prema Tbr. 11. točka 6. Tarife o nagradama i naknadi troškova za rad odvjetnika, trošak sastava prijedloga radi dostave rješenja o ovrsi isplatitelju primanja te trošak sastava predmetnog zahtjeva prema Tbr. 11. točka 10. Tarife i trošak naknade za provedbu osnove za plaćanje što sve uvećano za PDV ukupno iznosi dosuđenih 49,92 EUR-a, dok ovrhovoditelju da ne pripada pravo na naknadu troška pribave klauzule pravomoćnosti i ovršnosti s obzirom da nije dokazao da mu je taj trošak i nastao.
+
+6. Donoseći ovakvu odluku prvostupanjski sud je međutim pogrešno primijenio materijalno pravo odnosno Tarifu o nagradama i naknadi troškova za rad odvjetnika.
+
+7. Sukladno naime odredbi Tbr. 32. stavak 2. Tarife za izvid ili pribavu pravomoćnosti ili ovršnosti presude, rješenja i platnih naloga punomoćniku se priznaje trošak od 25 bodova, a u Tarifi se nigdje ne uvjetuje kako stranka mora dokazati da je upravo njezin punomoćnik pribavio klauzulu pravomoćnosti ili ovršnosti.
+
+8. Odredbom članka 209. Ovršnog zakona propisano je da ovrhovoditelj može izravno od Financijske agencije tražiti naplatu tražbine samo na temelju ovršne odluke domaćeg suda koja ima potvrdu ovršnosti, pa prema tome takva odluka svakako sadrži i klauzulu pravomoćnosti i ovršnosti što znači da je takav trošak potreban.
+
+9. Suprotno stajalištu prvostupanjskog suda u odluci Vrhovnog suda Republike Hrvatske broj: Rev-74/2023. od 14. veljače 2023. odgovoreno je na pravno pitanje radi kojeg je taj sud rješenjem broj: Revd-2000/2022. od 25. svibnja 2022. dopustio ovršenici podnošenje revizije protiv drugostupanjskog rješenja zbog između ostalog i pravnog pitanja: "Ima li kod izravne naplate ovrhovoditelj zastupan po punomoćniku odvjetniku pravo na naknadu troška za radnju pribave klauzule pravomoćnosti i ovršnosti koji se trošak nije obistinio obzirom da iz stanja spisa ne proizlazi da je obavljena od strane punomoćnika ovrhovoditelja?"
+
+Odgovor glasi da kod naplate troškova izravne naplate ovrhovoditelj zastupan po punomoćniku ima pravo na naknadu troška za radnju pribave klauzule pravomoćnosti i ovršnosti i ne mora dokazivati tko je tu radnju obavio.
+
+10. Nije sporno da se za radnju pribave klauzule pravomoćnosti i ovršnosti ne zaračunava naknada ali je pravo ovrhovoditelja za poduzimanje radnji u postupku prisilne naplate angažirati odvjetnika koji na temelju Tbr. 36. stavak 2. Tarife ima pravo za navedenu radnju zatražiti odvjetničku nagradu u visini od 25 bodova.
+
+11. Također, s pravom ovrhovoditelj navodi u žalbi da je pogrešan stav prvostupanjskog suda kada navodi da ovrhovoditelj nije dokazao da mu je trošak pribave klauzule pravomoćnosti i ovršnosti zaista i nastao iz razloga što je na sjednici Građanskog odjela Vrhovnog suda Republike Hrvatske održanoj 5. lipnja 2023. zauzeto pravno shvaćanje da: "Ovrhovoditelj zastupan po odvjetniku u postupku izravne naplate koji se vodi prema Zakonu o provedbi ovrhe na novčanim sredstvima ("Narodne novine" broj: 68/18., 2/20., 46/20., 47/20.) ima pravo na naknadu troškova za sastav prijedloga ili podneska za naknadu troškova izravne naplate odnosno zahtjeva za naknadu troškova iz članka 14. stavak 6. Ovršnog zakona kao i za radnju pribave klauzule pravomoćnosti i ovršnosti u tom postupku."
+
+12. Dakle, prema mišljenju ovoga suda prvostupanjski sud je pogrešno primijenio materijalno pravo kad je odbio zahtjev ovrhovoditelja za naknadu troška za pribavu klauzule pravomoćnosti i ovršnosti od strane javnog bilježnika odnosno prvostupanjski sud nije pravilno primijenio odredbu članka 14. stavak 4. Ovršnog zakona u svezi s Tbr. 36. stavak 2. i Tbr. 46. Tarife jer ovrhovoditelj ima pravo na naknadu troška za navedenu radnju i to upravo u zatraženom iznosu od 62,50 EUR-a sa PDV.
+
+13. Slijedom izloženog, valjalo je primjenom odredbe članka 380. točka 3. Zakona o parničnom postupku žalbu ovrhovoditelja uvažiti, te rješenje prvostupanjskog suda preinačiti i odlučiti kao u izreci pod točkom I. izreke.
+
+15. S obzirom da je ovrhovoditelj uspio sa žalbom to mu pripada trošak žalbenog postupka, slijedom čega je odlučeno kao pod točkom II. izreke ove odluke.
+
+Vukovar, 20. ožujka 2026.
+
+SUDAC
+
+Vesna Vrkić Perak
