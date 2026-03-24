@@ -1,0 +1,11 @@
+# Gž-120/2023-4, Županijski sud u Rijeci, 24.3.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b7ab1021-9a7a-462b-83eb-e5f8c1a04196
+- Court: Županijski sud u Rijeci
+- Decision date: 2026-03-24
+- Publication date on source: 2026-06-01
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
