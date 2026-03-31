@@ -1,0 +1,109 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj: Gž-1258/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, po sutkinji Gordani Bošković Majerović, kao sucu pojedincu, u pravnoj stvari tužitelja BM, iz [adresa], OIB: [osobni identifikacijski broj], zastupanog po pun. FM, a ovaj po privremenom zastupniku Branku Čuturi, odvjetniku u Odvjetničkom društvu Lubina i Čutura j.t.d. u Splitu, protiv tužene Republike Hrvatske, OIB: 52634238587, zastupane po Općinskom državnom odvjetništvu u Splitu, Građansko-upravnom odjelu, radi naknade štete, odlučujući o žalbi tužene protiv presude Općinskog suda u Splitu, poslovni broj Pn-1022/2024-7 od 21. siječnja 2026., dana 31. ožujka 2026.
+
+p r e s u d i o j e
+
+I. Preinačava se presuda Općinskog suda u Splitu, poslovni broj Pn- 1022/2024-7 od 21. siječnja 2026., u dijelu t. I. izreke kojim je tuženoj naloženo isplatiti tužitelju iznos od 75,00 eura s pripadajućim zakonskim zateznim kamatama tekućim od 10. travnja 2020. pa do isplate i u t. II. izreke kojom je naloženo tuženoj da tužitelju isplati parnični trošak u iznosu od 58,10 eura s pripadajućim zakonskim zateznim kamatama tekućim od 21. siječnja 2026. pa do isplate, i sudi:
+
+1. Odbija se kao neosnovan zahtjev tužitelja kojim od tuženice traži isplatu iznosa od 75,00 eura s pripadajućim zakonskim zateznim kamatama tekućim od 10. travnja 2020. pa do isplate.
+
+2. Odbija se kao neosnovan zahtjev tužitelja za naknadu parničnog troška u iznosu od 58,10 eura s pripadajućim zakonskim zateznim kamatama tekućim od
+
+21. siječnja 2026. pa do isplate.
+
+II. Nalaže se tužitelju naknaditi tuženici parnični trošak u iznosu od 200,00 eura u roku od 15 dana.
+
+III. Nalaže se tužitelju naknaditi tuženici trošak sastava žalbe u iznosu od 62,50 eura u roku od 15 dana.
+
+Obrazloženje
+
+1. Prvostupanjskom presudom prihvaćen je tužbeni zahtjev tužitelja i naloženo je tuženici da tužitelju isplati iznos od 75,00 eura s pripadajućim zakonskim zateznim kamatama tekućim od 10. travnja 2020. godine pa do isplate (točka I. izreke) te je naloženo tuženici naknaditi tužitelju trošak parničnog postupka u iznosu od 58,10 eura s pripadajućim zakonskim zateznim kamatama tekućim od 21. siječnja 2026. godine pa do isplate (točka II. izreke).
+
+2. Protiv prvostupanjske presude žalbu podnosi tuženica, a presudu pobija zbog zakonskih razloga iz čl. 353. st. 1. t. 1. i 3. Zakona o parničnom postupku ("Narodne novine" broj: 53/1991., 91/1992., 112/1999., 129/2000., 88/2001., 117/2003., 88/2005., 2/2007., 96/2008., 84/2008., 123/2008., 57/2011., 25/2013., 89/2014., 70/2019., 80/2022., 114/2022. i 155/2023. - dalje: ZPP), osobito povrede odredbe čl. 354. st. 2. t. 8., t. 11. i t. 14. ZPP. Predlaže da drugostupanjski sud uvaži žalbu te pobijanu presudu preinači na način da odbije tužbeni zahtjev tužitelja kao neosnovan i naloži tužitelju plaćanje parničnog troška tuženici, podredno da istu ukine i vrati predmet na ponovno suđenje. Potražuje naknadu troška sastava žalbe.
+
+3. Odgovor na žalbu nije podnesen.
+
+4. Žalba tuženice je osnovana.
+
+5. Predmet postupka je zahtjev tužitelja za naknadu neimovinske štete zbog povrede prava osobnosti uzrokovane neosnovanim lišenjem slobode. Tužitelj je bio lišen slobode 1240 dana i to od 9. veljače 2010. godine do 2. srpnja 2013. godine. U ovom postupku ne traži naknadu za sve dane koje je bio lišen slobode već samo za štetu koju je zbog neosnovanog lišenja slobode pretrpio 28. studenog 2012. godine.
+
+6.1. Prilikom ispitivanja pobijane presude i postupka koji mu je prethodio, utvrđeno je da nisu počinjene bitne povrede odredbe čl. 354. st. 2. t. 11. ZPP a koju povredu u žalbi ističe tuženica jer presuda nema nedostatka zbog kojih se ne bi mogla ispitati, sadrži razloge o odlučnim činjenicama, izreka je presude razumljiva i ne proturječi razlozima navedenim u obrazloženju. Neosnovan je žalbeni navod tuženice da je počinjena bitna povreda odredbe čl. 354. st. 2. t. 14. ZPP jer ne postoji identitet spora u odnosu na razliku između iznosa koji je tužitelj potraživao u mirnom postupku i iznosa koji potražuje tužbom. Odredba čl. 191. st. 1. ZPP, koja definira preinaku tužbe, razlikuje promjenu istovjetnosti zahtjeva od povećanja postojećeg zahtjeva iz čega proizlazi da povećanje postojećeg zahtjeva nije isto što i promjena njegove istovjetnosti, a tužitelj je ovlašten na preinaku tužbe do zaključenja prethodnog postupka, čl. 190. st. 1. ZPP. Nije utvrđeno ni da je počinjena neka od ostalih bitnih povreda odredaba parničnog postupka iz čl. 354. st. 2. ZPP, a na koje ovaj sud pazi po službenoj dužnosti na temelju odredbe čl. 365. st. 2. ZPP.
+
+6.2. Premda se tuženica u žalbi poziva na bitnu povredu odredaba parničnog postupka iz čl. 354. st. 2. t. 8. ZPP, valja ukazati na primjenu čl. 354. st. 3. ZPP, kojim je izričito propisano da se na nedostatke u zastupanju može pozivati isključivo ona stranka na koju se takvi nedostaci odnose. Stoga eventualne nedostatke u zastupanju može isticati isključivo ona stranka čije je pravo time povrijeđeno. Stoga tuženica nije ovlaštena u žalbenom postupku isticati prigovore koji se odnose na zastupanje tužitelja, neovisno o tome postoje li takvi nedostaci ili ne.
+
+7. U postupku je utvrđeno:
+
+- da je tužitelj odlukom Županijskog suda u Splitu K-45/10 od 10. listopada 2011. godine proglašen krivim za kazneno djelo ubojstva iz čl. 90. Kaznenog zakona ("Narodne novine" br. 110/97., 27/98., 50/00., 129/00., 84/05., 51/01., 111/03., 190/03., 105/04., 71/06., 110/07., 152/08. - dalje: KZ/97),
+
+- da je tužitelj bio lišen slobode od 9. veljače 2010. godine do 2. srpnja 2013. godine,
+
+- da je tužitelj presudom Županijskog suda u Splitu K-13/18 oslobođen optužbe da je počinio kazneno djelo ubojstva, a tu je presudu potvrdio i Vrhovni sud Republike Hrvatske presudom I Kž-679/2018-7 od 17. prosinca 2019. godine,
+
+- da je tužitelju presuda Vrhovnog suda Republike Hrvatske uručena 9. siječnja 2020. godine,
+
+- da se tužitelj obratio Ministarstvu pravosuđa Republike Hrvatske 10. travnja 2020. godine radi sporazuma o utvrđenju, vrsti i visini štete,
+
+- da je Ministarstvo pravosuđa Republike Hrvatske u predmetu UP/I-702-03/20-01/52 dopisom od 2. veljače 2023. godine ponudilo tužitelju sklapanje nagodbe za iznos štete u visini od 46.078,40 eura, odnosno 37,16 eura po danu provedenom u zatvoru,
+
+- da je tužitelj smatrao da je ponuđeni iznos neprimjeren te je 28. ožujka 2024. godine podnio tužbu radi naknade štete kojom traži isplatu iznosa od 345,29 eura za jedan dan lišenja slobode, odnosno za štetu koju je pretrpio dana 28. studenog 2012. godine,
+
+- da je uvidom u espis vidljivo da je tužitelj pokrenuo preko tisuću postupaka na prvostupanjskom sudu, a u svakom potražuje isplatu naknade za pojedini dan neosnovanog lišenja slobode.
+
+8. U žalbi tuženica navodi da su neprihvatljiva stajališta prvostupanjskog suda koja se odnose na zastaru tražbine tužitelja. Tuženica smatra da je prvostupanjski sud pogrešno zaključio da je zastoj zastare trajao od 10. travnja 2020. godine do 2. veljače 2023. godine, odnosno od podnošenja zahtjeva za mirno rješavanje do odluke o zahtjevu. U žalbi navodi i da je tužitelj, sukladno odredbi čl. 478. st. 1. (čl. 496. st. 1.) Zakona o kaznenom postupku ("Narodne novine" br. 110/97., 27/98., 58/99., 112/99., 58/02., 143/02., 62/03. - službeni pročišćeni tekst, 178/04., 115/06., 152/08., 76/09., 80/11., 143/12. - dalje: ZKP/97) kojom je propisano da ako je nagodba postignuta samo o dijelu zahtjeva, tužbu mogao podnijeti samo glede ostatka zahtjeva. Tuženica se protivi i zaključku prvostupanjskog suda da je dopisom Ministarstva pravosuđa i uprave došlo do priznanja duga. Prigovara stopi zakonskih zateznih kamata određenih na dosuđeni iznos glavnice kao i odluci o parničnom trošku.
+
+9. Relevantne zakonske odredbe:
+
+9.1. Osoba koja je neopravdano osuđena za kazneno djelo ili je neosnovano uhićena ima pravo na svekoliku rehabilitaciju, pravo na naknadu štete iz sredstava državnog proračuna te druga prava utvrđena zakonom čl. 14. Zakon o kaznenom postupku ("Narodne novine" br. 152/08., 76/09., 80/11., 121/11. - službeni pročišćeni tekst, 91/12., 143/12., 56/13., 145/13., 152/14., 70/17., 126/19., 126/19., 80/22., 36/24., 72/25. - dalje: ZKP).
+
+9.2. Članak 186.a ZPP uređuje procesne pretpostavke za podnošenje tužbe protiv Republike Hrvatske, a koje se odnose na obvezu tužitelja da prije podnošenja tužbe podnese zahtjev za mirno rješenje spora, dok je stavkom 6. istoga članka propisana pravna posljedica u slučaju nepostupanja po predmetnom članku, a koja se odnosi na odbacivanje tužbe.
+
+9.3. Člankom 186.a stavkom 7. ZPP propisano je kako se odredbe prethodnih stavaka ne primjenjuju u slučajevima kada je posebnim zakonom propisan postupak podnošenja zahtjeva za mirno rješenje spora nadležnom državnom odvjetništvu ili nekom drugom tijelu.
+
+9.4. Prema čl. 573. ZKP, stupanjem na snagu tog Zakona prestaje važiti ZKP/1997, osim, među ostalim, odredbi glave XXX. toga Zakona (Postupak za naknadu štete i ostvarivanje drugih prava neopravdano osuđenih ili neutemeljeno uhićenih osoba) koje se primjenjuju jer posebni zakon nije donesen.
+
+9.5. Odredbom čl. 476. st. 1. (čl. 494. st. 1.) ZKP/97 propisano je da osoba prema kojoj je bila pravomoćno izrečena kaznena sankcija ili koja je proglašena krivom, a oslobođena kazne, a kasnije je u povodu izvanrednog pravnog lijeka novi postupak pravomoćno obustavljen ili je pravomoćnom presudom oslobođena optužbe ili je optužba odbijena ima pravo na naknadu štete zbog neopravdane osude osim ako je do obustave postupka ili presude kojom se optužba odbija došlo zato što je u novom postupku oštećenik kao tužitelj, odnosno privatni tužitelj odustao od progona ili što je oštećenik odustao od prijedloga, a do odustanka je došlo na temelju sporazuma s okrivljenikom.
+
+9.6. Odredba čl. 477. st. 1. (čl. 495. st. 1.) ZKP/97 propisuje da pravo na naknadu štete zastarijeva za tri godine od dana pravomoćnosti prvostupanjske presude kojom je okrivljenik oslobođen optužbe ili kojom je optužba odbijena, odnosno pravomoćnosti prvostupanjskog rješenja kojim je postupak obustavljen, a ako je u povodu žalbe rješavao viši sud - od dana primitka odluke višeg suda te da se oštećenik prije podnošenja tužbe radi naknade štete dužan obratiti sa svojim zahtjevom ministarstvu nadležnom za poslove pravosuđa radi postizanja nagodbe o postojanju štete te vrsti i visini naknade, čl. 477. st. 2. (čl. 495. st. 2.) ZKP/97.
+
+9.7. Odredbom čl. 478. st. 1. (čl. 496. st. 1.) ZKP/97. propisano je da ako zahtjev za naknadu štete ne bude prihvaćen ili o njemu ne bude odlučeno u roku od tri mjeseca od podnošenja zahtjeva oštećenik može kod nadležnog suda podnijeti tužbu za naknadu štete, a ako je postignuta nagodba samo o dijelu zahtjeva oštećenik može tužbu podnijeti glede ostatka zahtjeva. Odredbom čl. 478. stavkom 2. (čl. 496. st. 2.) ZKP/97. propisano je da dok traje postupak iz stavka 1. ovog članka, ne teče zastara.
+
+10. S obzirom na to da se tužbeni zahtjev odnosi na potraživanje u novcu koje ne prelazi iznos od 1.320,00 eura radi se o sporu male vrijednosti u smislu odredbe čl. 458. st. 1. ZPP. Prema odredbi čl. 467. st. 1. ZPP presuda kojom se završava spor u postupku u sporovima male vrijednosti može se pobijati samo zbog pogrešne primjene materijalnog prava i zbog bitnih povreda odredaba parničnog postupka iz čl. 354. st. 2. ZPP, osim zbog povrede iz čl. 354. st. 2. t. 3. ZPP. Dakle, u sporovima male vrijednosti presuda se ne može pobijati zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, što znači da je ovaj sud kod odlučivanja o žalbi vezan za činjenični supstrat spora koji je utvrdio sud prvog stupnja.
+
+11.1. Radi odlučivanja o istaknutom prigovoru zastare potraživanja tužitelja potrebno je na konkretni slučaj primijeniti gore navedene odredbe ZKP/97. Budući da je u povodu žalbe rješavao Vrhovni sud Republike Hrvatske kao viši sud, a za takve slučajeve je propisano odredbom čl. 477. st. 1. (čl. 495. st. 1.) ZKP/97 da pravo na naknadu štete zastarijeva za tri godine od dana primitka odluke višeg suda, a prema podacima e-spisa tužitelj je odluku Vrhovnog suda primio 9. siječnja 2020. godine te od tada počinje teći trogodišnji zastarni rok.
+
+11.2. Tužitelj se, sukladno čl. 477. st. 2. (čl. 495. st. 2.) ZKP/97., prije podnošenja tužbe radi naknade štete, bio dužan obratiti sa svojim zahtjevom ministarstvu nadležnom za poslove pravosuđa radi postizanja nagodbe o postojanju štete te vrsti i visini naknade, što je i učinio 10. travnja 2020. godine. Odredbom čl. 478. stavkom 2. (čl. 496. st. 2.) ZKP/97. propisano je da dok traje postupak iz stavka 1. ovog članka, ne teče zastara. Budući da je to uvjet koji oštećenik mora ispuniti prije podnošenja tužbe, pa da se time oštećenik ne dovede u lošiji položaj, predviđeno je da za vrijeme trajanja tog postupka ne teče zastara. Dakle svrha te odredbe je da se ublaži pravni položaj oštećenika kojemu je zakonodavac, propisivanjem obveze obraćanja upravnom tijelu, uvjetovao pravo na pristup sudu. No da bi se spriječilo da upravna tijela odugovlačenjem rješavanja upravnog postupka dovedu oštećenika u situaciju da ne može ostvariti sudsku zaštitu svoga prava, odredbom čl. 478. st. 1. (čl. 496. st. 1.) ZKP/97 je propisano, upravo radi zaštite oštećenika, kojemu bi u suprotnom bio onemogućen pristup sudu, da zastoj zastare može trajati najduže tri mjeseca od podnošenja zahtjeva. Prema tome zastoj zastare je trajao od 10. travnja 2020. godine pa do 10. srpnja 2020. godine te je tužitelj nakon isteka toga roka mogao tužbom ostvarivati svoju tražbinu pred nadležnim sudom neovisno o tome što upravno tijelo nije riješilo njegov zahtjev. Utjecaj uzroka zastare propisan je Zakonom o obveznim odnosima ("Narodne novine" br. 35/05., 41/08., 125/11., 78/15., 29/18., 126/21., 114/22., 156/22., 145/23., 155/23. - dalje: ZOO) pa je tako čl. 238. st. 1. ZOO određeno da ako zastara nije mogla početi teći zbog nekoga zakonskog uzroka, ona počinje teći kad taj uzrok prestane, a čl. 238. st. 2. ZOO propisano je da ako je zastara počela teći prije nego što je nastao uzrok koji je zaustavio njezin daljnji tijek, ona nastavlja teći kad prestane taj uzrok, a vrijeme koje je isteklo prije zastoja računa se u zakonom određeni rok za zastaru. Slijedom navedenog, nakon isteka tromjesečnog zastoja, zastarni rok nastavlja teći, te se imaju nadodati 93 dana koja su već protekla do podnošenja zahtjeva za mirno rješavanje. Prema tome zadnji dan trogodišnjeg zastarnog roka je 8. travnja 2023. godine.
+
+12.1. Upravno tijelo je 2. veljače 2023. godine odgovorilo na zahtjev tužitelja te dopisom ponudilo tužitelju sklapanje nagodbe za iznos štete u visini od 46.078,40 eura, odnosno 37,16 eura po danu provedenom u zatvoru, ali tužitelj nije prihvatio ponudu upravnog tijela te nije došlo do sklapanja nagodbe o postojanju štete te vrsti i visini naknade. Prvostupanjski sud smatra da sadržaj dopisa Ministarstva od 2. veljače 2023. upućuje na to da je u tom dopisu došlo do priznanja duga, odnosno do prekida zastare pa da od tog dana zastarni rok počinje iznova teći, a da se vrijeme proteklo prije prekida ne računa u zakonom određeni rok za zastaru te da je prema tome neosnovan prigovor zastare.
+
+12.2. Zastara se prekida kad dužnik prizna dug (čl. 240. st. 1. ZOO). Dug se može priznati ne samo izjavom vjerovniku nego i na posredan način, kao što su davanje otplate, plaćanje kamata, davanje osiguranja (čl. 240. st. 2. ZOO).
+
+12.3. Sukladno sudskoj praksi Vrhovnog suda izraženoj u odluci VSRH Rev x 494/2009-2 od 5. siječnja 2010. godine, dopis Ministarstva pravosuđa kojim se tužitelju nudi obeštećenje izvan suda po osnovi duševnih boli zbog povrede časti i ugleda ne obvezuje tuženicu budući da je riječ o ponudi koju tužitelj nije prihvatio, pa do sporazuma stranaka nije ni došlo. Dakle riječ je o ponudi za sklapanje sporazuma, a ne izričitom ili posrednom priznanju duga.
+
+12.4. Nadalje, ponuda je prijedlog za sklapanje ugovora učinjen određenoj osobi koji sadrži sve bitne sastojke ugovora (čl. 253. st. 1. ZOO). Ponuda je prihvaćena kad ponuditelj primi izjavu ponuđenika da prihvaća ponudu (čl. 262. st. 1. ZOO) ili kad ponuđenik pošalje stvar ili plati cijenu te kad učini neku drugu radnju koja se na temelju ponude, prakse utvrđene između zainteresiranih strana ili običaja može smatrati izjavom o prihvatu (čl. 262. st. 2. ZOO).
+
+12.5. U konkretnom slučaju nije došlo do prihvata ponude već je tužitelj izričito odbio ponudu upravnog tijela pa od tog trenutka ponuda više ne proizvodi pravne učinke, niti prema ponuditelju niti prema ponuđeniku te se ne može na temelju te ponude zaključivati o postojanju priznanja duga jer iz spisa predmeta ne proizlazi da je tuženica dala tužitelju izjavu o priznanju duga ili da je dug priznala davanjem otplate, osiguranja ili plaćanjem kamate. Činjenica da je tužena priznala pravnu osnovanost zahtjeva nema značaj izjave o priznanju duga kojim se prekida zastara. To stoga što nastupanjem zastare ne prestaje pravna osnovanost zahtijeva (koja je u ovom predmetu utemeljena na ranije citiranom čl. 476. st. 1. (čl. 494. st. 1.) ZKP/97, nego pravo zahtijevati ispunjenje obveze neovisno o tome što je pravno osnovana. Drugim riječima, nastupanjem zastare ne prestaje samo pravo, nego zahtjev za njegovo ostvarenje. Zbog toga činjenica da je tužiteljica priznala pravnu osnovanost odštetnog zahtjeva nema značaj priznanja duga koji bi utjecao na tijek zastare za zahtijevanje ispunjenja obveze. Stoga su neosnovani navodi tužitelja i stav prvostupanjskog suda da je slanjem dopisa došlo do priznanja duga te da od tada zastarni rok počinje teći iznova.
+
+12.6. Dakle tužitelj je do 8. travnja 2023. godine mogao sudskim putem ostvarivati svoju tražbinu no on podnosi tužbu tek 28. ožujka 2024. godine kada je već nastupila zastara za njegovu tražbinu. Budući da zastarom prestaje pravo zahtijevati ispunjenje obveze te budući da je tuženica istaknula prigovor zastare odmah u odgovoru na tužbu, trebalo je tužbeni zahtjev tužitelja odbiti kao neosnovan. Slijedom navedenog ovaj sud je primjenom čl. 373. t. 3. ZPP odlučio kao u točki I. izreke.
+
+13.1. Imajući u vidu da je tuženica u konačnici u cijelosti uspjela u pogledu glavne stvari, prema čl. 154. st. 1. ZPP pripada joj pravo na naknadu zatraženog parničnog troška, i to trošak sastava odgovora na tužbu u visini od 50 bodova prema Tbr. 8. t. 1. Tarife o nagradama i naknadi troškova za rad odvjetnika ("Narodne novine" br. 138/23. - dalje: Tarifa ili Tbr.), trošak pristupa na ročište održano 21. siječnja 2026. godine u visini od 50 bodova prema Tbr. 9. t. 1. Tarife, dakle, ukupno 100 bodova. Budući da je prema Tbr. 54. vrijednost boda 2,00 eura, tuženici pripada iznos od 200,00 eura parničnog troška pa je slijedom navedenog odlučeno kao u točki II. izreke.
+
+13.2. U odnosu na zahtjev tužene za naknadu troška sastava odgovora na zahtjev za mirno rješenje spora, isti tuženoj nije priznat. Naime, tužena nije postupila u skladu s obvezom pravodobnog očitovanja na podneseni zahtjev, budući da odgovor nije podnijela u propisanom roku od tri mjeseca od dana njegova podnošenja. Suprotno tome, odgovor je dostavljen tek nakon proteka gotovo tri godine, čime je očito propušten zakonski rok za postupanje. Slijedom navedenog, trošak sastava takvog zakašnjelog podneska ne može se smatrati nužnim niti svrhovitim troškom u smislu mjerodavnih odredbi o naknadi parničnih troškova.
+
+14. U pogledu zahtjeva tuženice za naknadu troška sastava žalbe u iznosu od 187,50 eura valja reći da tuženica, uzimajući pri tome u obzir da vrijednost pobijanog dijela prvostupanjske presude iznosi 75,00 EUR, kao i da je sa žalbom u cijelosti uspjela, dakle u omjeru od 100%, ima pravo na naknadu troška sastava žalbe u iznosu od 62,50 eura, dok joj to pravo u preostalom dijelu zatraženog iznosa od 125,00 eura ne pripada, sve sukladno odredbama iz Tbr. 10. t. 1., Tbr. 52. st. 3. i Tbr., u svezi čl. 154. st. 1., čl. 155. st. 1., čl. 163. i čl. 166. st. 2. ZPP, tako da je primjenom navedenih odredaba valjalo odlučiti kao pod točkom III. izreke ove odluke.
+
+U Zagrebu 31. ožujka 2026.
+
+Sutkinja
+
+Gordana Bošković Majerović
