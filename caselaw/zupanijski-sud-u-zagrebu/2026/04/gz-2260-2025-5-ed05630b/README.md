@@ -1,0 +1,11 @@
+# Gž-2260/2025-5, Županijski sud u Zagrebu, 2.4.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ed05630b-645e-4528-b663-2739f02cc3f2
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-04-02
+- Publication date on source: 2026-08-01
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
