@@ -1,0 +1,11 @@
+# Povrv-1249/2025-2, Trgovački sud u Zagrebu, 3.4.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5ed29e67-610e-4467-a05a-d1fc373507de
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2026-04-03
+- Publication date on source: 2026-04-19
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
