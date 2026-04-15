@@ -1,0 +1,11 @@
+# Gž-1223/2026-3, Županijski sud u Zagrebu, 15.4.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=fb5618e9-60d8-4f58-a457-fb0ad37a9718
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-04-15
+- Publication date on source: 2026-08-29
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
