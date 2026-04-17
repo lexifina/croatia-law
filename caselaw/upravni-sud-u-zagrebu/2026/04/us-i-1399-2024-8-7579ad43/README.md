@@ -1,0 +1,11 @@
+# Us I-1399/2024-8, Upravni sud u Zagrebu, 17.4.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7579ad43-1a3f-4d2f-9cc0-c3121703d8ff
+- Court: Upravni sud u Zagrebu
+- Decision date: 2026-04-17
+- Publication date on source: 2026-11-18
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
