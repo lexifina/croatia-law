@@ -1,0 +1,11 @@
+# P-85/2026-5, Trgovački sud u Splitu, 23.4.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=18f5c48f-3b53-4007-b93a-c8422e8c0d52
+- Court: Trgovački sud u Splitu
+- Decision date: 2026-04-23
+- Publication date on source: 2026-05-09
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
