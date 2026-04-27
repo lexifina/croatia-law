@@ -1,0 +1,11 @@
+# Gž R-318/2025-2, Županijski sud u Zagrebu, 27.4.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0626b64a-defa-4be8-87c4-1f6242c6caee
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-04-27
+- Publication date on source: 2026-07-04
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
