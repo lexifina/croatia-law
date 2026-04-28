@@ -1,0 +1,11 @@
+# Ovr-109/2026-2, Trgovački sud u Splitu, 28.4.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f8a9699c-ec59-4f49-a6b4-ba680d278414
+- Court: Trgovački sud u Splitu
+- Decision date: 2026-04-28
+- Publication date on source: 2026-05-14
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ovr - Upisnik za ovrhu
+
+Text is the anonymised text as published by the official court-practice portal.
