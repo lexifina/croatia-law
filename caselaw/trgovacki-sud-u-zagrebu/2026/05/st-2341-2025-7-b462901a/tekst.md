@@ -1,0 +1,53 @@
+REPUBLIKA HRVATSKA
+
+Trgovački sud u Zagrebu
+
+Zagreb, Trg J. F. Kennedyja 11
+
+St-2341/2025
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Zagrebu, po sucu mr. sc. Ivani Koštarić Fegeš, u stečajnom postupku povodom zahtjeva Financijske agencije, Zagreb, Ulica grada Vukovara 70, OIB: 85821130368, za provedbu skraćenog stečajnog postupka nad dužnikom Tomgrad Tehno d.o.o., OIB: 83288993548, Ulica Ivana Matetića Ronjgova 20, 10104 Zagreb, 12. svibnja 2026.,
+
+r i j e š i o je
+
+I. Otvara se skraćeni stečajni postupak nad dužnikom Tomgrad Tehno d.o.o., OIB: 83288993548, Ulica Ivana Matetića Ronjgova 20, 10104 Zagreb . Skraćeni stečajni postupak otvoren je 12. svibnja 2026. u 13,10 sati, kada je ovo rješenje objavljeno na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu.
+
+II. Za stečajnog upravitelja imenuje se Juraj Blažičko, Zagreb, Ulica Petra Petrovića Njegoša 6, OIB: [osobni identifikacijski broj].
+
+III. Zaključuje se skraćeni stečajni postupak nad dužnikom Tomgrad Tehno d.o.o., OIB: 83288993548, Ulica Ivana Matetića Ronjgova 20, 10104 Zagreb .
+
+IV. Po pravomoćnosti ovog rješenja dužnik Tomgrad Tehno d.o.o., OIB: 83288993548, Ulica Ivana Matetića Ronjgova 20, 10104 Zagreb, brisat će se iz sudskog registra.
+
+Obrazloženje
+
+1. Financijska agencija podnijela je zahtjev za provedbu skraćenog stečajnog postupka nad dužnikom na temelju odredbe članka 429. stavka 1. Stečajnog zakona (“Narodne novine” broj 71/15, 104/17 i 36/22, dalje: SZ, dalje: zahtjev). U zahtjevu se u bitnome navodi kako je 11. studenoga 2025. dužnik u Očevidniku redoslijeda osnova za plaćanje, koji vodi Financijska agencija (dalje: Očevidnik), imao evidentirane neizvršene osnove za plaćanje u neprekinutom razdoblju od 120 dana i nije imao zaposlenih.
+
+2. Iz potvrde Hrvatskog zavoda za mirovinsko osiguranje koju je sud pribavio po službenoj dužnosti na temelju odredbe članka 11. stavka 3. SZ-a, proizlazi kako dužnik nema zaposlenih.
+
+3. Iz zahtjeva proizlazi kako je 11. studenoga 2025. dužnik u Očevidniku imao evidentirane neizvršene osnove za plaćanje u neprekidnom razdoblju od 120 dana. Osim toga, uvidom u Očevidnik redoslijeda osnova za plaćanje sustava e-blokade koji vodi predlagatelj Financijska agencija utvrđeno je kako i na dan donošenja ovog rješenja dužnik u Očevidniku ima evidentirane neizvršene osnove za plaćanje u neprekinutom razdoblju duljem od 120 dana i da ukupan preostali iznos duga za naplatu / zapljenu po svim neizvršenim osnovama za plaćanje iznosi 5.291,86 EUR-a.
+
+4. Uvidom u sudski registar ovoga suda utvrđeno je kako u konkretnom slučaju nisu ispunjene pretpostavke za pokretanje drugog postupka radi brisanja dužnika iz sudskog registra.
+
+5. Uzevši u obzir navedeno sud je utvrdio kako su u konkretnom slučaju ispunjene kumulativne pretpostavke iz članka 428. SZ-a za provedbu skraćenoga stečajnoga postupka nad dužnikom. Zbog toga su, u skladu s odredbama članka 430. SZ-a, oglasom od 11. veljače 2026., koji je istoga dana objavljen na e-oglasnoj ploči suda, pozvane osobe ovlaštene za zastupanje dužnika po zakonu u roku od 15 dana od isteka osmoga dana od dana objave oglasa na mrežnoj stranici e -oglasna ploča Trgovačkog suda u Zagrebu, podnijeti sudu javnobilježnički ovjerovljen popis imovine i obveza dužnika na propisanom obrascu te su tim oglasom pozvani dužnikovi vjerovnici u roku od 45 dana od isteka osmoga dana od dana objave oglasa na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu, predložiti otvaranje stečajnog postupka nad dužnikom i predujmiti sredstva za namirenje troškova postupka, uz upozorenje na pravne posljedice ne postupanja po pozivu iz navedenog oglasa iz članka 431. SZ-a.
+
+6. Odredbama članka 431. stavka 1. SZ-a propisano je da ako osobe ovlaštene za zastupanje dužnika po zakonu u roku od 15 dana ne podnesu popis imovine i obveza dužnika ili ako iz toga popisa proizlazi da dužnik ima imovinu koja nije dostatna za namirenje predvidivih troškova stečajnoga postupka te ako u roku od 45 dana nijedan vjerovnik ne predloži otvaranje stečajnoga postupka i ne predujmi sredstva za namirenje troškova postupka, smatrat će se da je dužnik nesposoban za plaćanje. U slučaju iz stavka 1. toga članka sud će po službenoj dužnosti donijeti rješenje o otvaranju i zaključenju skraćenoga stečajnog postupka (članak 431. stavak 2. SZ). Odredbom članka 434. SZ-a propisano je da će sud pozvati vjerovnike koji predlože otvaranje stečajnoga postupka na solidarno plaćanje predujma za namirenje troškova stečajnoga postupka.
+
+7. Uvidom u e-oglasnu ploču utvrđeno je da je oglas 11. veljače 2026. objavljen na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu 11. veljače 2026. u 14:06 sati.
+
+8. Međutim, osoba ovlaštena za zastupanje dužnika po zakonu nije u roku od 15 dana od isteka osmoga dana od dana objave oglasa na mrežnoj stranici e -oglasna ploča Trgovačkog suda u Zagrebu podnijela popis imovine i obveza dužnika. Osim toga, nijedan vjerovnik nije u propisanom roku od 45 dana od isteka osmoga dana od dana objave oglasa na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu podnio ovom sudu prijedlog za otvaranje stečajnog postupka nad dužnikom. Posljedično, u skladu s odredbom članka 431. stavka 1. SZ-a, smatra se da je dužnik nesposoban za plaćanje. Zbog toga je, uzevši u obzir navedeno, na temelju odredbe članka 431. stavka 2. SZ-a, odlučeno kao u izreci ovog rješenja.
+
+9. Izbor stečajnog upravitelja obavljen je metodom slučajnoga odabira u skladu s odredbom članka 432. SZ-a.
+
+Zagreb, 12. svibnja 2026.
+
+SUDAC
+
+mr. sc. Ivana Koštarić Fegeš
+
+UPUTA O PRAVNOM LIJEKU
+
+Protiv ovog rješenja može se izjaviti žalba Visokom trgovačkom sudu Republike Hrvatske u roku od 8 dana od dostave rješenja, a ulaže se putem ovog suda. Dostava se smatra obavljenom istekom osmoga dana od dana objave ovog rješenja na mrežnoj stranici e-oglasna ploča Trgovačkog suda u Zagrebu (članak 12. stavak 3. SZ).
