@@ -1,0 +1,12 @@
+# Ppž-4947/2026-2, Visoki prekršajni sud Republike Hrvatske, 19.5.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=dc05181e-d616-4587-8247-5ed3e09fb5e1
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2026-05-19
+- Publication date on source: 2026-07-01
+- ECLI: ECLI:HR:VPS:2026:3924
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
