@@ -1,0 +1,11 @@
+# Povrv-317/2025-4, Trgovački sud u Osijeku, 22.5.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4c159d7d-b70d-4610-a0e8-10e94a78297d
+- Court: Trgovački sud u Osijeku
+- Decision date: 2026-05-22
+- Publication date on source: 2026-06-07
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
