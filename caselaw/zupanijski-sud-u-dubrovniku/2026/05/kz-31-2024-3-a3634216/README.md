@@ -1,0 +1,11 @@
+# Kž-31/2024-3, Županijski sud u Dubrovniku, 22.5.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a3634216-01d6-407a-a2eb-0ff3e6fb1ee8
+- Court: Županijski sud u Dubrovniku
+- Decision date: 2026-05-22
+- Publication date on source: 2026-09-23
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Kž - Upisnik za drugostupanjske kaznene predmete
+
+Text is the anonymised text as published by the official court-practice portal.
