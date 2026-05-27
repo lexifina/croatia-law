@@ -1,0 +1,37 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: Revd-502/2022-3
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske u vijeću sastavljenom od sudaca Renate Šantek predsjednice vijeća, Željka Pajalića člana vijeća i suca izvjestitelja, mr. sc. Dražena Jakovine člana vijeća, mr. sc. Igora Periše člana vijeća i Jadranke Anić- Matić članice vijeća, u pravnoj stvari tužitelja PU iz [adresa], OIB [osobni identifikacijski broj], kojeg zastupaju punomoćnici odvjetnici u Odvjetničkom društvu Todling & Partneri u Zagrebu, protiv tuženika Klinička bolnica Dubrava, Zagreb, Avenija Gojka Šuška 6, OIB 32206148371, kojeg zastupaju punomoćnici odvjetnici u Odvjetničkom društvu Ravlić & Partneri u Zagrebu, radi isplate, odlučujući o prijedlogu tuženika za dopuštenje revizije protiv presude Županijskog suda u Rijeci poslovni broj Gž R-262/2021-2 od 10. rujna 2021., kojom je potvrđena presuda Općinskog radnog suda u Zagrebu poslovni broj Pr-121/2020- 20 od 18. siječnja 2021., na sjednici održanoj 27. svibnja 2026.,
+
+r i j e š i o j e:
+
+Dopušta se tuženiku revizija protiv presude Županijskog suda u Rijeci poslovni broj Gž R-262/2021-2 od 10. rujna 2021. radi slijedećih pravnih pitanja:
+
+„1. Da li su tumačenja Zajedničkog povjerenstva za tumačenje Kolektivnog ugovora za djelatnost zdravstva i zdravstvenog osiguranja (NN 143/2013) obvezujuća?
+
+2. Što čini mjesečni fond radnih sati za zdravstvene radnike imajući u vidu Kolektivni ugovor za djelatnost zdravstva i zdravstvenog osiguranja (NN 143/2013) i Zaključak broj 153 s 26. sjednice Zajedničkog povjerenstva za tumačenje Kolektivnog ugovora za djelatnost zdravstva i zdravstvenog osiguranja održane 21. prosinca 2015. godine?
+
+3. Da li tužitelju kao zdravstvenom radniku svaki sat rada koji je odradio blagdanom treba obračunati i platiti kao prekovremeni rad?“.
+
+Obrazloženje
+
+1. Tuženik je podnio prijedlog za dopuštenje revizije protiv presude Županijskog suda u Rijeci Gž R-262/2021-2 od 10. rujna 2021.
+
+2. Postupajući po odredbi čl. 387. st. 1. i 6. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 88/08 i 123/08, 57/11, 25/13, 89/14 i 70/19 - dalje: ZPP) vijeće Vrhovnog suda Republike Hrvatske ocijenilo je da su ispunjene pretpostavke za dopuštenost revizije u smislu odredbe čl. 385.a st. 1. al. prva ZPP radi pravnih pitanja navedenih u izreci ovog rješenja, jer je riječ o pravnim pitanjima u odnosu na koje pobijana odluka odstupa od odluke ovog suda poslovni broj Rev 281/21 od 27. travnja 2021.
+
+3. Stoga je valjalo na temelju odredbe čl. 387. st. 1. i 6. ZPP riješiti kao u izreci i dopustiti reviziju.
+
+Zagreb, 27. svibnja 2026.
+
+Predsjednica vijeća:
+
+Renata Šantek
