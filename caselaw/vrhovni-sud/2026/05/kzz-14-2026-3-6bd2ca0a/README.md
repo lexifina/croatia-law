@@ -1,0 +1,12 @@
+# Kzz-14/2026-3, Vrhovni sud Republike Hrvatske, 27.5.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=6bd2ca0a-6ad5-43b9-a58a-dead00963bf0
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2026-05-27
+- Publication date on source: 2026-09-04
+- ECLI: ECLI:HR:VSRH:2026:2511
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Kzz upisnik (zahtjev za zaštitu zakonitosti)
+
+Text is the anonymised text as published by the official court-practice portal.
