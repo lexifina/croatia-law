@@ -1,0 +1,53 @@
+Republika Hrvatska
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj: Ppž-2631/2026
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki prekršajni sud Republike Hrvatske, u vijeću sastavljenom od sudaca:
+
+Nediljka Bobana kao predsjednika vijeća, te Renate Popović i Davorka Kučana kao članica vijeća, uz sudjelovanje više sudske savjetnice Sofije Kovačević kao zapisničarke, u prekršajnom predmetu protiv okrivljenika DĐ, zbog prekršaja iz članka 282. stavka 9. Zakona o sigurnosti prometa na cestama („Narodne novine“ broj: 67/08., 48/10., 74/11., 80/13., 158/13., 92/14., 64/15., 108/17, 70/19, 42/20, 85/22, 114/22), rješavajući o prigovoru okrivljenika DĐ, podnesenom protiv prekršajnog naloga Policijske uprave varaždinske, Policijske postaje Ivanec, klasa: 211-07/26-3/803, broj: 511-14-06-26-1 od 18. svibnja 2026., na sjednici vijeća održanoj dana 27. svibnja 2026.,
+
+p r e s u d i o j e
+
+I. Odbija se kao neosnovan prigovor okrivljenika DĐ i pobijani prekršajni nalog se potvrđuje.
+
+II. Temeljem članka 139. stavka 6. Prekršajnog zakona okrivljenik RĐ se oslobađa plaćanja troškova žalbenog postupka.
+
+Obrazloženje
+
+1. Pobijanim prekršajnim nalogom okrivljenik RĐ proglašen je krivim i kažnjen novčanom kaznom u iznosu od 1.320,00 eura, temeljem članka 282. stavka 9. Zakona o sigurnosti prometa na cestama, zbog prekršaja činjenično i pravno opisanog u izreci prekršajnog naloga.
+
+2. Istim prekršajnim nalogom, okrivljeniku je, temeljem članka 58. Prekršajnog zakona, izrečena zaštitna mjera zabrane motornim vozilom B kategorije u trajanju od 3 mjeseca.
+
+3. Istim prekršajnim nalogom, okrivljenik je temeljem članka 139. stavka 3. u vezi s člankom 138. stavkom 3. Prekršajnog zakona, obvezan platiti paušalni trošak postupka u iznosu od 66,36 eura.
+
+4. Protiv prekršajnog naloga okrivljenik je pravodobno podnio prigovor zbog odluke o zaštitnoj mjeri, navodeći da mu je potrebna vozačka dozvola.
+
+5. Prigovor okrivljenika nije osnovan.
+
+6. Rješavajući o prigovoru, a razmotrivši predmet sukladno odredbi članka 202. Prekršajnog zakona, uz ocjenu žalbenih navoda, Visoki prekršajni sud Republike Hrvatske utvrdio je da izdavatelj prekršajnog naloga nije počinio bitne povrede odredaba prekršajnog postupka iz članka 195. stavka 1. točke 6., 7., 9. i 10. Prekršajnog zakona, povrede materijalnog prava na štetu okrivljenika, niti je nastupila zastara prekršajnog progona, na što ovaj sud pazi po službenoj dužnosti.
+
+7. Ispitujući povodom prigovora odluku o zaštitnoj mjeri zabrane upravljanja motornim vozilom B kategorije u trajanju od 3 mjeseca, ovaj sud je utvrdio da je ta odluka pravilna i zakonita, te da je ta mjera opravdano izrečena u navedenom trajanju, s obzirom na težinu počinjenog prekršaja, kako bi se okrivljenika isključilo iz prometa i spriječilo od ponavljanja prekršaja.
+
+8. Ovaj sud je utvrdio da su se na strani okrivljenika ispunili uvjeti iz članka 139. stavka 6. Prekršajnog zakona, te ga je temeljem navedenog propisa oslobodio obveze naknade troškova žalbenog postupka.
+
+9. Zbog navedenih razloga odlučeno je kao u izreci.
+
+U Zagrebu 27. svibnja 2026.
+
+Zapisničarka:
+
+Predsjednik vijeća:
+
+Sofija Kovačević
+
+Nediljko Boban
+
+Presuda se dostavlja Policijskoj upravi varaždinskoj, Policijskoj postaji Ivanec, u 3 otpravka: za spis, okrivljenika i podnositelja optužnog prijedloga.
