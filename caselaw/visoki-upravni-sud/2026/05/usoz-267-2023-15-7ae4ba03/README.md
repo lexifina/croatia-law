@@ -1,0 +1,11 @@
+# Usoz-267/2023-15, Visoki upravni sud Republike Hrvatske, 28.5.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7ae4ba03-b50d-4102-8402-a18da92b98ba
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2026-05-28
+- Publication date on source: 2026-08-21
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Usoz - Upisnik za ocjenu zakonitosti općih akata
+
+Text is the anonymised text as published by the official court-practice portal.
