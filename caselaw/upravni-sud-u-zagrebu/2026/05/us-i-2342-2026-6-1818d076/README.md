@@ -1,0 +1,11 @@
+# Us I-2342/2026-6, Upravni sud u Zagrebu, 29.5.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1818d076-cbd2-4b82-b897-8cf069d7619e
+- Court: Upravni sud u Zagrebu
+- Decision date: 2026-05-29
+- Publication date on source: 2026-06-18
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
