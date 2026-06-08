@@ -1,0 +1,11 @@
+# Us I-729/2026-7, Upravni sud u Splitu, 8.6.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3061e7ab-2d47-4dfd-a7e9-a7ae9debf81d
+- Court: Upravni sud u Splitu
+- Decision date: 2026-06-08
+- Publication date on source: 2026-06-24
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
