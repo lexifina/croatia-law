@@ -1,0 +1,91 @@
+Republika Hrvatska
+
+Županijski sud u Splitu
+
+Split, Gundulićeva 29a
+
+Poslovni broj: Gž-2211/2023-6
+
+U I M E R E P U B L I K E H R VA T S K E
+
+P R E S U D A
+
+Županijski sud u Splitu, u vijeću sastavljenom od sudaca tog suda, Borisa Mimice, kao predsjednika vijeća, Andree Boras-Ivanišević, kao sutkinje izvjestiteljice i Ivane Madunić, kao članice vijeća, na temelju nacrta odluke kojeg je izradio viši sudski savjetnik Tomislav Vukman, u pravnoj stvari tužitelja FB iz [adresa], OIB: [osobni identifikacijski broj], zastupanog po punomoćniku Filipu Pintariću, odvjetniku u Čakovcu, protiv tuženika Raiffeisenbank Austria d.d., Magazinska cesta 69, Zagreb, OIB: 53056966535, zastupano po punomoćniku Josipu Grošeti odvjetniku iz Odvjetničkog društva Glamuzina & Grošeta d.o.o. u Zagrebu, radi isplate, odlučujući o žalbi tuženika protiv presude Općinskog suda u Varaždinu poslovni broj: P-81/2021-32 od 28. travnja 2023., na sjednici vijeća održanoj 10. lipnja 2026.
+
+p r e s u d i o j e
+
+Odbija se žalba tuženika kao neosnovana i potvrđuje presuda Općinskog suda u Varaždinu poslovni broj: P-81/2021-32 od 28. travnja 2023.
+
+Obrazloženje
+
+1. Prvostupanjskom presudom u dijelu pod točkom I. izreke naloženo je tuženiku isplatiti tužitelju iznos od 15.955,62 kn / 2.117,67 eur sa zateznim kamatama koje teku na pojedine iznose od dana naznačenih u izreci presude pa do isplate, sve u roku od 15 dana, dok je točkom II. izreke presude naloženo tuženiku naknaditi tužitelju parnični trošak u iznosu od 11.263,32 kn / 1.494,90 eur.
+
+2. Protiv navedene presude žali se tuženik, pobijajući istu u cijelosti, zbog svih žalbenih razloga predviđenih odredbom članka 353. stavka 1. . Zakona o parničnom postupku ("Narodne novine", broj: 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 2/07., 84/08., 96/08., 123/08., 57/11., 148/11., 25/13., 89/14., 70/19, 80/2022, 114/2022, 155/2023 i 146/2025.; dalje: ZPP-a), s prijedlogom da se pobijana presuda preinači i tužbeni zahtjev odbije kao neosnovan, podredno da se ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+2.2. Na žalbu nije odgovoreno.
+
+3. Žalba tuženika nije osnovana.
+
+4. Predmet spora je zahtjev tužitelja za isplatom iznosa od 2.117,67 eura sa zateznim kamatama, iz osnove tečajnih razlika nastalih primjenom ugovorne odredbe o valutnoj klauzuli u CHF.
+
+5. Prema odredbi članka 365. stavak 2. ZPP-a drugostupanjski sud ispituje prvostupanjsku presudu i rješenje u granicama razloga navedenih u žalbi pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz članka 354. stavak 2. točka 2., 4., 8., 9., 13. i 14. ZPP-a i na pravilnu primjenu materijalnog prava. Pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz članka 354. stavak 2. točke 2., 4., 8., 9., 13. i 14. ZPP-a, ovaj sud nije našao da bi prvostupanjski sud počinio bilo koju od navedenih povreda.
+
+5.1. Nadalje, suprotno žalbenim navodima tuženika nije počinjena bitna povreda odredaba parničnog postupka iz članka 354. stavak 2. točka 11. ZPP-a, jer je izreka pobijane presude jasna i razumljiva te ne proturječi same sebi ni razlozima presude. Presuda sadrži razloge o odlučnim činjenicama koji nisu nejasni ni nerazumljivi, te nema proturječnosti između razloga presude sa sadržajem izvedenih dokaza pa se može ispitati zakonitost i pravilnost presude. Pritom je i činjenično stanje u prvostupanjskom postupku pravilno i potpuno utvrđeno i nije dovedeno u sumnju navodima žalbe, pa je neosnovan i taj žalbeni razlog tuženika.
+
+6. Među strankama nije sporno da je između istih 1. lipnja 2006. zaključen Ugovor o kreditu br. 320-50-3502925 (dalje: Ugovor o kreditu) kojim je tužitelju odobren kredit u kunskoj protuvrijednosti iznosa od 20.250,00 CHF prema srednjem tečaju tuženika važećem na dan korištenja kredita, te da se kredit otplaćivao u mjesečnim anuitetima u kunskoj protuvrijednosti prema tečaju CHF važećem na dan dospijeća pojedinog anuiteta.
+
+6.1. Sporna je u žalbenom postupku osnovanost tužbenog zahtjeva, odnosno je li ništetna odredba Ugovora o kreditu u dijelu kojim je ugovorena valutna klauzula u CHF pa da je tuženik primjenom odredbe koja se odnosi na valutnu klauzulu u CHF uz koju je vezana glavnica švicarski franak neosnovano ostvario korist u visini razlike između iznosa koji mu je tužiteljica uplaćivala, a koji su veći od iznosa prema anuitetu definiranom s obzirom na početnu vrijednost CHF.
+
+7. Iz prvostupanjskog postupka u bitnom proizlazi:
+
+- da je spomenuti Ugovor o kreditu od 1. lipnja 2006., solemniziran kod javnog bilježnika Bojane Štimac iz Varaždina pod brojem OU-732/2006-1 5. lipnja 2006., odobren namjenski kredit za kupnju osobnog vozila marke Peugeot
+
+- da se navedenim kreditom banka kao kreditor obvezala korisniku kredita staviti na raspolaganje iznos u kunama koje odgovara protuvrijednosti od 20.250,00 CHF po srednjem tečaju kreditora na dan korištenja
+
+- da je rok otplate kredita iznosio 84 mjeseca (čl. 4.), a uz otplatu u jednakim mjesečnim anuitetima u kunskoj protuvrijednosti po srednjem tečaju kreditora za CHF koji dospijevaju na naplatu zadnjeg dana u mjesecu prema time da prvi anuitet dospijeva na naplatu u mjesecu koji slijedi iza mjeseca u kojem je kredit iskorišten, ali najkasnije dana 31. listopada 2006.
+
+- da je tužitelj u tužbi, te saslušan na ročištu u bitnom iskazivao, kako mu je ponuđen kredit bez da su mu predočene moguće štetne posljedice i rizici takvog ugovora, te da na odredbu o valutnoj klauzuli nije mogao utjecati niti o istoj pregovarati
+
+-da je iz nalaza i mišljenja knjigovodstveno-financijske vještakinje Natalije Jambrečić utvrđeno da je iznos od 2.117,67 Eur / 15.955,62 kn tužitelj preplatio u otplati kredita zbog promjene tečaja CHF.
+
+8. Pravilno je prvostupanjski sud zaključio da je tuženik dužan vratiti tužitelju stečeno na temelju ništetne ugovorne odredbe o valutnoj klauzuli.
+
+9. S obzirom na razdoblje obuhvaćeno u ovoj parnici glede ocjene valjanosti ovdje
+
+spornih ugovornih odredbi ugovora o kreditu mjerodavan je Zakon o zaštiti potrošača iz 2003. (»Narodne novine«, broj 96/03, 46/07 i 79/07, dalje: ZZP/03).
+
+10. Ovaj sud prihvaća činjenično stanje utvrđeno prvostupanjskom presudom kao i primjenu materijalnog prava na tako utvrđeno činjenično stanje te pravne zaključke prvostupanjskog suda vezano za razloge pravne valjanosti spornih odredbi konkretnog ugovora o kreditu koje se odnose na valutnu klauzulu, koje je pitanje sud riješio uvažavajući ujedno i direktni i obvezujući učinak odluka donesenih u postupku povodom tužbe za zaštitu kolektivnih interesa i prava potrošača sukladno odredbi članka 118. Zakon o zaštiti potrošača (»Narodne novine«, br. 41/14., 110/15. i 14/19., dalje: ZZP/14.) odnosno članka 126. Zakona o zaštiti potrošača (»Narodne novine«, br. 19/22., dalje: ZZP/22.) te članka 502.c ZPP-a.
+
+11. Naime, u postupku radi zaštite kolektivnih interesa, presudom Trgovačkog suda u Zagrebu poslovni broj P-1401/2012 od 4. srpnja 2013. koja je u konačnici potvrđena i u odnosu na valutnu klauzulu presudom Visokoga trgovačkog suda poslovni broj Pž-6632/2017 od 14. lipnja 2018. povodom koje je donesena presuda Vrhovnog suda Republike Hrvatske (dalje: VSRH) broj Rev-2221/2018 od 3. rujna 2019., između ostalog je utvrđeno da je pored ostalih i ovdje tužena banka povrijedila kolektivne interese potrošača u dijelu koji se odnosi na ugovaranje valutne klauzule odnosno vezivanjem glavnice iz ugovora o kreditu za valutu švicarski franak (CHF) u pogledu čega je utvrđeno da su ugovorne odredbe bile lako uočljive i jasne ali da nisu bile razumljive jer su tužene banke, a među njima i ovdje tuženik, propustile dati sve potrebne informacije na temelju kojih bi prosječno informirani potrošač mogao razumjeti značaj i posljedice ugovaranja valutne klauzule u švicarskim francima i sve rizike koji takve ugovorne odredbe nose te da su stvorile znatnu neravnotežu u pravima i obvezama stranka na štetu potrošača zbog čega su ocijenjene nepoštenim i ništetnim.
+
+12. Odredbom članka 118. ZZP/14. bilo je propisano da odluka suda donesena u postupku za zaštitu kolektivnih interesa potrošača iz članka 106. stavka 1. ZZP/14. u smislu postojanja povrede propisa zaštite potrošača iz članka 106. stavka 1. ZZP/14. obvezuje ostale sudove u postupku koji potrošač osobno pokrene radi naknade štete koja mu je uzrokovana postupanjem tuženika, a člankom 502.c ZPP- a, propisan je učinak presude donesene po tužbi za zaštitu kolektivnih interesa i prava, na način da se fizičke i pravne osobe mogu u posebnim parnicama za naknadu štete pozvati na pravno utvrđenje iz presude kojom će biti prihvaćeni zahtjevi iz tužbe iz članka 502.a stavak 1. ZPP-a da su određenim postupanjem, uključujući i propuštanjem tuženika, povrijeđeni ili ugroženi zakonom zaštićeni kolektivni interesi i prava osoba koje je tužitelj ovlašten štititi, u kojem slučaju će sud biti vezan za ta utvrđenja u parnici u kojoj će se ta osoba na njih pozvati. Dakle, navedene odredbe ZZP/14. i ZPP-a propisuju direktan učinak tužbe za zaštitu kolektivnih interesa i prava potrošača te obvezuju sudove da se u posebnim postupcima radi ostvarenja prava potrošača na naknadu mogu pozvati na utvrđenje iz pravomoćne presude kojim je prihvaćen zahtjev postavljen u tužbi za zaštitu kolektivnih interesa, a gotovo na identičan način to propisuju i odredbe ZZP/22.
+
+13. Stoga, pravilan je stav prvostupanjskog suda da prethodno navedena pravomoćna odluka Trgovačkog suda u Zagrebu donesena povodom tužbe za zaštitu kolektivnih interesa i prava potrošača obvezuje sud u ovom parničnom postupku glede ništetnosti ugovorne odredbe o valutnoj klauzuli, na što ukazuje i stajalište VSRH prema kojem su sudovi u pojedinačnim postupcima, neovisno o tome je li tužba podnesena prije ili nakon stupanja na snagu Zakona o izmjenama i dopunama Zakona o parničnom postupku (»Narodne novine«, br. 70/19., dalje: ZPP/19.), na temelj članka 502.c ZPP-a vezani za utvrđenja iz odluka donesenih u sporu radi zaštite kolektivnih interesa potrošača (Revd-2507/2022 od 14. lipnja 2022). Pritom je prvostupanjski sud, pobijanu odluku donio nakon što je saslušao i tužitelja na ročištu od 21. ožujka 2023., čiji iskaz je pravilno ocijenio, dok tuženikovi žalbeni navodi predstavljaju njegovo viđenje danog iskaza koje nije u skladu s utvrđenim činjenicama u ovom postupku. Za navesti je tuženiku da sama okolnost što je potrošaču eventualno bilo omogućeno izabrati između više kreditnih proizvoda ne znači da se pojedinačno pregovaralo o sadržaju ugovorne odredbe o valutnoj klauzuli, a tuženik tijekom postupka nije dokazao postojanje konkretnih pregovora o sadržaju te odredbe.
+
+14. Budući da je u konkretnom slučaju tuženik povrijedio kolektivne interese i prava potrošača zajamčene spomenutim zakonom o zaštiti potrošača, što je rezultiralo neravnotežom u pravima i obvezama ugovornih strana u ugovorima o potrošačkom kreditiranju na štetu potrošača, ne može se smatrati da je uzrok ništetnosti spornih ugovornih odredbi bila zabrana manjeg značaja, pa nisu ispunjene pretpostavke iz članka 326. st. 2. ZOO. Prema tome, neovisno od okolnosti što je tužitelj u cijelosti otplatilo predmetni kredit, on nije izgubio pravo isticati ništetnost spornih ugovornih odredbi i tražiti isplatu preplaćenih iznosa.
+
+15. Kako su sporne odredbe konkretnog ugovora o kreditu utvrđene nepoštenim odnosno ništetnim sukladno odredbama članka 81., 84., 85., 86. i 87. ZZP/03., koji je bio na snazi u vrijeme sklapanja ugovora o kreditu, pravilan je zaključak prvostupanjskog suda da tužitelju pripada pravo na individualni restitucijski zahtjev prema kojem joj je tuženik dužan vratiti ono što je primio na temelju ništetnih odredbi ugovora.
+
+16. Tužitelju pripada pravo na povrat razlike između plaćenih anuiteta obračunatih u kunskoj protuvrijednosti prema tečaju CHF na dan plaćanja i anuiteta obračunatih prema tečaju CHF na dan prijenosa kredita u otplatu, jer to pravo proizlazi iz članka 323. stavak 1. Zakona o obveznim odnosima („Narodne novine“, broj 35/05, 41/08, 125/11, 78/15, 29/18, 126/21, 114/22 i 156/22, dalje: ZOO) u vezi s člankom 1111. stavak 1. ZOO-a, u pogledu čega je iznos pravilno utvrđen provedenim financijskim vještačenjem.
+
+17. Tužitelj je konačno postavio tužbeni zahtjev s izračunom vještaka podneskom od 29. siječnja 2023., a po ocjeni ovog suda tužitelj je svoj zahtjev uskladio s nalazom i mišljenjem vještaka budući da ne raspolaže stručnim financijsko- knjigovodstvenim znanjima da bi u tužbi mogao postaviti precizan zahtjev u odnosu na visinu potraživanja.
+
+18. Ukazuje se da je prema Zaključku poslovni broj Su IV- 162/2021 sa sastanka predsjednika Građanskih odjela županijskih sudova i Građanskog odjela Vrhovnog suda Republike Hrvatske od 26. studenog 2021. u predmetima po tužbama korisnika kredita u švicarskim francima dopuštena preinaka tužbe nakon provedenog dokaza financijskim vještačenjem, pa su neosnovani žalbeni navodi tuženika o objektivnoj preinaci.
+
+19. Na tako utvrđenu visinu potraživanja tuženik je istaknuo prigovor zastare koji je prvostupanjski sud pravilno ocijenio. U konkretnom slučaju riječ je o restitucijskom zahtjevu za povrat primljenog na temelju ništetnog ugovora iz članka 323. stavak 1. ZOO-a, pa u obzir dolazi opći petogodišnji rok zastare iz članka 225. ZOO-a. Prema pravnom shvaćanju Građanskog odjela VSRH zauzetom na sjednici 30. siječnja 2020. i Objedinjenom pravnom shvaćanju o početku tijeka zastare u slučaju restitucijskih zahtjeva kao posljedice utvrđenja ništetnosti ugovornih odredbi u CHF zauzetom na sjednici Građanskog odjela VSRH od 31. siječnja 2022., zastarni rok u slučaju restitucijskog zahtjeva prema kojem su ugovorne strane dužne vratiti jedna drugoj sve ono što su primile na temelju ništetnog ugovora, a u situaciji kada je ništetnost ugovora utvrđena već u postupku kolektivne zaštite potrošača, kao u ovom predmetu, počinje teći od dana pravomoćnosti sudske odluke kojom je utvrđena ništetnost u tom postupku, neovisno od (naknadnog) utvrđenja ništetnosti sadržajno istovjetnih ugovornih odredbi kredita u CHF odnosno kredita u kunama s valutnom klauzulom u CHF u svakom pojedinom slučaju povodom individualnih parnica potrošača u kojoj se oni pozivaju na pravne učinke presude donesene u postupku kolektivne zaštite. Zauzeto shvaćanje sudovi su dužni primijeniti na sve sporove u kojima je riječ o zahtjevima za povrat primljenog na temelju ništetnog ugovora tj. U slučaju zahtjeva iz članka 323. stavak 1. ZOO-a, odnosno članka 104. stavak 1. ZOO-a.
+
+20. U konkretnom slučaju, sukladno navedenom pravnom shvaćanju, a imajući u vidu vrijeme podnošenja tužbe, tražbina tužitelja u odnosu na valutnu klauzulu nije u zastari jer od pravomoćnosti presude donesene povodom kolektivne tužbe 14. lipnja 2018. pa do podnošenja tužbe (pa ni preinake tužbe 23.) nije protekao petogodišnji zastarni rok iz članka 225. ZOO-a za zastaru novčane tražbine tužitelja, kako je to pravilno utvrdio prvostupanjski sud pa se žalbeni navodi tuženika glede ocjene prigovora zastare ukazuju u cijelosti neosnovani.
+
+21. Nadalje, pravilno je prvostupanjski sud primijenio materijalno pravo iz članka 1115. ZOO-a kada je obvezao tuženika na plaćanje zateznih kamata od dospijeća svake pojedine mjesečne razlike pa do isplate. Žalbeni navodi kojima tuženik osporava tijek dosuđene zatezne kamate uz tvrdnju da je on pošteni stjecatelj pa da tužitelju na dosuđeni iznos pripadaju kamate samo od podnošenja tužbe, nisu osnovani. To iz razloga jer je tuženik utuženi iznos primio na temelju ništetnih ugovornih odredbi o valutnoj klauzuli, dakle bez valjane pravne osnove, pa se ne može smatrati savjesnim stjecateljem preplaćenog iznosa. U konkretnom slučaju utvrđena je ništetnost ugovornih odredbi zbog povrede načela savjesnosti i poštenja već u predugovornoj fazi sklapanja ugovora, što podrazumijeva nesavjesnost, slijedom čega tužitelju primjenom članka 1115. ZOO-a pripada pravo na zatezne kamate od uplate svakoga pojedinoga mjesečnog anuiteta, odnosno od dana kada je tuženik stekao preplaćene iznose na temelju ništetnih ugovornih odredbi. Prema stajalištu VSRH (Revd-1294/2021 od 12. listopada 2021.) savjesnost se prosuđuje prema okolnostima svakoga pojedinog slučaja, a time što je u ovome slučaju utvrđeno da su odredbe nepoštene podrazumijeva nesavjesnost kreditne institucije.
+
+22. Radi navedenog bez utjecaja su na pravilnost pobijane presude žalbeni navodi tuženika kojima se tvrdi suprotno od onoga što je posljedica direktnog učinka odluke u sporu za zaštitu kolektivnih interesa i prava potrošača.
+
+23. Pravilno je prvostupanjski sud primijenio materijalno pravo iz članka 154. stavak 1. u vezi članka 155. ZPP-a te relevantnih odredbi tada važeće Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“, broj 148/09., 149/12., 103/14., 118/14., 107/15. i 37/22., dalje: Tarifa) kada je tuženiku priznao pravo na naknadu troškova pristupa na ročište od 13. lipnja 2022. po Tbr. 9 toč. 1. , na kojem se raspravljalo o glavnoj stvari, pri čemu zakonodavac ne prepoznaje razliku u tom smislu između pripremnog ročišta i ročišta za glavnu raspravu. Isto tako pravilno je sud prvog stupnja tužitelju priznao pravo na naknadu troškova podneska od 13. ožujka 2023. temeljem Tbr. 8. toč. 1. obzirom da je riječ o obrazloženom podnesku. Isto tako su neosnovani i navodi glede visine pristojbe koju je tužitelj dužan platiti u ovom postupku prema dosuđenoj visini, obzirom da su isti nastali i podmireni upravo u tužitelju dosuđenom iznosu. U odnosu navode tuženika da je prvostupanjski sud pogrešno primijenio vrijednost boda za odgovoriti je tuženiku da prema Tbr. 48. Tarife, kada sud ili drugo tijelo odlučuje o nagradi troškova zastupanja na teret protivne strane, primjenjuje Tarifu i vrijednost boda koja je na snazi u vrijeme donošenja odluke o troškovima postupka, a prema Izmjeni Tarife o nagradama i naknadi troškova za rad odvjetnika (»Narodne novine«, broj 126/22.) vrijednost boda iznosi 15,00 kn.
+
+24. S obzirom da nisu ostvareni žalbeni razlozi tuženika, niti razlozi na koje drugostupanjski sud pazi po službenoj dužnosti, valjalo je temeljem odredbe iz članka 368. stavka 1. ZPP-a, odlučiti kao u izreci ove drugostupanjske presude.
+
+Split, 10. lipnja 2026.
+
+Predsjednik vijeća
+
+Boris Mimica
