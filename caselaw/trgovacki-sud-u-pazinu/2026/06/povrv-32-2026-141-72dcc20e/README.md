@@ -1,0 +1,11 @@
+# Povrv-32/2026-141, Trgovački sud u Pazinu, 12.6.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=72dcc20e-defc-40a1-bfb6-31c2483aba9c
+- Court: Trgovački sud u Pazinu
+- Decision date: 2026-06-12
+- Publication date on source: 2026-06-28
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
