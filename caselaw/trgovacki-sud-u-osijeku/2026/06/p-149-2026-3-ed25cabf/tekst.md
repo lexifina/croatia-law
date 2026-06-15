@@ -1,0 +1,31 @@
+Republika Hrvatska
+
+Trgovački sud u Osijeku
+
+Osijek, Zagrebačka 2
+
+Poslovni broj: P-149/2026-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+TRGOVAČKI SUD U OSIJEKU, po sucu pojedincu Gordani Njari, u pravnoj stvari tužitelja KANIVO d.o.o. Osijek, Orahovička 20, OIB: 67146406342 kojeg zastupa punomoćnik Slaven Vrbošić odvjetnik iz Osijeka protiv tuženika MAX METAL KORPE I SERVIS d.o.o. Osijek, Vukovarska ulica 221, OIB: 98015711445, radi isplate 1.964,68 EUR-a, dana 15. lipnja 2026.
+
+r i j e š i o j e
+
+Utvrđuje se da je tužba u ovom predmetu povučena.
+
+Obrazloženje
+
+Tužitelj je izvan ročišta podneskom od 10. lipnja 2026. povukao tužbu u ovoj pravnoj stvari pa je sukladno čl. 193. Zakona o parničnom postupku ("Narodne novine" br. 53/91, 91/92, 112/99, 88/01., 117/03., 88/05, 2/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13., 89/14., 70/19., 80/22., 114/22. i 155/23.) sud riješio kao u izreci rješenja.
+
+U Osijeku 15. lipnja 2026.
+
+S U D A C
+
+Gordana Njari
+
+POUKA O PRAVNOM LIJEKU
+
+Protiv ovog rješenja može nezadovoljna stranka izjaviti žalbu Visokom Trgovačkom sudu RH u Zagrebu u roku od 15 dana putem ovog suda.
