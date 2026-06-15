@@ -1,0 +1,11 @@
+# Gž R-65/2026-2, Županijski sud u Puli - Pola, 15.6.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=ee9bc290-502b-459b-ada4-8cf1ba0f4d86
+- Court: Županijski sud u Puli - Pola
+- Decision date: 2026-06-15
+- Publication date on source: 2026-08-04
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž R - Upisnik za drugostupanjske radne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
