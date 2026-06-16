@@ -1,0 +1,11 @@
+# Gž-336/2026-2, Županijski sud u Vukovaru, 16.6.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=247d74e3-be44-4a6c-b832-d3362090cdb4
+- Court: Županijski sud u Vukovaru
+- Decision date: 2026-06-16
+- Publication date on source: 2026-07-03
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
