@@ -1,0 +1,11 @@
+# P-1975/2023-26, Trgovački sud u Zagrebu, 19.6.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=16c229e8-5009-4ea2-a9b1-ccf553337feb
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2026-06-19
+- Publication date on source: 2026-07-05
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
