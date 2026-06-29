@@ -1,0 +1,11 @@
+# Gž-563/2026-2, Županijski sud u Šibeniku, 29.6.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=26cfb121-88c6-415d-8a5a-1d430af9ce83
+- Court: Županijski sud u Šibeniku
+- Decision date: 2026-06-29
+- Publication date on source: 2026-07-23
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
