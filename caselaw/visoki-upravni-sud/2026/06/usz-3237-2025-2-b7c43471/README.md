@@ -1,0 +1,11 @@
+# Usž-3237/2025-2, Visoki upravni sud Republike Hrvatske, 30.6.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b7c43471-595a-4c24-9f70-6b23e5ac8995
+- Court: Visoki upravni sud Republike Hrvatske
+- Decision date: 2026-06-30
+- Publication date on source: 2026-09-22
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Usž - Upisnik za drugostupanjske predmete povodom žalbe
+
+Text is the anonymised text as published by the official court-practice portal.
