@@ -1,0 +1,11 @@
+# Gž-794/2025-2, Županijski sud u Dubrovniku, 1.7.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0987f5ba-1142-4242-9a5e-17fabd3139e9
+- Court: Županijski sud u Dubrovniku
+- Decision date: 2026-07-01
+- Publication date on source: 2026-10-12
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
