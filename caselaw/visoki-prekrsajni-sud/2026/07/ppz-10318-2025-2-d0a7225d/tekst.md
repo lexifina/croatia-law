@@ -1,0 +1,47 @@
+Republika Hrvatska
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Visoki prekršajni sud Republike Hrvatske u vijeću sastavljenom od sudaca: Sanje Gospočić kao predsjednice vijeća, te Mladena Genca i Tomislava Tomašića, kao članova vijeća, uz sudjelovanje više sudske savjetnice - specijalistice Dubravke Besednik Horak, kao zapisničarke, u prekršajnom postupku protiv okrivljenika NŽ, zbog prekršaja iz članka 192. stavka 5. u svezi stavka 1. točke 1. Općeg poreznog zakona („Narodne novine“ broj: 115/16., 106/18., 121/19., 32/20., 42/20., 114/22. i 152/24.), odlučujući o prigovoru okrivljenika NŽ, podnesenom protiv prekršajnog naloga Ministarstva financija Republike Hrvatske, Carinske uprave, Područnog carinskog ureda Split, Carinskog ureda Šibenik, Službe za nadzor od 25. rujna 2025., broj: 64/2025, Klasa: 471-01/25-04/977, Ur.broj: 513-02-8023/1-25-3 na sjednici vijeća održanoj 2. srpnja 2026.,
+
+r i j e š i o j e
+
+I Na temelju članka 102. stavka 1. Prekršajnog zakona („Narodne novine“ broj: 107/07., 39/13., 157/13., 110/15., 70/17., 118/18. i 114/22.), Visoki prekršajni sud Republike Hrvatske proglašava se stvarno nenadležnim za odlučivanje o prigovoru okrivljenika NŽ, podnesenom protiv prekršajnog naloga Ministarstva financija Republike Hrvatske, Carinske uprave, Područnog carinskog ureda Split, Carinskog ureda Šibenik, Službe za nadzor od 25. rujna 2025., broj: 64/2025, Klasa: 471-01/25-04/977, Ur.broj: 513-02-8023/1-25-3.
+
+II Spis predmeta dostavit će se izdavatelju prekršajnog naloga koji će isti dostaviti nadležnom prvostupanjskom tijelu državne uprave koje vodi prekršajni postupak radi provođenja prekršajnog postupka protiv okrivljenika i donošenja odluke.
+
+Obrazloženje
+
+1. Ovom sudu dostavljen je na odlučivanje prigovor okrivljenika NŽ podnesen protiv prekršajnog naloga Ministarstva financija Republike Hrvatske, Carinske uprave, Područnog carinskog ureda Split, Carinskog ureda Šibenik, Službe za nadzor od 25. rujna 2025., broj: 64/2025, Klasa: 471-01/25-04/977, Ur.broj: 513-02-8023/1-25-3.
+
+2. Visoki prekršajni sud Republike Hrvatske nije stvarno nadležan za odlučivanje o navedenom prigovoru.
+
+3. Naime, u smislu odredbe članka 238. stavka 10. Prekršajnog zakona u slučaju kada je podnesen prigovor iz članka 237. stavka 1. točke 1. ovoga Zakona (zbog poricanja prekršaja) protiv prekršajnog naloga ovlaštenog tužitelja, koji nije donio rješenje temeljem članka 238. stavka 1., 4. i 5. Prekršajnog zakona, prekršajni nalog će se u smislu članka 238. stavka 8. točke 4. Prekršajnog zakona dostaviti izdavatelju prekršajnog naloga koji će dostaviti spis nadležnom prvostupanjskom tijelu državne uprave koje vodi prekršajni postupak, a koje će izdani prekršajni nalog prihvatiti kao optužni prijedlog tužitelja.
+
+4. Nadalje, sukladno odredbi članka 238. stavka 7. Prekršajnog zakona, ako prigovor ne sadrži osnovu iz članka 237. stavka 1. ovog Zakona, ili ona nije jasna, smatrat će se da je prigovor podnesen zbog poricanja prekršaja (članak 237. stavak 1. točka 1. citiranog Zakona).
+
+5. Iako u konkretnom slučaju okrivljenik navodi da prigovor podnosi zbog visine izrečene novčane kazne, pojašnjavajući okolnosti počinjenja prekršaja te napominjući da je kritične zgode prodaju vršio njihov djelatnik koji je prethodno bio priučen da je dužan izdavati račune te apostrofirajući da su carinski djelatnici „hinili“ ozbiljne i stvarne kupce, da bi potom decidirano predložio da „prekršajni sud provede kompletni dokazni postupak“, ovaj Sud zaključuje kako pravna osnova podnesenog prigovora nije dovoljno jasna, te se radi o prigovoru okrivljenika koji nije podnesen samo zbog odluke o kazni, već zbog poricanja prekršaja.
+
+6. Kako dakle, nije doneseno rješenje temeljem članka 238. stavka 1., 4. i 5. Prekršajnog zakona, za odlučivanje o prigovoru nije nadležan Visoki prekršajni sud Republike Hrvatske.
+
+7. Budući je ovo rješenje pravomoćno danom donošenja, predmet će se dostaviti izdavatelju prekršajnog naloga koji će proslijediti spis predmeta nadležnom prvostupanjskom tijelu državne uprave koje vodi prekršajni postupak, radi provođenja prekršajnog postupka protiv okrivljenika i donošenja odluke.
+
+8. Slijedom navedenoga, a sukladno odredbi članka 102. stavka 1. Prekršajnog zakona, riješeno je kao u izreci.
+
+U Zagrebu, 2. srpnja 2026.
+
+Zapisničarka:
+
+Predsjednica vijeća:
+
+Dubravka Besednik Horak, v. r.
+
+Sanja Gospočić, v.r.
+
+Rješenje se dostavlja Ministarstvu financija Republike Hrvatske, Carinskoj upravi, Područnom carinskom uredu Split, Carinskom uredu Šibenik, Službi za nadzor u 4 otpravka: za spis, okrivljenika i ovlaštenog tužitelja.
