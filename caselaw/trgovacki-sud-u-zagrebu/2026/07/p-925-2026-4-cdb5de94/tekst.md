@@ -1,0 +1,43 @@
+REPUBLIKA HRVATSKA
+
+Trgovački sud u Zagrebu
+
+Trg Johna Fitzgeralda Kennedyja 11 (p.p. 432)
+
+10000 Zagreb
+
+Poslovni broj: P-925/2026-4
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Trgovački sud u Zagrebu po sucu Nelli Stipaničev u pravnoj stvari tužitelja LOVAČKO DRUŠTVO GENERALSKI STOL, OIB 04522324004, Generalski Stol 104b, 47262 Generalski Stol zastupanog po punomoćniku ZOF, protiv tuženika EUROHERC osiguranje d.d., OIB 22694857747, Ulica grada Vukovara 282, 10000 Zagreb, radi isplate 2.997,57 EUR, 6. srpnja 2026.
+
+r i j e š i o j e
+
+Utvrđuje se da je tužba povučena.
+
+Obrazloženje
+
+1. Tužitelj je podneskom od 25. lipnja 2026. povukao tužbu.
+
+2. Odredbom čl. 193. st. 1. Zakona o parničnom postupku („Narodne novine“ broj 53/91, 91/92 112/99, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11 i 25/13; 89/14, 70/19, 80/22 i 114/22 dalje: ZPP) određeno je da tužitelj može povući tužbu bez pristanka tuženika prije nego što se tuženik upusti u raspravljanje o glavnoj stvari.
+
+3. Budući da se tuženik nije upustio u raspravljanje o glavnoj stvari odlučeno je kao u izreci.
+
+Zagreb, 6. srpnja 2026.
+
+Sudac
+
+Nelli Stipaničev
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja stranke mogu podnijeti žalbu u roku od 15 dana od dana dostave prijepisa rješenja. Žalba se podnosi ovom sudu, u tri primjerka, a o žalbi odlučuje Visoki trgovački sud Republike Hrvatske.
+
+DNA:
+
+1. LOVAČKO DRUŠTVO GENERALSKI STOL, Generalski Stol 104b, 47262 Generalski Stol zastupanog po punomoćniku ZOF
+
+2. EUROHERC osiguranje d.d., Ulica grada Vukovara 282, [adresa] Zagreb
