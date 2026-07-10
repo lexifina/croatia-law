@@ -1,0 +1,51 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj Gž-2060/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, po sutkinji toga suda Kseniji Jakovčević, kao sucu pojedincu, u pravnoj stvari tužitelja SJ, OIB [osobni identifikacijski broj], [adresa], ŽJ, OIB [osobni identifikacijski broj], [adresa], FJ, OIB [osobni identifikacijski broj], [adresa], ŠJ, OIB [osobni identifikacijski broj], [adresa]; GJ, OIB [osobni identifikacijski broj], [adresa]; ĐJ, OIB [osobni identifikacijski broj], [adresa]; ČJ, OIB [osobni identifikacijski broj], [adresa]; LJ, OIB [osobni identifikacijski broj], [adresa]; JJ, OIB [osobni identifikacijski broj], [adresa]; CJ, OIB [osobni identifikacijski broj], [adresa]; ZJ (ranije S), OIB [osobni identifikacijski broj], [adresa]; RJ, OIB [osobni identifikacijski broj], [adresa], NJ, OIB [osobni identifikacijski broj], [adresa]; UJ, OIB [osobni identifikacijski broj], [adresa]; SJE, OIB [osobni identifikacijski broj], [adresa]; VJ, OIB [osobni identifikacijski broj], [adresa]; EJ, OIB [osobni identifikacijski broj], [adresa], KJ, OIB [osobni identifikacijski broj], [adresa]; OJ, OIB [osobni identifikacijski broj], Ž. 35, Oberhausen; BJ, OIB [osobni identifikacijski broj], [adresa]; TJ, OIB [osobni identifikacijski broj], [adresa]; HJ, OIB [osobni identifikacijski broj], [adresa], PJ, OIB [osobni identifikacijski broj], [adresa], F [adresa], OIB [osobni identifikacijski broj], [adresa]; AJ, OIB [osobni identifikacijski broj], [adresa] (ranije: [adresa], 2/2), [adresa]; DJ, OIB [osobni identifikacijski broj], [adresa] (ranije: [adresa], 2/2), [adresa]; MJ, OIB [osobni identifikacijski broj], [adresa] (ranije: [adresa], 2/2), [adresa]; IJ, OIB [osobni identifikacijski broj], [adresa]; ĆJ, OIB [osobni identifikacijski broj], [adresa] (ranije: [adresa], 2), [adresa]; SA, OIB [osobni identifikacijski broj], [adresa]; ŽA, OIB [osobni identifikacijski broj], [adresa]; FA, OIB [osobni identifikacijski broj], [adresa]; ŠA, OIB [osobni identifikacijski broj], [adresa]; GA, OIB [osobni identifikacijski broj], [adresa], ĐA, OIB [osobni identifikacijski broj], [adresa]; ČA, OIB [osobni identifikacijski broj], [adresa], Š [adresa], OIB [osobni identifikacijski broj], [adresa]; LA, OIB [osobni identifikacijski broj], [adresa]; JA, OIB [osobni identifikacijski broj], [adresa]; CA, OIB [osobni identifikacijski broj], [adresa]; ŽJE, OIB [osobni identifikacijski broj], [adresa], FJE, OIB [osobni identifikacijski broj], [adresa]; ŠJE, OIB [osobni identifikacijski broj], [adresa]; ZA, OIB [osobni identifikacijski broj], [adresa]; RA, OIB [osobni identifikacijski broj], [adresa], NA, OIB [osobni identifikacijski broj], [adresa]; UA, [adresa], VA, OIB [osobni identifikacijski broj], [adresa]; EA, OIB [osobni identifikacijski broj], [adresa]; KA, OIB [osobni identifikacijski broj], [adresa], OA, OIB [osobni identifikacijski broj], [adresa]; BA, OIB [osobni identifikacijski broj], [adresa]; TA, OIB [osobni identifikacijski broj], [adresa]; HA, OIB [osobni identifikacijski broj], [adresa]; PA, OIB [osobni identifikacijski broj], [adresa]; AA, OIB [osobni identifikacijski broj], [adresa]; DA, OIB [osobni identifikacijski broj], [adresa]; MA, OIB [osobni identifikacijski broj], [adresa]; IA, OIB [osobni identifikacijski broj], [adresa]; ĆA, OIB [osobni identifikacijski broj], [adresa]; SŠ, OIB [osobni identifikacijski broj], [adresa]; ŽŠ, OIB [osobni identifikacijski broj], [adresa]; FŠ, OIB [osobni identifikacijski broj], [adresa]; ŠŠ, OIB [osobni identifikacijski broj], [adresa]; GŠ, OIB [osobni identifikacijski broj], [adresa], ĐŠ, OIB [osobni identifikacijski broj], [adresa]; ČŠ, OIB [osobni identifikacijski broj], [adresa], LŠ, OIB [osobni identifikacijski broj], [adresa]; JŠ, OIB [osobni identifikacijski broj], [adresa], CŠ, OIB [osobni identifikacijski broj], [adresa]; ZŠ, OIB [osobni identifikacijski broj], [adresa]; RŠ, OIB [osobni identifikacijski broj], [adresa]; NŠ, OIB [osobni identifikacijski broj], [adresa], UŠ, OIB [osobni identifikacijski broj], [adresa], UJ [adresa], OIB [osobni identifikacijski broj], [adresa] (ranije: [adresa]), [adresa]; VŠ, OIB [osobni identifikacijski broj], [adresa]; EŠ, OIB [osobni identifikacijski broj], [adresa]; KŠ, OIB [osobni identifikacijski broj], [adresa]; OŠ, OIB [osobni identifikacijski broj], [adresa], svi zastupani po upravitelju STAMBENI SERVIS - POSLOVNI CENTAR d.o.o., OIB: 42547882422, Zagreb, Čanićeva 4, zastupanom po direktoru BŠ, a isti po punomoćnici Snježani Drvodelić, odvjetnici u Petrinji, protiv tuženice Republike Hrvatske, Državni ured za obnovu i stambeno zbrinjavanje, OIB 43664740219, Savska cesta 28, Zagreb, zastupane po Općinskom državnom odvjetništvu u Sisku, Građansko-upravni odjel, radi isplate, odlučujući o žalbi tuženika protiv rješenja Općinskog suda u Sisku, Stalne službe u Hrvatskoj Kostajnici, poslovni broj Povrv-21/2025-7 od 5. ožujka 2026., dana 10. srpnja 2026.,
+
+r i j e š i o j e
+
+I. Uvažava se žalba tuženika kao djelomično osnovana i preinačava rješenje Općinskog suda u Sisku, Stalne službe u Hrvatskoj Kostajnici, poslovni broj Povrv- 21/2025-7 od 5. ožujka 2026. u točki II. izreke u dijelu kojim je zahtjev tuženika za naknadu troškova postupka od 87,50 eura odbijen kao neosnovan te rješava:
+
+„Nalaže se tužiteljima naknaditi tuženiku daljnji trošak postupka od 87,50 eura u roku 15 dana.“
+
+II. Odbija se žalba tuženika kao djelomično neosnovana i potvrđuje pobijano rješenje u točki II. izreke u dijelu kojim je odbijen zahtjev tuženika za naknadu troškova postupka od 175,00 eura.
+
+III. Nalaže se tužiteljima naknaditi tuženiku trošak žalbe od 8,25 eura u roku 15 dana.
+
+Obrazloženje
+
+1. Prvostupanjskim rješenjem pod točkom I. izreke naloženo je tužiteljima naknaditi tuženiku prouzročeni parnični trošak od 325,00 eura zajedno sa zakonskim zateznim kamatama, dok je točkom II. izreke odbijen daljnji zahtjev tuženika za naknadu troškova postupka.
+
+2.1. Protiv navedenog rješenja žali se tuženik zbog pogrešne primjene materijalnog prava iz čl. 353. st. 1. toč. 3. Zakona o parničnom postupku ("Narodne novine", broj: 53/91, 91/92, 58/93, 112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13, 89/14, 70/19, 80/22, 114/22, 155/23, 146/25; dalje: ZPP), s prijedlogom da se isto preinači u smislu žalbenih navoda, uz naknadu troška sastava žalbe.
+
+2.2. Sukladno odredbi čl. 365. st. 1. u svezi čl. 381. ZPP-a, drugostupanjski sud ispituje prvostupanjsku odluku u onom dijelu u kojemu se pobija žalbom, a ako se iz žalbe ne vidi u kojem se dijelu odluka pobija, drugostupanjski sud uzet će da se ista pobija u dijelu u kojemu stranka nije uspjela u sporu, stoga slijedi da tuženik pobija točku II. izreke prvostupanjskog rješenja u cijelosti.
+
+3. Žalba je djelomično osnovana.
+
+4. Prilikom ispitivanja pobijanog rješenja i postupka koji mu je prethodio, nisu utvrđene bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. ZPP-a na koje ovaj sud pazi po službenoj dužnosti na temelju odredbe iz čl. 365. st. 2. ZPP-a u svezi čl. 381. ZPP-a.
+
+5. Iz obrazloženja pobijanog rješenja proizlazi da je sud prvog stupnja 5. veljače 2026. donio rješenje o povlačenju tužbe u ovoj pravnoj stvari te je tuženik u zakonskom roku od 15 dana zatražio trošak postupka podneskom od 11. veljače 2026. godine. Tuženiku je priznat trošak sastava prigovora po Tbr. 7. OT-a u visini od 50,00 €, sastav obrazloženog podneska od 12.9.2018. po Tbr. 8 u visini od 50,00 €, pristup na raspravu 18.9.2018. Tbr. 9 toč. 2 u visini od 50,00 €, pristup na raspravu od 19.10.2018. Tbr. 9 toč. 2. u visini od 25,00 €, sastav žalbe od 25.10.2018. u visini od 50,00€, pristup na raspravu 21.10.2019. po Tbr. 9 toč. 2. u visini od 25,00 €, pristup na raspravu 25.11.2019. po Tbr. 9. toč. 2. 25,00 €, pristup na raspravu 21.10.2025. po Tbr. 9 toč. 2. u visini od 25,00 €, pristup na raspravu 4.2.2026. po Tbr. 9. toč. 2 u visini od 25,00 €. Sveukupno je tuženiku priznat trošak u visini od 325,00 €, te je preostali zahtjev za naknadu troškova odbijen jer nije bio neophodan u vođenju postupka. Tuženiku je priznata zakonska zatezna kamata od dana donošenja rješenja o određivanju troškova postupka u ovoj pravnoj stvari u skladu s čl. 29. ZOO.
+
+6. Tuženik u žalbi osnovano navodi da je sud pogrešno primijenio materijalno pravo kada mu je za zastupanje na ročištima od 21. listopada 2019., 25. studenog 2019. i 21. listopada 2025. dosudio trošak u iznosu od po 25,00 eura p rimjenom Tbr. 9.2. u svezi Tbr. 7.1. Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ broj 138/23; dalje: Tarifa), budući da mu je navedeni trošak trebalo priznati prema Tbr. 9.1. Tarife u iznosu od po 50,00 eura jer se na navedenim ročištima raspravljalo o glavnoj stvari. Nadalje, pravilno tuženik ističe da mu je sud za sastav žalbe od 25. listopada 2018. priznao trošak od 50,00 eura umjesto 62,50 eura jer je propustio primijeniti povećanje od 25% sukladno Tbr. 10.1. Tarife.
+
+7. Stoga slijedi da tuženiku pripada daljnji trošak postupka od 87,50 eura pa je primjenom odredbe čl. 380. toč. 3. ZPP-a valjalo odlučiti kao pod točkom I. izreke ovog drugostupanjskog rješenja.
+
+8. Točku II. izreke pobijanog rješenja u preostalom dijelu (kojim je odbijen njegov zahtjev za naknadu troška u iznosu 175,00 eura) tuženik žalbom određeno ne pobija, odnosno ne navodi konkretne povrede i propuste koje je po njemu počinio prvostupanjski sud, dok ovaj sud prema odredbi čl. 365. st. 2. ZPP -a ne pazi po službenoj dužnosti na pravilnu primjenu materijalnog prava u odluci o troškovima postupka, slijedom čega je primjenom odredbe čl. 380. toč. 2. ZPP -a odlučeno kao pod točkom II. izreke ovog rješenja.
+
+9. S obzirom na navedeno, slijedi da je tuženik djelomično uspio sa žalbom, i to u omjeru od 33% (za iznos od 87,50 eura u odnosu na pobijani odnosno odbijajući dio od 262,50 eura). Stoga je istom, na temelju odredbe čl. 166. st. 1. ZPP -a u svezi čl. 154. st. 2. ZPP-a te Tbr. 10.4. i Tbr. 54. Tarife, valjalo dosuditi nagradu za sastavljanje žalbe u odgovarajućem postotku, što u odnosu na zatraženih 25,00 eura iznosi 8,25 eura.
+
+U Zagrebu, 10. srpnja 2026.
+
+Sutkinja:
+
+Ksenija Jakovčević
