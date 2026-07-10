@@ -1,0 +1,63 @@
+REPUBLIKA HRVATSKA
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj: Ppž – 12749/2022
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki prekršajni sud Republike Hrvatske, u vijeću sastavljenom od sudaca Kristine Gašparac Orlić, predsjednice vijeća te Eufemije Nanković i Ivanke Mašić, članica vijeća, uz sudjelovanje više sudske savjetnice Emine Bašić, zapisničarke, u prekršajnom postupku protiv okr. ĐU, zbog prekršaja iz članka 54. stavak 3. u vezi sa stavkom 1. točkom 1. Zakona o suzbijanju zlouporabe droga („Narodne novine“ broj 107/2001., 87/2002., 163/2003., 141/2004., 40/2007., 149/2009., 84/2011., 80/2013. i 39/2019.), odlučujući o žalbi tužitelja Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave koprivničko-križevačke, Policijske postaje Križevci, podnesenoj protiv presude Općinskog prekršajnog suda u Zagrebu od 14. studenog 2022., broj: 19. Pp - 16359/2022, u sjednici vijeća održanoj 10. srpnja 2026.,
+
+p r e s u d i o j e
+
+Odbija se žalba tužitelja Ministarstva unutarnjih poslova Republike Hrvatske, Policijske uprave koprivničko-križevačke, Policijske postaje Križevci kao neosnovana i potvrđuje se prvostupanjska presuda.
+
+Obrazloženje
+
+1. Pobijanom prvostupanjskom presudom Općinskog prekršajnog suda u Zagrebu od 14. studenog 2022., broj: 19. Pp - 16359/2022, na temelju članka 161. stavak 6. Prekršajnog zakona („Narodne novine“ broj 107/2007., 39/2013., 157/2013., 110/2015., 70/2017.,118/2018. i 114/2022.), okr. ĐU oslobođen je optužbe, da bi na način činjenično opisan u izreci pobijane presude, počinio prekršaj iz članka 54. stavak 3. u vezi sa stavkom 1. točkom 1. Zakona o suzbijanju zlouporabe droga.
+
+1.1. U odnosu na troškove prekršajnog postupka, pobijanom prvostupanjskom presudom temeljem članka 140. stavak 2. Prekršajnog zakona, odlučeno je da troškovi prekršajnog postupka padaju na teret proračunskih sredstva suda.
+
+2. Protiv te presude, žalbu je podnio tužitelj u kojoj ističe da je pogrešno prvostupanjski sud okrivljenika oslobodio optužbe i to iz razloga jer se u privitku Optužnog prijedloga nalazi kao dokaz službena bilješka o preliminarnom ispitivanju materije nalik na drogu iz koje proizlazi da je navedena stvar marihuana.
+
+3. Žalba nije osnovana.
+
+4. Visoki prekršajni sud Republike Hrvatske, kao drugostupanjski sud, na temelju članka 202. stavak 1. Prekršajnog zakona, ispitivao je pobijanu presudu iz osnova i razloga iz kojih se ona pobija žalbom, a po službenoj dužnosti ispitao je jesu li počinjene bitne povrede odredaba prekršajnog postupka iz članka 195. stavak 1. točka 6., 7., 9. i 10. Prekršajnog zakona, jesu li presudom na štetu okrivljenika povrijeđene odredbe prekršajnog materijalnog prava i je li u postupku nastupila zastara prekršajnog progona. Pritom nije utvrđeno da postoje razlozi zbog kojih tužitelj pobija prvostupanjsku presudu, a niti su utvrđene povrede na koje ovaj sud, sukladno gore navedenoj zakonskoj odredbi, pazi po službenoj dužnosti.
+
+5. Naime, odredbom članka 54. stavak 3. u vezi sa stavkom 1. točkom 1. Zakona o suzbijanju zlouporabe droga, propisano je:
+
+„(1) Novčanom kaznom od 20.000,00 do 50.000,00 kuna kaznit će se za prekršaj pravna osoba:
+
+1. ako posjeduje drogu, biljku ili dio biljke iz koje se može dobiti droga ili tvar koja se može uporabiti za izradu droge (članak 3. stavak 1.)
+
+(3) Za prekršaj iz stavka 1. točke 1., 2., 3., 4., 5., 6., 8., 9., 12. i 13. ovoga članka kaznit će se fizička osoba novčanom kaznom u iznosu od 5.000,00 do 20.000,00 kuna.“.
+
+5.1. Pojam droge definiran je u članku 2. stavak 1. točka 1. Zakona o suzbijanju zlouporabe droga, pa je tako u navedenoj zakonskoj odredbi propisano:
+
+„1. Droga jest svaka tvar prirodnoga ili umjetnoga podrijetla, uključivši psihotropne tvari, uvrštene u popis droga i psihotropnih tvari“.
+
+5.2. Dakle, iz citiranih zakonskih odredbi jasno proizlazi da se za posjedovanje droge može proglasiti krivom ona fizička osoba koja posjeduje tvar koja je propisom proglašena drogom, pa je, prema tome, navedena činjenica da se radi o tvari koja je propisom proglašena drogom jedna od odlučnih činjenica odnosno jedan od konstitutivnih elemenata koja čini biće prekršaja iz članka 54. stavak 3. u vezi sa stavkom 1. točkom 1. Zakona o suzbijanju zlouporabe droga.
+
+5.3. Stoga, pravilno je prvostupanjski sud zaključio da u činjeničnom opisu nisu navedene odlučne činjenice od kojih ovisi ostvarenje bitnih obilježja prekršaja iz članka 54. stavak 3. u vezi sa stavkom 1. točkom 1. Zakona o suzbijanju zlouporabe droga, obzirom da je navedeno „neovlaštenom posjedovanju…suhe zelene biljne materije nalik na drogu marihuanu ukupne težine 1,19 grama“, a što nije dovoljno, obzirom da odlučna činjenica da se radi o drogi mora biti navedena u činjeničnom opisu prekršaja koji se okrivljeniku stavlja na teret, kao što je to i naprijed objašnjeno. U tom smislu irelevantni su žalbeni navodi tužitelja kojima navodi da je preliminarnim ispitivanjem materija na prisutnost droga došlo do pozitivne reakcije na prisutnost THC-a te da rečene test ukazuje na postojanje osnova sumnje da je navedena stvar marihuana, jer činjenica da se radi o drogi – marihuani nije navedena u činjeničnom opisu prekršaja koji je okrivljeniku optužbom stavljen na teret.
+
+6. Stoga, prekršajno djelo za koje se protiv okrivljenika vodi prekršajni postupak na način kako je to opisano u optužbi ne sadrži odlučnu činjenicu od koje ovisi ispunjenje bića inkriminiranog prekršaja (posjedovanje droge), pa je pravilno prvostupanjski sud okr. ĐU oslobodio optužbe obzirom da djelo na način kako je to činjenično opisano u optužbi nije prekršaj.
+
+7. Slijedom navedenog, žalba tužitelja nije osnovana.
+
+8. Iz navedenih razloga, u smislu odredbe članka 205. Prekršajnog zakona trebalo je odlučiti kao u izreci ove presude.
+
+U Zagrebu 10. srpnja 2026.
+
+Zapisničarka:
+
+Predsjednica vijeća:
+
+Emina Bašić, v.r.
+
+Kristina Gašparac Orlić, v.r.
+
+Presuda se dostavlja Općinskom prekršajnom sudu u Zagrebu u 4 otpravaka: za spis, okrivljenika i tužitelja.
