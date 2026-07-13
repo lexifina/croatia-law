@@ -1,0 +1,11 @@
+# Kž-360/2026-5, Županijski sud u Varaždinu, 13.7.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4bc04b74-0de8-408c-852b-9a48088bf489
+- Court: Županijski sud u Varaždinu
+- Decision date: 2026-07-13
+- Publication date on source: 2026-08-03
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Kž - Upisnik za drugostupanjske kaznene predmete
+
+Text is the anonymised text as published by the official court-practice portal.
