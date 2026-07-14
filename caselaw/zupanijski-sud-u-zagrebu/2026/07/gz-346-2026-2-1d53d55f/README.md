@@ -1,0 +1,11 @@
+# Gž-346/2026-2, Županijski sud u Zagrebu, 14.7.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=1d53d55f-e7dc-4de9-a48c-083304e802d2
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-07-14
+- Publication date on source: 2026-10-03
+- Decision type: Presuda i rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
