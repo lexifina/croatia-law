@@ -1,0 +1,65 @@
+Republika Hrvatska
+
+Županijski sud u Velikoj Gorici
+
+Ulica Hrvatske bratske zajednice 1
+
+Poslovni broj Gž-530/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Velikoj Gorici, sud drugoga stupnja, u vijeću sastavljenom od sudaca Nikole Ramušćaka predsjednika vijeća, Tihane Cišper članice vijeća i sutkinje izvjestiteljice te Gorana Škugora člana vijeća, u pravnoj stvari tužitelja Hrvatskog zavoda za mirovinsko osiguranje, OIB: 84397956623, Zagreb, Mihanovićeva 3, protiv tuženika Croatia osiguranje d.d., OIB: 26187994862, Zagreb, Vatroslava Jagića 33, radi naknade štete, odlučujući o žalbi tužitelja protiv presude Općinskog građanskog suda u Zagrebu poslovni broj P-4163/2025-6 od 23. ožujka 2026., na sjednici vijeća održanoj 15. srpnja 2026.,
+
+p r e s u d i o j e
+
+Odbija se žalba tužitelja Hrvatskog zavoda za mirovinsko osiguranje kao neosnovana i potvrđuje presuda Općinskog građanskog suda u Zagrebu poslovni broj P-4163/2025-6 od 23. ožujka 2026.
+
+Obrazloženje
+
+1. Prvostupanjskom presudom odbijen je tužbeni zahtjev za naknadom štete u iznosu 12.919,82 eura sa zateznim kamatama tekućim od 7. veljače 2025. do isplate.
+
+2. Tužitelj je podnio žalbu protiv prvostupanjske presude zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja i zbog pogrešne primjene materijalnog prava. Predlaže preinačiti pobijanu presudu i u cijelosti prihvatiti tužbeni zahtjev, podredno ukinuti pobijanu presudu i predmet vratiti prvostupanjskom sudu na ponovno odlučivanje.
+
+3. Odgovor na žalbu nije podnesen.
+
+4. Žalba tužitelja nije osnovana.
+
+5. Ispitujući pobijanu presudu, kao i postupak koji je prethodio, nije utvrđeno da bi prvostupanjski sud počinio bitne povrede odredaba parničnog postupka iz članka 354. stavak 2. Zakona o parničnom postupku ("Narodne novine", broj 53/91., 91/92., 112/99., 88/01., 117/03., 84/08., 123/08., 57/11., 25/13., 89/14., 70/19., 80/22., 114/22., 155/23. i 146/25. - dalje: ZPP) na koje ovaj sud pazi po službenoj dužnosti primjenom članka 365. stavak 2. ZPP-a.
+
+6. Predmet spora je potraživanje tužitelja za naknadu štete koju je pretrpio isplatom invalidske mirovine svojoj osiguranici NL u razdoblju od 1. prosinca 2022. do 31. prosinca 2024.
+
+7. Nije osnovan žalbeni razlog pogrešno i nepotpuno utvrđenog činjeničnog stanja, jer je prvostupanjski sud pravilno i potpuno utvrdio činjenično stanje relevantno za donošenje odluke u ovoj pravnoj stvari.
+
+8. Tako je prvostupanjski sud utvrdio:
+
+- da je osiguranica tužitelja NL ozlijeđena u prometnoj nesreći koja se dogodila 26. prosinca 1993. kao suputnica u vozilu reg. oznake [registarska oznaka] osiguranim kod tuženika,
+
+- da je osiguranici tužitelja NL rješenjem tužitelja broj IN-536262 od 11. travanja 1995. priznato pravo na invalidsku mirovinu,
+
+- da je tužitelj u utuženom razdoblju od 1. prosinca 2022. do 31. prosinca 2024. isplaćivao svojoj osiguranici invalidsku mirovinu.
+
+9. Na tako valjano utvrđeno činjenično stanje, prvostupanjski sud je pravilno primijenio materijalno pravo kada je odbio tužbeni zahtjev. Prije svega je sporno pravno pitanje primjene zakona, jer tužitelj tvrdi i svoj zahtjev temelji na primjeni članka 164. stavak 1. Zakona o mirovinskom osiguranju ("Narodne novine", broj:
+
+157/13., 151/14., 33/15., 93/15., 120/16., 18/18., 62/18., 115/18., 102/19., 84/21. i 119/22. – dalje: ZOMO) kojim je propisano da Zavod ima pravo zahtijevati naknadu štete izravno od društva za osiguranje kod kojeg su vlasnici, odnosno korisnici motornog vozila osigurani od odgovornosti za štetu (izvorno pravo na naknadu štete).
+
+10. Nasuprot tome, tuženik tvrdi da se treba primijeniti članak 27. Zakona o obveznim osiguranjima u prometu ("Narodne novine", broj: 151/05., 36/09., 75/09., 76/13., 152/14. i 155/23. – dalje: ZOOP), kojim je propisano da je društvo za osiguranje obavezno zavodima koji obavljaju poslove zdravstvenog, mirovinskog ili invalidskog osiguranja nadoknaditi stvarnu štetu u okviru odgovornosti svoga osiguranika i u granicama obveza preuzetih ugovorom o osiguranju (stavak 1.). Stvarnom štetom u smislu stavka 1. ovog članka smatraju se troškovi liječenja i drugi nužni troškovi učinjeni sukladno propisima o zdravstvenom osiguranju, kao i razmjerni iznosi mirovine oštećene osobe, odnosno članova njezine obitelji (stavak 2.). Razmjerni iznos mirovine određuje se prema propisima o mirovinskom osiguranju u visini razlike između invalidske mirovine utvrđene rješenjem Hrvatskog zavoda za mirovinsko osiguranje i invalidske mirovine koja bi bila utvrđena u slučaju povrede na radu (stavak 3.). Odredbe stavka 1., 2. i 3. ovog članka odgovarajuće se primjenjuju na subrogacijske zahtjeve društava za osiguranje za naknadu stvarne štete isplaćene na temelju dobrovoljnog zdravstvenog, mirovinskog, rentnog ili sličnog osiguranja (stavak4.).
+
+11. Pravnu dilemu temeljem kojeg propisa se ima presuditi obveza tuženika, kao osiguravatelja štetnika, za isplatu štete koju trpi mirovinsko osiguranje razriješio je Vrhovni sud Republike Hrvatske u brojnim odlukama (npr. Rev-1235/2021 od 22. veljače 2022., Rev-12/2022 od 12. siječnja 2022., Rev-264/2022 od 19. travnja 2022., Rev-122/2022 od 24. siječnja 2023., Rev 174/2022 od 6. srpnja 2022., Rev- 909/2021 od 8. srpnja 2021., Rev 2140/2018 od 13. srpnja 2022. Rev-5292/2019 od 16. lipnja 2020., Rev-388/2018 od 25. kolovoza 2020. i dr.) u kojima je izrazio shvaćanje: "…da se u opisanoj situaciji, kada se odgovornost osiguratelja temelji na odredbama Zakona obveznim osiguranjima u prometu, primjenjuje taj Zakon jer ZOOP uređuje užu problematiku (odgovornost za štetu nastalu u prometu) od one propisane Zakonom o mirovinskom osiguranju koji propisuje odgovornost štetnika, odnosno osoba koje odgovaraju za štetnika, općenito. Stoga, kao posebniji, valja primijeniti taj Zakon, pri čemu činjenica je da je ZMO (i njegove izmjene) kasniji zakon, ali kako je ZOOP posebniji zakon, koji uređuje užu problematiku, u konkretnoj situaciji ne može se primijeniti načelo lex posterior derogat legi priori. Da je bila intencija zakonodavca da donošenjem ZMO iz 2013. izmijeni odredbe ZOOP-a kojima je uređena odgovornost osiguratelja, nije bilo zapreke da se donošenjem tog Zakona stave izvan snage odredbe ZOOP-a koje nisu usklađene s odredbama ZMO u pogledu odgovornosti osiguratelja".
+
+12. Tuženik se kao osiguratelj motornog vozila štetnika ne nalazi u istom pravnom statusu kao i sam vozač - štetnik. Obveza tuženika proizlazi iz ugovora o obveznom osiguranju od automobilske odgovornosti i tuženik može odgovarati samo u okviru odredbi zakona koji regulira obveze iz ugovora o obveznom osiguranju od automobilske odgovornosti, a to su odredbe ZOOP-a. Osiguravajuća društva nisu štetnici već na temelju sklopljenog ugovora o osiguranju s vlasnikom opasne stvari (motornog vozila) imaju obvezu (kada su za to ispunjene propisane pretpostavke) naknaditi štetu umjesto odgovorne osobe (konkretnog vozača kao štetnika) i to u okviru obveza preuzetih ugovorom o osiguranju. Prema članku 8. stavak 1. ZOOP-a u pogledu učinka ugovora o obveznom osiguranju, društvo za osiguranje je dužno sklopiti ugovor o osiguranju sukladno odredbama ZOOP-a, kojim je uređen opseg osiguranog pokrića, odnosno rizici koje osiguratelj uzima u pokriće sklopljenim ugovorom, obim i opseg osiguranog pokrića temeljem čega se, sukladno načelu razmjernosti, obračunava i naplaćuje premija osiguranja. Dakle, u ovoj pravnoj stvari treba odlučiti primjenom odredbi ZOOP-a i to primjenom članka 27. ZOOP-a koji uređuje subrogacijske zahtjeve nositelja socijalnog osiguranja.
+
+13. Stoga nisu osnovani žalbeni navodi tužitelja da je prvostupanjski sud pogrešno postupio kada je primijenio odredbe Zakona o obveznom osiguranju u prometu, već da je valjalo primijeniti odredbe Zakona o mirovinskom osiguranju. Vezano uz ovakve žalbene navode tužitelja valja reći da isti predstavljaju njegovo viđenje materijalnog prava te njegovo tumačenje odredbi ZOOP-a i ZMO-a, ali da sud nije vezan uz pravnu osnovu tužbe već je vezan uz činjenična utvrđenja u svakom predmetu te samostalno odlučuje koje materijalno pravo će primijeniti.
+
+14. Prema tome, tužitelju ne pripada pravo na naknadu štete u visini cjelokupnog iznosa invalidske mirovine koju isplaćuje svojoj osiguranici, već štetu čini iznos eventualne razlike između isplaćene invalidske mirovine i pretpostavljene mirovine za slučaj ozljede na radu. U tom smislu na tužitelju je teret dokazivanja visine tužbenog zahtjeva, odnosno da postoji razlika između iznosa isplaćene invalidske mirovine i pretpostavljenog iznosa mirovine koja bi bila isplaćena kada bi razlog isplate bila ozljeda na radu. Tužitelj je dostavio obračun isplaćenih invalidskih mirovina, dakle, izvršenih svih isplata, a što ne dokazuje štetu koju je tuženik dužan nadoknaditi tužitelju u smislu članka 27. stavak 2. i 3. ZOOP-a. Budući je na tužitelju teret dokazivanja visine tužbenog zahtjeva u smislu iznosa određenog člankom 27. stavak 3. ZOOP-a, a taj iznos tužitelj nije dokazao te sam u žalbi navodi da te razlike nema, prvostupanjski sud je uz pravilnu primjenu članka 27. stavak 3. ZOOP-a zaključio da tužbeni zahtjev nije osnovan.
+
+15. Na zakonu je osnovana i odluka o troškovima postupka, pri čemu se ističe da drugostupanjski sud, u smislu članka 365. stavak 2. ZPP-a, po službenoj dužnosti ne pazi na pravilnu primjenu materijalnog prava u odluci o troškovima postupka, a kako tužitelj određeno ne pobija prvostupanjsku odluku o visini troškova postupka, to glede visine odluka o troškovima nije ispitivana.
+
+16. Slijedom navedenoga, na temelju članka 368. stavak 1. ZPP-a, u cijelosti je kao neosnovana odbijena žalba tužitelja i potvrđena prvostupanjska presuda.
+
+U Velikoj Gorici 15. srpnja 2026.
+
+Predsjednik vijeća
+
+Nikola Ramušćak
