@@ -1,0 +1,11 @@
+# Us I-2098/2025-9, Upravni sud u Splitu, 16.7.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=b27f8f97-0907-444f-b3b8-3820413ee48c
+- Court: Upravni sud u Splitu
+- Decision date: 2026-07-16
+- Publication date on source: 2026-08-02
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
