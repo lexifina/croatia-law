@@ -1,0 +1,11 @@
+# St-374/2026-5, Trgovački sud u Zagrebu, 22.7.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9ae5cfa2-d884-410d-b3be-dfc9aa6f405f
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2026-07-22
+- Publication date on source: 2026-08-08
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
