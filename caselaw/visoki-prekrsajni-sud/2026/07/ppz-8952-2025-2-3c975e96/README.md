@@ -1,0 +1,12 @@
+# Ppž-8952/2025-2, Visoki prekršajni sud Republike Hrvatske, 23.7.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=3c975e96-fc90-4337-986a-c77b2d22e0b5
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2026-07-23
+- Publication date on source: 2026-08-19
+- ECLI: ECLI:HR:VPS:2026:5940
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
