@@ -1,0 +1,95 @@
+Republika Hrvatska
+
+Trgovački sud u Osijeku
+
+Osijek, Zagrebačka 2
+
+Poslovni broj: St-211/2026-16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Osijeku, po stečajnom sucu mr. sc. Borisu Vukoviću, povodom prijedloga predlagatelja FINANCIJSKA AGENCIJA OIB: 85821130368, Regionalni centar Osijek, L. Jagera 3, Osijek, za otvaranje stečajnog postupka nad dužnikom DIAMOND SHINE j.d.o.o., Našice, Trg dr. Franje Tuđmana 3, MBS: 030272806, OIB: 53436009707, dana 28. srpnja 2026. godine
+
+r i j e š i o j e
+
+I OTVARA se stečajni postupak nad dužnikom DIAMOND SHINE j.d.o.o., Našice, Trg dr. Franje Tuđmana 3, MBS: 030272806, OIB: 53436009707.
+
+II Za stečajnog upravitelja imenuje se Martin Lukin, OIB: [osobni identifikacijski broj], Gračanska cesta 145F, Zagreb, promjenom uloge.
+
+III ZAKLJUČUJE se stečajni postupak nad dužnikom DIAMOND SHINE j.d.o.o., Našice, Trg dr. Franje Tuđmana 3, MBS: 030272806, OIB: 53436009707.
+
+IV Ovo rješenje objaviti će se na mrežnoj stranici e-Oglasna ploča sudova, a nakon pravomoćnosti dostaviti sudskom registru radi brisanja dužnika iz sudskog registra.
+
+Obrazloženje
+
+1. Dana 26. ožujka 2026. godine zaprimljen je na ovome sudu prijedlog FINANCIJSKE AGENCIJE OIB: 85821130368 Regionalni centar Osijek, L. Jagera 3, Osijek, Klasa: 110-07/26-01/04, Ur.broj: 04-06-26-1421 od 26. ožujka 2026. godine, za otvaranje stečajnog postupka nad dužnikom DIAMOND SHINE j.d.o.o., Našice, Trg dr. Franje Tuđmana 3, MBS: 030272806, OIB: 53436009707, temeljem čl. 110. st. 1. Stečajnog zakona (Narodne novine broj 71/15; 104/17, 36/22 i 27/24 u daljnjem tekstu SZ).
+
+2. FINA u svom prijedlogu navodi da na dan 25. ožujka 2026. godine dužnik u Očevidniku redoslijeda osnova za plaćanje ima evidentirane neizvršene osnove za plaćanje u neprekinutom razdoblju od 120 dana, u ukupnom iznosu od 3.731,37 EUR, u koji iznos je uračunata kamata i naknada FINE za provedbu ovrhe na novčanim sredstvima dužnika. Navodi da dužnik ima 1 zaposlenog radnika.
+
+3. FINA je dostavila popis računa i oročenih novčanih sredstava dužnika na dan 26. ožujka 2026. te u svom podnesku od 26. ožujka 2026. navodi da dužnik na dan 26. ožujka 2026. godine u Jedinstvenom registru računa ima otvorene sljedeće račune i oročena novčana sredstva [broj bankovnog računa] Erste & Steiermarkische bank d.d., te da na temelju čl. 112. st. 5. Stečajnog zakona dužnik na dan 26. ožujka 2026. godine na ime predujma za namirenje troškova stečajnog postupka nema zaplijenjena novčana sredstva.
+
+4. Sud je utvrdio da je predlagatelj ovlašten za podnošenje predmetnoga prijedloga u skladu s čl. 110. st. 1. SZ-a, te je donio rješenje o pokretanju prethodnog postupka i imenovao privremenog stečajnog upravitelja (čl. 115. st. 1. i 2. SZ-a), odredio mu dužnosti (čl. 119. st. 2., 3. i 6. SZ-a), zakazao ročište (čl. 123. i čl. 128. st. 1. SZ-a) i odredio saslušanje zakonskog zastupnika dužnika (čl. 117., čl. 177., čl. 178. i čl. 180. SZ-a).
+
+5. U smislu članka 5. SZ-a stečajni postupak se može otvoriti ako sud utvrdi postojanje stečajnog razloga.
+
+6. Nad dužnikom je pokrenut prethodni postupak radi utvrđivanja uvjeta za otvaranje stečajnog postupka, tijekom kojeg je za privremenog stečajnog upravitelja imenovan Martin Lukin, OIB: [osobni identifikacijski broj], Gračanska cesta 145F, Zagreb sa zadatkom da ispita postojanje stečajnih razloga, mogu li se imovinom dužnika pokriti troškovi stečajnog postupka, te kakvi su izgledi za nastavak poslovanja dužnika.
+
+7. Ročište radi očitovanja o prijedlogu za otvaranje stečajnog postupka i rasprave o pretpostavkama za ispitivanje uvjeta za otvaranje stečajnog postupka nad dužnikom održano je 20. svibnja 2026. godine.
+
+8. Iz izvještaja privremenog stečajnog upravitelja i Očevidnika FINA-e o neizvršenim osnovama za plaćanje od 19. svibnja 2026. računi i novčana sredstva dužnika u neprekidnoj su blokadi duže od 120 dana, a nepodmirene obveze na dan izdavanja potvrde iznose 3.755,23 EUR.
+
+9. Sud je također izvršio i na dan 28. srpnja 2026. uvid u Očevidnik neizvršenih osnova za plaćanje iz elektroničkog sustava eBlokade i utvrdio da je dužnik i nadalje blokiran za ukupan iznos od 3.786,15 EUR.
+
+10. Prema Uvjerenju Stanice za tehnički pregled vozila dužnik nije evidentiran kao vlasnik vozila.
+
+11. Prema uvjerenju Državne geodetske uprave dužnik nije upisan u katastarski operat.
+
+12. Privremeni stečajni upravitelj u izvješću navodi da je direktor dužnika ĐT dostavila stečajnom upravitelju Prokazni popis imovine od 04. svibnja 2026. sa ovjerom potpisa kod javnog bilježnika Ov-1598/2026 iz kojeg proizlazi da dužnik DIAMOND SHINE j.d.o.o., nema nikakve imovine.
+
+13. Nadalje, stečajni upravitelj je svojim e-mail dopisom od 13. travnja 2026. od Porezne uprave zatražio podatak koji knjigovodstveni servis vodi poslovne knjige dužnik DIAMOND SHINE j.d.o.o., te je Porezna uprava svojim e-mail dopisom od 15. travnja 2026. izvijestila stečajnog upravitelja da knjigovodstvo vodi društvo KREATIVA 19 j.d.o.o.
+
+14. Svojim dopisom e-mail od 17. travnja 2026. tvrtka KREATIVA 19 j.d.o.o. izvijestila je stečajnog upravitelja da od 30. studenog 2023. nije više knjigovodstveni servis dužniku DIAMOND SHINE j.d.o.o., jer im je otkazano zbog neredovitog plaćanja i neažurnosti i predana im je do tada sva dokumentacija.
+
+15. Također, stečajni upravitelj je od Porezne uprave zatražio podatak da li je društvo DIAMOND SHINE j.d.o.o. imalo promet nekretnina u razdoblju od 4 godine prije 26. ožujka 2026., te je Porezna uprava RH svojim dopisom „Pregled podataka iz ISPU, Promet nekretnina“ od 17. travnja 2026. i svojim Dopisom od 15. travnja 2026. izvijestila stečajnog upravitelja da dužnik DIAMOND SHINE j.d.o.o. nije imao promet nekretnina prije 26. ožujka 2026.
+
+16. Iako uredno pozvan, zakonski zastupnik dužnika nije pristupio na ročište radi saslušanja u vezi davanja obavijesti o imovini dužnika, niti je po pozivu suda dostavio prokazni popis imovine i izvješće o financijsko gospodarskom stanju dužnika.
+
+17. Na temelju podataka navedenih u izvješću privremeni stečajni upravitelj je mišljenja da je stečajni dužnik nesposoban za plaćanje, te budući da je kod dužnika ispunjen stečajni razlog iz članka 6. SZ-a, a dužnik nema imovine dovoljne ni za namirenje troškova stečajnog postupka, predložio je stečajnom sucu, sukladno članku 132. Stečajnog zakona donošenje rješenja o otvaranju i zaključenju stečajnog postupka nad dužnikom.
+
+18. Uvidom u navedene pribavljene isprave u spisu sud je utvrdio da dužnik nema imovine dovoljne ni za namirenje troškova stečajnog postupka i da je dužnik nesposoban za plaćanje te da su kod dužnika ispunjeni stečajni razlozi iz članka 6. SZ-a.
+
+19. Budući da je tijekom postupka na osnovi izvedenih dokaza utvrđeno da imovina koja bi ušla u stečajnu masu nije dovoljna ni za namirenje troškova stečajnog postupka, sukladno članku 132. stav 1. Stečajnog zakona, stečajni sudac je rješenjem poslovni broj: St-211/2026-13 od 10. lipnja 2026. godine, koje rješenje je objavljeno na e-oglasnoj ploči suda 11. lipnja 2026. pozvao osobe koje imaju pravni interes da se provede stečajni postupak nad dužnikom da u roku od 15 dana uplate na sudski depozit kod ovoga suda ukupan iznos od 3.756,04 EUR predujma za namirenje troškova prethodnoga i otvorenoga stečajnog postupka, a koje troškove čini:
+
+- trošak izrade pečata u iznosu od 25,00 EUR u skladu s prosječnom važećom cijenom takvih usluga na tržištu
+
+- troškovi bankovnih usluga (otvaranje, vođenje i zatvaranje računa 20 x 12 mjeseci) u iznosu od 240,00 EUR u skladu s prosječnom naknadom prema Cjeniku financijskih institucija za usluge platnog prometa na tržištu
+
+- trošak vođenja knjigovodstva (12 mj. x 80,00 EUR + PDV) u iznosu od 1.200,00 EUR u skladu s prosječnom cijenom takvih usluga na tržištu
+
+- arhiviranje dokumentacije – (pohrana dokumentacije u skladu sa Zakonom o arhivskom gradivu i arhivima prema Cjeniku u iznosu od 500,00 EUR
+
+- jednokratna nagrada privremenom stečajnom upravitelju za obavljene poslove u prethodnom stečajnom postupku, čl. 4. Uredba o kriterijima i načinu obračuna i plaćanja nagrade stečajnim upraviteljima (Narodne novine 105/15) u iznosu od 464,53 EUR
+
+- nagrada stečajnom upravitelju – prema čl. 7. Uredbe o kriterijima i načinu obračuna i plaćanja nagrade stečajnim upraviteljima) u iznosu od 1.000,00 EUR
+
+- naknada FINA-i za 2 objave GFI – POD (1 objava 30,53 EUR) ukupno u iznosu od 61,06 EUR u skladu s Cjenikom FINE propisanim Pravilnikom o vrstama i visini naknada za uslugu javne objave dokumentacije iz Registra godišnjih financijskih izvještaja (Narodne novine br. 1/16)
+
+- paušalna sudska pristojba u stečajnom postupku, Tbr. 24. Zakona o sudskim pristojbama u iznosu od 265,45 EUR.
+
+20. Sud je utvrdio da upravo navedeni troškovi i u navedenim iznosima čine iznos predujma potrebnog za namirenje osnovnih troškova prethodnog i otvorenoga stečajnog postupka. Sud je mišljenja da u svakoj odluci o troškovima sud treba na transparentan način omogućiti vjerovnicima provjeru opravdanosti visine određenih troškova predujma, pri čemu se iako u tome neki put nije moguće biti potpuno precizan, troškovi ne bi smjeli određivati paušalno. Istim rješenjem pozvane osobe upozorene su da će sud, ukoliko ne uplate predujam, donijeti odluku o otvaranju i zaključenju stečajnog postupka. U tom slučaju stečajni postupak neće se provesti i na odgovarajući će se način primijeniti odredbe članka 286. do 292. Stečajnog zakona. Na gore navedeni upućeni poziv na uplatu predujma u navedenom roku nije se odazvao nitko iz kruga osoba zainteresiranih za vođenje stečajnog postupka nad dužnikom.
+
+21. Budući da je prije otvaranja stečajnog postupka sud utvrdio da imovina stečajnog dužnika koja bi ušla u stečajnu masu nije dovoljna ni za namirenje troškova stečajnog postupka, temeljem članka 132. stav 2. Stečajnog zakona odlučeno je kao u izreci.
+
+22. Za stečajnog upravitelja, automatskim odabirom promjenom uloge, imenovan je Martin Lukin, OIB: [osobni identifikacijski broj], Gračanska cesta 145F, Zagreb s liste stečajnih upravitelja za područje nadležnosti ovoga suda a sukladno čl. 84. st. 1. u vezi s čl. 85. st. 2. SZ-a te je odlučeno kao u toč. II izreke.
+
+U Osijeku 28. srpnja 2026.
+
+STEČAJNI SUDAC
+
+mr. sc. Boris Vuković
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja može nezadovoljna stranka uložiti žalbu Visokom trgovačkom sudu Republike Hrvatske u Zagrebu u roku od 8 dana pismeno u 3 primjerka putem ovoga suda.
