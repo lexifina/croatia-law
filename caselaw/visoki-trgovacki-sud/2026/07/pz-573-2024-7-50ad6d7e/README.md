@@ -1,0 +1,12 @@
+# Pž-573/2024-7, Visoki trgovački sud Republike Hrvatske, 30.7.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=50ad6d7e-57e7-482d-98e9-961bed47b03b
+- Court: Visoki trgovački sud Republike Hrvatske
+- Decision date: 2026-07-30
+- Publication date on source: 2026-09-14
+- ECLI: ECLI:HR:VTS:2026:2239
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Pž upisnik
+
+Text is the anonymised text as published by the official court-practice portal.
