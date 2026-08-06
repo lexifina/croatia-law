@@ -1,0 +1,11 @@
+# St-126/2026-8, Trgovački sud u Bjelovaru, 6.8.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=70c9d0b9-5ca6-4218-a96d-f0a093115197
+- Court: Trgovački sud u Bjelovaru
+- Decision date: 2026-08-06
+- Publication date on source: 2026-09-04
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
