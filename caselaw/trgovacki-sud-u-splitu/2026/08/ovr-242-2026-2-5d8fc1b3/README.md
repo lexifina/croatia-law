@@ -1,0 +1,11 @@
+# Ovr-242/2026-2, Trgovački sud u Splitu, 20.8.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=5d8fc1b3-cd7b-48ec-9ec5-0465911007be
+- Court: Trgovački sud u Splitu
+- Decision date: 2026-08-20
+- Publication date on source: 2026-09-05
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ovr - Upisnik za ovrhu
+
+Text is the anonymised text as published by the official court-practice portal.
