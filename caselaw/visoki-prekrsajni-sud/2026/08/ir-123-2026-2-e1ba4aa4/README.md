@@ -1,0 +1,12 @@
+# IR-123/2026-2, Visoki prekršajni sud Republike Hrvatske, 28.8.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e1ba4aa4-964c-4505-b1a1-ec17648f6610
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2026-08-28
+- Publication date on source: 2026-09-24
+- ECLI: ECLI:HR:VPS:2026:6595
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: IR - Upisnik za žalbe na rješenja o oduzimanju predmeta, na nalog za zadržavanje i dr
+
+Text is the anonymised text as published by the official court-practice portal.
