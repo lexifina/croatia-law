@@ -1,0 +1,11 @@
+# Gž-2216/2026-2, Županijski sud u Splitu, 31.8.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=d67fb9fc-f9a7-439c-be3d-b5b64b2138d0
+- Court: Županijski sud u Splitu
+- Decision date: 2026-08-31
+- Publication date on source: 2026-11-24
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
