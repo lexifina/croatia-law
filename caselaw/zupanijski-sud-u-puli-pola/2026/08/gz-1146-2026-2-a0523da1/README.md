@@ -1,0 +1,11 @@
+# Gž-1146/2026-2, Županijski sud u Puli - Pola, 31.8.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=a0523da1-9a12-478a-9373-cc105fe4d1eb
+- Court: Županijski sud u Puli - Pola
+- Decision date: 2026-08-31
+- Publication date on source: 2026-09-22
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
