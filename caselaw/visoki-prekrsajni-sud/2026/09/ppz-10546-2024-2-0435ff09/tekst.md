@@ -1,0 +1,57 @@
+Republika Hrvatska
+
+Visoki prekršajni sud Republike Hrvatske
+
+Zagreb
+
+Broj: Ppž-10546/202
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki prekršajni sud Republike Hrvatske u vijeću sastavljenom od sudaca: Sanja Gospočić, kao predsjednica vijeća, te Tomislava Tomašića i Marjane Rajić, kao članova vijeća, uz sudjelovanje višeg sudskog savjetnika-specijalista Željka Kudrića, kao zapisničara, u prekršajnom postupku protiv okrivljenice ŠT kao vlasnika obrta, zbog prekršaja iz čl. 296. st.1. t. 16. i st. 3. Zakona o autorskom pravu i srodnim pravima (NN 111/21) povodom žalbe okrivljenice ŠT protiv presude Općinskog prekršajnog suda u Zagrebu od 14. listopada 2024., broj: Pp-5636/2024, na sjednici vijeća održanoj dana 2. rujna 2026. godine,
+
+p r e s u d i o j e
+
+I. Odbija se žalba okrivljenice ŠT kao neosnovana i potvrđuje prvostupanjska presuda.
+
+II. Okrivljenice ŠT obvezuje se naknaditi troškove prekršajnog postupka Visokog prekršajnog suda Republike Hrvatske u paušalnom iznosu od 50 (pedeset)EUR , u roku od 30 (trideset) dana, po primitku ove presude.
+
+Obrazloženje
+
+1. Prvostupanjskom presudom okrivljenica ŠT je zbog prekršaja iz članka 296. stavak 1. točka 6. i stavak 3. Zakona o autorskom pravu i srodnim pravima, proglašena krivom i kažnjena novčanom kaznom u iznosu od 700,00 EUR.
+
+2. Istom presudom okrivljena je obvezana na plaćanje troškova prekršajnog postupka u iznosu od 70,00 EUR.
+
+3. Protiv prvostupanjske presude okrivljenica ŠT je pravodobno podnijela žalbu u kojoj u bitnome ističu da zbog financijskih prilika u kojima se nalazi nije u mogućnosti platiti izrečenu kaznu, platila je u dva navrata ovakve iznose pa moli da se to cijeni kao olakotna okolnost.
+
+4. Žaliteljica predlaže da se radi razloga navedenih u žalbi, žalba prihvati.
+
+5. Žalba nije osnovana.
+
+6. Visoki prekršajni sud Republike Hrvatske, kao drugostupanjski sud, na temelju članka 202. stavka 1. Prekršajnog zakona („Narodne novine“ broj: 107/07, 39/13, 157/13, 110/15, 70/17., 118/18 i 114/22), ispitivao je pobijanu presudu iz osnova i razloga iz kojih se pobija žalbom, a po službenoj dužnosti ispitao je jesu li na štetu okrivljenika povrijeđene odredbe prekršajnog materijalnog prava i je li u postupku nastupila zastara prekršajnog progona, te počinjene bitne povrede odredaba prekršajnog postupka iz članka 195. stavak 1. točka 6., 7., 9. i 10. Prekršajnog zakona, te je u konkretnom slučaju našao da nisu počinjene bitne povrede odredbi prekršajnog postupka niti povrijeđene odredbe materijalnog prava na štetu okrivljenika, na koje ovaj Sud pazi po službenoj dužnosti te da nije nastupila zastara prekršajnog progona koja nastupa u roku od četiri godine od počinjenja djela prekršaja.
+
+7. Prvostupanjski sud je na temelju rezultata provedenog dokaznog postupka u potpunosti i točno utvrdio odlučne činjenice na koje je valjano primijenio zakon te je odluku o krivnji i prekršajnoj odgovornosti valjano obrazložio.
+
+8. Za počinjeno djela prekršaja zakonom je propisana novčana kazna u iznosu od 5.000,00 do 50.000,00 kuna.
+
+9. Prvostupanjski sud je izrekao novčanu kaznu blizu donje granice zakonom propisane kazne, a ovaj Sud slijedom navoda iz žalbe ne nalazi osnova za ublažavanje izrečene novčane kazne ispod propisanog zakonskog minimuma.
+
+10. Odredbom članka 152. stavka 3. Prekršajnog zakona je propisano da će se novčana kazna smatrati u cijelosti plaćenom ukoliko osuđena osoba plati dvije trećine izrečene novčane kazne u danom roku.
+
+11. Odluka o troškovima postupka također je na zakonu utemeljena.
+
+15. Kako je ovaj Sud donio odluku kojom je pravomoćno utvrđena prekršajna odgovornost okrivljenika, to je na temelju odredbe članka 138. stavka 2. točke 3 c. Prekršajnog zakona, okrivljenica dužna naknaditi paušalni trošak prekršajnog postupka ovog suda u iznosu od 50,00 EUR, u roku od 30 dana po primitku ove presude. Visina troškova odmjerena je u skladu s odredbom članka 138. stavka 3. Prekršajnog zakona, s obzirom na trajanje i složenost prekršajnog postupka, te imovno stanje okrivljenika.
+
+U Zagrebu, 2. rujna 2026. godine
+
+Zapisničar:
+
+Predsjednik vijeća:
+
+Željko Kudrić , v.r.
+
+Sanja Gospočić, v.r.
+
+Presuda se dostavlja Općinskom prekršajnom sudu u Zagrebu u 5 otpravaka: za spis, okrivljenicu i tužitelja.
