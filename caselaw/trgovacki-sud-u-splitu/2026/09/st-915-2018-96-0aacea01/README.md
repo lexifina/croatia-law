@@ -1,0 +1,11 @@
+# St-915/2018-96, Trgovački sud u Splitu, 4.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=0aacea01-4426-4253-a083-fa30a31edd43
+- Court: Trgovački sud u Splitu
+- Decision date: 2026-09-04
+- Publication date on source: 2026-09-20
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
