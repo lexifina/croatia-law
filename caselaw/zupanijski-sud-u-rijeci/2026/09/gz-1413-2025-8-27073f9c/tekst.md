@@ -1,0 +1,101 @@
+Republika Hrvatska
+
+Županijski sud u Rijeci
+
+Poslovni broj Gž-1413/2025-8
+
+Žrtava fašizma 7
+
+51000 Rijeka
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Rijeci, u vijeću sastavljenom od sudaca Brankice Malnar, predsjednice vijeća, Alena Perhata člana vijeća i suca izvjestitelja i Tajane Polić, članice vijeća, u pravnoj stvari tužitelja UI iz [adresa], OIB: [osobni identifikacijski broj], zastupanog po punomoćniku Ivanu Opačku, odvjetniku iz Slavonskog Broda, protiv tuženika Hrvatskog ureda za osiguranje iz Zagreba, Martićeva 71, OIB: 38922958547, zastupanog po odvjetnicima iz Odvjetničkog društva Mađarić i Lui iz Zagreba, radi naknade štete, odlučujući o žalbi tuženika izjavljenoj protiv presude Općinskog suda u Slavonskom Brodu poslovni broj P-219/2023-32 od 17. srpnja 2025. godine, u sjednici vijeća održanoj dana 09. rujna 2026. godine,
+
+p r e s u d i o j e
+
+I Odbija se žalba tuženika kao neosnovana i potvrđuje presuda Općinskog suda u Slavonskom Brodu poslovni broj P-219/2023-32 od 17. srpnja 2025. godine u točki I. izreke, kao i u dijelu točke II. izreke u kojem je naloženo tuženiku da u roku od 15 dana i pod prijetnjom ovrhe naknadi tužitelju troškove parničnog postupka u iznosu od 18.399,09 eura, sa zakonskom zateznom kamatom tekućom na taj iznos od 17. srpnja 2025. godine kao dana presuđenja pa do isplate.
+
+II Djelomičnim uvaženjem žalbe tuženika preinačuje se presuda Općinskog suda u Slavonskom Brodu poslovni broj P-219/2023-32 od 17. srpnja 2025. godine u dijelu točke II. izreke u kojem je naloženo tuženiku da u roku od 15 dana i pod prijetnjom ovrhe naknadi tužitelju troškove parničnog postupka u iznosu od 16.664,00 eura (preko dosuđenog iznosa od 18.399,09 eura do dosuđenog iznosa od 35.063,09 eura), sa zakonskom zateznom kamatom tekućom na taj iznos od 17. srpnja 2025. godine kao dana presuđenja do isplate, te se u tom dijelu odbija zahtjev tužitelja za naknadu troškova parničnog postupka, kao i zahtjev za isplatu zateznih kamata.
+
+III Odbijaju se zahtjevi tužitelja i tuženika za naknadu troškova žalbenog postupka.
+
+Obrazloženje
+
+1. Presudom prvostupanjskog suda (točka I. izreke) naloženo je tuženiku da u roku od 15 dana isplati tužitelju na ime naknade štete zbog izgubljene zarade i buduće rente iznos od 291,99 eura mjesečno, i to od 01. rujna 2010. godine do 16. studenoga 2017. godine, zatim od 17. studenoga 2017. godine do 10. prosinca 2019. godine iznos od 284,36 eura mjesečno, a od 11. prosinca 2019. godine pa nadalje dok za to budu postojali zakonski uvjeti iznos od 257,94 eura mjesečno, na način da dospjele iznose, a koji su dospjeli do petnaestog u mjesecu za odnosni mjesec, isplati odjednom zajedno sa zakonskim zateznim kamatama , sve pobliže naznačeno u izreci.
+
+2. U točki II. izreke naloženo je tuženiku da u roku od 15 dana i pod prijetnjom ovrhe naknadi tužitelju troškove parničnog postupka u iznosu od 35.063,09 eura, sa zakonskim zateznim kamatama tekućima od presuđenja do isplate, na način pobliže naveden u izreci, s time da iz cjeline obrazloženja proizlazi da je u istoj točki izreke odbijen zahtjev tuženika za naknadu troškova parničnog postupka.
+
+3. U točki III. izreke odbijen je tužitelj s viškom tužbenog zahtjeva.
+
+4. Protiv te presude, u dijelu koji se odnosi na točke I. i II. izreke, pravovremenu žalbu podnosi tuženik, iz svih žalbenih razloga propisanih odredbom članka 353. stavak 1. Zakona o parničnom postupku («Narodne novine» br. 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 148/11-pročišćeni tekst, 25/13, 28/13, 89/14, 70/19, 80/22, 114/22, 155/23 i 146/25, u nastavku teksta: ZPP), te predlaže da se presuda u pobijanom dijelu preinači, ili da se taj dio navedene odluke ukine i predmet vrati sudu prvog stupnja na ponovno suđenje, a podnosi i zahtjev za naknadu troškova postupka po žalbi.
+
+5. Tužitelj u odgovoru na žalbu osporava žalbene navode kao neosnovane, te također potražuje naknadu troškova žalbenog postupka.
+
+6. Žalba tuženika je djelomično osnovana.
+
+7. Sud prvog stupnja na temelju sadržaja priložene dokumentacije, nalaza i mišljenja vještaka dr. Marcela Marcikića i njegovog iskaza, zatim nalaza i mišljenja vještaka dr. Hrvoja Palenkića, potom nalaza i mišljenja vještaka dr. Dijane Poplašen, dopune njezinog nalaza i mišljenja, te iskaza ove vještakinje, kao i iskaza tužitelja, u bitnome utvrđuje da je predmet ovog postupka, a nakon što je rješenjem ovog drugostupanjskog suda poslovni broj Gž-2322/2020-9 od 08. ožujka 2023. godine ukinuta presuda suda prvog stupnja poslovni broj P-957/13-197 od 09. travnja 2020. godine u točkama II., III. i IV. izreke, te je u tom dijelu predmet vraćen tom sudu u fazu glavne rasprave, zahtjev tužitelja s naslova imovinske štete u vidu izgubljene zarade i rente.
+
+8. U vezi toga utvrđuje da je tužitelj ozlijeđen kao vozač motocikla u prometnoj nesreći od 18. kolovoza 2010. godine koja se dogodila u Zagrebu , a koju je prouzročio nepoznati vozač osobnog automobila, kojom prilikom je tužitelj zadobio teške tjelesne ozljede u vidu kompliciranog prijeloma lijeve potkoljenice sa zgnječenjem mekih tkiva, te s kasnijom amputacijom potkoljenice ispod koljena.
+
+9. Nadalje utvrđuje da je tužitelju rješenjem Hrvatskog zavoda za mirovinsko osiguranje, Područni ured Slavonski Brod od 01. listopada 2020. godine, a kod kojeg je zbog ozljede izvan rada 100% nastao potpuni gubitak radne sposobnosti, priznata počev od 11. prosinca 2019. godine invalidska mirovina zbog potpunog gubitka radne sposobnosti u iznosu od 633,02 kuna mjesečno u koju je uračunat i dodatak na mirovinu, a da je umjesto ove mirovine tužitelju određena najniža mirovina u iznosu od 1.019,55 kuna mjesečno.
+
+10. Osim toga, utvrđuje da na postojanje potpune radne nesposobnosti tužitelja, odnosno nepostojanje preostale radne sposobnosti istoga ukazuje i dopunski nalaz i mišljenje vještaka medicinske struke-specijaliste medicine rada dr. Dijane Poplašen, za koje utvrđuje da su objektivni i sačinjeni u skladu s pravilima znatosti i vještine, pa ih kao takve i prihvaća.
+
+11. Stoga utvrđuje da tužitelju u skladu s odredbom članka 1095. stavak 1. i 2. Zakona o obveznim odnosima («Narodne novine» br. 35/05, 41/08, 125/11, 78/15, 29/18, 126/21, 114/22, 156/22 i 155/23, u nastavku teksta: ZOO), te odredbom članka 6. Zakona o minimalnoj plaći („Narodne novine“ br. 39/13) pripada pravo na naknadu izgubljene zarade i na rentu.
+
+11.1. U vezi toga utvrđuje da tužitelju u razdoblju od 01. rujna 2010. godine do 16. studenoga 2017. godine pripada pravo na naknadu izgubljene zarade u visini prosječne minimalne plaće, tj u iznosu od 291,99 eura, a da mu u razdoblju od 17. studenoga 2017. godine do 10. prosinca 2019. godine pripada pravo na naknadu izgubljene zarade u iznosu od 284,36 eura, kao razlike između minimalne plaće u iznosu od 2.984,78 kuna i mirovine u iznosu od 842,88 kuna. Osim toga, utvrđuje da je tuženik dužan tužitelju počev od 11. prosinca 2019. godine pa nadalje dok za to budu postojali zakonski uvjeti plaćati rentu u iznosu od 257,94 eura (razlika između plaće u iznosu od 2.984,778 eura i mirovine u iznosu od 1.041,30 eura). Pri tome utvrđuje kako tužitelju na naznačene novčane iznose pripadaju i zakonske zatezne kamate, u skladu s odredbom članka 29. ZOO-a.
+
+12. Iz navedenih razloga usvaja tužbeni zahtjev u dijelu naznačenom u točki I. izreke pobijane presude, a u preostalom dijelu odbija isti (točka III. izreke pobijane presude).
+
+13. Prvostupanjski sud utvrđuje da tužitelj u ovom postupku nije uspio s neznatnim dijelom tužbenog zahtjeva, pa pozivom na odredbu članka 154. stavak 5. ZPP-a dosuđuje istome na teret tuženika troškove parničnog postupka u iznosu od 35.063,09 eura, sa zakonskim zateznim kamatama tekućima od presuđenja do isplate.
+
+14. Prilikom donošenja pobijane prvostupanjske presude nije počinjena neka od bitnih povreda odredaba parničnog postupka na koje ovaj sud u skladu s odredbom članka 365. stavak 2. ZPP-a pazi po službenoj dužnosti.
+
+15. Isto tako, nije ostvarena niti bitna postupovna povreda iz članka 354. stavak 2. točka 11. ZPP-a, jer navedena odluka nema postupovnih nedostataka na koje ukazuje tuženik, te se u svemu može valjano ispitati, pri čemu bi prigovor da je sud prvog stupnja propustio navesti razloge zbog kojih nije proveo dokaz saslušanjem svjedoka predloženih po tužitelju eventualno mogla isticati samo ta stranka, a ne i tuženik, koji s obzirom na navedeno nema za to pravni interes.
+
+16. Neosnovano tuženik sadržajem žalbe ukazuje i na bitnu povredu odredaba parničnog postupka iz članka 354. stavak 2. točka 12. ZPP -a, a to stoga jer sud prvog stupnja nije prekoračio granice raspravljanja.
+
+17. Donošenjem pobijane presude prvostupanjski sud nije počinio bitnu postupovnu povredu iz članka 354. stavak 2. točka 6. ZPP-a, na koju sadržajem žalbe ukazuje tuženik, jer je taj sud osnovano odbio njegov prijedlog sa ročišta od 28. travnja 2025. godine (list 495 i 496 spisa) za provođenje dokaza novim medicinskim vještačenjem, a to stoga jer nalazi i mišljenja vještakinje dr. Dijane Poplašen nisu imali nedostataka koji bi u smislu odredbe članka 261. stavak 2. i 3. ZPP -a utjecali na njihovu valjanost, a ista je u svojem iskazu jasno i argumentirano odgovorila na sve primjedbe koje je tuženik imao na njezin nalaz i mišljenje, pa odbijanjem provođenja navedenog dokaza tuženiku nije na nezakoniti način onemogućeno raspravljanje pred sudom.
+
+18. Nadalje, prvostupanjski sud nije počinio niti bitnu postupovnu povredu iz članka 354. stavak 1. ZPP-a, u vezi s odredbama članaka 8. i 223. tog Zakona, na koju dijelom eksplicitno, a dijelom indirektno ukazuje tuženik, jer pobijana presuda nije donesena protivno potonjim odredbama ZPP-a.
+
+19. Nisu osnovane niti tvrdnje tuženika o povredi prava na pošteno suđenje, u smislu odredbe članka 29. stavak 1. Ustava Republike Hrvatske („Narodne novine“ br. 56/90, 135/97, 8/98-pročišćeni tekst, 113/00, 124/00-pročišćeni tekst, 28/01, 41/01-pročišćeni tekst, 55/01, 76/10, 85/10-pročišćeni tekst i 5/14, u nastavku teksta: Ustav), kao niti navodi o povredi prava na pristup sudu u vezi prava na obrazloženu sudsku odluku, te povredi prava na djelotvorno pravno sredstvo (članak 18. Ustava i članak 6. stavak 1. i 13. Konvencije za zaštitu ljudskih prava i temeljnih sloboda).
+
+20. Protivno žalbenim navodima tuženika, pravilno je sud prvog stupnja pobijanu presudu između ostalog donio i na temelju dopunskog nalaza i mišljenja vještaka medicinske struke dr. Dijane Poplašen-specijaliste medicine rada od 16. srpnja 2024. godine, rješenja Hrvatskog zavoda za mirovinsko osiguranje, Područnog ureda u [adresa] od 01. listopada 2020. godine, kao i medicinske dokumentacije koja je sačinjena nakon što je u ovom predmetu sud prvog stupnja zaključio prethodni postupak na ročištu održanom dana 13. lipnja 2014. godine, a to stoga jer se radi o ispravama koje tužitelj s obzirom na vrijeme njihovog donošenja bez svoje krivnje nije mogao predlagati prije zaključenja prethodnog postupka (članak 299. stavak 2. ZPP-a), pri čemu potonji dopunski nalaz i mišljenje vještaka dr. Poplašen od 16. srpnja 2024. godine, kao i ponovni iskaz tužitelja sa ročišta od 03. lipnja 2025. godine nemaju značaj provođenja novog dokaza koji bi u smislu odredbe članka 299. stavak 1. ZPP-a bio nedopušten, već se radi o dopuni već izvedenih dokaza.
+
+21. Pravilno je sud prvog stupnja utvrdio da je tužitelj uslijed nastanka predmetnog štetnog događaja za kojeg je nesporno odgovoran tuženik postao radno nesposoban, odnosno da nema preostale radne sposobnosti, jer to nedvojbeno proizlazi iz spomenutog dopunskog nalaza i mišljenja vještaka dr. Poplašen, kao i iz sadržaja rješenja Hrvatskog zavoda za mirovinsko osiguranje, Područnog ureda u [adresa] od 01. listopada 2020. godine (u nastavku teksta: Rješenje), pri čemu okolnost da je tužitelj nakon ozljeđivanja obavljao poslove skladištara, kako proizlazi iz njegovog iskaza, ne znači da bi navedeno ukazivalo na njegovu makar djelomičnu sposobnost za rad, jer iz jasnog i neproturječnog iskaza tužitelja, koji je potkrijepljen i spomenutim dopunskim nalazom i mišljenjem vještaka dr. Poplašen, kao i Rješenjem, proizlazi da isti nije mogao raditi niti te poslove, jer se radilo o fizičkim poslovima, te je tužitelj svaki mjesec dana bio na bolovanju.
+
+22. Stoga je sud prvog stupnja pravilnom primjenom odredbe članka 1095. stavak 1. i 2. ZOO-a dosudio tužitelju naknadu imovinske štete u vidu izgubljene zarade i rente, u iznosima naznačenima u točki I. izreke pobijane presude, za što je protivno žalbenim navodima naveo jasne i određene razloge, koje kao takve prihvaća i ovaj sud i na koje se radi izbjegavanja nepotrebnog ponavljanja upućuje žalitelja , u vezi čega neosnovano tuženik ističe da je visina tako dosuđene naknade imovinske štete utvrđena primjenom odredbe članka 223. ZPP-a.
+
+22.1. Točno je da je sud prvog stupnja u obrazloženju svoje odluke utvrdio visinu rente u iznosu od 257,94 eura kao razliku između plaće u iznosu od 2.984,778 eura i mirovine u iznosu od 1.041,30 eura, ali se radi o očiglednoj pogrešci u pisanju, tako što su potonji novčani iznosi umjesto u kunama omaškom naznačeni u eurima, pa kada se od iznosa od 2.984,77 kuna odbije iznos od 1.041,30 kuna dobije se iznos od 1.943,47 kuna, što predstavlja upravo dosuđeni iznos rente od 257,94 eura (po tečaju 1 euro = 7,53450 kuna).
+
+23. Međutim, u pravu je tuženik kada ukazuje na žalbeni razlog pogrešne primjene materijalnog prava u dijelu odluke o troškovima parničnog postupka sadržane u točki II. izreke pobijane presude.
+
+24. Naime, tužitelju koji prema pravilnom utvrđenju prvostupanjskog suda nije u ovom postupku uspio s neznatnim dijelom tužbenog zahtjeva, zbog čega nisu nastali posebni troškovi, trebalo je u skladu s odredbom članka 154. stavak 5. ZPP -a i odgovarajućim odredbama Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ br. 138/23, u nastavku teksta: Tarifa) dosuditi trošak parničnog postupka u skladu s vrijednosti predmeta spora u visini od 415.017,60 kuna (sada iznos od 55.082,30 eura), utvrđenoj rješenjem suda prvog stupnja na ročištu od 02. ožujka 2020. godine (list 332 spisa).
+
+24.1. Stoga je tužitelju za radnje njegovog punomoćnika-odvjetnika trebalo dosuditi slijedeći trošak: iznos od 1.000,00 eura za sastav tužbe (Tbr. 7. toč. 1. Tarife), zatim iznos od ukupno 11.000,00 eura za zastupanje na ročištima od 13. lipnja 2014. godine, 03. ožujka 2015. godine, 09. lipnja 2015. godine, 06. lipnja 2016. godine, 10. veljače 2017. godine, 23. studenoga 2017. godine, 10. listopada 2018. godine, 02. ožujka 2020. godine, 16. travnja 2024. godine, 28. travnja 2025. godine i 03. lipnja 2025. godine (iznos od 1.000,00 eura po ročištu-Tbr. 9. toč. 1. Tarife), potom iznos od 100,00 eura za zastupanje na ročištu radi objave presude od 09. travnja 2020. godine (Tbr. 9. toč. 3. Tarife) i iznos od 100,00 eura za zastupanje na ročištu za objavu presude od 17. srpnja 2025. godine (Tbr. 9. toč. 3. Tarife), u vezi čega su neosnovane tvrdnje tuženika da tužitelju ne pripada pravo na naknadu troškova zastupanja na potonja dva ročišta, a to stoga jer objava presude na internetskim stranicama e-oglasne ploče ne odriče pravo tužitelju i/ili njegovom punomoćniku- odvjetniku na pristup ročištu za objavu presude i s tim u vezi pravo tužitelja na naknadu troška koji se odnosi na nagradu odvjetnika koji je bio nazočan na tom ročištu, pri čemu se radi o troškovima koje je tužitelj zatražio u pravovremeno priloženom troškovniku, dakle u skladu s odredbom članka 164. stavak 3. ZPP -a.
+
+24.2. Nadalje, tužitelju pripada i trošak sastava podnesaka od 11. listopada 2017. godine, 29. siječnja 2019. godine i 15. ožujka 2019. godine u ukupnom iznosu od 3.000,00 eura (iznos od 1.000,00 eura po podnesku-Tbr. 8. toč. 1. Tarife), kao i trošak u sveukupnom iznosu od 3.000,00 eura za sastav podnesaka od 06. ožujka 2015. godine, 13. ožujka 2015. godine, 05. lipnja 2015. godine, 21. rujna 2015. godine, 27. studenoga 2015. godine, 02. ožujka 2016. godine, 06. travnja 2016. godine, 17. lipnja 2016. godine, 08. rujna 2016. godine, 06. travnja 2018. godine, 28. listopada 2019. godine, 21. ožujka 2024. godine, 22. kolovoza 2024. godine, 03. siječnja 2025. godine i 14. siječnja 2025. godine (iznos od 200,00 eura po podnesku - Tbr. 8. toč. 3. Tarife), što zajedno sa troškom na ime predujma za vještačenje u iznosu od 199,09 eura daje iznos od 18.399,09 eura.
+
+24.3. Tužitelju ne pripada zatraženi trošak za zastupanje na ročištu od 05. svibnja 2014. godine, jer to ročište nije održano, zatim pravo na trošak za sastav podneska od 25. siječnja 2014. godine (taj podnesak ne prileži spis), a niti pravo na naknadu troška sastava podneska od 11. listopada 2018. godine (list 297 spisa), jer se ne radi o podnesku kojeg je sastavio punomoćnik tužitelja, već o podnesku kojeg je sačinio osobno tužitelj. Nadalje, tužitelj nema pravo niti na trošak sastava podnesaka od 22. ožujka 2016. godine i 08. svibnja 2017. godine, jer se oni odnose na nedopuštenu preinaku tužbe, pa ti podnesci nisu u smislu odredbe članka 155. stavak 1. ZPP -a bili potrebni za vođenje postupka, a istome također ne pripada pravo na trošak zastupanja na ročištima od 05. veljače 2019. godine i 27. svibnja 2019. godine, budući su ista odgođena krivnjom tužitelja (članak 156. stavak 1. ZPP-a).
+
+24.4. Na navode tuženika da sud prvog stupnja nije ocijenio njegov prigovor i prijedlog da tužitelj snosi troškove žalitelja koji su nastali od 15. veljače 2016. godine, valja odgovoriti da je prvostupanjski sud činjenicom da je tužitelju dosudio i te troškove pravilno utvrdio navedeni prijedlog neosnovanim. Nisu osnovane niti tvrdnje tuženika o potrebi da se istome dosudi naknada u ukupnom iznosu od 829,52 eura na ime plaćenog predujma za provedena vještačenja, a to stoga jer isti nije uspio u ovoj parnici (osim u neznatnom dijelu tužbenog zahtjeva, zbog čega tuženiku nisu nastali posebni troškovi), što znači da žalitelj nema pravo na naknadu parničnih troškova, pa tako niti na naknadu potonje navedenog troška.
+
+24.5. Stoga je tužitelju pravilnom primjenom materijalnog prava trebalo dosuditi parnični trošak u iznosu od 18.399,09 eura, zajedno sa zateznom kamatom tekućom na taj iznos od 17. srpnja 2025. godine kao dana presuđenja pa do isplate (članak 151. stavak 3. ZPP-a), a u preostalom dijelu odbiti njegov zahtjev za naknadu parničnih troškova, te u cijelosti zahtjev tuženika koji se odnosi na troškove predmetne parnice.
+
+25. Što se tiče žalbenih navoda tuženika kojima osporava rješenje prvostupanjskog suda poslovni broj 11 P-957/13-78 od 21. srpnja 2017. godine (list 251 i 252 spisa), za odgovoriti je da je isti to rješenje pobijao još u prethodnoj žalbi koju je izjavio protiv presude prvostupanjskog suda poslovni broj 11 P-957/13-197 od 09. travnja 2020. godine, o kojoj žalbi protiv naznačenog rješenja ovaj drugostupanjski sud nije odlučio rješenjem poslovni broj Gž-2322/2020-9 od 08. ožujka 2023. godine, a budući da tuženik nije u roku od petnaest dana od primitka tog rješenja podnio prijedlog da se potonje drugostupanjsko rješenje dopuni, to se u skladu s odredbom članka 377.a stavak 5. ZPP-a, u vezi s odredbom članka 339. stavak 2. tog Zakona, smatra da je žalba u tom dijelu povučena.
+
+26. Iz navedenih razloga valjalo je žalbu tuženika odbiti kao neosnovanu i potvrditi pobijanu odluku u dijelu naznačenom u točki I izreke ove presude, u skladu s odredbom članka 368. stavak 1. ZPP-a, a djelomičnim uvaženjem njegove žalbe i primjenom odredbe članka 373. točka 3. ZPP-a odlučiti kao u točki II izreke presude.
+
+27. Budući je tuženik u žalbenom postupku uspio samo u odnosu na dio ožalbene presude koji se odnosi na dio odluke o parničnim troškovima kao sporednog zahtjeva, zbog čega istome nije nastao poseban trošak, to je primjenom odredbe članka 154. stavak 5. ZPP-a odbijen njegov zahtjev za naknadu troškova postupka po žalbi, a na jednaki način odlučeno je i o zahtjevu tužitelja za naknadu troškova u vezi odgovora na žalbu, budući da taj trošak nije bio potreban za vođenje parnice (članak 155. stavak 1. ZPP-a).
+
+28. Presuda prvostupanjskog suda u točki III. izreke kao nepobijana ostaje neizmijenjena.
+
+U Rijeci, 09. rujna 2026. godine.
+
+PREDSJEDNICA VIJEĆA:
+
+Brankica Malnar
