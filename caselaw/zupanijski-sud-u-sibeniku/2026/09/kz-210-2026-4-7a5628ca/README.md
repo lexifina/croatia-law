@@ -1,0 +1,11 @@
+# Kž-210/2026-4, Županijski sud u Šibeniku, 10.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7a5628ca-7021-48c0-b3a5-bdd97bb7cfc5
+- Court: Županijski sud u Šibeniku
+- Decision date: 2026-09-10
+- Publication date on source: 2026-11-26
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Kž - Upisnik za drugostupanjske kaznene predmete
+
+Text is the anonymised text as published by the official court-practice portal.
