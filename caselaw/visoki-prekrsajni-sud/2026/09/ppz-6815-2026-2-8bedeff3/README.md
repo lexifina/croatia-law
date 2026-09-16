@@ -1,0 +1,12 @@
+# Ppž-6815/2026-2, Visoki prekršajni sud Republike Hrvatske, 16.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8bedeff3-94ee-4e70-85a1-3882dbf1aa32
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2026-09-16
+- Publication date on source: 2026-11-10
+- ECLI: ECLI:HR:VPS:2026:7913
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
