@@ -1,0 +1,11 @@
+# Sp-108/2026-4, Trgovački sud u Bjelovaru, 17.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=69fae95d-744b-4f1b-8df2-64d2f0822c92
+- Court: Trgovački sud u Bjelovaru
+- Decision date: 2026-09-17
+- Publication date on source: 2026-10-03
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Sp - Upisnik za stečajeve potrošača
+
+Text is the anonymised text as published by the official court-practice portal.
