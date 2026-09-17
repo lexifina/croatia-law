@@ -1,0 +1,11 @@
+# Gž-473/2026-3, Županijski sud u Vukovaru, 17.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=473af38d-1248-4bd3-b66a-67846637ec16
+- Court: Županijski sud u Vukovaru
+- Decision date: 2026-09-17
+- Publication date on source: 2026-11-23
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
