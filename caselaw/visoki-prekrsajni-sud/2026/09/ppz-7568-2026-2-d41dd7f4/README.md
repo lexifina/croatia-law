@@ -1,0 +1,12 @@
+# Ppž-7568/2026-2, Visoki prekršajni sud Republike Hrvatske, 21.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=d41dd7f4-1b07-44ab-a2c1-f7a075c56602
+- Court: Visoki prekršajni sud Republike Hrvatske
+- Decision date: 2026-09-21
+- Publication date on source: 2026-11-09
+- ECLI: ECLI:HR:VPS:2026:7748
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Ppž - Upisnik za drugostupanjske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
