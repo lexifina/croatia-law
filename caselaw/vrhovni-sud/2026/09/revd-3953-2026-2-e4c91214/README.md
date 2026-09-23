@@ -1,0 +1,12 @@
+# Revd-3953/2026-2, Vrhovni sud Republike Hrvatske, 23.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e4c91214-1bf4-45a4-a3ba-324c405a2b02
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2026-09-23
+- Publication date on source: 2026-10-22
+- ECLI: ECLI:HR:VSRH:2026:4683
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
