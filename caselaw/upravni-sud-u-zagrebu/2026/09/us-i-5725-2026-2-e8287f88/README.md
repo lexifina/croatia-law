@@ -1,0 +1,11 @@
+# Us I-5725/2026-2, Upravni sud u Zagrebu, 25.9.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e8287f88-7c25-4cc6-ac1a-0df508ad5403
+- Court: Upravni sud u Zagrebu
+- Decision date: 2026-09-25
+- Publication date on source: 2026-10-11
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
