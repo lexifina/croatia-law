@@ -1,0 +1,123 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj: Gž-1555/2026-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, u vijeću sastavljenom od sudaca toga suda Sanje Joka Umićević kao predsjednice vijeća, Ines Kovačević kao sutkinje izvjestiteljice i članice vijeća i mr.sc. Iris Gović Penić kao članice vijeća u pravnoj stvari tužitelja ZE iz [adresa], OIB: [osobni identifikacijski broj], zastupanog po punomoćniku Alanu Pozdercu, odvjetniku u Zagrebu, protiv tužene ČE iz [adresa]., OIB: [osobni identifikacijski broj], zastupane po punomoćnici Ani Gruber, odvjetnici u Zagrebu, radi isplate, odlučujući o žalbi tužene protiv presude Općinskog građanskog suda u Zagrebu, poslovni broj P-6221/2024-52 od 3. listopada 2025., u sjednici vijeća održanoj dana 29. rujna 2026.
+
+p r e s u d i o j e
+
+I Odbija se žalba tužene kao neosnovana i potvrđuje presuda Općinskog građanskog suda u Zagrebu, poslovni broj P-6221/2024-52 od 3. listopada 2025. u dijelu pod točkom I i III izreke.
+
+II Odbija se zahtjev tužene za naknadom troška žalbenog postupka.
+
+III Odbija se zahtjev tužitelja za naknadom troška odgovora na žalbu.
+
+Obrazloženje
+
+1. Prvostupanjski sud je donio sljedeću presudu:
+
+I Nalaže se tuženoj ČE iz [adresa], da isplati tužitelju ZE iz [adresa], iznos od 22.905,57 eura (dvadesetdvijetisućedevetsopeteuraipedesetsedamcenti) zajedno sa zakonskim zateznim kamatama tekućim od dana podnošenja tužbe 24. srpnja 2013. do 31. srpnja 2015. po stopi određenoj uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu uvećanoj za pet postotnih poena, od 1. kolovoza 2015. do 31. prosinca 2017. po stopi određenoj prema prosječnoj kamatnoj stopi na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu uvećanoj za tri postotna poena, koju kamatnu stopu utvrđuje Hrvatska narodna banka, od 1. siječnja 2018. do 31. prosinca 2022. prema Odluci o diskontnoj (eskontnoj) stopi Hrvatske narodne banke ("Narodne novine" br. 132/07. i 66/11.) u svezi sa prosječnom kamatnom stopom na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima za referentno razdoblje koje utvrđuje Hrvatska narodna banka za 3 postotna poena, od 1. siječnja 2023. do 29. prosinca 2023. po stopi koja se određuje, za svako polugodište, uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotna poena, a od 30. prosinca 2023. do isplate po stopi koja se određuje, za svako polugodište, uvećanjem referentne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granične kamatne stope proizašle iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije refinanciranja Europske središnje banke za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, u roku od 15 dana.
+
+II U preostalom dijelu u iznosu od 8.363,93 eura tužbeni zahtjev tužitelja ZE iz [adresa] odbija se kao neosnovan.
+
+III Nalaže se tuženoj ČE iz [adresa] da nadoknadi da isplati tužitelju ZE iz [adresa] troškove parničnog postupka u iznosu od 6.959,88 eura sa zakonskim zateznim kamatama od 3. listopada 2025. do isplate po stopi koja se određuje, za svako polugodište, uvećanjem referentne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granične kamatne stope proizašle iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije financiranja Europske središnje banke za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, u roku od 15 dana.
+
+IV U preostalom dijelu u iznosu od 10.602,62 eura, zahtjev tužitelja za naknadom parničnog troška odbija se kao neosnovan.
+
+2. Protiv navedene presude žalbu ulaže tužena u dijelu pod točkom I i III izreke zbog bitne povrede odredaba parničnog postupka, pogrešne primjene materijalnog prava i pogrešno i nepotpuno utvrđenog činjeničnog stanja predlažući da drugostupanjski sud preinači pobijanu presudu u skladu sa žalbenim navodima tužene podredno istu ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+3. Žalba tužene je neosnovana.
+
+4. Tužitelj je podnio odgovor na žalbu tužene.
+
+5. Ispitujući prvostupanjsku presudu i postupak koji joj je prethodio ovaj sud smatra da nisu počinjene bitne povrede odredaba parničnog postupka iz čl. 354. st. 2. Zakona o parničnom postupku ("Narodne novine", broj: 53/91, 91/92, 58/93, 112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 123/08, 57/11, 148/11, 25/13, 28/13, 89/14, 70/19, 80/22, 114/22, 155/23 - dalje: ZPP) a na koje ovaj sud drugog stupnja pazi po službenoj dužnosti temeljem odredbe čl. 365. st. 2. ZPP-a pa tako niti bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. t. 11. ZPP-a na koju se sadržajno poziva tužena jer presuda nema nedostataka zbog kojih se ne bi mogla ispitati jer ista sadrži jasne razloge o odlučnim činjenicama i ne postoji proturječnost između onoga što se u razlozima presude navodi o sadržaju isprava ili zapisnika o iskazima danim u samom postupku i samih tih isprava ili zapisnika.
+
+6. Predmet spora jest zahtjev tužitelja za isplatom naknade s osnova izvršenih ulaganja za vrijeme trajanja bračne zajednice stranaka u nekretninu i to kuću sagrađenu na kč. br. [katastarska čestica] upisanu u zk. ul. [broj ZK uloška] k. o. [katastarska općina], koja je bila u vlasništvu roditelja tužene a koju je tužena stekla nasljeđivanjem iza smrti roditelja.
+
+7. Među strankama nije sporno da su iste za vrijeme trajanja bračne zajednice vršili ulaganja u predmetnu nekretninu.
+
+8. Tužena u žalbenim navodima u bitnome ističe da je ovdje sud primijenio pogrešan pravni institut kod pravne kvalifikacije predmeta spora temeljeći pobijanu odluku na pogrešnom zaključku da se ovdje radi o poslovodstvu bez naloga u smislu odredbe čl. 1124 st. 1. Zakona o obveznim odnosima ("Narodne novine" br. 35/05., 41/08., 78/15, 29/18., 126/21., 114/22, 156/22,155/23 - dalje: ZOO).
+
+9. Nadalje tužena u žalbenim navodima ističe da su ovdje stranke kao bračni drugovi vršili ulaganja u nekretninu koja je bila u vlasništvu njenih roditelja za vrijeme trajanja bračne zajednice a u cilju zajedničkog života a što je ovdje tužitelj vršio dobrovo ljno pa da stoga ne postoji pravna osnova vraćanja predmetnih ulaganja jer se radilo o dobrovoljnom i besplatnom ulaganju ovdje tužitelja i stoga nisu ispunjene pretpostavke koje zakon predviđa kod pravnog instituta sjecanja bez osnove.
+
+10. Također tužena ističe da ovdje nije jasno zbog čega se sud nije rukovodio procjenom povećane tržišne vrijednosti nekretnine nakon izvršenih ulaganja već se rukovodio bez valjanog obrazloženja troškovnikom građevinsko-obrtničkih radova u iznosu od 45.811,14 EUR kao jedinom relevantnom osnovom za donošenje odluke.
+
+11. Prvostupanjski sud je utvrdio sljedeće činjenice:
+
+- da su ovdje stranke prije zaključenja braka, a koji je zaključen 25.srpnja 1998. ,živjele u izvanbračnoj zajednicu u kući roditelja tužene koja je u to vrijeme bila prizemnica, da su izgradnju I kata i potkrovlja uz suglasnost roditelja tužene kao suvlasnika te nekretnine započeli 1998. ili početkom 1999., koja je izgradnja i unutrašnje uređenje je trajalo do 2008. kada su prestali sa većim ulaganjima, da I etaža nije u potpunosti završena u smislu unutarnjeg uređenja, dok je u potpunosti završen i za potrebe stanovanja osposobljen stan u potkrovlju,
+
+- da su stranke 1995. stradale u prometnoj nezgodi te je tužitelju prije 1998. s osnova naknade štete isplaćen iznos od oko 150.000,00 kuna, a tuženoj iznos od oko 189.000,00 kuna u siječnju 2007. i oko 30.000,00 kuna par godina prije rastave braka,
+
+- da je tužitelj bio zaposlen te je ostvarivao plaću u iznosu od oko 1.500,00 eura mjesečno do kraja 2008. kada je ostao bez posla nakon čega je oko godinu i pol dana bio nezaposlen da bi se nakon toga ponovno zaposlio, ali uz manju plaću, da je tužena bila zaposlena prije prometne nezgode a zbog posljedica nezgode određena joj je invalidska mirovina koju je primala u visini najniže mirovine koja je od 1. siječnja 1999. do prosinca 2002. iznosila 589,90 kuna mjesečno, od prosinca 2002. iznosila 819,52 kune, a najviše u iznosu do oko 1.100,00 kuna mjesečno,
+
+- da su svjedoci koji su saslušani u ovom postupku i to svjedoci koji su bili susjedi stranaka kao što su ĆE, IE, te članovi obitelji koji su saslušani u ovom postupku ŠE i SE, zatim vjenčani kum stranaka CE, poslodavac tužitelja PE i koji imaju neposrednih saznanja o važnim činjenicama u ovom postupku u bitnome naveli da su obje stranke zajednički ulagale u nadogradnju i uređenje I kata i potkrovlja predmetne nekretnine koja je bila u vlasništvu roditelja tužene, te da je nadogradnja financirana sredstvima koja su stranke stekle isplatom odštete zbog posljedica prometne nezgode te iz sredstava njihovog rada odnosno primanja ostvarenih iz mirovine, da su obje stranke primile pomoć od svojih roditelja, a što potvrđuju stranke u svom iskazu kao i majka tužitelja saslušana u ovom postupku, koja je izjavila da je novčanu pomoć dala objema strankama i nije tražila povrat tog novca, dok je otac ovdje tužene pomagao radom na izgradnji nekretnine jer je po zanimanju bio soboslikar, a majka tužene kuhala majstorima, dok svjedoci kao što su NE, građevinski djelatnik koji je bio angažiran prilikom dogradnje predmetne nekretnine, JE koji je radio poslove na izradi metalne ograde za kuću, EE susjeda stranaka, TE koja je radila sa tužiteljem u trgovačkom društvu Štrobi od 2005. do 2007., ME koji je radio s tužiteljem u trgovačkom društvu koje se bavio prodajom teretnih vozila nemaju saznanja o tome tko je i iz kojih sredstava financirao izgradnju, ali su svjedočili o određenim fazama izgradnje odnosno zidovima koji su vršeni na izgradnji,
+
+- da u svom iskazu tužitelj u bitnome navodi da je sredstva dobivena od osiguranja s osnova naknade štete uložio u radove na predmetnoj nekretnini, i to nadogradnji prvog kata i uređenja potkrovlja kuće, te su predmetni radovi trajali od 1998.do 2008. te je u tom vremenskom razdoblju ostvarivao primanja od oko 1.500,00 EUR mjesečno, a krajem 2008. ili početkom 2009. je ostao bez posla ali se nakon godinu i pol ponovno zaposlio, dok njegova supruga nije radila već je bila u mirovini koja je u to vrijeme 1998. iznosila 1.150,00 kn, dok tužena u svom iskazu također navodi da su radovi u ulaganje predmetne nekretnine vršeni od početka 1999. pa do zaključno do početka 2009. kada više nisu vršena ulaganja, da im je majka tužitelja financijski pomagala u predmetnim radovima, te za vrijeme braka nisu podizali kredite već su sredstva od odštete koji su oboje dobili zbog prometne nesreće uložili u radove dogradnje I kata i potkrovlja.
+
+12. Prvostupanjski sud je na temelju naprijed navedenih utvrđenja ocjenjujući rezultate dokaznog postupka i to svakog dokaza posebno te svih dokaza zajedno dovodeći ih u smislenu i logičnu cjelinu, pravilno zaključio da su stranke za vrijeme trajanja bračne zajednice vršile ulaganja u nekretninu roditelja tužene, sada u vlasništvu ovdje tužene, i to zajedničkim radom za vrijeme trajanja bračne zajednice odnosno da su započeli dogradnju i ulaganja u predmetnu nekretninu 1998. ili početkom 1999. dakle za vri jeme njihove izvanbračne zajednice koja se nastavila u bračnu zajednicu a da su radovi vršeni sve do početka 2009. time da su troškovi ulaganja u nekretninu tužene financirani i novčanim sredstvima koje su dobili na ime naknade štete, a s obzirom da su obje stranke zajedno stradale u prometnoj nezgodi 1995.g., koja im je isplaćena za vrijeme trajanja njihove bračne odnosno izvanbračne zajednice a što među strankama i nije sporno te da su im u tome podjednako pomagali roditelji i to majka tužitelja podizanjem kredita te otac tužene koji je bio soboslikar a koji je pomagao u izvođenja građevinskih radova na predmetnoj nekretnini.
+
+13. Točno je da u ovom konkretnom slučaju se ne bi radilo o pravnom institutu poslovodstvu bez naloga a na koje se poziva prvostupanjski sud u pobijanoj presudi a na što osnovano ukazuje tužena u žalbenim navodima.
+
+14. Naime u ovom konkretnom slučaju se radi o obvezno pravnom institutu stjecanja bez osnove u smislu odredbe čl. 1111. Zakona o obveznim odnosima ("Narodne novine" br. 35/05., 41/08., 78/15, 29/18., 126/21., 114/22, 156/22 i 155/23 - dalje: ZOO) prema kojoj odredbi st. 1. je propisano da kada dio imovine neke osobe na bilo koji način prijeđe u imovinu druge osobe, a taj prijelaz nema osnove u nekom pravnom poslu, odluci suda, odnosno druge nadležne vlasti ili zakonu, stjecatelj je dužan vratiti ga, odnosno ako to nije moguće, naknaditi vrijednost postignute koristi.
+
+15. Međutim iako se prvostupanjski sud pozvao na pogrešan pravni institut prvostupanjski sud je pravilno zaključio da se radi o ulaganjima u nadogradnju i uređenje I kata i potkrovlja obiteljske kuće u vlasništvu tužene i to za vrijeme trajanja bračne zajednice stranaka (od 1998. do 2008.) sredstvima koji potječu od njihovog zajedničkog rada za vrijeme trajanja bračne zajednice kao i s osnova novčanih sredstava dobivenih od naknade štete jer su stranke zajedno stradale u prometnoj nezgodi te su ostvarile novčana sredstava koja su također uložila u troškove nadogradnje predmetne nekretnine a koja sredstva predstavljaju njihovu posebnu imovinu s kojom su stranke podjednako participirale u predmetnim radovima a što ovdje tužena niti ne spori u ovom postupku.
+
+16. Također pravilno je sud cijenio da su u tim radovima podjednako sudjelovali roditelji stranaka majka tužitelja davanjem novčanih sredstava zajedno objema strankama kao dar jer nije očekivala povrat tih sredstava kao i otac tužene koji je kao soboslikar sudjelovao u izvođenju radova na predmetnoj nekretnini.
+
+17. Prema Obiteljskom zakonu od 1. srpnja 1999. (Narodne novine broj 162/98) te prema kasnijem Obiteljskom zakonu (Narodne novine broj 116/03,17/04,136/04 i 107/07 – dalje: OBZ/03) zatim Obiteljskom zakonu (Narodne novine broj 75/14, 5/15) i nadalje Obiteljskom zakonu (Narodne novine broj 103/15, 98/19, 47/20, 49/23 i 156/23 – dalje: OBZ/15) je identično definirano da je bračna imovina ona imovina koju su bračni drugovi stekli radom za vrijeme trajanja bračne zajednice i koja potječe iz te imovine stoga ako bračni drugovi zajedničkim radom ulažu u nekre tninu koja je u vlasništvu ili suvlasništvu samo jednog bračnog druga tada govorimo o zajedničkim ulaganjima a vrijednost tih ulaganja predstavljaju bračnu stečevinu stranaka na jednake dijelove jer vrijedi zakonska presumpcija da su bračni drugovi u jednakim dijelovima suvlasnici u bračnoj stečevini (čl. 249. st. 1. OBZ/03).
+
+18. Kako su u ovom konkretnom slučaju stranke za vrijeme trajanja braka zajedničkim sredstvima ulagale u nekretninu ovdje tužene onda vrijednosti tih ulaganja predstavlja njihovu bračnu stečevinu.
+
+19. Međutim u ovom konkretnom slučaju iz provedenih dokaza jasno proizlazi da su stranke ulagale u nekretninu ovdje tužene i svojom posebnom imovinom jer su u tim ulaganjima sudjelovale i novčanim sredstvima dobivenih od naknade štete iz prometne nezgode a u kojoj su stranke zajedno stradale a što je sud cijenio da je njihov doprinos u tom dijelu podjednak jer je ovdje tužitelj iznos naknade štete u cijelosti dobio ranije za vrijeme braka a koji iznos je uložio u predmetne radove dok je tužena dio naknade štete također uložila u radove koje su zajedno izvodili a dio naknade je dobila kasnije i tim kasnijim iznosom je nakon rastave braka financirala ugradnju parketa u sobi i hodniku na prvom katu kuće.
+
+20. Prema tome pravilan je pravni zaključak prvostupanjskog suda da ovdje tužitelju pripada 1/2 vrijednosti ulaganja u nekretninu ovdje tužene stoga su žalbeni navodi tužene u cijelosti neosnovani.
+
+21. Naime tužena u žalbenim navodima ističe da ovdje tužitelj ne bi imao pravo na isplatu vrijednosti ulaganja u njenu nekretninu jer je iste vršio dobrovoljno i dugotrajno te je korištenjem predmetne nekretnine konzumirao predmetna ulaganja a nije postojao nikakav dogovor o vraćanju predmetnih ulaganja.
+
+22. Međutim ovakav pravni zaključak tužiteljice je u cijelosti neosnovan jer je ovdje tužitelj vršio ulaganja u nekretninu tužene za vrijeme trajanja njihove bračne zajednice te mu pripada vrijednost ulaganja u tuđu nekretninu stoga ima pravo na naknadu predmetnih ulaganja a kako je to pravilno utvrdio prvostupanjski sud.
+
+23. Nadalje ovdje valja navesti da prema odredbi čl. 156. st. 1. Zakona o vlasništvu i drugim stvarnim pravima („Narodne novine“, broj 91/96., 68/98., 137/99., 22/00., 73/00., 114/01., 79/06., 141/06., 146/08., 38/09., 153/09., 143/12. i 152/14. – dalje: ZV) propisano je da se dogradnjom, nadogradnjom ili preuređenjem (adaptacijom) zgrada, odnosno prostorija u suvlasničkim zajedničkim ili tuđim zgradama kao i njihovom prigradnjom, ugradnjom, ili ulaganjem u njih, ne može steći vlasništvo, ako nije što drugo odredio vlasnik dograđene, nadograđene, odnosno prigrađene nekretnine. Pripada li pravo na naknadu onomu tko je dogradio, nadogradio ili preuredio zgradu, odnosno prostoriju iz st. 1. istog članka ili je ulagao u takvu zgradu ili prostoriju, određuju pravila obveznog prava (čl. 156. st. 2. ZV-a).
+
+24. Prvostupanjski sudu radi utvrđivanja koji su radovi vršeni i koja je vrijednost ulaganja u nekretninu ovdje tužene utvrdio sljedeće činjenice:
+
+-da je očevidom 30. svibnja 2018. na nekretnini u [adresa] utvrđeno da se radi o obiteljskoj kući koja se sastoji od prizemlja, 1. kata i potkrovlja, s time da je prizemni dio kuće ožbukan sa vanjske strane, dok kat i potkrovni dio nisu ožbukani te je vidljivo da se radi o nadogradnji šupljom ciglom, dok se u dvorišnom dijelu kuće nalazi garaža da se do 1. kata kuće dolazi se stepeništem izvedenim iz unutrašnjosti prizemnog dijela kuće te se dolazi u manji hodnik iz kojeg stepenice vode u potkrovni dio, u kupaonicu koja je u cijelosti uređena, jednu sobu koja je kao i hodnik obložena parketom, ožbukana i okrečena te drugu sobu u kojoj nema podnih obloga, koja je ožbukana, ali je okrečen samo plafon, na cijelom prvom katu provedene su instalacije struje i vode, centralnog grijanja i plina te je postavljena kompletna plastična stolarija,
+
+-da među strankama nije sporno da su podne obloge (parket) u hodniku i jednoj sobi postavljeni nakon prestanka bračne zajednice, s tim da tužitelj tvrdi da su iste postavljene o njegovom trošku dok je tužena iskazala da je novac za te radnje podigla sa svoga računa, ali da se radi o zajedničkim sredstvima da su stranke suglasno izjavile da su svi radovi izvedeni na izgradnji i unutrašnjem uređenju 1. kata za vrijeme trajanja bračne zajednice, osim bojanja zidova i bojanja unutrašnje stolarije, što je izvršio otac tužene nakon prestanka bračne zajednice, da je unutarnje žbukanje vršeno za vrijeme trajanja bračne zajednice, a gletanje i bojanje zidova i stropova nakon prestanka bračne zajednice da se u sklopu 1. kata nalazi i zatvorena loggia koja je dijelom zatvorena betonskim parapetom, a dijelom aluminijskom stolarijom te je kompletna loggia u postojećem stanju izvedena za vrijeme trajanja bračne zajednice da se iz loggie izlazi na vanjsku terasu ispod koje se nalazi garaža, da je terasa presvučena glazurom i hidroizolacijom koja je oštećena uslijed vremenskih uvjeta i terasa je ograđena željeznom ogradom a cijela terasa, uključujući ogradu, izvedena je za vrijeme trajanja bračne zajednice kao i metalna ograda na balkonu koji se nalazi na 1. katu sa zapadne strane kuće da se sa terase na istočnoj strani kuće na koju se izlazi iz opisane loggie nalaze izvedene stepenice koje vode u dvorište nekretnine, koje su po kazivanju stranaka također sazidane za vrijeme trajanja bračne zajednice da je stubište kojim se dolazi iz prizemlja na kat, a izvedeno je u unutrašnjosti kuće, postojalo prije početka bračne zajednice stranaka, dok je stubište koje do prvog kata vodi prema potkrovlju sagrađeno za vrijeme trajanja bračne zajednice, da u potkrovnom dijelu kuće se radi u potpunosti o uređenom stambenom prostoru koji se sastoji od predsoblja, tri sobe, kupaonice da su u kupaonici u potpunosti izvedeni svi sanitarni uređaji sa keramičkim pločicama, a stubište i podovi ostalih prostorija presvučeni su drvenim podnim oblogama vanjska stolarija je je drvena (krovni prozori), da je cijelo potkrovlje sagrađeno i u potpunosti uređeno za vrijeme trajanja bračne zajednice kao i betonska ploča između prizemlja i 1. kata te daljnja nadogradnja kako je rađeno,
+
+-da je vještak građevinske struke dipl. ing. građ. ZEĆ nakon provedenog očevida i na temelju pregleda cjelokupne dokumentacije sačinio nalaz i mišljenje na okolnost visine troškova izvršenih ulaganja na izgradnji i uređenju I kata i potkrovlja nekretnine, u naravi kuće sagrađene na kčbr. [katastarska čestica], upisane u zk. ul. [broj ZK uloška] k. o. [katastarska općina] na adresi u [adresa] kao i na okolnost povećanja tržišne vrijednosti predmetne nekretnine nakon izvršenih ulaganja i izgradnje I kata i potkrovlja na dan podnošenja tužbe definirao stavke izvedenih radova u količinama izmjerenima pri očevidu te prosječnim jediničnim tržišnim cijenama prema kojem troškovi izvedenih ulaganja iznose 333.664,00 kune/ 44.284,82 eura,
+
+-da je vještak za potrebe izračuna povećanja tržišne vrijednosti predmetne nekretnine nakon izvršenih ulaganja na izgradnji i uređenju I kata i potkrovlja utvrdio iznos od iznosi 308.561,15 kuna / 40.953,10 eura,
+
+-da je vještak na prigovore tužitelja se pismeno i usmeno očitovao te sačinio dopunu nalaz i mišljenja 9. prosinca 2020. konačno utvrdivši vrijednost ulaganja u iznosu od 45.811,14 EUR.
+
+25. Prvostupanjski sud je prihvatio nalaz i mišljenje vještaka od 11. rujna 2018. kao i njegove dopune od 9. prosinca 2020. jer je izrađen stručno i obrazloženo te je iz svih naprijed navedenih utvrđenja pravilno zaključio da ovdje tužitelju pripada 1/ 2 d ijela utvrđenih ulaganja u iznosu od 22.905,57 EUR a s obzirom da je vrijednost ulaganja u visini od 45.811,14 EUR a kako je to utvrdio vještak građevinske struke.
+
+26. Žalbeni navodi tužene da sud nije jasno obrazložio zbog čega nije uzeo u obzir izračun povećanja tržišne vrijednosti predmetne nekretnine nisu osnovani, jer je u ovom konkretnom slučaju odlučno za pravilno rješenje ovog spora koja je vrijednost ulaganja odnosno izvedenih radova u nekretninu ovdje tužene pa je stoga sud pravilno zaključio da tužitelju pripada vrijednost tih ulaganja u 1/2 dijela a s obzirom da je sud jasno utvrdio da je ovdje tužitelj uložio podjednak iznos i to s osnova bračne stečevine kao i novčanih sredstava koje je uložio u predmetne radove s osnova posebne imovine (novčana sredstva dobivena od naknade štete).
+
+27. Tužena u žalbenim navodima ističe da je ovdje bilo odlučno utvrditi da je tuženik za vrijeme trajanja bračne zajednice koristio rezultat vlastitog ulaganja jer je koristio predmetnu nekretninu pa tako i radove koji su izvršeni za vrijeme trajanja bračne zajednice a što sud nije uzeo u obzir.
+
+28. Dakle tužena ovim žalbenim navodima ukazuje da sud nije uzeo u obzir amortizaciju uloženog u razdoblju dok su stranke zajednički koristile zajednička ulaganja.
+
+29. Prema odredi čl.219. st.1.ZPP-a svaka stranka je dužna iznijeti činjenice i predložiti dokaze na kojima temelji svoj zahtjev ili kojim pobija navode i dokaze protivnika.
+
+30. Međutim tužena na ove okolnosti nije predlagala dokaze u fazi prethodnog postupka niti je u tom pravcu tražila dopunu građevinskog vještačenja koje je provedeno u ovom postupku a u žalbenoj fazi postupka nije dopušteno predlagati nove dokaze (čl.352.st.1.ZPP-a).
+
+31. Slijedom navedenog a na temelju odredbe čl.373. t.3.ZPP -a odlučeno je kao u izreci ove drugostupanjske presude.
+
+32. S obzirom da tužena nije uspjela u ovom žalbenom postupku ista je odbijena s potraživanjem troška ovog žalbenog postupka (čl. 154. st. 1. ZPP-a).
+
+33. Tuženik je odbijen s potraživanjem troška odgovora na žalbu jer isti nije bio potreban za vođenje ovog postupka (čl. 155. st. 1. ZPP-a).
+
+U Zagrebu 29. rujna 2026.
+
+Predsjednica vijeća:
+
+Sanja Joka Umićević
