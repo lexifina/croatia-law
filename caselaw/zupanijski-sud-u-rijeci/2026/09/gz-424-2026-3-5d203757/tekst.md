@@ -1,0 +1,69 @@
+Poslovni broj Gž-424/2026-3
+
+Republika Hrvatska
+
+Županijski sud u Rijeci
+
+Žrtava fašizma 7
+
+51000 Rijeka
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Rijeci, u vijeću sastavljenom od sutkinja Lidije Oštarić Pogarčić predsjednice vijeća, Martine Maršić Lukić članice vijeća i sutkinje izvjestiteljice, i Branke Ježek Mjedenjak članice vijeća, u pravnoj stvari tužitelja OE iz [adresa], OIB [osobni identifikacijski broj], zastupanog po punomoćniku Bruni Čeru, odvjetniku u Koprivnici, protiv tuženika Kliničkog bolničkog centra Zagreb iz Zagreba, Kišpatićeva 12, OIB 46377257342, radi naknade štete, odlučujući o žalbi tuženika izjavljenoj protiv presude i rješenja Općinskog građanskog suda u Zagrebu, poslovni broj Pn-1851/2021-44 od 17. prosinca 2025., u sjednici vijeća održanoj 29. rujna 2026.,
+
+p r e s u d i o j e
+
+Odbija se žalba tuženika kao neosnovana te se potvrđuje presuda Općinskog građanskog suda u Zagrebu, poslovni broj Pn-1851/2021-44 od 17. prosinca 2025. u pobijanim točkama I., II., III. i V. izreke presude.
+
+Obrazloženje
+
+1. Presudom suda prvog stupnja u točki I. izreke naloženo je tuženiku isplatiti tužitelju 10.230,00 eur na ime naknade neimovinske štete sa zateznim kamatama od 16. srpnja 2020. do isplate, dok je točkom II. izreke tuženiku naloženo isplatiti tužitelju 1.332,00 eur imovinske štete za tuđu pomoć i njegu sa zateznom kamatom od dana presuđenja do isplate. Tuženiku je točkom III. izreke pobijane presude naloženo isplatiti tužitelju 1.237,56 eura na ime parničnog troška sa zateznom kamatom od dana presuđenja, dok je preostalim dijelom presude zahtjev tužitelja za naknadu neimovinske štete od 30,94 eur odbijen kao neosnovan (točka IV. izreke), kao i zahtjev tuženika za naknadu parničnih troškova (točka V. izreke). Rješenjem sadržanim u istoj odluci utvrđeno je da je tužitelj povukao tužbu za iznos od 2.226,18 eur s naslova imovinske štete zbog izgubljene zarade.
+
+2. Pravovremenu žalbu protiv u naravi usvajajućeg dijela presude i odluke o parničnim troškovima izjavio je tuženik, zbog svih žalbenih razloga iz članka 353. stavka 1. Zakona o parničnom postupku ("Narodne novine" broj 53/91, 91/92, 112/99, 129/00, 88/01, 117/03, 88/05, 2/07, 96/08, 84/08, 123/08, 57/11, 148/11, 25/13, 89/14, 70/19, 80/22, 114/22, 155/23 i 146/25, dalje: ZPP). Žalbom predlaže preinačiti pobijanu presudu tako da se tužbeni zahtjev odbije kao neosnovan, a tužitelja obveže na plaćanje parničnog troška, dok podredno drži da je presudu potrebno ukinuti i predmet vratiti sudu prvog stupnja na ponovno suđenje.
+
+3. Odgovor na žalbu nije podnesen.
+
+4. Žalba tuženika je neosnovana.
+
+5. Predmet spora je zahtjev tužitelja za naknadu neimovinske štete zbog povrede prava osobnosti te imovinske štete zbog potrebe za tuđom njegom i pomoći, koju tužitelj trpi kao posljedicu propusta tuženika, odnosno njegovih zaposlenika, u dijagnosticiranju i liječenju ozljede.
+
+6. I u fazi žalbenog postupka sporan je osnov, postojanje odgovornosti tuženika i visina tužbenog zahtjeva.
+
+7. Nakon provedenog dokaznog postupka, sud prvog stupnja zaključuje da je tužitelj 1. siječnja 2017. zadobio ozljedu oba koljena i to puknuće tetiva kvadricepsa obostrano, te da tužitelju unatoč višestrukim pregledima kod tuženika, njih ukupno osam, i navodima tužitelja da ne može stajati, odnosno hodati, ozljeda nije dijagnosticirana niti liječena sve do 23. ožujka 2017. Naime, tog dana se tužitelj obratio privatnoj zdravstvenoj ustanovi koja je dijagnosticirala navedenu ozljedu za razliku od djelatnika tuženika koji su propustili uočiti zdravstveno stanje tužitelja i u čemu se direktno očituje njihov propust u liječenju. Prvostupanjski sud prihvaća mišljenje medicinskog vještaka doc. dr. sc. PE, specijalista ortopedije i traumatologije, o tome da je u postupanju djelatnika tuženika došlo do propusta u liječenju jer djelatnici tuženika unatoč višestrukim pregledima nisu dijagnosticirali ni liječili ozljedu tužitelja, smatrajući da je tuženik stoga sukladno članku 1045. Zakona o obveznim odnosima ("Narodne novine" broj 35/05, 41/08, 125/11, 78/15, na snazi u vrijeme nastanka štete, dalje: ZOO), dužan naknaditi tužitelju prouzročenu štetu.
+
+8. Odluku o visini neimovinske štete sud prvog stupnja temelji na članku 1100. ZOO te procjeni vještaka o opsegu pretrpljenih bolova i straha, dok odluku o visini naknade imovinske štete zasniva na člancima 1085., 1086. i 1095. stavku 1. ZOO, nalazu i mišljenju vještaka o procijenjenom opsegu tuđe pomoći i njege koja je bila potrebna tužitelju od 3 sata kroz 111 dana, odnosno 333 sata ukupno, pri čemu iznos cijene sata nestručne pomoći i njege od 4,00 eura po satu određuje primjenom članka 223. stavka 1. ZPP. Odluku o troškovima temelji na članku 154. stavku 2. ZPP, imajući u vidu potpuni uspjeh tužitelja u sporu u pogledu osnova, a samo djelomičan u pogledu visine tužbenog zahtjeva, dosuđujući mu stoga razmjeran trošak zastupanja odvjetnika i plaćenih sudskih pristojbi, dok mu trošak provedenog medicinskog vještačenja priznaje u cijelosti kao nužan za vođenje parnice.
+
+9. U postupku pred sudom prvog stupnja počinjena je bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP na koju osnovano ukazuje žalba tuženika.
+
+10. Naime, tuženik je u tijeku prethodnog postupka istaknuo prigovor zastare, a upravo je radi utvrđivanja između ostalog i dana kada je liječenje tužitelja završeno, sud prvog stupnja povodom prigovora tuženika pozvao medicinskog vještaka na ročište kako bi vještak odgovorio na ovo sporno pitanje istaknuto po tuženiku. Međutim usprkos toga, sud prvog stupnja u svojoj odluci uopće ne odgovara na istaknuti prigovor zastare pa stoga pobijana presuda u tom dijelu ima nedostataka zbog kojih se ne može ispitati.
+
+11. Unatoč tome, nema mjesta ukidanju pobijane odluke kako to predlaže tuženik i vraćanju predmeta na ponovno suđenje, jer je prema stanju spisa u konkretnom slučaju moguće u ovom postupku utvrditi sve bitne činjenice na temelju stanja spisa (članak 373.a stavak 1. točka 2. i stavak 3. ZPP). Naime, člankom 373.a stavkom 3. ZPP određeno je da u slučaju gdje su ispunjeni uvjeti za donošenje presude iz stavka 1. članka 373.a ZPP, drugostupanjski sud će donijeti presudu i ako nađe da postoji bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP.
+
+12. Stoga je primjenom članka 373.a ZPP, ovaj drugostupanjski sud otklonio navedeni nedostatak prvostupanjske presude utvrđujući da je prigovor zastare tuženika neosnovan.
+
+13. Naime, iz spisa proizlazi da je do štetnog događaja zaista došlo 1. siječnja 2017. godine te da se tužitelj istoga dana obratio tuženiku odlaskom na hitni medicinski prijem. Međutim, liječenje tužitelja je kako to navodi medicinski vještak doc. dr. sc. PE, specijalist ortopedije i traumatologije, dovršeno tek 21. rujna 2018. godine. Ovo iz razloga što je tužitelj nakon ispravnog dijagnosticiranja ozljede podvrgnut operativnom zahvatu, kao i kasnijim rehabilitacijama. Tužitelj je uz tužbu dostavio otpusno pismo zdravstvenog centra ... – ..., ..., iz kojeg proizlazi da je tužitelj u toj ustanovi liječen od 31. kolovoza 2018. do 21. rujna 2018. na teret zdravstvenog osiguranja i gdje je i prethodno provodio liječenje i fizikalnu terapiju, sve imajući u vidu da je tužitelj bio zaposlen kao profesionalni vozač u ... te je ostvarivao pravo na naknadu plaće za vrijeme bolovanja, kao i liječenje na teret socijalnih fondova .... Prema tome, medicinski vještak pravilno je utvrdio na temelju podataka o trajanju liječenja, da je upravo tog dana i dovršeno liječenje tužitelja, a tuženik koji je prisustvovao usmenom očitovanju vještaka, za vještaka nije imao nikakvih daljnjih pitanja kojim bi doveo u pitanje dan koji vještak smatra danom kada je liječenje dovršeno.
+
+14. Sukladno članku 230. stavku 1. ZOO, tražbina naknade štete zastarijeva za tri godine otkad je oštećenik doznao za štetu i osobu koja je štetu učinila. Stavkom 2. istog članka propisano je da u svakom slučaju tražbina zastarijeva u roku od pet godina otkada je šteta nastala. Kako je liječenje tužitelja dovršeno 21. rujna 2018. kada je njegovo zdravstveno stanje konačno definirano, a tužitelj je tužbu podnio 15. srpnja 2021., to je jasno da je tužba podnesena prije isteka zastarnog roka iz članka 230. stavka 1. ZOO i zbog čega prigovor zastare tuženika nije osnovan.
+
+15. Suprotno žalbenim navodima tuženika, sud prvog stupnja je u skladu s odredbom članka 8. ZPP ispitao sve okolnosti odlučne za donošenje pravilne i zakonite odluke u ovom predmetu te je odlučio koje će činjenice uzeti kao dokazane prema svom uvjerenju i to na temelju savjesne i brižljive ocjene svakog dokaza zasebno i svih dokaza zajedno, kao i na temelju rezultata cjelokupnog postupka. Na temelju tako izvedenih dokaza i njihove ocjene, sud prvog stupnja je pravilno i potpuno utvrdio činjenično stanje odlučno za ishod ove parnice pa su i u tom dijelu žalbeni navodi tuženika promašeni. Prvostupanjski sud je dao uvjerljive i logične razloge zbog kojih drži da je tuženik odgovoran za štetu, kao i razloge za dosuđivanje neimovinske i imovinske štete upravo u dosuđenim iznosima, a te zaključke prvostupanjskog suda u cijelosti prihvaća i ovaj žalbeni sud, obzirom da tuženik vlastitom ocjenom izvedenih dokaza nije uspio dovesti u sumnju pravilnost zaključaka prvostupanjskog suda.
+
+16. Što se tiče u žabi ponovljenih prigovora tuženika kojima nastoji iznova opovrgnuti nalaz i mišljenje vještaka doc. dr. sc. PE, tuženiku se ukazuje da je vještak u dopunskom očitovanju na ročištu održanom 7. svibnja 2025., pojasnio da se Insall-salvati indeks odnosi na omjer udaljenosti između vrška patele i hvatišta patelarnog ligamenta, a u odnosu na dužinu patele mjereno na sagitalnim RTG snimkama, pa se taj indeks ne mijenja u slučaju rupture tetiva kvadricepsa i nije relevantan, a pojasnio je i da je za dijagnosticiranje ozljede nevažno je li tužitelj mogao izvesti opseg pokreta koljena od 0-120, jer je za dijagnosticiranje ozljede kakvu je zadobio tužitelj trebalo testirati snagu mišića kvadricepsa, a što nije učinjeno. Konačno, vještak je tijekom prvostupanjskog postupka otklonio i daljnji prigovor tuženika ponovljen u žalbi, o tome da tužitelj ne bi mogao noge održavati u antigravitacijskom položaju da je u vrijeme pregleda kod tuženika imao predmetnu ozljedu, istaknuvš i da je nasuprotno tome, i kod rupture tetiva oba kvadricepsa, moguće održavati antigravitacijski položaj, pojasnivši to detaljno mišićima koji su u ovom pokretu uključeni. Konačno, tuženiku se ukazuje da je vještak u svom usmenom očitovanju ponovio da okolnost što je tužitelj korpulentne građe te je u vrijeme pregleda imao izljev u koljenima, ne opravdava nepostavljanje dijagnoze, tim više što se ozljeda tužitelja čak i kod pretilih pacijenata može dijagnosticirati sa gotovo stopostotnom sigurnošću. Vještak je tom prilikom posebno istaknuo da je nalaz ultrazvuka naveo da se zadnji dio tetiva kvadricepsa tužitelja ne vizualizira, odnosno da se tetive kvadricepsa mogu pratiti samo do distalne trećine i što je bila indikacija za hitno MR snimanje, no što djelatnici tuženika nisu zatražili već je MR snimanje učinjeno nakon što je ortoped u drugoj ustanovi postavio sumnju na ozljedu tetiva kvadricepsa i indicirao MR snimanje.
+
+17. Prema tome, protivno mišljenju tuženika, nisu osnovani ni žalbeni navodi tuženika kojima sadržajno upire na postojanje bitne povrede odredaba parničnog postupka iz članka 354. stavka 1. u vezi članka 260. i članka 261. ZPP, a što obrazlaže navodima da je sud prvog stupnja neosnovano odbio njegov dokazni prijedlog za provođenje novog vještačenja.
+
+18. Iz stanja predmeta jasno proizlazi da je sud tuženikov podnesak kojim se očitovao na nalaz i mišljenje vještaka doc. dr. sc. PE, dostavio vještaku, pozvao je vještaka da se usmeno očituje na pitanja i primjedbe tuženika, pri čemu je sud na sve navedene okolnosti vještaka usmeno saslušao na ročištu održanom 7. svibnja 2025., na kojem je vještak argumentirano odgovorio na sve primjedbe tuženika. Ovaj stav vještaka prihvatio je prvostupanjski sud te je u takvim okolnostima pravilno ocijenio da je nalaz i mišljenje izrađen zakonito i u skladu s pravilima struke, ocijenivši da provođenje novog vještačenja nije potrebno i zbog čega je taj dokazni prijedlog tuženika pravilno odbio kao neosnovan na ročištu održanom 3. studenog 2025. godine.
+
+19. Sud prvog stupnja je pravilno utvrdio i visinu neimovinske štete od 10.230,00 eur, budući da vrsta, trajanje i intenzitet kvalifikatornih kriterija, pretrpljenih bolova i straha, opravdavaju dosuđivanje naknade u navedenom iznosu, a odmjerena naknada nije u suprotnosti sa mjerilima uspostavljenim Orijentacijskim kriterijima i iznosima za utvrđivanje pravične naknade neimovinske štete što ih je donio Vrhovni sud Republike Hrvatske na Drugoj sjednici Građanskog odjela 5. ožujka 2020. godine i 15. lipnja 2020. godine (broj Su-IV-47/2020-5) koji se primjenjuju prilikom ocjene visine iznosa pravične novčane naknade iz članka 1100. ZOO. Naknada na ime imovinske štete, odnosno tuđe pomoći i njege pravilno je utvrđena i utemeljena na obrazloženom nalazu i mišljenju vještaka o duljini trajanja tužiteljeve potrebe za pomoći te prosječnoj cijeni sata rada osobe koja takvu pomoć pruža u vrijeme presuđenja, pa su žalbeni navodi i u tom dijelu promašeni.
+
+20. Konačno, sud prvog stupnja je pravilno primijenio i odredbu članka 154. stavka 2. ZPP kada je odluku o parničnom trošku utemeljio na omjeru uspjeha stranaka u sporu.
+
+21. Iz iznesenih je razloga, primjenom članka 373.a stavka 1. točke 2. i stavka 3. ZPP valjalo odbiti žalbu tuženika i potvrditi prvostupanjsku presudu u pobijanom dijelu (izuzev točke IV. izreke koja se žalbom ne pobija), te presuditi kao u izreci.
+
+U Rijeci, 29. rujna 2026.
+
+Predsjednica vijeća:
+
+Lidija Oštarić Pogarčić
