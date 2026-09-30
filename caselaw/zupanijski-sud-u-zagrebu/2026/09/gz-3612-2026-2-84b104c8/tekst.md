@@ -1,0 +1,71 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj Gž-3612/2026-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, po sutkinji toga suda Kseniji Grgić, kao sucu pojedincu, u pravnoj stvari tužitelja AV, OIB: [osobni identifikacijski broj], iz [adresa], zastupanog po punomoćnici Ani Močić, odvjetnici u Odvjetničkom društvu Ljubičić-Vrdoljak & partneri iz Splita, protiv 1. tuženice ĆV, OIB: [osobni identifikacijski broj], iz [adresa], i 2. tuženika ČV iz [adresa], oboje zastupani po punomoćniku Gordanu Loliću, odvjetniku u Splitu, radi smetanja posjeda, odlučujući o žalbi tuženika protiv rješenja Općinskog suda u Splitu, Stalna služba u Supetru, poslovni broj Psp-128/2021 od 9. lipnja 2026., dana 30. rujna 2026.,
+
+r i j e š i o j e
+
+I. Uvažava se žalba tuženika i ukida rješenje Općinskog suda u Splitu, Stalna služba u Supetru, poslovni broj Psp-128/2021 od 9. lipnja 2026., i predmet vraća prvostupanjskom sudu na ponovan postupak.
+
+II. Odluka o troškovima postupka nastalim povodom pravnih lijekova ostavlja se za konačnu odluku.
+
+Obrazloženje
+
+1. Prvostupanjskim rješenjem je odlučeno:
+
+„I. Utvrđuje se da su tuženici ĆV iz [adresa], OIB: [osobni identifikacijski broj], i ČV smetali tužitelja AV iz [adresa], OIB: [osobni identifikacijski broj] u njegovom posljednjem mirnom posjedu realnog dijela nekretnine označene kao čest. zem. [katastarska čestica] k. o. [katastarska općina], na kojem je postavljena montažna kuća i okolnog zemljišta, a koji realni dio je na skici mjesta izrađenoj po vještaku Petru Garmazu, „U [adresa], ožujak 2024.g.“ i dopuni istoga od dana 9. ožujka.2026.g “označen slovima A-B-C-A ukupne površine 1618m2, i to sredinom mjeseca kolovoza 2021.godine, na način da su isti provukli lanac između rukohvata vanjskih ulaznih vrata montažne kuće i zaključali istog lokotom, kao i suposjeda realnog dijela nekretnine u naravi pristupnog puta i to zabranom ulaska, te zaključavanjem rampe na početku tog pristupnog puta koja rampa je oslonjena na dva željezna stupa na kojima je istaknut znak „STOP-PRIVATAN POSJED“ , a kojim je tužitelj prolazio do montažne kuće, i zemljišta, te mu verbalno zapriječili ulazak na predmetnu nekretninu, kao i posjedovanje iste na dosadašnji način, oduzimajući mu posjed iste, pa se nalaže tuženima ĆV iz [adresa], OIB: [osobni identifikacijski broj] i ČV da uspostave ranije posjedovno stanje tako da vrate tužitelju AV iz [adresa], OIB: [osobni identifikacijski broj] posjed montažne kućice postavljene na dijelu čest. zem. [katastarska čestica] k. o. [katastarska općina] na skici mjesta izrađenoj po vještaku Petru Garmazu, „U [adresa], ožujak 2024.g.“ i dopuni istoga od dana 9.ožujka.2026.g “ označeno j slovima D-E-F-G-D, kao i realnog dijela okolnog zemljišta čest. zem. [katastarska čestica] k. o. [katastarska općina], sve ukupno na skici lica mjesta izrađenoj po vještaku Petru Garmazu, „U [adresa], ožujak 2024.g.“ i dopuni istoga od dana 9.ožujka.2026.g “označeno slovima A-B-C-A ukupne površine 1618m2, na način da uklone postavljeni lanac zaključan lokotom na rukohvatu ulaznih vrata montažne kuće, te mu omoguće ulaz u istu kao i ponovno korištenje iste, kao i okolnog zemljišta, kao i da tužitelju predaju ključeve novopostavljene brave na rampi koja se nalazi na pristupnom putu i omoguće mu ulaz i ponovno nesmetano korištenje ulazne rampe i puta, te pristup predmetnoj nekretnini, predajom ključeva ulazne rampe, kao i da prestanu verbalno i na bilo koji drugi način smetati tužitelju u pristupu nekretnini i korištenju iste, i to sve u roku od petnaest dana i pod prijetnjom ovrhe, dok će u suprotnom glasom ovog rješenja to učiniti tužitelj i to o trošku tuženika, te se tuženima zabranjuje ovako ili slično smetanje posjeda opisane nekretnine i montažne kuće tužitelja, kao i suposjeda pristupnog puta predmetnoj nekretnini za ubuduće.
+
+II./ Nalaže se tuženima u roku od 15 dana i pod prijetnjom ovrhe naknaditi tužitelju troškove ovog postupka u iznosu od 2.248,99 EUR zajedno sa pripadajućim zakonskim zateznim kamatama koje na navedeni iznos teku od presuđenja 09.06.2026. pa do isplate po stopi koja se određuje za svako polugodište, uvećanjem referentne stope za tri postotna poena, pri čemu se za prvo polugodište, primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, a što se odnosi na kamatnu stopu koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granična kamatna stopa proizašla iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije refinanciranja Europske središnje banke.“
+
+2. Protiv prvostupanjskog rješenja žalbu su podnijeli tuženici iz svih žalbenih razloga predviđenih odredbom čl. 353. st. 1. Zakona o parničnom postupku ("Narodne novine", br. 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07 – Odluka USRH, 84/08, 96/08 – Odluka USRH, 123/08, 57/11, 148/11 – proč. tekst, 25/13, 28/13, 89/14 – Odluka USRH i 70/19 - dalje: ZPP) uz prijedlog da se rješenje ukine i predmet vrati prvostupanjskom sudu na ponovan postupak, uz naknadu troškova žalbe.
+
+3. Žalba je osnovana.
+
+4. Predmet spora je zahtjev tužitelja za pružanjem posjedovne zaštite.
+
+5. Osnovanost svoga zahtjeva tužitelj temelji na tvrdnji da je posljednji mirni posjednik montažne kuće i zemljišta u [adresa], na čest. zem. [katastarska čestica] k. o. [katastarska općina], na predjelu zvanom [adresa] i da je 16. kolovoza 2021. dolaskom na svoju nekretninu i u razgovoru s tuženicima saznao da su oni provukli lanac između rukohvata vanjskih ulaznih vrata montažne kuće i zaključali ga lokotom, te zaključali i ulaznu rampu na pristupnom putu koji vodi do montažne kuće i time mu oduzeli posjed i onemogućili pristup na nekretninu.
+
+6. Uz obrazloženje da između stranka nije sporan čin smetanja i činjenica da su ga počinili tuženici, dok je sporno je li tužitelj u vrijeme počinjenog smetanja bio posljednji mirni posjednik i je li tužba pravovremena, prvostupanjski sud je na temelju iskaza saslušanih svjedoka i stranaka zaključio da je tužitelj u vrijeme počinjenog smetanja bio posljednji mirni posjednik nekretnine koja je predmet spora – montažne kuće i pripadajućeg realnog dijela nekretnine označenog na skici vještaka geodeta Petra Garmaza označene slovima A-B-C-A, kao i suposjednik pristupnog puta koji vodi do montažne kuće na početku kojega se nalazi pristupna rampa, te da su tuženici počinili utuženo smetanje, time da je tužitelj za čin smetanja i počinitelje saznao 16. kolovoza 2021. i da je tužba pravovremena, te je prihvatio tužbeni zahtjev i pružio tužitelju posjedovnu zaštitu pozivom na odredbu čl. 22. st. 2. Zakona o vlasništvu i drugim stvarnim pravima („Narodne novine“, broj 91/96, 68/98, 137/99, 22/00, 73/00, 114/01, 79/06, 141/06, 146/08, 38/09, 153/09, 143/12, 152/14, 81/15 i 94/17 - dalje: ZV).
+
+7. Tuženici žalbom osporavaju navedeni zaključak prvostupanjskog suda ukazujući da pobijano rješenje ne sadrži razloge o odlučnim činjenicama, a osobito o posljednjem mirnom posjedu tužitelja, pravovremenosti tužbe i tužiteljevom samovlasnom mijenjanju stanja tijekom postupka, jer je prilikom očevida 27. ožujka 2024. utvrđeno da je tužitelj samovlasno obio i promijenio bravu na ulazu u kućicu koja je predmet spora, te da je pobijanim rješenjem tužitelju pružena posjedovana zaštita na površini koja je oko 400 m2 veća od one koju dokazuje sam tužitelj.
+
+8. Neosnovani su žalbeni navodi tuženika da pobijano rješenje nema razloge u pogledu pravovremenosti tužbe, jer je u točki 32. obrazloženja rješenja sud prvog stupnja poklonio vjeru tužitelju da je za čin smetanja i počinitelje saznao 16. kolovoza 2021., kada je došao do predmetne nekretnine i utvrdio da je počinjeno utuženo smetanje, i da je tužbu podnio 13. rujna 2021., dakle unutar prekluzivnog roka od 30 dana iz čl. 21. st. 3. ZV.
+
+9. Isto tako, sud prvog stupnja pravilno je iz iskaza saslušanih svjedoka i stranaka utvrdio da je tužitelj do počinjenog smetanja bio posljednji mirni posjednik predmetne nekretnine i montažnog objekta. Naime iz uvjerljivog iskaza svjedoka IV, čijem iskazu je kao istinitom i uvjerljivom poklonio vjeru, utvrdio da je njegova strina NV tužitelju prodala nekretninu koja je predmet spora 16.1.2008., i da je tužitelj od tada bio mirni posjednik predmetne montažne kućice i nekretnine na kojoj se ona nalazi, dok tuženici nikada nisu bili posjednici iste. Utemeljeno je taj sud povjerovao i prvoj susjedi svjedokinji KV, koja živi pored predmetne nekretnine, koja je potvrdila da je u ljeti 2021. kada se dogodilo predmetno smetanje prvi puta vidjela postavljeni sporni lanac, zatim svjedoku DV koji je također potvrdio svoja saznanja o kupoprodaji nekretnine tužitelja od NV navodeći da je dolazio na ljetovanje kod tužitelja sve do 2020. godine, a u ljeti 2021. od tužitelja je saznao za predmetno smetanje i postavljanje lanaca i katanca na vrata od strane tuženika. Konačno i svjedoci VV i IV potvrdili su mirni posjed tužitelja i dolaske na ljetovanja zadnji puta 2020. godine. Stoga žalbena izlaganja tuženika da u postupku nije dokazano da je tužitelj imao posljednji mirni posjed prije 16. kolovoza 2021., nisu osnovana.
+
+10. Prema odredbi čl. 22. st. 1. ZV posjednik kojemu je posjed samovlasno smetan ovlašten je svoj posjed štititi putem suda, zahtijevajući da se utvrdi čin smetanja njegova posjeda, naredi uspostava posjedovnog stanja kakvo je bilo u času smetanja, te zabrani takvo ili slično smetanje ubuduće. Savkom 4. istog članka popisano je da se pravo na zaštitu posjeda ostvaruje u posebnom postupku pred sudom (postupak zbog smetanja posjeda) ili putem samopomoći.
+
+11. Prema odredbi čl. 27. st. 1. ZV tko ima pravo na zaštitu posjeda, smije svoj posjed zaštiti za vrijeme trajanja rokova iz čl. 21. st. 3. ZV i silom od onoga tko mu posjed samovlasno oduzme ili ga u posjedovanju uznemirava, ako je to nužno, jer bi sudska pomoć stigla prekasno, a opasnost je neposredna, ali samo ako za zaštitu svoga posjeda ne primjeni silu veće jakosti negoli je primjerena okolnostima (dopuštena samopomoć).
+
+12. Izrekom pobijanog rješenja utvrđeno je da su tuženici počinili utuženo smetanje, te im je naložena uspostava ranijeg posjedovnog stanja na način kako je to opisano u izreci, uz zabranu takvog ili sličnog smetanja.
+
+13. Utemeljeni su žalbeni navodi tuženika da prvostupanjski sud u pobijanom rješenju nije dao nikakve razloge o tome od kakvog je značenja činjenica da iz sadržaja zapisnika o očevidu na licu mjesta od 27. ožujka 2024. proizlazi da je sudac na očevidu konstatirao da su lanac i katanac na ulaznim vratima u montažni objekt nasilno razbijeni od strane tužitelja i da je on „prisilno ušao u kuću“, kao i da je postavio lanac na ulazu u predmetnu nekretninu kako bi spriječio ulazak u istu. Isto tako, i stalni sudski vještak geodet Petar Garmaz u svom nalazu i mišljenju navodi da se na zemljištu koje je pokazao tužitelj nalazi prizemni objekt, te da su ulazna vrata u trenutku očevida otvorena i da je lanac visio na zapadnom krilu, kao i lanac na zapadnom ogradnom podzidu zemljišta koji je pokazao tužitelj.
+
+14. Posjed koji je posjedniku bio oduzet, nije prestao niti je bio prekinut ako ga je posjednik služeći se svojim pravom na zaštitu posjeda ponovno uspostavio ili ishodio njegovu uspostavu (članak 21. st. 5. ZV).
+
+15. Pravo na zaštitu posjeda dopušteno je za vrijeme trajanja rokova iz čl. 21. st. 3. ZV, pa i putem samopomoći. Vraćanje posjeda utječe pak na potrebu za uspostavom prijašnjeg posjedovnog stanja, dakle na sadržaj same izreke odluke, no ne dokida pravo tužbenim zahtjevom tražiti utvrđenje i zabranu smetanja ubuduće.
+
+16. Naime, u rješenju poslovni broj Rev-672/09-2 od 1. lipnja 2011. Vrhovni sud Republike Hrvatske odlučujući u parnici zbog smetanja posjeda, uz ostalo je izrazio pravno shvaćanje da pored elemenata koji u svakom slučaju mora biti ispunjen da bi se pružila posjedovna zaštita, a to je tražiti utvrđenje čina smetanja, preostala dva elementa ne moraju biti kumulativno ispunjena da bi posjednik imao pravo na posjedovnu zaštitu, već je dovoljno za postojanje osnovanog prava na posjedovnu zaštitu, pod uvjetom da su ispunjeni opći uvjeti za pružanje posjedovne zaštite iz čl. 22. st. 2. ZVDSP (posljednji mirni posjed i nastalo smetanje) da je ostvaren uvjet zabrane tuženiku svakog daljnjeg ili sličnog smetanja posjeda, koji predstavljaju zadiranje u posljednji mirni posjed tužitelja, jer se i samo takvom zabranom štiti posjed u smislu ZVDSP. Istovjetno pravno shvaćanje Vrhovni sud Republike Hrvatske je izrazio u rješenju poslovni broj Rev-1709/16-3 od 1. listopada 2019. Dopušteno je dakle i moguće pružiti posjedovnu zaštitu u smislu odredbe čl. 21. i čl. 22. ZVDSP utvrđenjem čina smetanja posjeda i izricanjem zabrane takvog ili budućeg smetanja, sve i kada nema pretpostavki za nalaganje uspostave ranije posjedovnog stanja.
+
+17. Kako su dakle u pobijanom rješenju izostali razlozi o tome je li uspostavljeno prijašnje posjedovno stanje, i ako je kada, a koja činjenica utječe na sadržaj izreke u dijelu koji se odnosi kondemnatorni dio za uspostavljanjem prijašnjeg posjedovnog stanja, time je apsolutno bitna povreda odredaba parničnog postupka iz čl. 354. st. 2. toč. 11. ZPP, jer pobijano rješenje u tom dijelu nije moguće ispitati. Ujedno je i činjenično stanje odlučno za pravilnu primjenu materijalnog prava u tom je dijelu ostalo nepotpuno utvrđeno.
+
+18. Zbog iznijetih razloga, valjalo je temeljem odredbe čl. 380. toč. 3. ZPP ukinuti pobijano rješenje i predmet vratiti prvostupanjskom sudu na ponovan postupak. S tim u vezi ukinuta je i odluka o troškovima postupka sadržana u toč. II. izreke pobijanog rješenja, jer ona ovisi o konačnom uspjehu stranaka u sporu.
+
+19. U ponovljenom postupku prvostupanjski sud će otkloniti bitnu povredu na koju mu je ukazano ovim rješenjem i upotpuniti činjenično stanje u skladu s prednje iznijetim, te će ovisno o rezultatima do kojih dođe ponovno odlučiti o tužbenom zahtjevu dajući za svoja utvrđenja jasne i valjane razloge.
+
+20. Novom odlukom o glavnoj stvari prvostupanjski sud će odlučiti i o troškovima postupka (čl. 166. st. 3. ZPP).
+
+U Zagrebu, 30. rujna 2026.
+
+Sutkinja:
+
+Ksenija Grgić
