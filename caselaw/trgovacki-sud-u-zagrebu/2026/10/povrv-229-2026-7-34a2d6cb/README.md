@@ -1,0 +1,11 @@
+# Povrv-229/2026-7, Trgovački sud u Zagrebu, 1.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=34a2d6cb-297f-433a-8297-034901e6a50b
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2026-10-01
+- Publication date on source: 2026-10-21
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
