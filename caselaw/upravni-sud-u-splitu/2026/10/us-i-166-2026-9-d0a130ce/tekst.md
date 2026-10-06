@@ -1,0 +1,87 @@
+Poslovni broj: UsI-166/2026-9
+
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U SPLITU
+
+Put Supavla 1
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Splitu, po sucu toga suda Milanu Franiću, kao sucu pojedincu, te zapisničarki Neni Čulić, u upravnom sporu tužitelja ČGB, V zářezu 6, Prag, Češka, OIB: [osobni identifikacijski broj], zastupanog po opunomoćenicima odvjetnicima u Odvjetničkom društvu Višić i Višić d.o.o. Split, Domovinskog rata 61A, protiv tuženika Ministarstva financija, Samostalnog sektora za drugostupanjski upravni postupak, Zagreb, Koturaška 43/ IV, OIB: 18683136487, radi razreza poreza na promet nekretnina, 6. listopada 2026.
+
+p r e s u d i o j e
+
+I. Odbija se kao neosnovan tužbeni zahtjev za poništavanje rješenja Ministarstva financija, Samostalnog sektora za drugostupanjski upravni postupak, KLASA: UP/II- 410-20/24-01/566, URBROJ: 513-04-25-2 od 15. prosinca 2025. i rješenja Porezne uprave, Područnog ureda Split, Ispostave Kaštela, KLASA: UP/I -410-20/2023- 001/00235, URBROJ: 513-007-17-11-2024-005 od 13. ožujka 2024.
+
+II. Odbija se kao neosnovan zahtjev tužitelja za naknadom troškova upravnog spora
+
+Obrazloženje
+
+1. Osporenim rješenjem tuženika, KLASA: UP/II-410-20/24-01/566, URBROJ: 513-04-25-2 od 15. prosinca 2025. odbijena je žalba tužitelja izjavljena protiv rješenja Ministarstva financija, Porezne uprave, Područnog ureda Split, Ispostave Kaštela, KLASA: UP/I-410-20/2023-001/00235, URBROJ: 513-007-17-11-2024-005 od 13. ožujka 2024.
+
+2. Navedenim prvostupanjskim rješenjem, tužitelju je utvrđena razlika osnovice poreza na promet nekretnina utvrđena Privremenim poreznim rješenjem Ministarstva financija, Porezne uprave, Područnog ureda Split, Ispostave Kaštela, KLASA: UP/I- 410-20/2023-001/00235, URBROJ: 513-007-17-11-2023-0002 od 14. ožujka 2023. u iznosu od 178.000,00 eura, te je na razliku osnovice utvrđen porez na promet nekretnina po stopi 3% u iznosu od 5.340,00 eura.
+
+3. Protiv osporavanog rješenja tužitelj je podnio tužbu, u kojoj navodi da je Ugovor o kupoprodaji nekretnine zaključen 8. travnja 2022., da su predmet Ugovora nekretnine označene kao čest. zem. [katastarska čestica] upisana u zk. ul. [broj ZK uloška] kultura oranica površine 725 m2 i čest. zem. [katastarska čestica] upisana u zk. ul. [broj ZK uloška] kultura oranica površine 425 m2, obje K. O. [katastarska općina], za 1/5 dijela cijelog. Izvođač građevinskih radova da je uveden u posao 11. siječnja 2022., manje od tri mjeseca od dokumentacije koja je predmet oporezivanja, pa je jasno da u trenutku stjecanja nisu bili dovršeni ni osnovni konstrukcijski radovi, a kamoli završen objekt u bilo kojoj fazi. Ističe da je u trenutku zaključenja ugovora o kupoprodaji predmet kupoprodaje bilo zemljište na kojem nije izgrađen objekt, pa predmet kupoprodaje nije ni mogao biti stan. Nadalje navodi da se tuženik u pobijanom rješenju poziva na odredbe članka 9. stavka 1. Zakona o porezu na promet nekretnina kojim je između ostalog propisano da je osnovica poreza na promet nekretnina tržišna vrijednost nekretnine u trenutku nastanka porezne obveze , a trenutak nastanka porezne obveze je 8. travnja 2022., a predmet kupoprodaje je u naravi bilo zemljište kulture oranica, koju je tužitelj kupio u udjelu od 1/15 dijela, kako bi osigurao svoju investiciju jer je za ulaganje u ortački odnos trebao steći određeni dio nekretnine. Sporazum o građenju i poslovno tehničkoj suradnji zaključen je isti dan kada i ugovor o kupoprodaji nekretnine (09. travnja 2022.), upravo iz razloga zaključenja obaju ugovora istovremenu, a kako ne bi došlo do zabune, tužitelj se i u Sporazumu naziva kupcem, jer je tako naveden u Ugovoru o kupoprodaji nekretnine. Ističe da se tuženik poziva na činjenicu da s aspekta oporezivanja svaku ispravu treba promatrati prema sadržaju i učincima koje proizvodi, a ne prema nazivu isprave, ali tako ne postupa. Ukazuje da iz Sporazuma stranaka proizlazi da će tužitelj sudjelovati u gradnju vlastitim novčanim sredstvima, dok će ostatak novca, kao i svoju radnu snagu i znanje upotrebljavati ostali suvlasnici zemljišta koje je predmet kupoprodaje. Dakle, da se sadržaj Sporazuma treba tumačiti u skladu s voljom stranaka, a volja stranaka je bila da tužitelj na ime svojeg ulaganja dobije odredivi dio budućeg objekta, kako bi zaštitio svoju investiciju i kako bi mu na ime investicije pripao dio stambenog objekta. Sadržajno se dakle radi o ugovoru o ortaštvu kojim je tužitelj kupio zemljište i obvezao se uložiti određena novčana sredstva, a koja mu se imaju priznati kao ulaganja u cjelokupnu investiciju izgradnje stambenog objekta, po kojem ulaganju ga treba pripasti točno određeni dio stambenog objekta. Tuženik u obrazloženju polazi od pretpostavke da je u konkretnom slučaju došlo do stjecanja nekretnine kupoprodajom, iako iz sadržaja spisa proizlazi suprotno. Ističe da porezno tijelo i tuženik zanemaruju da se porezna obveza u ovom postupku temelji na privatnoj ispravi i to Sporazumu o građenju i poslovnoj suradnji 1/22 od 8. travnja 2022., koja po svojoj pravnoj naravi ne predstavlja ispravu o stjecanju nekretnine u smislu članka 4. Zakona o porezu na promet nekretnina, već uređuje imovinske odnose između suinvestitora te se takav pravni posao ne može podvesti pod zakonski pojam prometa nekretnina, jer ne dolazi do prijenosa vlasništva s jedne osobe na drugu uz protučinidbu u smislu kupoprodaje. Smatra da je jasno da je tada kupio zemljište koje nije moglo imati vrijednost od 178.000,00 eura jer je 08. travnja 2022. potpisao Ugovor o kupoprodaji nekretnine kojim kupuje suvlasnički udio od 1/6 dijela čest. zem. [katastarska čestica] K. O. [katastarska općina] , isti dan je zaključio i Sporazum kojim se obvezao investirati u izgradnju objekta na čest. zem. [katastarska čestica] K. O. [katastarska općina], što je jasno definirano odredbama čl. 3. Sporazuma gdje se navode iznosi koje je tužitelj kao investitor dužan ulagati u izgradnju ob jekta, a građevinska dozvola je izdana dana 2. prosinca 2021., dakle četiri mjeseca prije kupoprodaje. Dodatno ističe da je uporabna dozvola za građevinu izdana 28. srpnja 2023., a tužitelj je bio nositeljem Građevinske dozvole i uporabne dozvole, pa je jasno da su svi iznosi navedeni u Sporazumu, a koji se ne navode u Ugovoru o kupoprodaji, odnosili se na ulaganje u izgradnju objekta, a ne plaćanje kupoprodajne cijene. Zaključno, prigovara da je tuženik bez ikakve analize prihvatio zaključke prvostupanjskog tijela da je ugovorena cijena nekretnine od 16.000,00 niža od tržišne vrijednosti, te da stoga postoji osnova za procjenu porezne osnovice, da iz spisa predmeta ne proizlazi koja je konkretna tržišna vrijednost utvrđena, na temelju kojih podataka i usporednih nekretnina, kojom metodom procjene, niti tko je i kada takvu procjenu izvršio, kao niti da je tužitelju dana mogućnost izjašnjavanja o utvrđenoj vrijednosti nekretnine, niti mu je omogućeno predlaganje i izvođenje dokaza, osobito vještačenja tržišne vrijednosti. Tužbenim zahtjevom traži da sud poništi prvostupanjsko i drugostupanjsko rješenje, te potražuje troškove spora.
+
+4. Tuženik, u odgovoru na tužbu iz razloga navedenih u obrazloženju rješenja smatra da je tužba neosnovana i predlaže da sud odbije tužbu.
+
+5. Podneskom od 9. rujna 2026. tužitelj dodatno obrazlaže tužbene navode te ističe da se tuženik pogrešno i neosnovano na Sporazum o građenju i poslovnoj suradnji br. 1/22 od 08. travnja 2022. kao osnovu za utvrđenje porezne obveze poreza na promet nekretninama jer tim Sporazumom nije došlo do nikakvog stjecanja vlasništva nekretnine, pa nema mjestu utvrđivanja porezne obveze. Ističe da iz članka 4. stavka je Zakona o porezu na promet nekretnina jasno proizlazi da bi se neki pravni posao smatrao prometom nekretnina, da bi se njime moralo steći vlasništvo, a predmetni Sporazum na koji se tuženik poziva ne predstavlja ispravu kojom se stječe vlasništvo, već predstavlja sporazum suvlasnika i investitora za gradnju stana na zemljištu, a upravo vrijednost stana na koje se poziva tuženik i za koju utvrđuje da je temelj za razrez poreza predstavlja vrijednost stvari koja nikako ne može biti predmetom kupoprodaje jer se radi o stanu koji tek treba biti izgrađen na zemljištu koje je predmetom Sporazuma i u čiju izgradnju ulaže tužitelj kao suinvestitor i to ne s ciljem da zaradi nego da sebi osigura stanovanje u [adresa]. Također ističe da sukladno odredbi članka 120. stavka 2. Zakona o vlasništvu i drugim stvarnim pravima buduća stvar, koja ne postoji u trenutku sklapanja posla i radi čije se izrade sklapa predmetni Sporazum (a to je ovom slučaju stan), ne može biti predmetom kupoprodaje. U tom smislu se poziva na odluke Ustavnog suda Republike Hrvatske broj: U-III- 4285/2013 od 27. rujna 2016. i U-III-4818/2017 od 22. travnja 2021.
+
+6. U sporu je održana rasprava 15. rujna 2026. čime je dana mogućnost strankama da se u skladu s odredbom članka 6. Zakona o upravnim sporovima ("Narodne novine" 36/2024. i 39/2026. dalje: ZUS) izjasne o svim činjenicama i pravnim pitanjima koja su predmet ovog upravnog spora. Na raspravu je pristupio opunomoćenik tužitelja, dok uredno pozvani tuženik nije pristupio pa je rasprava održana u njegovoj odsutnosti. Opunomoćenik tužitelja je naveo da u svemu ostaje kao u tužbi te kao u tijeku upravnog postupka koji je prethodio ovom upravnom sporu, dodatno je istaknuo da porezno tijelo nije provelo odgovarajući ispitni postupak niti u vezi utvrđivanja činjenica vezanih za odluku u pogledu oporezivanja, kao ni u odnosu na utvrđenje vrijednosti porezne osnovice. Sve navedeno iz razloga jer je promet nekretnina ostvaren po ugovoru o kupoprodaji zemljišta. Popisao je trošak postupka na način da je zatražio iznos od po 1.000,00 eura za sastav tužbe, sastav podnesak od 9. rujna 2026., te za pristup na ročište od 15. rujna 2026. sve uvećano za PDV od 25 %, u ukupnom iznosu od 3.750,00 eura.
+
+7. U dokaznom postupku sud je izveo dokaze čitanjem svih isprava koje se nalaze u sudskom spisu, te čitanjem cjelokupnog spisa tuženika koji je dostavljen uz odgovor na tužbu.
+
+8. Tužbeni zahtjev nije osnovan.
+
+9. Predmet ovoga spora je ocjena zakonitosti osporenog i prvostupanjskog poreznog rješenja.
+
+10. Uvidom u spis predmeta utvrđeno je da je privremenim poreznim rješenjem od 14. ožujka 2023. poreznom obvezniku (ovdje tužitelju) utvrđena osnovica poreza na promet nekretnina u iznosu od 16.000,00 eura te porez na promet nekretnina u iznosu od 480,00 eura. Porezna osnovica je utvrđena na temelju isprave o stjecanju nekretnina odn. ugovora o kupoprodaji od 8. travnja 2022. Poreznim rješenjem od 13. ožujka 2024. poreznom obvezniku je utvrđena razlika osnovice poreza na promet nekretnina utvrđena privremenim poreznim rješenjem u iznosu od 178.000,00 eura te je na tu razliku utvrđen porez na promet nekretnina u iznosu od 5.340,00 eura. Razlika u visini porezne osnovice utvrđena je na temelju Sporazuma o građenju i poslovnoj suradnji 1/22 od 8. travnja 2022. Protiv rješenja od 13. ožujka 2024. tužitelj je izjavio žalbu, koja je odbijena osporenim rješenjem, uz obrazloženje u bitnome da iz Sporazuma o građenju i poslovnoj suradnji proizlazi da se radi o kupnji nekretnine i da takav posao ima karakter kupoprodaje i u biti predstavlja stjecanje nekretnine kupoprodajom.
+
+11. Odredbom članka 4. stavkom 1. točkom 1. Zakona o porezu na promet nekretnina („Narodne novine“, broj: 115/16. i 106/18., dalje u tekstu Zakona) propisano je da je promet nekretnina svako stjecanje vlasništva nekretnine u Republici Hrvatskoj (u daljnjem tekstu: stjecanje nekretnine). Točkom 2. je propisano da se stjecanjem nekretnine smatra kupoprodaja, zamjena, nasljeđivanje, darovanje, unošenje i izuzimanje nekretnina iz trgovačkog društva, stjecanje dosjelošću, stjecanje nekretnina u postupku likvidacije ili stečaja, stjecanje na temelju odluka suda ili drugog tijela, stjecanje temeljem zakona te ostali načini stjecanja nekretnina od drugih osoba.
+
+12. Prema odredbi članka 5. Zakona predmet oporezivanja je promet nekretnina.
+
+13. Prema odredbi članka 9. stavka 1. Zakona osnovica poreza na promet nekretnina je tržišna vrijednost nekretnine u trenutku nastanka porezne obveze. Stavkom 2. istog članka propisano je da Ministarstvo financija, Porezna uprava (u daljnjem tekstu: Porezna uprava) utvrđuje osnovicu poreza na promet nekretnina kao tržišnu vrijednost nekretnine, u pravilu, iz isprave o stjecanju ako je ukupan iznos naknade koju daje ili isplaćuje stjecatelj približno jednak cijenama koje se postižu ili se mogu postići na tržištu. Stavkom 4. istog članka propisano je da je Porezna uprava ovlaštena procjenom utvrditi tržišnu vrijednost nekretnine ako je ukupan iznos naknade iz stavaka 2. i 3. ovoga članka manji od cijena koje se postižu ili se mogu postići na tržištu u trenutku nastanka porezne obveze. Stavkom 5. istog članka propisano je da procjenu tržišne vrijednosti nekretnine iz stavka 4. ovoga članka utvrđuje službenik Porezne uprave na temelju usporednih podataka o kretanju tržišnih vrijednosti sličnih nekretnina s približno istog područja u približno isto vrijeme.
+
+14. Odredbom članka 24. stavka 1. Zakona propisano je da kada službena osoba naknadnom provjerom utvrdi da postoji osnova za izmjenu porezne obveze utvrđene privremenim poreznim rješenjem iz članka 22. ovoga Zakona, donijet će porezno rješenje kojim će utvrditi razliku naknadno utvrđene porezne obveze.
+
+15. Spornim se, u biti pokazalo, je li tužitelj investitor, te ima li osnove da se tužitelj zaduži za utvrđeni iznos poreza na promet nekretnina, odnosno sporno je li predmetni Sporazum o građenju i poslovnoj suradnji br. 1/22 u smislu članka 4. Zakona o porezu na promet nekretnina, predstavlja pravnu osnovu za utvrđenje poreza na promet nekretnina tužitelju.
+
+16. Analizom sadržaja Sporazuma razvidno je da tužitelj nije investitor, nego kupac, te da Sporazum ima sva obilježja ugovora o kupoprodaji nekretnine. Naime, trošak gradnje snose druge osobe, jer prema članku 1. Sporazuma, ČG, VG, FG Č, NG, FG i RG, grade stambeni objekt o svome trošku i svojom radnom snagom, i one su, bez obzira na Građevinsku dozvolu i ostalu dokumentaciju, jedini stvarni i isključivi investitori. Nadalje, isto proizlazi iz odredbi članaka 3. do 5. Sporazuma, u kojima je navedeno da je prodavatelj koji iz bilo kojeg razloga odustane ili pak ne dovrši gradnju predmetnog objekta ili pak ne ishodi potrebnu dokumentaciju, dužan vratiti kupcu do tada primljeni novac, te isto tako kupcu daje garanciju s obzirom da je predmet kupoprodaje novogradnja. Sve navedeno ukazuje na to da je položaj tužitelja u konkretnom slučaju zapravo položaj kupca. Nadalje, stranke su same odredile stvarni predmet prodaje, a to je suvlasnički dio neodvojivo povezan s točno određenim stanom definiranim kao C3 i parkirnim mjestom, koji se gradi po sistemu ključ u ruke, za koji je ugovorena konačna i nepromjenjiva cijena u iznosu od 194.000,00 eura, koju tužitelj plaća prodavatelju kao kupoprodajnu cijenu u obrocima kako su odredili Sporazumom. To što se u Sporazumu tužitelj spominje kao suinvestitor, pored prethodno navedenih utvrđenja tko je stvarni investitor nije od utjecaja s obzirom da se gleda gospodarska bit posla, a ne upotrijebljeni nazivi.
+
+17. Vezano za tužbeni prigovor tužitelja da mu nije omogućeno sudjelovanje u postupku, za navesti je da je porezno tijelo utvrdilo razliku osnovice poreza na promet nekretnina kao tržišnu vrijednost nekretnine iz Sporazuma koji sadrži sve podatke bitne za utvrđivanje porezne obveze, a tužitelj je svoje prigovore iznio u žalbi i dopuni žalbe.
+
+18. Cijeneći ukupnost činjenica utvrđenih na temelju dokumentacije koja prileže spisu predmeta upravnog postupka, Sud je primjenom prethodno citiranih odredbi Zakona u sporu utvrdio da je u predmetnom slučaju porezno tijelo pravilno u postupku utvrdilo tržišnu vrijednost nekretnine, budući je ista utvrđena procjenom poreznog tijela koja je izvršena u skladu s odredbama članka 9. Zakona, prema Sporazumu o građenju i poslovnoj suradnji br. 1/22 od 8. travnja 2022.
+
+19. Stoga je tužitelj, a s obzirom da je sklopio predmetni Sporazum, koji ima obilježja kupoprodaje, dužan platiti porez na promet iste. Ni ostali tužiteljevi navodi u upravnom sporu nisu osnovani, te nisu od utjecaja na donošenje drugačije odluke u ovom upravnom sporu.
+
+20. Također nisu ostvareni niti razlozi ništavosti osporavanog rješenja iz članka 128. stavak 1. Zakona o općem upravnom postupku, ("Narodne novine", br. 47/09., 110/21., u daljnjem tekstu: ZUP), a na koje ovaj sud sukladno odredbi članka 47. stavak 3. ZUS - a pazi po službenoj dužnosti, radi čega je valjalo pozivom na odredbu članka 116. stavak 1. ZUS-a odbiti tužbeni zahtjev tužitelja kao neosnovan te presuditi kao u izreci.
+
+21. Konačno, s obzirom da sukladno odredbi čl. 147. st. 1. ZUS -a stranka koja izgubi spor u cijelosti snosi sve troškove spora, pa kako je sud odbio tužbeni zahtjev tužitelja, trebalo je sukladno citiranoj odredbi odbiti njegov zahtjev za naknadom troškova upravnog spora kao neosnovan
+
+U Splitu 6. listopada 2026.
+
+S U D A C
+
+Milan Franić
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog suda, u dovoljnom broju primjeraka za sud i sve stranke u sporu, u roku 15 dana od dana primitka pisanog otpravka presude.
+
+DNA:
+
+1. Tužitelju putem opunomoćenika
+
+2. Tuženiku
+
+3. U spis
+
+4. Kalendar 50 dana
+
+NACRT ODLUKE IZRADIO
+
+SUDSKI SAVJETNIK BORIS KULIĆ
