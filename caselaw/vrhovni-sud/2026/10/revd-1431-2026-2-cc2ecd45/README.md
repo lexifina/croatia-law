@@ -1,0 +1,12 @@
+# Revd-1431/2026-2, Vrhovni sud Republike Hrvatske, 6.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=cc2ecd45-82e5-4769-b871-a240e5091a1c
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2026-10-06
+- Publication date on source: 2026-11-03
+- ECLI: ECLI:HR:VSRH:2026:5014
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
