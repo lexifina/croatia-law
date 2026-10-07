@@ -1,0 +1,121 @@
+REPUBLIKA HRVATSKA
+
+ŽUPANIJSKI SUD SLAVONSKI BROD
+
+Tome Skalice 2
+
+35000 SLAVONSKI BROD
+
+Poslovni broj: Gž-298/2025-7
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Slavonskom Brodu, u vijeću sastavljenom od sutkinja toga suda Draženke Ilak predsjednice vijeća, Irene Dikanović-Terzić članice vijeća i sutkinje izvjestiteljice, te Lidije Klašnja-Petrović, kao članice vijeća, u pravnoj stvari tužitelja DŽ iz [adresa], OIB: [osobni identifikacijski broj], zastupan po punomoćnici Lidiji Horvat, odvjetnici u Zagrebu, protiv tuženika [adresa], [osobni identifikacijski broj], zastupana po Općinskom državnom odvjetništvu u Zagrebu, Građansko-upravni odjel, radi naknade štete, rješavajući žalbu tužitelja protiv presude Općinskog građanskog suda u Zagrebu, od 18. travnja 2016., poslovni broj: 114 Pn- 4173/2014-24, u sjednici vijeća održanoj 7. listopada 2026.,
+
+p r e s u d i o j e
+
+I. Djelomično se prihvaća žalba tužitelja DŽ iz [adresa], te se preinačuje presuda Općinskog građanskog suda u Zagrebu poslovni broj: 114 Pn-4173/2014-24 od 18. travnja 2016. u pobijanom dijelu točke II. i u točki III. izreke te se sudi:
+
+1. Nalaže se tuženici [adresa] isplatiti tužitelju DŽ iz [adresa], uz ranije pravomoćno dosuđeni iznos od 10.000,00 kuna, odnosno 1.327,23 eura, daljnji iznos od 3.672,77 eura sa zakonskim zateznim kamatama tekućim od 14. travnja 2014. do isplate, i to:
+
+– od 14. travnja 2014. do 31. srpnja 2015. po stopi koja se za svako polugodište određuje uvećanjem eskontne stope Hrvatske narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena;
+
+– od 1. kolovoza 2015. do 31. prosinca 2022. po stopi koja se za svako polugodište određuje uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima, izračunate za referentno razdoblje koje prethodi tekućem polugodištu, za tri postotna poena;
+
+– od 1. siječnja 2023. do 29. prosinca 2023. po stopi koja se za svako polugodište određuje uvećanjem kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja koje je obavila prije prvog kalendarskog dana tekućeg polugodišta za tri postotna poena;
+
+– od 30. prosinca 2023. do isplate po stopi koja se za svako polugodište određuje uvećanjem referentne stope za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, a referentna stopa jest kamatna stopa koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granična kamatna stopa proizašla iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije refinanciranja Europske središnje banke, sve u roku od 15 dana.
+
+2. Nalaže se tuženici [adresa] nadoknaditi tužitelju DŽ iz [adresa] troškove parničnog postupka u iznosu od 1.327,66 eura, sa zakonskom zateznom kamatom računajući od dana donošenja ove presude do isplate po stopi koja se za svako polugodište određuje uvećanjem referentne stope za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, a referentna stopa jest kamatna stopa koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granična kamatna stopa proizašla iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije refinanciranja Europske središnje banke, sve u roku od 15 dana.
+
+II. U preostalom dijelu odbija se žalba tužitelja DŽ iz [adresa] kao neosnovana i potvrđuje prvostupanjska presuda u pobijanom dijelu točke II. izreke kojim je odbijen tužbeni zahtjev za isplatu iznosa od 1.636,14 eura s pripadajućim zakonskim zateznim kamatama.
+
+Obrazloženje
+
+1. Presudom prvostupanjskog suda presuđeno je:
+
+" I. Nalaže se tuženiku [adresa] naknaditi tužitelju DŽ iznos od 5.000,00 kn sa zakonskom zateznom kamatom tekućom od 04.04.2014.g. do isplate, sve po kamatnoj stopi koja se do 31.07.2015.g. određuje, za svako polugodište, uvećanjem eskontne stope Hrvatske Narodne banke koja je vrijedila zadnjeg dana polugodišta koje je prethodilo tekućem polugodištu za pet postotnih poena, a od 01.08.2015.g. do isplate po stopi koja se određuje, za svako polugodište, uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena, sve u roku 15 dana.
+
+II. Odbija se tužitelj sa preostalim dijelom tužbenog zahtjeva u iznosu od 45.000,00 kn sa zakonskom zateznom kamatom tekućom od 14.04.2014.g. pa do isplate.
+
+III. Nalaže se tužitelju DŽ naknaditi tuženiku [adresa] trošak parničnog postupka u iznosu od 4.972,52 kn sa zakonskom zateznom kamatom, tekućom od 18.04.2016.g. do isplate, po stopi koja se određuje, za svako polugodište, uvećanjem prosječne kamatne stope na stanja kredita odobrenih na razdoblje dulje od godine dana nefinancijskim trgovačkim društvima izračunate za referentno razdoblje koje prethodi tekućem polugodištu za tri postotna poena, sve u roku 15 dana."
+
+2. Pravovremeno izjavljenom žalbom tužitelj pobija citiranu presudu u točkama II. i III. izreke zbog žalbenih razloga iz članka 353. stavka 1. točaka 1. do 3. Zakona o parničnom postupku („Narodne novine“, broj 53/91, 91/92, 58/93, 112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 123/08, 57/11, 25/13 i 89/14, dalje u tekstu: ZPP). Predlaže da se pobijana presuda preinači u skladu sa žalbenim navodima ili ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+2.1. U žalbi ponajprije ističe da je prvostupanjska presuda nejasna, da se ne može ispitati, te da je protivna praksi Europskog suda za ljudska prava, Ustavu Republike Hrvatske i propisima [adresa]. Smatra da nedostaju razlozi o odlučnim činjenicama, te da odluka o odbijanju dijela tužbenog zahtjeva nije obrazložena, čime je povrijeđen članak 6. stavak 1. Europske konvencije za zaštitu ljudskih prava i temeljnih sloboda. Nadalje, navodi da je pobijanu presudu donijela sutkinja Andrea Grahovac, koja nije sudjelovala u neposrednom utvrđivanju činjenica, te da u uvodu presude nije navedeno da je donesena na prijedlog sudskog savjetnika, zbog čega smatra da je povrijeđeno načelo neposrednosti.
+
+2.2. Osporavajući utvrđeno činjenično stanje, ističe da se prvostupanjski sud nije očitovao o uvjetima za obavljanje osobne higijene. Smatra pogrešnim i utvrđenje da mu je bila pružena odgovarajuća zdravstvena skrb, jer iz provedenih dokaza proizlazi da je pravosudni policajac odlučivao o odlasku na liječnički pregled, na koji se dugo čekalo. Navodi da je učestalo tražio pomoć psihijatra zbog značajnih psihičkih smetnji uzrokovanih boravkom u zatvoru, što je potvrdio i svjedok kojeg je predložio, ali je sud prihvatio iskaz svjedokinje predložene od tuženice, liječnice opće prakse u Zatvoru u Zagrebu.
+
+2.3. Nadalje, tvrdi da je bio izložen stalnim prijetnjama drugih zatvorenika jer je po zanimanju policajac i sudjelovao je u uhićenju nekih od njih, što mu je uzrokovalo strah, tjeskobu i pogoršanje psihičkog stanja. Osporava utvrđenje prvostupanjskog suda da nije dokazao navedeno pogoršanje, ističući da pati od depresije i nesanice, te da mu je dijagnosticiran PTSP. Navodi da je sud takvo utvrđenje obrazložio nedostatkom stručnog znanja potrebnog za ocjenu intenziteta njegovih patnji uzrokovanih pretrpljenim strahom na temelju nalaza psihijatra, zbog čega je smatrao potrebnim provesti medicinsko vještačenje. Tužitelj smatra da vještačenje nije bilo potrebno jer pogoršanje njegova psihičkog stanja tijekom boravka u zatvoru, kao i njegovo daljnje pogoršanje, proizlazi iz dostavljene medicinske dokumentacije. Ističe i da sud nije prihvatio njegov iskaz o prijetnjama ni iskaz svjedoka kojeg je predložio, a koji je o tome slično iskazivao.
+
+2.4. Tužitelj također navodi da prvostupanjski sud nije prihvatio dijelove njegova iskaza prema kojima mu je tijekom tjedan dana bilo onemogućeno obavijestiti obitelj o tome gdje se nalazi, nije mu bio omogućen kontakt s desetogodišnjim sinom u zasebnoj prostoriji niti je ijednom imao mogućnost sudjelovati na misi, što smatra protivnim Pravilniku. Zbog navedenog tvrdi da je činjenično stanje pogrešno i nepotpuno utvrđeno.
+
+2.5. U odnosu na visinu naknade štete, ističe da iz obrazloženja pobijane presude nije jasno na koji je način prvostupanjski sud utvrdio naknadu od 5.000,00 kuna zbog povrede prava osobnosti. Smatra da je taj iznos neprimjeren čak i s obzirom na činjenice koje je sud utvrdio kao nesporne jer je u opisanim uvjetima proveo sedam mjeseci, odnosno 207 dana. Navodi da bi visinu naknade trebalo odrediti u skladu s praksom Europskog suda za ljudska prava, pozivajući se na presude u predmetima [obrt] protiv [adresa] i ABC protiv [adresa].
+
+2.6. Osporava i odluku kojom mu je naloženo naknaditi tuženici troškove parničnog postupka u iznosu od 4.972,52 kune. Smatra da je takva odluka protivna pravnoj i životnoj logici te praksi Europskog suda za ljudska prava, pozivajući se na presudu u predmetu D protiv [adresa]. Trošak sastava žalbe ne traži.
+
+3. Odgovor na žalbu tužitelja nije podnesen.
+
+4. Presudom Županijskog suda u Slavonskom Brodu poslovni broj 9 Gž-1230/2016-2 od 24. prosinca 2018. djelomično je prihvaćena žalba tužitelja te je prvostupanjska presuda preinačena tako da je naknada štete povećana s 5.000,00 kuna na ukupno 10.000,00 kuna. U odnosu na preostali iznos od 40.000,00 kuna žalba tužitelja odbijena je te je odlučeno da svaka stranka snosi svoje troškove parničnog postupka.
+
+5. Odlukom Ustavnog suda Republike Hrvatske broj U-III-3018/2020 od 12. ožujka 2025. djelomično je usvojena ustavna tužba tužitelja, te je ukinuta presuda ovog suda poslovni broj 9 Gž-1230/2016-2. od 24. prosinca 2018. u dijelu kojim je odbijen preostali dio tužbenog zahtjeva od 40.000,00 kuna s kamatama i u dijelu kojim je odlučeno da svaka stranka snosi svoje troškove postupka. U tom je opsegu predmet vraćen ovom sudu na ponovno odlučivanje. Ustavna tužba odbijena je u odnosu na prigovore o neodgovarajućoj zdravstvenoj skrbi tijekom boravka tužitelja u zatvoru.
+
+6. Predmet ponovnog odlučivanja stoga je žalba tužitelja protiv odbijajućeg dijela prvostupanjske presude koji je obuhvaćen ukidanjem te odluke o troškovima postupka. Dosuđujući dio presude ovoga suda poslovni broj 9 Gž-1230/2016-4 od 24. prosinca 2018., kojim je tužitelju dosuđeno ukupno 10.000,00 kuna sa zakonskim zateznim kamatama, nije ukinut. Nije ukinuta ni odluka iz točke II. izreke te presude kojom je odbijen zahtjev tuženice za naknadu troška njezine žalbe.
+
+7. Prema članku 77. stavku 2. Ustavnog zakona o Ustavnom sudu Republike Hrvatske („Narodne novine“, broj 99/99, 29/02 i 49/02 – pročišćeni tekst), ovaj je sud pri donošenju nove odluke dužan poštovati pravna stajališta izražena u odluci Ustavnog suda. Ustavni sud prihvatio je ocjenu da su neprimjerenim uvjetima smještaja tužitelju povrijeđena prava zajamčena člancima 23. i 25. Ustava Republike Hrvatske, te člankom 3. Konvencije za zaštitu ljudskih prava i temeljnih sloboda, ali je ukupno dosuđenu naknadu od 10.000,00 kuna ocijenio neprimjerenom i nedostatnom za pružanje odgovarajuće zadovoljštine.
+
+8. Žalba tužitelja u dijelu o kojem se ponovno odlučuje djelomično je osnovana.
+
+9. Neosnovano tužitelj ističe da je povrijeđeno načelo neposrednosti jer je presudu donijela sutkinja koja nije sudjelovala u izvođenju dokaza. Iz spisa proizlazi da je postupak provela sudska savjetnica, te da je sutkinja prihvatila njezin prijedlog i na temelju njega donijela presudu, što je potvrđeno ispravom od 18. travnja 2016. koju su potpisale sutkinja i sudska savjetnica. Takvo je postupanje sukladno članku 13. stavku 1. ZPP-a, koji sudskog savjetnika ovlašćuje na provođenje postupka, ocjenjivanje dokaza i utvrđivanje činjenica, dok odluku na temelju njegova pisanog prijedloga donosi sudac. Budući da je presudu donijela sutkinja na temelju prihvaćenog prijedloga sudske savjetnice, nije ostvarena bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točke 1. ZPP-a. Izostanak naznake u uvodu pisanog otpravka da je presuda donesena na temelju prijedloga sudske savjetnice predstavlja propust u sastavljanju presude koji u konkretnom slučaju nije utjecao niti je mogao utjecati na donošenje zakonite i pravilne presude, pa nije ostvarena ni bitna povreda iz članka 354. stavka 1. ZPP-a u vezi s člankom 13. stavkom 1. ZPP-a.
+
+10. Prvostupanjska presuda sadrži razloge koji omogućuju ispitivanje utvrđenja o prostornoj skučenosti, ograničenom boravku izvan sobe, neprimjerenosti sanitarnog čvora i pruženoj zdravstvenoj skrbi. Neslaganje tužitelja s ocjenom pojedinih dokaza i odmjerenom naknadom samo po sebi ne predstavlja bitnu povredu odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP-a. Prigovor da dosuđena naknada nije primjerena težini i trajanju povrede razmatra se u okviru pravilne primjene materijalnog prava.
+
+11. Za ocjenu visine naknade odlučno je da je tužitelj od 8. prosinca 2012. do 1. srpnja 2013. boravio u Istražnom odjelu ..., u sobi broj 38, površine 21,10 m², od čega je sanitarni dio zauzimao 1,57 m². U sobi je bilo smješteno šest do sedam istražnih zatvorenika. Tužitelj je u njoj provodio 22 sata dnevno, dok mu je boravak na otvorenom bio omogućen dva sata dnevno, bez dodatnih aktivnosti izvan sobe kojima bi se ublažio nedostatak osobnog prostora.
+
+12. Sanitarni čvor nije bio potpuno odvojen od ostatka sobe niti zasebno ventiliran, zbog čega zatvorenicima nije bila osigurana primjerena privatnost pri obavljanju fizioloških potreba, a neugodni mirisi širili su se prostorijom. U istoj se prostoriji posluživala i konzumirala hrana. Za stolom nije bilo dovoljno mjesta za istodobno objedovanje svih zatvorenika, pa su pojedini zatvorenici čekali ili objedovali na krevetima. Navedena utvrđenja proizlaze iz provedenih dokaza i prihvaćena su i pri ranijem drugostupanjskom odlučivanju.
+
+13. U odnosu na zdravstvenu skrb, prvostupanjski sud svoju je ocjenu zasnovao na zdravstvenom kartonu tužitelja, dokumentaciji o pregledima u zatvorskoj i vanjskim zdravstvenim ustanovama te iskazu liječnice JŽ. Utvrđeno je da je tužitelju tijekom boravka u istražnom zatvoru pružena zdravstvena zaštita koja je uključivala 17 zdravstvenih pregleda i 4 specijalistička pregleda izvan zatvora. Iskaz liječnice o pruženoj skrbi ocijenjen je u povezanosti s medicinskom dokumentacijom, a ne samo zbog njezina svojstva zaposlenice zatvora. Te je prigovore razmotrio i Ustavni sud, te ih odbio, ocijenivši da nisu navedene činjenice i okolnosti koje bi dovele u sumnju utvrđenja o pruženoj zdravstvenoj zaštiti.
+
+14. Tužitelj je dostavio psihijatrijske nalaze, zbog čega se ne može prihvatiti tvrdnja da za svoje zdravstvene tegobe nije ponudio nikakve dokaze. Međutim, postojanje dokumentiranih tegoba potrebno je razlikovati od utvrđivanja njihove uzročne povezanosti s pojedinim okolnostima boravka u zatvoru i opsega posljedica koje im tužitelj pripisuje. Za takvu ocjenu, koja zahtijeva stručno znanje kojim sud ne raspolaže, tužitelj nije predložio medicinsko vještačenje.
+
+14.1. Izostanak tog dokaznog prijedloga ne utječe na pravo tužitelja na naknadu zbog već utvrđene povrede njegova dostojanstva. Naknada zbog neprimjerenih uvjeta smještaja nije uvjetovana dokazivanjem posebnog psihičkog oboljenja ili trajnog narušenja zdravlja. U ovom se predmetu odmjerava naknada za dugotrajnu izloženost uvjetima koji su prelazili neizbježnu razinu trpljenja povezanu sa zakonitim lišenjem slobode.
+
+15. U odnosu na navode o prijetnjama drugih zatvorenika, neprijavljivanje prijetnji u pisanom obliku samo po sebi ne dokazuje da ih nije bilo. Jednako tako, iskazi tužitelja i svjedoka o njegovu strahu ne omogućuju sudu da bez odgovarajuće stručne podloge utvrdi uzrok i opseg zdravstvenih posljedica na koje se poziva. Stoga se dodatna naknada u ovom postupku ne zasniva na utvrđenju da je tužitelj zbog prijetnji obolio od PTSP-a ili pretrpio druge određene zdravstvene posljedice, nego na utvrđenoj povredi dostojanstva zbog uvjeta smještaja.
+
+16. Mogućnost održavanja osobne higijene potrebno je razlikovati od primjerenosti sanitarnih uvjeta u sobi. Prvostupanjski sud je pravilno utvrdio da je tužitelj imao mogućnost održavanja osobne higijene, ali je utvrdio i da sanitarni čvor nije bio potpuno odvojen od ostatka sobe ni zasebno ventiliran. Postojanje umivaonika i prostorije za tuširanje ne otklanja ponižavajući učinak obavljanja fizioloških potreba bez primjerene privatnosti u prostoriji u kojoj zatvorenici gotovo cijeli dan borave i konzumiraju hranu. Upravo se te utvrđene činjenice uzimaju u obzir pri ponovnom odmjeravanju naknade.
+
+17. Tužitelj u žalbi ističe i da mu tijekom prvog tjedna boravka u istražnom zatvoru nije omogućeno obavijestiti obitelj o tome gdje se nalazi, da mu nije omogućen neposredan kontakt s desetogodišnjim sinom u zasebnoj prostoriji, te da nije mogao sudjelovati na misi. Podaci iz dostavljenog preslika matice pritvorenika ne daju odgovor na navedene prigovore. Međutim, izostanak njihove zasebne ocjene u prvostupanjskoj presudi u konkretnom slučaju ne onemogućuje ispitivanje pobijane odluke jer ovaj sud pri ocjeni primjerenosti naknade uzima u obzir i ta dodatna ograničenja, polazeći, u korist tužitelja, od njegova opisa tih okolnosti. Njihovo se značenje za visinu naknade razmatra zajedno s trajanjem boravka i ukupnim učinkom utvrđenih neprimjerenih uvjeta smještaja.
+
+18. Pravo na pravičnu novčanu naknadu zbog povrede prava osobnosti temelji se na članku 1100. u vezi s člancima 19. i 1046. Zakona o obveznim odnosima („Narodne novine“, broj 35/05, 41/08 i 125/11, dalje: ZOO). Pri odmjeravanju naknade potrebno je ocijeniti težinu povrede i okolnosti slučaja, njezino trajanje i učinak na tužitelja te svrhu pravične novčane naknade, u povezanosti sa zaštitom dostojanstva osoba lišenih slobode koju jamče članci 23. i 25. Ustava te članak 3. Konvencije.
+
+19. Povreda se u ovom slučaju ne svodi na nedostatak propisane površine po zatvoreniku. Odlučan je zajednički učinak prostorne skučenosti, dugotrajnog boravka u sobi, nedostatka privatnosti pri korištenju sanitarnog čvora, neprimjerenih uvjeta objedovanja i izostanka odgovarajućih aktivnosti izvan sobe. Tužitelj je takvim uvjetima bio izložen više od šest mjeseci, pa se nije radilo o kratkotrajnom ili povremenom nedostatku smještaja.
+
+20. Ustavni sud u točkama 11.4. do 11.8. svoje odluke upućuje na obvezu usporedbe s naknadama koje je Europski sud za ljudska prava dosudio u činjenično i pravno sličnim predmetima. U predmetu ABC protiv [adresa], [broj], presuda od 6. studenoga 2012., za neprimjerene uvjete boravka u Zatvoru u Zagrebu tijekom približno jedne godine dosuđeno je 5.000,00 eura. Relevantne okolnosti obuhvaćale su prenapučenost, nepotpuno odvojene sanitarne čvorove, konzumiranje hrane u sobama i boravak u njima 22 sata dnevno. U predmetu ABC protiv [adresa], [broj], presuda od 31. listopada 2019., za usporedive uvjete boravka u zatvoru u [adresa] tijekom približno mjesec dana dosuđeno je 1.000,00 eura.
+
+21. U ovom je predmetu trajanje povrede kraće nego u predmetu ABC, ali znatno dulje nego u predmetu ABC, uz usporediva temeljna obilježja neprimjerenog smještaja. Visina naknade ne određuje se mehaničkim preračunavanjem navedenih iznosa prema broju dana boravka. Trajanje povrede ocjenjuje se zajedno s njezinom težinom, svakodnevnom izloženošću tužitelja utvrđenim uvjetima i izostankom okolnosti kojima bi njihov učinak bio ublažen.
+
+22. Uzimajući u obzir navedena mjerila, ovaj sud ocjenjuje da ukupna pravična novčana naknada iznosi 5.000,00 eura. Taj iznos uvažava činjenicu da je tužitelj dulje od šest mjeseci gotovo cijeli dan boravio u prostorno skučenoj sobi s neprimjerenim sanitarnim uvjetima i uvjetima objedovanja, bez odgovarajućih aktivnosti izvan nje. U njegovu se korist uzimaju u obzir i navodi o ograničenjima obavještavanja obitelji, neposrednog kontakta sa sinom i sudjelovanja na misi, kako je prethodno obrazloženo. Kraće trajanje povrede nego u predmetu ABC samo po sebi ne opravdava razmjerno umanjenje naknade dosuđene u tom predmetu. Pri usporedbi se uzima u obzir i novija presuda ABC, u kojoj je za približno mjesec dana boravka u usporedivim uvjetima dosuđeno 1.000,00 eura. Ocjenjujući trajanje izloženosti i zajednički učinak svih navedenih okolnosti, ovaj sud smatra da ukupna naknada od 5.000,00 eura predstavlja odgovarajuću zadovoljštinu i razumno je usporediva s naknadama dosuđenima u navedenim predmetima Europskog suda za ljudska prava.
+
+23. Budući je tužitelju točkom I. 1. presude ovog suda poslovni broj: 9 Gž-1230/2016- 2. od 24. prosinca 2018. već dosuđeno ukupan iznos od 10.000,00 kuna, što prema fiksnom tečaju konverzije od 7,53450 kuna za jedan euro iznosi 1.327,23 eura, pripada mu daljnji iznos od 3.672,77 eura. U tom je dijelu žalba prihvaćena i prvostupanjska presuda preinačena. Za preostali iznos od 1.636,14 eura žalba je odbijena i prvostupanjska presuda poslovni broj:114 Pn-4173/2014-24 od 18. travnja 2016. je u tom odbijajućem dijelu potvrđena, jer po ocjeni ovog suda ukupno odmjerena naknada od 5.000,00 eura pruža odgovarajuću zadovoljštinu za utvrđenu povredu.
+
+24. Na dodatno dosuđeni iznos tužitelju pripadaju zakonske zatezne kamate od 14. travnja 2014., kada je podnio zahtjev za mirno rješenje spora, sukladno članku 29. stavku 1. u vezi s člankom 1103. ZOO-a, u granicama postavljenog tužbenog zahtjeva. Ovom se odlukom ne zadire u pravomoćnu odluku o kamatama na ranije dosuđenih 10.000,00 kuna.
+
+25. Slijedom navedenog, u odnosu na dodatno dosuđenu naknadu odlučeno je primjenom članka 373. točke 3. ZPP-a pod točkom I.1. izreke ove presude, dok je u odnosu na preostali odbijeni dio zahtjeva odlučeno primjenom članka 368. stavka 1. ZPP-a pod točkom II. izreke ove presude.
+
+26. Budući je preinačena odluka o glavnoj stvari, ovaj sud, na temelju članka 166. stavka 2. ZPP-a, ponovno odlučuje o troškovima postupka, primjenom članka 154. stavka 2. i članka 155. ZPP-a.
+
+27. Tuženica je osporavala zahtjev i po osnovi i po visini, a tužitelj je dokazao povredu svojeg dostojanstva zbog neprimjerenih uvjeta smještaja. Stoga ocjena uspjeha ne može biti zasnovana samo na mehaničkoj usporedbi zatraženog i dosuđenog iznosa, bez razmatranja uspjeha u dokazivanju osnove zahtjeva i svrhe provedenih dokaznih radnji.
+
+28. Uzimajući u obzir stopostotni uspjeh tužitelja po osnovi zahtjeva i uspjeh po visini od 75,35 %, ukupni uspjeh tužitelja iznosi 87,67 %, a tuženice 12,33 %.
+
+29. Pri utvrđivanju troškova potrebnih za vođenje prvostupanjskog postupka ovaj sud prihvaća obračun pojedinih troškovnih stavki iz prvostupanjske presude, izvršen prema vrijednosti predmeta spora i Tarifi o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“, broj 142/12). Tužitelju je priznat trošak sastava zahtjeva za mirno rješenje spora i tužbe, zastupanja na pet ročišta, sastava dvaju podnesaka te pristupa na ročište za objavu i uručenje presude, ukupno 9.500,00 kuna, uvećano za PDV od 25 % u iznosu od 2.375,00 kuna, kao i trošak očevida od 304,98 kuna, te sudskih pristojbi na tužbu od 85,00 kuna i na presudu od 200,00 kuna. Ukupni priznati troškovi tužitelja iznose 12.464,98 kuna, odnosno 1.654,39 eura. Tuženici su priznati troškovi sastava odgovora na tužbu i dvaju podnesaka, zastupanja na četiri ročišta te pristupa na ročište za objavu i uručenje presude, ukupno 7.500,00 kuna, odnosno 995,42 eura.
+
+30. Primjenom članka 154. stavka 2. i članka 155. ZPP-a, prema utvrđenom uspjehu u parnici tužitelju pripada 87,67 % njegovih priznatih troškova, odnosno 1.450,40 eura, a tuženici 12,33 % njezinih priznatih troškova, odnosno 122,74 eura. Nakon prijeboja tih iznosa, na temelju članka 166. stavka 2. ZPP-a, tuženica je dužna tužitelju nadoknaditi troškove prvostupanjskog postupka u iznosu od 1.327,66 eura, pa je odlučeno kao pod I.2. izreke presude.
+
+Slavonski Brod, 7. listopada 2026.
+
+Predsjednica vijeća
+
+Draženka Ilak
