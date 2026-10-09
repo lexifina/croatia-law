@@ -1,0 +1,11 @@
+# P-424/2021-85, Trgovački sud u Zagrebu, 9.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f05e9fc8-5e57-4b45-8be3-01e2ff65d781
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2026-10-09
+- Publication date on source: 2026-11-14
+- Decision type: Presuda
+- Finality: Pravomoćna odluka
+- Registry: P - Upisnik za trgovačke sporove
+
+Text is the anonymised text as published by the official court-practice portal.
