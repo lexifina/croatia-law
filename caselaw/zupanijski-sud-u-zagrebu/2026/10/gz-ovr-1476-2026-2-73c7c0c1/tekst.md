@@ -1,0 +1,57 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj Gž Ovr-1476/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Županijski sud u Zagrebu kao sud drugog stupnja, po sucu tog suda Ivici Veseliću, kao sucu pojedincu, u pravnoj stvari predlagatelja osiguranja Hrvatski ured za osiguranje iz Zagreba, Martićeva 71, OIB: 38922958547, kojeg zastupa Josip Mađarić, odvjetnik u Odvjetničkom društvu Mađarić&Lui iz Zagreba, protiv protivnika osiguranja HH iz [adresa], OIB: [osobni identifikacijski broj], radi osiguranja novčane tražbine prisilnim zasnivanjem založnog prava na nekretnini protivnika osiguranja, odlučujući o žalbi protivnika osiguranja, protiv rješenja o osiguraju Općinskog suda u Zadru, poslovni broj Ovr-1500/2026-2 od 1. rujna 2026., dana 13. listopada 2026.
+
+r i j e š i o j e
+
+Odbija se žalba protivnika osiguranja kao neosnovana i potvrđuje rješenje Općinskog suda u Zadru, poslovni broj Ovr-1500/2026-2 od 1. rujna 2026. izvan žalbenog razloga iz čl. 50. st. 1. t. 6. Ovršnog zakona.
+
+Obrazloženje
+
+1. Pobijanim rješenjem sud je odredio predloženo osiguranje prisilnim zasnivanjem založnog prava na nekretninama kako je pobliže navedeno u točki I. izreke. Točkom II. izreke predlagatelju osiguranja je dosuđen trošak postupka u iznosu od 227,50 eura.
+
+2. Protiv navedenog rješenja žali se protivnik osiguranja zbog žalbenih razloga iz čl. 353. st. 1. t. 2. i 3. Zakona o parničnom postupku ("Narodne novine" broj: 53/91, 91/92, 112/99, 129/00, 88/01, 117/03, 88/05, 2/07, 96/08, 123/08, 57/11, 25/13, 89/14, 70/19, 80/22, 114/22, 155/23, dalje: ZPP), koji se primjenjuje sukladno odredbi čl. 21. st. 1. Ovršnog zakona ("Narodne novine" broj: 112/12, 25/13, 93/14, 55/16, 73/17 i 131/20, dalje: OZ) sa prijedlogom da se pobijano rješenje ukine u skladu sa žalbenim navodima, podredno preinači u smislu žalbenih navoda.
+
+3. Predlagatelj osiguranja u odgovoru na žalbu protivnika osiguranja osporava žalbene navode u cijelosti i predlaže žalbu odbiti kao neosnovanu i potvrditi odluku suda prvog stupnja.
+
+4. Žalba nije osnovana izvan žalbenog razloga iz čl. 50. st. 1. t. 6. OZ-a.
+
+5. Ispitujući pobijano rješenje i pazeći po službenoj dužnosti na žalbene razloge propisane odredbom čl. 50. st. 5. OZ kao i na pravilnu primjenu materijalnog prava, te na bitne povrede odredaba postupka iz odredbe čl. 354. st. 2. ZPP, a na koje ovaj sud pazi po službenoj dužnosti na temelju odredbe čl. 365. st. 2. ZPP u svezi s odredbom čl. 21. st. 1. OZ, ovaj sud je utvrdio da sud prvog stupnja nije počinio bitne povrede odredaba ovršnog postupka, a niti žalitelj ne navodi da bi takve povrede bile učinjene.
+
+6. Iz stanja spisa proizlazi da je prvostupanjski sud donio pobijano rješenje na temelju pravomoćnog i ovršnog rješenja o ovrsi poslovni broj Ovrv-342/12 od 17. veljače 2012. izdanim po javnom bilježniku kojim je naloženo predn iku protivnika osiguranja da predlagatelju osiguranja namiri tražbinu zajedno s odmjerenim troškovima i troškom postupka u iznosu od 2.380,05 kuna, čiju zakonitost i pravilnost nije moguće pobijati žalbom protiv rješenja o osiguranju, te je sud prvog stupnja na osnovi istog, na temelju čl. 296. i 297. OZ, osnovano donio rješenje o osiguranju kojim je radi osiguranja novčane tražbine predlagatelja osiguranja odredio osiguranje uknjižbom založnog prava u korist predlagatelja na nekretninama protivnika osiguranja.
+
+7. Naime, prema odredbi čl. 296. OZ-a predlagatelj osiguranja na osnovi ovršne isprave kojom je utvrđena novčana tražbina ima pravo tražiti osiguranje te tražbine zasnivanjem založnog prava na nekretnini protivnika osiguranja, a prema odredbi čl. 297. st. 1. OZ, na nekretnini upisanoj u zemljišnoj knjizi založno pravo zasniva se uknjižbom. U konkretnom slučaju sve navedene nekretnine ovršenik je naslijedio od svog oca VH, ranijeg ovršenika, rješenjem Općinskog suda u Rijeci poslovni broj O-3799/2024 od 5. veljače 2025.
+
+8. Prema tome, pretpostavke za osiguranje prisilnim zasnivanjem založnog prava na nekretnini su: postojanje osnove za osiguranje (ovršne isprave na temelju koje se može tražiti ovrha), da je tražbina za koju se traži osiguranje namirenja novčana, da je predmet osiguranja /nekretnina/ upisan u zemljišnim knjigama i da je protivnik osiguranja upisan kao vlasnik, odnosno da je predlagatelj osiguranja uz prijedlog dostavio isprave podobne za upis prava vlasništva protivnika osiguranja u zemljišnim knjigama.
+
+9. Iz izvatka iz zemljišnih knjiga Općinskog suda u Zadru, Zemljišnoknjižnom odjelu Biograd na moru, utvrđeno da je su predmetne nekretnine upisane na protivnika osiguranja.
+
+10. U odnosu na žalbene prigovore protivnika osiguranja iz čl. 139. st. 3. Zakona o nasljeđivanju („Narodne novine“ broj 48/03, 163/03, 127/13, 33/15 i 14/19, dalje ZN) kojim je propisano da nasljednik odgovara za ostaviteljeve dugove do visine vrijednosti naslijeđene imovine, s time da na visinu vrijednosti naslijeđene imovine i vrijednost ostaviteljevih dugova koje je nasljednik već podmirio sud pazi samo na prigovor nasljednika, valja navesti da žalitelj neosnovano pobija pravilnost i zakonitost rješenja suda prvog stupnja u tom dijelu, koji žalbeni navodi predstavljaju žalbeni razlog iz odredbe članka 50. st. 1. toč. 6. OZ-a o kojemu ne odlučuje drugostupanjski sud u žalbenom postupku. U nastavku postupka, u svezi toga prigovora, valja postupiti po čl. 52. st. 3. OZ-a, odnosno protivnika osiguranja uputiti u parnicu radi proglašenja osiguranja nedopuštenom, u okviru žalbenih razloga.
+
+11.1. Tek je za istaknuti da žalbeni navodi u kojima protivnik osiguranja ističe prigovor da ovršna tražbina premašuje vrijednosti naslijeđene imovine iza pok. VH (ranijeg suvlasnika nekretnina) pa da ovrhovoditelj nije ovlašten protiv ovršenika tražiti ovrhu, valja odgovoriti da je takav žalbeni prigovor u potpunoj kontradiktornosti sa kasnijim navodima žalitelja u kojima navodi da je „prema prijedlogu osnovna tražbina relativno malenog iznosa“, iz čega valja zaključiti da je raniji prigovor po shvaćanju samog ovršenika, neosnovan.
+
+11.2. Glede žalbenog prigovora da bi trebalo „ograničiti osiguranje samo na onu imovinu odnosno suvlasničke dijelove čija je vrijednost razumno potrebna za osiguranje stvarno utvrđene tražbine“ valja reći da protivnik osiguranja nije konkretizirao koja je vrijednost imovine na koju bi trebalo „ograničiti osiguranje“, a na njemu je teret toga dokaza.
+
+11.3. Ostali žalbeni navodi, ne dovode u sumnju pravilnost i zakonitost pobijanog rješenja.
+
+12. Stoga je, suprotno žalbenim navodima, pravilna ocjena prvostupanjskog suda da su u ovom predmetu ostvarene sve pretpostavke za prisilno zasnivanje založnog prava na nekretninama u suvlasništvu protivnika osiguranja te je prvostupanjski sud pravilno primijenio materijalno pravo kada je, po prijedlogu predlagatelja osiguranja, odredio mjeru osiguranja prisilnim zasnivanjem založnog prava na suvlasničkom dijelu predmetnih nekretnina protivnika osiguranja za neplaćenu tražbinu.
+
+13. Zbog svega navedenog, ovaj sud je odbio žalbu protivnika osiguranja i primjenom odredbe čl. 380. t. 2. ZPP, u svezi s čl. 21. st. 1. OZ potvrdio pobijano rješenje.
+
+14. Odluka o troškovima osiguranja je pravilna i zakonita, donijeta na temelju odredbe čl. 14. st. 4. i 8. OZ.
+
+U Zagrebu, 13. listopada 2026.
+
+S u d a c:
+
+Ivica Veselić
