@@ -1,0 +1,81 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U OSIJEKU
+
+Osijek, Vukovarska cesta 31/III
+
+Poslovni broj: Us I-583/2026-8
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Upravni sud u Osijeku, po sutkinji toga Suda Jasenki Beker Rupčić, uz sudjelovanje zapisničarke Sabine Branković, u upravnom sporu tužitelja EGRAD – Savez udruga za cjeloživotno obrazovanje i implementaciju IT modela humanih tehnologija, Vukovar, Trg Republike Hrvatske 2, OIB: 16443145816, kojeg zastupa GU, predstojnik, protiv tuženika Fonda za zaštitu okoliša i energetsku učinkovitost, Radnička cesta 80, Zagreb, OIB: 85828625994, koje zastupa opunomoćenica GUG, dipl. iur., radi prigovora, 13. listopada 2026.,
+
+r i j e š i o j e
+
+I. Tužba se odbacuje.
+
+II. Odbija se zahtjev tužitelja za naknadu troška upravnog spora.
+
+Obrazloženje
+
+1. Tužitelj u tužbi u bitnome navodi da je 29. kolovoza 2025. podnio Prijavu na javni natječaj JN ZO/ENU-1/2025, naziv projekta „Avatar za djecu Hrvatske“ te je Prijava sukladno uputama podnesena u fizičkom (papirnatom) izvorniku i digitalnoj verziji. Nadalje, dana 20. studenog 2025. tuženik je obavijestio tužitelja da je prijava isključena zbog formalnog nedostatka – pečata na Obrascu opisa projekta. Stoga je tužitelj 1. prosinca 2025. podnio prigovor navodeći da je papirnati izvornik uredno ovjeren pečatom, da Obrazac opisa projekta nije imao predviđenu oznaku „M.P.“, za razliku od Obrasca proračuna gdje je pečat jasno vidljiv te da je tuženik prekršio članak 28. Uredbe o kriterijima, mjerilima i postupcima financiranja i ugovaranje programa i projekata od interesa za opće dobro koje provode udruge („Narodne novine“, broj: 26/15., 37/21., u daljnjem tekstu: Uredba) jer nije pozvao tužitelja na ispravak eventualnog manjeg nedostatka. Dalje ističe da je tuženik 10. veljače 2026. donio pobijanu Odluku kojom je zbirno odbio prigovore koristeći generičko obrazloženje bez osvrta na specifičan navod tužitelja o postojanju pečata na fizičkom izvorniku. Smatra važnim istaknuti da tuženik ne može teretiti tužitelja za propust koji proizlazi iz manjkavosti natječajne dokumentacije koju je sastavio tuženik budući da na stranici 17. Obrasca (Prilog 5.) ne postoji oznaka „M.P.“, a tužitelj nije mogao znati da će izostanak ili slabija vidljivost pečata na tom konkretnom mjestu rezultirati automatskim isključenjem. Dodaje da je ovakvo postupanje suprotno praksi Visokog upravnog suda Republike Hrvatske (primjerice presuda Usž-2466/2015 i Usž- 123/2018) koja nalaže da obrazloženje mora sadržavati jasne razloge koji su bili odlučujući pri ocjeni dokaza. Dodatno pojašnjava da tuženik nije s izvjesnošću utvrdio nepostojanje pečata jer nije izvršio uvid u mjerodavan papirnati izvornik.
+
+1.1. Slijedom navedenog, predlaže Sudu poništiti odluku Fonda od 10. veljače 2026. i predmet vratiti na ponovni postupak, uz naknadu troška koji nije specificiran.
+
+2. Tuženik u odgovoru na tužbu navodi da je na mrežnoj stranici tuženika i u „Narodnim novinama“ broj 92/2025 objavljen 18. lipnja 2025. predmetni Javni natječaj na temelju Zakona o Fondu za zaštitu okoliša i energetsku učinkovitost („Narodne novine“, broj: 107/03. i 144/12.) i Statuta Fonda za zaštitu okoliša i energetsku učinkovitost („Narodne novine“, broj: 193/03., 73/04., 116/08., 101/09., 118/11., 67/13., 70/14. i 155/14.) te su detaljno određene pretpostavke koje moraju biti ispunjene kod podnošenja prijave. Nadalje, ističe da se tužitelj 29. kolovoza 2025. pravovremeno prijavio na predmetni Javni natječaj te je Odlukom tuženika od 16. listopada 2025. Prijava tužitelja odbijena iz razloga što je pregledom Prijave utvrđeno da sukladno točki 3.1.1. Sadržaj Obrasca opisa projekta (tj. Opisni obrazac prijave), nije ispunjen na odgovarajući način, s obzirom da nije ovjeren službenim pečatom organizacije (udruge), zbog čega Prijava nije razmatrana, jer ne ispunjava formalne uvjete natječaja. Tužitelj je na Odluku tuženika od 16. listopada 2025. podnio prigovor te je, očitujući se na navode iz prigovora tužitelja, tuženik 10. veljače 2026. donio Odluku (KLASA: 024-04/26-03/1, URBROJ: 563-01-1/69-26-13), kojom je pod točkom I., podtočka 9. odbijen prigovor tužitelja kao neosnovan, uz obrazloženje da Prijava ne ispunjava formalne uvjete natječaja (dokumentacija nije ovjerena pečatom udruge). Tuženik ističe kako je prilikom donošenja Odluke postupao sukladno pozitivnim propisima, općim aktima tuženika, kao i uvjetima propisanim predmetnim Javnim natječajem.
+
+2.1. U odnosu na navode tužitelja da je Obrazac opisa projekta tj. Opisni obrazac prijave dostavljen u tiskanom/papirnatom obliku, sa pečatom tužitelja, ističe da navedeno nije točno, a što evidentno proizlazi iz istog, koji u tu svrhu dostavlja u prilogu. Dodaje da je u uvjetima Natječaja izričito navedeno da Prijava mora sadržavati obveznu dokumentaciju u elektroničkom i tiskanom obliku, te je pod točkom 3.1. podtočkom 1. Uputa navedeno da Obrazac opisa projekta mora biti ovjeren pečatom. Također je člankom 13. stavkom 3. Uredbe propisano da svi obrasci trebaju biti potpisani i ovjereni pečatom. S obzirom na navedeno, irelevantno je i je li na predmetnom Obrascu postojala oznaka „M. P.“, te je u tom smislu kontradiktoran navod tužitelja kada navodi da je zbog nedostatka oznake bio doveden u zabludu, budući ističe da je predmetni Obrazac u tiskanom obliku ovjerio pečatom, iz čega proizlazi da je znao da mora isti mora ovjeriti pečatom (iako ga nije ovjerio, kako je prethodno navedeno).
+
+2.2. Nadalje, neosnovan je navod tužitelja da Odluka ne sadrži valjano obrazloženje. Naime, u Odluci se navodi da su svi prigovori odbijeni, jer dokumentacija dostavljena uz Prijave ne ispunjava formalne uvjete, te se između ostalog kao razlog navodi dostava dokumenata neovjerenih pečatom udruge.
+
+2.3. Također, neosnovano je pozivanje tužitelja na čl. 28. Uredbe, odnosno tumačenje te odredbe na način da postoji obveza davatelja sredstva da prijavitelju omogući naknadnu dopunu/ispravak dokumentacije, ako nedostatak ne utječe na sadržaj prijave jer se radi samo o opciji, a ne obvezi tuženika, da omogući dopunu/ispravak prijava i priloga u slučaju manjih nedostataka. Međutim, tuženik navedeno nije omogućio, s obzirom je pod točkom 3.1. Uputa izričito naveo da, ukoliko prijavitelj prijavne obrasce koji čine obveznu dokumentaciju ne ispuni na način kako je propisano i/ili se podaci ne zaokruže/označe kako je traženo, prijava se neće razmatrati jer ista ne ispunjava formalne uvjete Natječaja.
+
+2.4. Tuženik ističe da provodi javne natječaje temeljem odredbi Pravilnika o postupku objavljivanja natječaja i o odlučivanju o odabiru korisnika sredstava Fonda za zaštitu okoliša i energetsku učinkovitost („Narodne novine“, broj: 153/11., 29/14. i 155/14., u daljnjem testu: Pravilnik) pa se stoga radi o podzakonskim aktom propisanom postupku raspolaganja novčanih sredstava namijenjenih financiranju programa i projekata na području zaštite okoliša. Uz navedeni Pravilnik primjenjuje se i Uputa vezana uz postupak provedbe javnih poziva Fonda za zaštitu okoliša i energetsku učinkovitost te obradu prigovora i postupanje po prigovorima, a također se primjenjuju i odredbe svakog pojedinog teksta Javnog natječaja. Nadalje, u članku 32. stavku 5. Uredbe je izričito propisano da je postupak dodjele financijskih sredstava udrugama akt poslovanja i da se ne vodi kao upravni postupak, te se na postupak prigovora ne primjenjuju odredbe o žalbi kao pravnom lijeku u upravnom postupku, nego se postupak utvrđuje uvjetima natječaja sukladno Uredbi. Obzirom da navedeni Pravilnik, Uputa, Uredba i tekst predmetnog Javnog natječaja ne propisuju mogućnost da se na očitovanje tuženika može ponovno podnijeti prigovor ili žalba, dostavom očitovanja od strane tuženika podnositelju prigovora pojedini postupak se smatra okončanim. Dakle, Odluka tuženika kojom je odbijen prigovor tužitelja kao neosnovan ne predstavlja upravni akt, već ista ima karakter akta uprave. Naime, Pravilnikom o uvjetima i načinu dodjeljivanja sredstava Fonda za zaštitu okoliša i energetsku učinkovitost, te kriterijima i mjerilima za ocjenjivanje zahtjeva za dodjeljivanje sredstava Fonda („Narodne novine“, broj: 18/09., 42/12., 73/13., 29/14., 155/14., 132/21.) propisano je da Odluka o odabiru korisnika i dodjeli sredstava Fonda po javnom natječaju, ne predstavlja upravni akt te tuženik zaključuje da se u konkretnom predmetu ne radi o upravnoj stvari o kojoj se rješava u upravnom postupku te slijedom navedenog tuženik nije bio u obvezi postupiti u skladu s odredbama Zakona o općem upravnom postupku („Narodne novine“, broj: 47/09., 110/21., u daljnjem tekstu: ZUP). Navedeno proizlazi iz prakse Visokog upravnog suda RH, koja se odnosi upravo na ovakve postupke, u kojima je odbačena tužba tužitelja kao nedopuštena, kao npr. presude i rješenja Visokog upravnog suda RH poslovni broj: Usž-2391/20 od 21. srpnja 2021., a isti stav potvrđen je i u rješenju Visokog upravnog suda RH poslovni broj: Usž-2349/20 od 1. srpnja 2020. Također, navedeno pravno stajalište proizlazi i iz pravnog stava različitih Upravnih sudova u RH, i u drugim analognim situacijama koje se imaju primijeniti i u ovom slučaju koje tuženik nabraja.
+
+2.5. Slijedom navedenog, tuženik predlaže Sudu odbaciti tužbu jer ne postoje pretpostavke za vođenje upravnog spora, podredno, odbiti tužbeni zahtjev kao neosnovan.
+
+3. Tužba nije dopuštena.
+
+4. Iz podataka spisa proizlazi da je tuženik dana 18. lipnja 2025. objavio Javni natječaj (JN ZO/ENU-1/2025) za sufinanciranje projekata u području zaštite okoliša i energetske učinkovitosti organizacija civilnog društva (udruga) KLASA: 352-01/25- 04/1, URBROJ: 563-03-2/445-25-1 u Narodnim novinama broj: 92/2025 te na mrežnim stranicama Fonda i Ureda za udruge Republike Hrvatske.
+
+5. Nadalje, nakon provedenog postupka otvaranja zaprimljenih prijava i provjere ispunjavanja propisanih uvjeta pristiglih na Javni natječaj, Fond je donio Odluku KLASA: 352-01/25-04/1, URBROJ: 563-02-2/206-25-11 od 16. listopada 2025. kojom su ukupno 104 pravovremeno pristigle prijave koje udovoljavaju propisanim uvjetima Javnog natječaja upućene na stručno ocjenjivanje, a 37 pravovremeno pristiglih prijava nije upućeno na stručno ocjenjivanje jer ne udovoljavaju propisanim uvjetima Javnog natječaja.
+
+6. Nakon toga, Odlukom direktora Fonda od 22. listopada 2025. osnovano je Povjerenstvo za rješavanje o prigovorima te je zaprimljeno ukupno 10 prigovora , a Povjerenstvo je utvrdilo da su svi dostavljeni prigovori neosnovani obzirom da sve pojedinačne prijavne dokumentacije ne ispunjavaju formalne uvjete Javnog natječaja , što se odnosi na nedostavljanje propisanih dokumenata, neoznačavanje dokumenata na propisani način ili dostavu dokumenata neovjerenih pečatom udruge, sve sukladno Uputama za prijavitelje navedene u točki 3.1. Sadržaja prijave.
+
+7. Odredbom članka 3. stavka 1. Zakona o upravnim sporovima („Narodne novine“, broj: 36/24., 39/26., nastavno: ZUS) propisano je da je predmet upravnog spora ocjena zakonitosti pojedinačne odluke kojom je javnopravno tijelo odlučilo o pravu, obvezi ili pravnom interesu stranke u upravnoj stvari (upravni akt) protiv koje nije dopušteno izjaviti redoviti pravni lijek (točka 1.), ocjena zakonitosti postupanja javnopravnog tijela iz područja upravnog prava kojim je povrijeđeno pravo, obveza ili pravni interes stranke protiv kojega nije dopušteno izjaviti redoviti pravni lijek (točka 2.), ocjena zakonitosti propuštanja javnopravnog tijela iz područja upravnog prava da u zakonom propisanom roku odluči o pravu, obvezi ili pravnom interesu ili redovitom pravnom lijeku stranke odnosno da postupi prema propisu (točka 3.), te ocjena zakonitosti sklapanja, raskidanja i izvršavanja upravnog ugovora (točka 4.).
+
+8. Člankom 46. stavkom 1. točkom 7. ZUS-a propisano je da će sud rješenjem odbaciti tužbu, jer ne postoje pretpostavke za vođenje upravnog spora, ako utvrdi da je tužba podnesena u stvari koja ne može biti predmet upravnog spora.
+
+9. Prema članku 2. stavku 1. ZUP-a, upravnom stvari smatra se svaka stvar u kojoj javnopravno tijelo u upravnom postupku rješava o pravima, obvezama ili pravnim interesima fizičke ili pravne osobe ili drugih stranaka neposredno primjenjujući zakone, druge propise i opće akte kojima se uređuje odgovarajuće upravno područje. U stavku 2. istog članka propisano je da se upravnom stvari smatra i svaka stvar koja je zakonom određena kao upravna stvar.
+
+10. Člankom 1. Pravilnika propisano je da se ovim Pravilnikom propisuje sadržaj i postupak objavljivanja javnog natječaja, te postupak odlučivanja o odabiru pravnih i fizičkih osoba (u daljnjem tekstu: korisnici sredstava) kojima Fond za zaštitu okoliša i energetsku učinkovitost (u daljnjem tekstu: Fond), financira provedbu programa, projekata i drugih aktivnosti u području zaštite okoliša i području energetske učinkovitosti.
+
+11. Odredbom članka 7. stavka 1. do 7. Pravilnika, propisano je da se (1) Odluka iz članka 5. stavka 2. objavljuje na internetskoj stranici Fonda. (2) Obavijest o objavi Odluke na internetskoj stranici Fonda dostavlja se svim ponuditeljima. (3) Protiv Odluke ponuditelj ima pravo na prigovor koji se podnosi Fondu izravno u pisanom obliku, putem pošte, u obliku elektroničke isprave izrađene sukladno zakonu ili usmeno na zapisnik u roku od 15 dana od dana zaprimanja obavijesti o objavi Odluke iz stavka 2. ovoga članka. (4) Podnositelj prigovora mora naznačiti postupanje Fonda koje osporava te isto obrazložiti. (5) Odluku po prigovoru donosi Upravni odbor Fonda u roku od 60 dana od dana podnošenja prigovora iz stavka 3. ovog članka. (6) Odluka po prigovoru iz stavka 5. ovog članka dostavlja se podnositelju prigovora te objavljuje na internetskoj stranici Fonda. (7) Odluka iz stavka 1. ovoga članka i odluka po prigovoru iz stavka 5. ovoga članka nisu upravni akti.
+
+12. Također, člankom 32. stavkom 5. Uredbe propisano je da je postupak dodjele financijskih sredstava udrugama akt poslovanja i ne vodi se kao upravni postupak, te se na postupak prigovora ne primjenjuju odredbe o žalbi kao pravnom lijeku u upravnom postupku, nego se postupak utvrđuje uvjetima natječaja sukladno ovoj Uredbi.
+
+13. U konkretnom slučaju ne postoje pretpostavke za vođenje upravnog spora povodom predmetne tužbe tužitelja jer je tužba podnesena u stvari koja ne može biti predmet upravnog spora.
+
+14. Naime, Odluka tuženika KLASA: 024-04/26-03/1, URBROJ: 563-01/69-26-13 od 10. veljače 2026. kojom je odlučeno o prigovoru izjavljenom protiv Odluke tuženika KLASA: 352-01/25-04/1, URBROJ: 563-02-2/2026-25-11 od 16. listopada 2025., kao uostalom i sama Odluka od 16. listopada 2025., ne predstavljaju upravne akte u smislu prethodno iznijete definicije već iste imaju karakter akta uprave, konkretno radi se o aktu raspolaganja, budući da natječajni postupak koji se provodi prema odredbama Pravilnika nije upravni postupak već podzakonskim aktom regulirani postupak kojim se uređuje način raspolaganja novčanih sredstava namijenjenih financiranju programa i projekata na području zaštite okoliša. Dakle, takvom odlukom se ne rješava u upravnoj stvari pa se stoga niti zakonitost takve odluke ne može osporavati u upravnom sporu, a koje stajalište je u skladu s ustaljenom upravnosudskom praksom.
+
+15. Kako je tužitelj podnio tužbu u stvari koja ne može biti predmet upravnog spora, to je na temelju odredbe članka 46. stavka 1. točke 7. ZUS -a tužbu valjalo odbaciti kao nedopuštenu i riješiti kao u točki I. izreke rješenja.
+
+16. O troškovima upravnog spora, Sud je odlučio na temelju odredbe članka 147. stavka 1. ZUS-a, prema kojoj stranka koja izgubi spor u cijelosti snosi sve troškove spora, ako zakonom nije drukčije propisano. Kako tužitelj nije uspio u ovom upravnom sporu, nema zakonskog osnova udovoljiti njihovom zahtjevu za nadoknadu troškova upravnog spora. Stoga je Sud odlučio kao u točki II. Izreke ovog rješenja.
+
+U Osijeku 13. listopada 2026.
+
+Sutkinja
+
+Jasenka Beker Rupčić
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog Suda, u dovoljnom broju primjeraka za sud i sve stranke u sporu, u roku od 15 dana od dana dostave rješenja (članak 46. stavak 2. ZUS-a). Žalba protiv rješenja ne odgađa izvršenje rješenja (članak 128. stavak 3. ZUS-a).
+
+DNA:
+
+1. Tužitelju
+
+2. Tuženiku
