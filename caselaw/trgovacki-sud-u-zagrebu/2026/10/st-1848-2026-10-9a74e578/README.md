@@ -1,0 +1,11 @@
+# St-1848/2026-10, Trgovački sud u Zagrebu, 14.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9a74e578-04f5-44f4-bf72-91a2b5b06cec
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2026-10-14
+- Publication date on source: 2026-10-30
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
