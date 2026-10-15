@@ -1,0 +1,63 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj Gž-4308/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, po sutkinji toga suda Jadranki Travaš kao sucu pojedincu u pravnoj stvari 1. tužiteljice ĆJ, OIB: [osobni identifikacijski broj], iz [adresa]. tužitelja ŽJ, OIB: [osobni identifikacijski broj], iz [adresa], koje zastupa punomoćnica Ines Milić, odvjetnica u Splitu protiv 1. tuženika OJ, OIB: [osobni identifikacijski broj], iz [adresa], 2. tuženika JJ iz [adresa], Ć [adresa], 3. tuženika TJ, iz [adresa]., 4. tužene NJ, iz [adresa], 5. tužene ZJ, iz [adresa], tuženike od 2.-5. zastupa punomoćnik Toni Vukičević, odvjetnik u Splitu, 6. tuženika DJ, OIB: [osobni identifikacijski broj], iz [adresa], 7. tuženika LJ, kojeg zastupa privremeni zastupnik Zoran Iviš, odvjetnik u [adresa], 8. tuženika ĆJN, kojeg zastupa privremeni zastupnik Zoran Iviš, odvjetnik u [adresa], 9. tuženika HJ, OIB: [osobni identifikacijski broj], iz [adresa], 12. tužene CJ, OIB: [osobni identifikacijski broj], iz [adresa], 13. tuženika UJ, OIB: [osobni identifikacijski broj], iz [adresa], 14. tužene EJ, OIB: [osobni identifikacijski broj], iz [adresa], 15. tuženika AJ, OIB: [osobni identifikacijski broj], iz [adresa], tuženike od 9. do 15. zastupa punomoćnik ČJ, odvjetnik u [adresa], 16. tuženika IJ, OIB: [osobni identifikacijski broj], iz [adresa], 17. tuženika JJ, OIB: [osobni identifikacijski broj], iz [adresa], 18. tužene SJ, OIB: [osobni identifikacijski broj], iz [adresa], 19. tuženika KJ, OIB: [osobni identifikacijski broj], iz [adresa], 20. tuženika FJ, OIB: [osobni identifikacijski broj], iz [adresa]. tuženika ĐJ, OIB: [osobni identifikacijski broj], iz [adresa], radi utvrđenja, odlučujući o žalbi 2. tuženika JJ, 3. tuženika TJ, 4. tuženika NJ, 5. tuženika ZJ, 9. tuženika HJ, 13. tuženika UJ,14. tužene EJ i 15. tuženika AJ koje zastupa punomoćnik ČJ, odvjetnik u [adresa], protiv odluke o troškovima sadržane u presudi i presudi zbog ogluhe Općinskog suda u Splitu poslovni broj P-2056/2024-32 od 26. svibnja 2026., dana 15. listopada 2026.,
+
+r i j e š i o j e
+
+I. Odbija se žalba 2. tuženika JJ, 3. tuženika TJ, 4. tuženika NJ, 5. tuženika ZJ, 9. tuženika HJ, 13. tuženika UJ,14. tužene EJ i 15. tuženika AJ kao neosnovana i potvrđuje odluka o troškovima sadržana u točki IV. izreke presude i presude zbog ogluhe Općinskog suda u Splitu poslovni broj P-2056/2024-32 od 26. svibnja 2026. kojom je naloženo tuženicima naknaditi tužiteljima troškove parničnog postupka za iznos od 1.202,21 eur.
+
+II. Uvažava se žalba 2. tuženika JJ, 3. tuženika TJ,
+
+4. tuženika NJ, 5. tuženika ZJ, 9. tuženika HJ, 13. tuženika UJ,14. tužene EJ i 15. tuženika AJ protiv odluke o troškovima sadržane u točki IV. izreke presude i presude zbog ogluhe Općinskog suda u Splitu poslovni broj P-2056/2024-32 od 26. svibnja 2026. kojim je naloženo tuženicima naknaditi tužiteljima troškove parničnog postupka i preinačuje navedena odluka za iznos 5.608,30 eur i rješava:
+
+Odbija se zahtjev tužitelja za naknadu troškova u odnosu na 2. tuženika JJ, 3. tuženika TJ, 4. tuženika NJ, 5. tuženika ZJ, 9. tuženika HJ, 13. tuženika UJ,14. tužene EJ i 15. tuženika AJ za iznos od 5.608,30 eur.
+
+III. Nalaže se tužiteljima naknaditi tuženima trošak žalbenog postupka u iznosu od 311,25 eura, u roku 15 dana.
+
+Obrazloženje
+
+1.Sud prvog stupnja je donio slijedeću presudu i presudu zbog ogluhe:
+
+„I Utvrđuje da su 1. tužiteljica ĆJ, OIB: [osobni identifikacijski broj] i 2. tužitelj ŽJ OIB: [osobni identifikacijski broj] u odnosu na 1. tuženika OJ, OIB: [osobni identifikacijski broj], 2. tuženika JJ, 3. tuženika TJ, 4. tuženu NJ, 5. tuženu ZJ OIB: [osobni identifikacijski broj], 6. tuženika DJ, OIB: [osobni identifikacijski broj], 7. tuženika LJ, 8. tuženika ĆJN, 9. tuženika HJ, OIB: [osobni identifikacijski broj], 12. tužene CJ, OIB: [osobni identifikacijski broj], 13. tuženika UJ, OIB: [osobni identifikacijski broj], 14. tuženika EJ, OIB: [osobni identifikacijski broj], 15. tuženika AJ, OIB: [osobni identifikacijski broj], 16. tuženika IJ, OIB: [osobni identifikacijski broj], 17. tuženika JJ, OIB: [osobni identifikacijski broj], 18. tuženika SJ, OIB: [osobni identifikacijski broj], 19. tuženika KJ, OIB: [osobni identifikacijski broj], 20. tuženika FJ, OIB: [osobni identifikacijski broj], 21. tuženika ĐJ, OIB: [osobni identifikacijski broj], jedini i isključivi vlasnici nekretnine označene kao čest. zem [katastarska čestica], vinograd površine 45 m2, upisane u Z. U. [broj ZK uloška] k. o. [katastarska općina].
+
+II Ovlašćuju se 1. tužiteljica ĆJ, OIB: [osobni identifikacijski broj] i 2. tužitelj ŽJ OIB: [osobni identifikacijski broj] na temelju ove presude izvršiti upis prava vlasništva nekretnine označene kao čest. zem [katastarska čestica], vinograd površine 45 m2, upisane u Z. U. [broj ZK uloška] k. o. [katastarska općina], na svoje ime svaki za po ½ dijela uz istovremeno brisanje tog prava s imena tuženika pod 7) LJ, pok. Ž za 1/80 dijela, pod 8) ŽJN, O za 3/80 dijela, pod 12) CJ, pok. J, rođ. CJ za 81/1600 dijela, pod 13) UJ, pok. LJ za 81/1600 dijela te s imena pravnog prednika tuženika pod 1) OJ, pod 16) IJ, pod 17) JJ iz [adresa], pod 2) JJ iz [adresa] pod 3) TJ, pod 4) NJ, pod 5) ZJ, pod 6) DJ, pod 18) SJ, pod 19) KJ i pod 20) FJ: RJ, pok. T za 9/80 + 9/160 dijela, pravnog prednika tuženika pod 9) HJ: GJ, pok. LJ za 81/1600 dijela i pravne prednice tuženika pod 14) EJ, pod 15) AJ i pod 21) ĐJ: MJ, ž. N za 27/1600 dijela.
+
+III Utvrđuje da su 1. tužiteljica ĆJ, OIB: [osobni identifikacijski broj] i 2. tužitelj ŽJ OIB: [osobni identifikacijski broj] u odnosu na 1. tuženika OJ, 6. tuženika DJ, OIB: [osobni identifikacijski broj] i 12. tužene CJ, OIB: [osobni identifikacijski broj], jedini i isključivi vlasnici nekretnine označene kao čest. zem [katastarska čestica], vinograd površine 1738 m2, upisane u Z. U. [broj ZK uloška] k. o. [katastarska općina] te se ovlašćuju 1. tužiteljica ĆJ, OIB: [osobni identifikacijski broj] i 2. tužitelj ŽJ OIB: [osobni identifikacijski broj] na temelju ove presude izvršiti upis prava vlasništva nekretnine označene kao čest. zem [katastarska čestica], vinograd površine 1738 m2, upisane u Z. U. [broj ZK uloška] k. o. [katastarska općina], na svoje ime svaki za po ½ dijela uz istovremeno brisanje tog prava s imena tuženika.
+
+IV Nalaže se tuženicima u roku od 15 dana naknaditi tužiteljima troškove parničnog postupka u iznosu od 6.810,51 eura, dok se u preostalom dijelu zahtjev tužitelja odbija za naknadu troškova postupka kao neosnovan. „
+
+2. Protiv odluke o troškovima sadržane u točki IV. izreke presude i presude zbog ogluhe Općinskog suda u Splitu poslovni broj P-2056/2024-32 od 26. svibnja 2026. kojim je naloženo tužiteljima naknaditi troškove parničnog postupka žalbu su podnijeli 2. tuženik JJ, 3. tuženik TJ, 4. tuženik NJ, 5. tuženik ZJ, 9. tuženik HJ, 13. tuženik UJ,14. tužena EJ i 15. tuženika AJ u kojoj ne navodi određene žalbene razloge. Predlažu pobijanu odluku o troškovima preinačiti u smislu žalbenih navoda, odnosno ukinuti i vratiti sudu prvog stupnja na ponovan postupak.
+
+3. Žalba je djelomično osnovana.
+
+4. Presudom i presudom zbog ogluhe Općinskog suda u Splitu poslovni broj P- 2056/2024-32 od 26. svibnja 2026. u točkama I., II., i III. izreke prihvaćen je tužbeni zahtjev te su 1. i 2. tužitelji utvrđeni suvlasnicima navedenih nekretnina pod točkom I. u odnosu na navedene tuženike, te se tužitelji ovlašćuju da izvrše upis prava vlasništva označene kao čest.2906/7 na svoje ime svaki za po ½ uz istodobno brisanje tog prava sa imena ranijih suvlasnika, te je naloženo tuženicima naknaditi trošak postupka u iznosu od 6.810,51 eur.
+
+5. Osnovano žalitelji u žalbi navode da je sud prvog stupnja nepravilno odlučio o troškovima postupka temeljem odredbe čl. 154. st. 1. Zakona o parničnom postupku (Narodne novine broj 53/91, 91/92, 58/93,112/99, 88/01, 117/03, 88/05, 02/07, 84/08, 96/08, 123/08, 57/11, 148/11, 25/13, 89/14, 70/19, 80/22, 114/22; 155/23; dalje- ZPP) s obzirom da je tijekom postupka Županijski sud u Zagrebu donio presudu i rješenje poslovni broj Gž-29/2024-2 od 16. travnja 2024. kojom presudom je odbio žalbu tužitelja te je potvrdio prvostupanjsku presudu u dijelu kojim je odbijen tužbeni zahtjev koji se odnosi na utvrđenje prava vlasništva nekretnine označene kao čest. zem. [katastarska čestica] upisane u Z. U. [broj ZK uloška] k. o. [katastarska općina], dok je uvažio žalbu tužitelja te rješenjem ukinuo presudu prvostupanjskog suda u dijelu kojim je odbijen tužbeni zahtjev koji se odnosi na utvrđenje prava vlasništva nekretnine označene kao čest. zem. [katastarska čestica] upisane u Z. U. [broj ZK uloška] k. o. [katastarska općina]. Stoga kako su tužitelji uspjeli sa 50% u ovom sporu, valjalo je odlučiti o troškovima postupka temeljem odredbe čl. 154. st.2. ZPP-a.
+
+6.1. Međutim, s obzirom na vrijednost predmeta spora (1.592,67 eur) i odredbe Tarife o nagradama i naknadi troškova za rad odvjetnika („ Narodne novine“ broj 138/23; dalje Tarifa) sud prvog stupnja je za sastav tužbe prema Tbr- 8/1 Tarife dosudio 200,00 eura, za sastav obrazloženog podneska od 27. ožujka 2015. iznos od 200,00 eura, no za ročište održano dana 13. siječnja 2016. je nepravilno dosudio iznos od 200,00 eura obzirom da je valjalo primijeniti Tbr.9/2 Tarife i dosuditi iznos od 100,00 eura, za zastupanje na ročištu dana 21. ožujka 2016. prema Tbr.9/1 iznos od 200,00 eura, za sastav podneska od 3. lipnja 2016. prema Tbr.8/5 iznos od 50,00 eur, za pristup na ročište 30. svibnja 2016. prema Tbr.9/1 Tarife 200,00 eura, dok je nepravilno za ročište od 5. listopada 2016. dosudio iznos od 200,00 eura umjesto pravilno prema Tbr.9/2 Tarife 100,00 eura, za ročište 3. studenog 2016. iznos od 200,00 eura, za sastav obrazloženog podneska od 25. studenog 2016. iznos od 200,00 eura, za sastav ostalog podneska od 20. siječnja 2017. iznos od 50,00 eura, za ročište 1. veljače 2017. Iznos od 200,00 eura, za zastupanje na ročištu 18. travnja 2019. a ne kako je sud prvog stupnja u pobijanoj presudi 11. travnja 2017. iznos od 100,00 eura, za sastav obrazloženog podneska od 3. rujna 2019. u iznosu od 200,00 eura, za sastav podneska od 13. prosinca 2019. iznos od 200,00 eura, za zastupanje na ročištu 28. siječnja prema Tbr.9/5 Tarife iznos od 50,00 eura, za ročište 12. listopada 2020. prema Tbr.9/5 iznos od 50 eura, za ročište 12. listopada 2020. iznos od 50,00 eura, za zastupanje na ročištu 29. rujna 2021. 100,00 eura, za zastupanje na očevidu 4. veljače 2022. 200,00 eura. Sud prvog stupnja je nepravilno za ročišta održana 2. rujna 2022., 22. svibnja 2023. u 13. travnja 2026., dosudio za svako ročište po 200,00 eura umjesto pravilno po 100,00 eura dok je pravilno za pristup na ročište 9. prosinca 2022. dosudio 100,00 eura kao i za sastav žalbe prema Tbr 10/1 Tarife iznos od 248,75 eura.
+
+6.2. Ovako priznate troškove po osnovi odvjetničkog zastupanja u ukupnom iznosu od 3.648,75 eur valjalo je uvećati za 10% po osnovi zastupanja više osoba (Tbr. 36 Tarife) što iznosi 4.013,62 eura, a koji iznos uvećan za 25% PDV iznosi 5.017,02 eura. Navedenom iznosu valja pribrojiti troškove objave oglasa u iznosu od 59,73 eura, troškove vještačenja u iznosu od 447,95 eura, trošak sudske pristojbe na tužbu u iznosu od 26,54 eura, trošak sudske pristojbe na presudu u iznosu od 53,09 eura kao i trošak sudske pristojbe za žalbu u iznosu od 106,18 eura, što iznosi 5.710, 51 eur no s obzirom na uspjeh tužitelja od 50% iznosi 2.855,25 eur.
+
+6.3. Kako je od 19. tuženika žalbu podnijelo osam to je valjalo temeljem odredbe čl. 41. st. 2. Zakona o obveznim odnosima („Narodne novine“, broj: 35/05, 41/08, 125/11, 78/15, 29/18, 126/21, 114/22, 156/22, 155/23) polovinu troška podijeliti sa 8/19 i naložiti tuženicima naknaditi tužiteljima iznos od 1.202,21 eur.
+
+7. Stoga je valjalo temeljem odredbe čl. 380. točka 2. ZPP-a potvrditi odluku o troškovima sadržanu u točki IV. izreke presude i presude zbog ogluhe Općinskog suda u Splitu poslovni broj P-2056/2024-32 od 26. svibnja 2026. za iznos od 1.2022,21 eura a temeljem odredbe čl. 380. toč. 3. ZPP-a preinačiti i odbiti zahtjev za naknadu troškova tužitelja za iznos od 5.608,30 eura.
+
+8. S obzirom da su tuženici uspjeli sa žalbom u omjeru od 83% to je tužiteljima naloženo naknaditi tuženicima trošak žalbenog postupka koji se sastoji od troška sastava žalbe temeljem Tbr. 10/4 Tarife i PDV u iznosu od 311,25 eur.
+
+9. Slijedom svega navedenog odlučeno je kao u izreci ovog rješenja.
+
+U Zagrebu, 15. listopada 2026.
+
+Sutkinja
+
+Jadranka Travaš
