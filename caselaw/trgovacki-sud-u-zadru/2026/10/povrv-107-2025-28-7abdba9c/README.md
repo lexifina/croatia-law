@@ -1,0 +1,11 @@
+# Povrv-107/2025-28, Trgovački sud u Zadru, 16.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=7abdba9c-9a67-40cd-9616-69cb6776e07a
+- Court: Trgovački sud u Zadru
+- Decision date: 2026-10-16
+- Publication date on source: 2026-11-01
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
