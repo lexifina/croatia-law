@@ -1,0 +1,73 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U OSIJEKU
+
+Osijek, Vukovarska cesta 31
+
+Poslovni broj: Us I-804/2025-7
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Osijeku, po sutkinji Jasenki Beker Rupčić, po prijedlogu sudske savjetnice Tatjane Sekulić, uz sudjelovanje zapisničarke Dunje Radlović Jamnić, u upravnom sporu tužiteljice NČ iz [adresa], OIB: [osobni identifikacijski broj], protiv tuženika Brodsko-posavske županije, Upravnog odjela za graditeljstvo, infrastrukturu i zaštitu okoliša, Odsjeka za infrastrukturu, zaštitu okoliša i obnovu, Slavonski Brod, Petra Krešimira IV br. 1, radi spomeničke rente, 19. listopada 2026.,
+
+p r e s u d i o j e
+
+I Odbija se kao neosnovan tužbeni zahtjev za poništavanje rješenja tuženika Brodsko-posavske županije, Upravnog odjela za graditeljstvo, infrastrukturu i zaštitu okoliša, Odsjeka za infrastrukturu, zaštitu okoliša i obnovu KLASA: UP/II-363-02/25- 01/01, URBROJ: 2178-03-02/07-25-2 od 10. srpnja 2025.
+
+II Odbija se zahtjev tužiteljice za naknadu troška ovog upravnog spora.
+
+Obrazloženje
+
+1. Osporavanim rješenjem tuženika KLASA: UP/II-363-02/25-01/01, URBROJ: 2178-03-02/07-25-2 od 10. srpnja 2025. odbijena je žalba tužiteljice izjavljena protiv rješenja Grada Nove Gradiške, Upravnog odjela za komunalne djelatnosti KLASA: UP/I-363-01/24-03/149, URBROJ: 2178-15-05-01-01/5-25-6 od 12. ožujka 2025.
+
+2. Navedenim prvostupanjskim rješenjem tužiteljici je, u točki 1. izreke, utvrđena visina spomeničke rente od 1. siječnja 2024. do 31. prosinca 2024. i to za Banke i financijske i uslužne djelatnosti, osiguranja, pošta, telekom, odvjetnički ured i javnobilježnički uredi, površine 51,00 m[2] iz [adresa], u iznosu od 27,08 eur mjesečno, odnosno godišnje 324,96 eur. Točkom 2. izreke određeno je da je tužiteljica dužna istu platiti u roku od 15 dana od primitka ovog rješenja na navedeni žiro račun Grada Nova Gradiška.
+
+3. Tužiteljica tužbom osporava rješenje tuženika te ističe da se isto temelji na pogrešnoj primjeni materijalnog prava. Navodi da prvostupanjsko tijelo u rješenju od 12. ožujka 2025. navodi da je isto doneseno na temelju odredbe članka 116. Zakona o zaštiti i očuvanju kulturnih dobara („Narodne novine“, broj 145/2024.), dok tuženik u obrazloženju osporavanog rješenja navodi da je rješenje pravilno i doneseno sukladno Zakonu o zaštiti i očuvanju kulturnih dobara („Narodne novine“, broj 69/1999., 151/2003., 157/2003., 100/2004., 87/2009., 88/2010., 61/2010., 25/2012., 136/2012., 157/2013., 152/2014. i 98/2015., dalje: ZOZKD). Naglašava da je osporavano rješenje doneseno nakon što je drugostupanjsko tijelo u tri navrata poništavalo rješenje prvostupanjskog upravnog tijela i predmet vraćalo na ponovni postupak radi ispravnog i potpunog utvrđivanja činjeničnog stanja. Ističe da iz ranijih drugostupanjskih rješenja proizlazi da je prvostupanjsko tijelo propustilo utvrditi svojstvo kulturnog dobra predmetne nekretnine u [adresa], koja se nalazi na kč. br. [katastarska čestica] k. o. [katastarska općina]. Navodi da iz Izvoda iz registra kulturnih dobara Republike Hrvatske objavljenih u Narodnim novinama broj 28/2006 proizlazi da se predmetna nekretnina ne nalazi na Listi zaštićenih kulturnih dobara , da je predmetni prostor stambeni prostor, a ne poslovni te da prema Zakonu o odvjetništvu, odvjetnička djelatnost nije gospodarska djelatnost. Slijedom navedenog, predlaže Sudu usvojiti tužbeni zahtjev, poništiti osporavano rješenje tuženika, kao i prvostupanjsko rješenje od 12. ožujka 2025. te naložiti tuženiku da vrati tužiteljici iznos od 324,96 eur uplaćen na ime spomeničke rente, uz naknadu troška upravnog spora.
+
+4. Tuženik u odgovoru na tužbu osporava navode tužbe iz razloga navedenih u obrazloženju pobijanog rješenja od 10. srpnja 2025. Navodi da pozivanje prvostupanjskog tijela na odredbe Zakona o zaštiti i očuvanju kulturnih dobara iz 2024., a koje u svojoj suštini propisuju isto kao i odredbe ZZOKD predstavlja nedostatak u postupanju koji nije od utjecaja na drugačije rješavanje ove upravne stvari i može se otkloniti primjenom članka 104. Zakona o općem upravnom postupku („Narodne novine“, broj 47/2009. i 110/2021., dalje: ZUP). Navodi da je nesporno, tijekom upravnog postupka, da se sjedište predmetnog poslovnog prostora nalazi na području kulturno povijesne cjeline Grada Nova Gradiška, što proizlazi iz rješenja Ministarstva kulture, Uprave za zaštitu kulturne baštine KLASA: UP/I-612-08/03-01-06/29, URBROJ: 532-04-01-1/4-05-2 od 8. studenog 2005. kojim je utvrđena kulturno- povijesna cjelina Grada Nova Gradiška i njezine prostorne međe. Poziva se na praksu Visokog upravnog suda Republike Hrvatske prema kojoj je odlučna činjenica da se poslovni prostor nalazi na području kulturno-povijesne cjeline, neovisno nalazi li se u zgradi koja je kulturno dobro. Smatra neosnovanim tužbeni navod tužiteljice da se radi o stambenom, a ne poslovnom prostoru te da odvjetnička djelatnost nije gospodarska djelatnost te ističe da se na predmetnoj adresi nalazi sjedište odvjetničkog ureda tužiteljice te da iz rješenja o utvrđivanju iznosa komunalne naknade od 30. siječnja 2023. proizlazi da je tužiteljica obveznica plaćanja komunalne naknade za poslovni prostor površine 51,00 m[2] na adresi [adresa] u [adresa]. Navodi da je tužiteljica u više navrata bila pozvana od strane prvostupanjskog tijela da se izjasni o površini poslovnog prostora ali da se ista nije odazvala pozivu. Ističe da je stajalište upravno sudske prakse da obavljanje odvjetničke djelatnosti podliježe obvezi plaćanja poreza na dohodak pa se stoga smatra gospodarskom djelatnošću u smislu članka 114. stavka 1. ZOZKD-a. S obzirom na navedeno, predlaže Sudu odbiti tužbeni zahtjev.
+
+5. Budući da je u konkretnom slučaju sporna primjena prava, a da tužitelj ica u tužbi i tuženik u odgovoru na tužbu nisu izričito zahtijevali održavanje rasprave, sud je primjenom odredbe članka 98. stavka 1. točke 4. Zakona o upravnim sporovima („Narodne novine“, broj 36/2024., dalje: ZUS) riješio ovaj upravni spor bez rasprave.
+
+6. Na temelju razmatranja svih pranih i činjeničnih pitanja, a u skladu s odredbom članka 114. stavka 3. ZUS-a Sud je utvrdio kako tužbeni zahtjev nije osnovan.
+
+7. Odredbom članka 114. stavka 7. ZOZKD-a propisano je da su fizičke i pravne osobe koje su obveznici poreza na dohodak ili poreza na dobit, a koje obavljaju gospodarsku djelatnost u nepokretnom kulturnom dobru ili na području kulturno - povijesne cjeline, obveznici spomeničke rente (stavak 1.). Fizičke i pravne osobe koje u svom sastavu imaju poslovne jedinice (svako stalno mjesto obavljanja gospodarske djelatnosti) koje obavljaju gospodarsku djelatnost u nepokretnom kulturnom dobru ili na području kulturno-povijesne cjeline, obveznici su spomeničke rente za svaku poslovnu jedinicu (stavak 2.). Osnovica spomeničke rente je korisna površina poslovnog prostora koji se nalazi u nepokretnom kulturnom dobru ili na području kulturno-povijesne cjeline (stavak 3.). Spomenička renta plaća se mjesečno od 0,13 do 0,53 eura po četvornome metru korisne površine poslovnog prostora koji se nalazi u nepokretnom kulturnom dobru ili na području kulturno - povijesne cjeline (stavak 4.). Visinu spomeničke rente propisuje svojom odlukom Grad Zagreb, grad ili općina (stavak 5.). Obveznici spomeničke rente moraju nadležnom upravnom tijelu jedinice lokalne i područne (regionalne) samouprave u čijem su djelokrugu poslovi komunalnog gospodarstva, do 31. ožujka godine za koju se utvrđuje spomenička renta, dostaviti podatke o korisnoj površini poslovnih prostora koji se nalaze u nepokretnom kulturnom dobru ili na području kulturno-povijesne cjeline (stavak 6.). Spomenička renta plaća se u godišnjem iznosu prema rješenju o utvrđivanju spomeničke rente koje donosi upravno tijelo jedinica lokalne samouprave nadležno za poslove komunalnog gospodarstva, odnosno upravno tijelo Grada Zagreba nadležno za poslove komunalnog gospodarstva, u roku od 15 dana od dana dostave rješenja o utvrđivanju spomeničke rente (stavak 7.). Ako u tijeku kalendarske godine fizička ili pravna osoba počinje ili prestaje obavljati djelatnost u nepokretnom kulturnom dobru ili na području kulturno-povijesne cjeline, plaća godišnju spomeničku rentu za dio godine u kojoj je obavljala djelatnost (stavak 8).
+
+8. Iz podataka spisa upravnog postupka proizlazi da je prvostupanjsko rješenje od 12. ožujka 2025. doneseno u ponovljenom postupku nakon što je rješenjem tuženika KLASA: UP/II-363-03/24-02/03, URBROJ: 2178-03-02/07-24-2 od 11. listopada 2024. poništeno rješenje prvostupanjskog tijela KLASA: UP/I -363-01/24- 03/149, URBROJ: 2178/15-05-02/3-24-3 od 22. srpnja 2024. i predmet vraćen prvostupanjskom tijelu na ponovni postupak.
+
+9. Nadalje proizlazi da je prvostupanjsko tijelo u više navrata, putem elektroničke pošte, pozivalo tužiteljicu da se očituje o površini korisnog poslovnog prostora ili da se po potrebi izvrši očevid predmetnog poslovnog prostora radi utvrđivanja korisne površine, ali se tužiteljica nije odazvala pozivima.
+
+10. Iz rješenja Ministarstva kulture, uprave za zaštitu kulturne baštine KLASA: UP/I-612-0//03-01-06/29, URBROJ: 532-04-01-1/4-05-2 od 8. studenog 2005., kojim je utvrđena kulturno-povijesna cjelina grada [adresa] i njezine prostorne međe utvrđeno je da se predmetna kč. br. [katastarska čestica] k. o. [katastarska općina] nalazi unutar granica kulturno-povijesne cjeline grada [adresa].
+
+11. Uvidom u izvršno rješenje Grada Nova Gradiška, Upravnog odjela za komunalne djelatnosti KLASA: UP/I-363-03/23-02/685, URBROJ: 2178-15-05-01- 01/1-23-1 od 30. siječnja 2023. utvrđeno je da je tužiteljici, odvjetnici iz [adresa], određena visina komunalne naknade za poslovni prostor na adresi [adresa], površine 51,00 m[2] .
+
+12. Imajući u vidu naprijed navedene zakonske odredbe kao i tijekom upravnog postupka utvrđenog činjeničnog stanja, nije bilo zakonske mogućnosti za drugačije odlučivanje o ovoj upravnoj stvari te tužbeni navodi tužiteljice nisu odlučni.
+
+13. Neosnovan je stoga tužbeni navod tužiteljice da ne obavlja gospodarsku djelatnost. Naime, odvjetnička se djelatnost u smislu članka 114. stavka 1. ZOZKD-a smatra gospodarskom djelatnošću o čemu je Visoki upravni sud Republike Hrvatske, kroz praksu, već izrazio svoje stajalište. S obzirom na to da je nesporno kako obavljanje odvjetničke djelatnosti podliježe navedenim propisima poreza na dohodak ili poreza na dobit, tužiteljica nije dovela u sumnju pravilnost pravnog shvaćanja na kojem se temelji praksa Visokog upravnog suda Republike Hrvatske. Također, navedeno pravno shvaćanje je sukladno shvaćanju Ustavnog suda Republike Hrvatske iskazanom u odluci broj U-II-365/11 od 1. ožujka 2011. da spomeničku rentu propisanu navedenim člankom Zakona plaćaju sve fizičke i pravne osobe koje su obveznici poreza na dohodak ili poreza na dobit ako obavljaju gospodarsku djelatnost u nepokretnom dobru ili na području kulturno-povijesne cjeline, neovisno o vrsti djelatnosti koju obavljaju, a prema odredbi članka 31. Ustavnog zakona o Ustavnom sudu Republike Hrvatske ("Narodne novine" broj 99/99., 29/02. i 49/02.), odluke i rješenja Ustavnog suda obvezatne su i dužna ih je poštovati svaka fizička i pravna osoba.
+
+14. Nadalje, neosnovan je i tužbeni navod tužiteljice da je prvostupanjsko tijelo propustilo utvrditi svojstvo kulturnog dobra predmetne nekretnine u [adresa], koja se nalazi na kč. br. [katastarska čestica] k. o. [katastarska općina] G radiška. Naime, iz rješenja Ministarstva kulture, Uprave za zaštitu kulturne baštine KLASA: UP/I -612- 08/03-01-06/29, URBROJ: 532-04-01-1/4-05-2 od 8. studenog 2025. kojim je utvrđena kulturno-povijesna cjelina grada [adresa] i njezine prostorne međe nedvojbeno proizlazi da se sjedište predmetnog poslovnog prostora nalazi na području kulturno povijesne cjeline Grada Nova Gradiška. Prema ustaljenoj praksi Visokog upravnog suda Republike Hrvatske, odlučna je činjenica da se poslovni prostor nalazi na području kulturno-povijesne cjeline, neovisno nalazi li se poslovni prostor u zgradi koja je kulturno dobro (presuda Visokog upravnog suda Republike Hrvatske, poslovni broj Usž-690/2020 od 13. veljače 2020.).
+
+15. Nije od utjecaja na drugačije odlučivanje o ovoj upravnoj stvari niti tužbeni navod tužiteljice da iz zemljišnoknjižnog izvatka proizlazi da se radi o stambenom a ne poslovnom prostoru. Naime, tijekom upravnog postupka nedvojbeno je utvrđeno da se na predmetnoj adresi u [adresa] u [adresa] nalazi sjedište odvjetničkog ureda tužiteljice. Osim toga, iz izvršnog rješenja o utvrđivanju iznosa komunalne naknade, Upravnog odjela za komunalne djelatnosti grada Nove Gradiške KLASA: UP/I-363-03/23-02/685, URBROJ: 2178-15-01-01/1-23-1 od 30. ožujka 2023. proizlazi da je tužiteljica obveznica plaćanja komunalne naknade za poslovni prostor površine 51,00 m[2] , na adresi [adresa].
+
+16. Nadalje, pravilno tužiteljica u tužbi ističe da se prvostupanjsko tijelo poziva na odredbu članka 116. Zakona o zaštiti i očuvanju kulturnih dobara („Narodne novine“, broj 145/2024.) koji se ne primjenjuje u konkretnom slučaju. Međutim, navedena odredba propisuje identično kao i odredba članka 114. ZOZKD-a, te stoga, prema shvaćanju ovoga Suda, pozivanje prvostupanjskog tijela na odredbe Zakona o zaštiti i očuvanju kulturnih dobara predstavlja nedostatak u postupanju koji nije od utjecaja na pravilnost utvrđenja prvostupanjskog tijela niti na nastanak predmetne obveze tužiteljice.
+
+17. Kako, dakle, tužiteljica u tužbi ne iznosi pravno relevantne prigovore koji bi utjecali na drugačije rješenje ove upravne stvari, a Sud ne nalazi nezakonitosti u osporavanom rješenju tuženika, odnosno provedenom upravnom postupku, Sud smatra da donošenjem osporavanog rješenja nije došlo do povrede prava tužiteljice, niti do povrede zakona na štetu tužiteljice, te je stoga, primjenom odredbe članka 116. stavka 1. ZUS-a, tužbeni zahtjev tužiteljice odbijen kao neosnovan i odlučeno je kao u točki I izreke presude.
+
+18. U odnosu na troškove spora odlučeno je primjenom odredbe članka 147. stavak 1. Zakona o upravnim sporovima kojom je propisano da stranka koja izgubi spor u cijelosti snosi sve troškove spora, ako zakonom nije drugačije propisano. Budući da je tužiteljica u cijelosti izgubila spor, odlučeno je kao u točki II izreke presude.
+
+U Osijeku 19. listopada 2026.
+
+Sutkinja
+
+Jasenka Beker Rupčić
+
+Uputa o pravnom lijeku:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog Suda, u dovoljnom broju primjeraka za sud i sve stranke u sporu, u roku od 15 dana od dana dostave presude. Žalba odgađa izvršenje pobijane presude (članak 126. stavak 6. ZUS-a).
+
+DNA:
+
+1. Tužiteljici
+
+2. Tuženiku
