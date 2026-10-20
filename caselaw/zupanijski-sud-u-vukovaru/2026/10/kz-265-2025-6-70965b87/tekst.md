@@ -1,0 +1,53 @@
+Republika Hrvatska
+
+Županijski sud u Vukovaru
+
+Vukovar, Županijska 33
+
+Poslovni broj: Kž-265/2025-6
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Županijski sud u Vukovaru, kao sud drugog stupnja, u vijeću sastavljenom od sudaca Nikole Bešenski kao predsjednika vijeća, te Anice Filipović i Velimira Čolović kao članova vijeća, uz sudjelovanje sudskog savjetnika Mislava Tomića, kao zapisničara, u kaznenom predmetu protiv okrivljenog ZD, zbog kaznenog djela krivotvorenja isprave, opisano u članku 278. stavku 1. i 3. u vezi s člankom 52. Kaznenog zakona (Narodne novine, broj: 125/11, 144/12, 56/15, 61/15, 101/17.– dalje: KZ/11), odlučujući o žalbi okrivljenog ZD, podnesenoj po braniteljici po službenoj dužnosti Mariji Šporčić Novoselac, odvjetnici iz Vukovara, protiv rješenja Općinskog suda u Vukovaru, poslovni broj: Kov-12/2023-30 od 25. kolovoza 2025., na sjednici vijeća održanoj dana 20. listopada 2026.,
+
+r i j e š i o j e
+
+Odbija se žalba okrivljenog ZD kao neosnovana.
+
+Obrazloženje
+
+1. Pobijanim rješenjem Općinskog suda u Vukovaru, poslovni broj Kov-12/2023-30 od 25. kolovoza 2025., na temelju članka 351. stavka 1. Zakona o kaznenom postupku („Narodne novine“, broj 152/2008., 76/2009., 80/2011., 91/2012., 143/2012., 56/2013., 145/2013., 152/2014., 70/2017., 126/2019., 80/2022., 36/2024. i 72/2025. – dalje: ZKP/08), odbijen je kao neosnovan prijedlog okrivljenika ZD, podnesen po braniteljici po službenoj dužnosti Mariji Šporčić Novoselac, odvjetnici iz Vukovara, da se iz spisa kao nezakoniti dokazi izdvoje zapisnik o ispitivanju osumnjičenika ZD na grčkom jeziku, sastavljen pred Prvostupanjskim sudom u Larisi, Helenska Republika, Istražni odjel, 10. listopada 2022., poslovni broj 430/2021 (list 167-168 spisa), kao i prijevod navedenog zapisnika (list 133-134 spisa).
+
+2. Protiv navedenog rješenja žalbu je podnijela braniteljica po službenoj dužnosti Marija Šporčić Novoselac u ime okrivljenika ZD. Iako žalbena osnova nije izrijekom označena, iz sadržaja žalbe proizlazi da se pobijano rješenje osporava zbog bitne povrede odredaba kaznenog postupka.
+
+2.1. U žalbi se u bitnom navodi da je pogrešan zaključak prvostupanjskog suda prema kojem je sud u Larisi, Helenska Republika, prilikom ispitivanja okrivljenika bio ovlašten primijeniti procesno pravo Helenske Republike. Braniteljica ističe da odredbe članka 42.h Zakona o pravosudnoj suradnji u kaznenim stvarima s državama članicama Europske unije (dalje: ZPSKS-EU), na koje se prvostupanjski sud poziva, uređuju postupanje nadležnih tijela Republike Hrvatske pri priznavanju i izvršenju europskog istražnog naloga u Republici Hrvatskoj, zbog čega smatra da se pojam domaćeg prava iz navedene odredbe odnosi na pravo Republike Hrvatske, a ne na pravo druge države članice Europske unije. Nadalje, žaliteljica tvrdi da okrivljeniku nije bilo jasno zbog čega se protiv njega vodi kazneni postupak te da mu je, na temelju članka 52. stavka 1. ZPSKS-EU te članka 66. stavaka 1. i 4. ZKP/08, morao biti postavljen branitelj po službenoj dužnosti, neovisno o tome što je izjavio da ne želi branitelja, jer se, prema stajalištu žaliteljice, radi o slučaju obvezne obrane. Slijedom toga smatra da su zapisnik o ispitivanju okrivljenika ZD sastavljen pred Prvostupanjskim sudom u Larisi 10. listopada 2022., poslovni broj 430/2021, te njegov prijevod na hrvatski jezik, nezakoniti dokazi jer okrivljenik prilikom prvog ispitivanja nije imao branitelja. Predlaže da nadležni drugostupanjski sud žalbu prihvati, pobijano rješenje ukine i predmet vrati prvostupanjskom sudu na ponovno odlučivanje, odnosno da preinači pobijano rješenje i odredi izdvajanje predmetnog zapisnika i njegova prijevoda iz spisa kao nezakonitih dokaza.
+
+3. Odgovor na žalbu podnijelo je Općinsko državno odvjetništvo u Vukovaru, navodeći da žalbeni navodi nisu osnovani.
+
+3.1. U odgovoru se ističe da se žaliteljica pogrešno poziva na članak 42.h ZPSKS- EU te da se kod izvršenja europskog istražnog naloga istražna radnja provodi u skladu s procesnim pravom države izvršenja. Nadalje se navodi da je neosnovana tvrdnja kako okrivljenik nije bio upoznat s razlogom zbog kojeg se protiv njega vodi kazneni postupak, budući da su mu dostavljeni pouka o pravima i europski istražni nalog, i to u prijevodu na hrvatski i srpski jezik. Općinsko državno odvjetništvo nadalje navodi da iz odredaba članka 90. i članka 99. stavka 3. Zakona o kaznenom postupku Helenske Republike proizlazi da je predmetno ispitivanje provedeno u skladu s grčkim procesnim pravom, budući da se okrivljenik izričito i neopozivo odrekao prava na branitelja. Ističe i da je prvostupanjski sud od Prvostupanjskog suda u Larisi zatražio očitovanje o tome je li ispitivanjem okrivljenika bez nazočnosti branitelja povrijeđeno njegovo pravo na obranu i pravo na pravično suđenje. Iz odgovora istražnog suca u Larisi proizlazi da je prema grčkom procesnom pravu istražni sudac obvezan okrivljeniku postaviti branitelja po službenoj dužnosti, osim ako se okrivljenik toga prava izričito i neopozivo odrekne, što je u konkretnom slučaju okrivljenik i učinio.
+
+4. Spis predmeta dostavljen je, zajedno sa žalbom, u skladu s člankom 495. ZKP/08 u vezi s člankom 474. stavkom 1. ZKP/08, Županijskom državnom odvjetništvu u Vukovaru, koje je nakon razgledanja spis vratilo ovom sudu bez očitovanja o osnovanosti žalbe.
+
+5. Žalba nije osnovana.
+
+6. Suprotno žalbenim navodima okrivljenika, ovaj drugostupanjski sud, nakon uvida u spis predmeta i razmatranja razloga pobijanog rješenja, nalazi da je prvostupanjski sud pravilno, na temelju članka 351. stavka 1. ZKP/08, odbio kao neosnovan prijedlog okrivljenika da se iz spisa kao nezakoniti dokazi izdvoje zapisnik o njegovu ispitivanju pred Prvostupanjskim sudom u Larisi od 10. listopada 2022., poslovni broj 430/2021, kao i prijevod navedenog zapisnika. Predmetno ispitivanje okrivljenika provedeno je pred nadležnim pravosudnim tijelom Helenske Republike u postupku izvršenja europskog istražnog naloga izdanog od nadležnog tijela Republike Hrvatske. Stoga se zakonitost načina provođenja te istražne radnje prvenstveno prosuđuje prema procesnom pravu države izvršenja, odnosno prema pravu Helenske Republike, uz poštovanje procesnih jamstava koja proizlaze iz prava Europske unije i prava na pravično suđenje. Slijedom toga, neosnovan je žalbeni navod prema kojem je sud u Larisi prilikom ispitivanja okrivljenika bio dužan neposredno primijeniti odredbe hrvatskog Zakona o kaznenom postupku koje se odnose na obveznu obranu. Okolnost da ZPSKS-EU uređuje postupanje hrvatskih pravosudnih tijela pri priznavanju i izvršavanju europskog istražnog naloga ne znači da je pravosudno tijelo druge države članice, kada na svom području izvršava europski istražni nalog, dužno istražnu radnju provesti prema hrvatskom procesnom pravu.
+
+6.1. Prema odredbama članka 90. i članka 99. stavka 3. Zakona o kaznenom postupku Helenske Republike, istražni sudac dužan je okrivljeniku postaviti branitelja po službenoj dužnosti kada su za to ispunjene zakonske pretpostavke, osim ako se okrivljenik prava na branitelja izričito i neopozivo odrekne. Iz sadržaja predmetnog zapisnika, kao i iz naknadno pribavljenog očitovanja istražnog suca Prvostupanjskog suda u Larisi, proizlazi da je okrivljenik prije ispitivanja bio upoznat s pravom na branitelja te da je izričito i neopozivo izjavio da ne želi imati branitelja, odnosno da se odriče prava na branitelja. Prema tome, sama činjenica da branitelj nije bio nazočan njegovu ispitivanju ne dovodi do nezakonitosti tako pribavljenog dokaza, budući da je ispitivanje provedeno u skladu s procesnim pravilima Helenske Republike, koja u takvom slučaju dopuštaju provođenje ispitivanja bez nazočnosti branitelja.
+
+6.2. Pritom nije osnovana ni žalbena tvrdnja da okrivljeniku nije bilo poznato zbog čega se protiv njega vodi kazneni postupak odnosno da se nije mogao valjano odreći prava na branitelja. Naime, iz podataka u spisu proizlazi da su okrivljeniku prije ispitivanja dostavljeni pouka o pravima i europski istražni nalog, prevedeni na hrvatski i srpski jezik, pa nije prihvatljiv žalbeni zaključak da nije bio upoznat sa svojim procesnim položajem, pravima koja mu pripadaju ili predmetom ispitivanja. Navedene okolnosti od osobite su važnosti i za ocjenu valjanosti njegova odricanja od prava na branitelja. Naime, okrivljenik je o tom pravu bio obaviješten, dokumentacija koja se odnosi na njegova prava i predmet ispitivanja bila mu je dostupna na jeziku koji razumije, nakon čega je izričito i neopozivo izjavio da se prava na branitelja odriče. Stoga nema osnove za zaključak da je njegovo odricanje bilo neobaviješteno, nejasno ili protivno pravilima postupka države u kojoj je ispitivanje provedeno.
+
+6.3. Neosnovano se žaliteljica poziva i na odredbe članka 66. stavaka 1. i 4. ZKP/08 te članka 52. stavka 1. ZPSKS-EU, smatrajući da iz njih proizlazi obveza grčkog pravosudnog tijela da okrivljeniku, neovisno o njegovoj izričitoj izjavi, postavi branitelja po službenoj dužnosti. Te odredbe same za sebe ne mogu biti osnova za zaključak da je istražna radnja provedena pred pravosudnim tijelom druge države članice nezakonita samo zato što nije provedena na način propisan hrvatskim procesnim pravom, ako je provedena u skladu s pravom države izvršenja te uz poštovanje temeljnih prava okrivljenika.
+
+6.4. Prema tome, činjenica da okrivljenik prilikom ispitivanja pred Prvostupanjskim sudom u Larisi nije imao branitelja nije sama po sebi razlog zbog kojeg bi predmetni zapisnik predstavljao nezakonit dokaz. Odlučno je da je okrivljenik o pravu na branitelja bio obaviješten, da su mu pouka o pravima i europski istražni nalog bili dostavljeni u prijevodu na hrvatski i srpski jezik, da se prava na branitelja izričito i neopozivo odrekao, te da je ispitivanje bez branitelja u takvim okolnostima bilo dopušteno prema procesnom pravu Helenske Republike.
+
+7. Stoga ovaj drugostupanjski sud nalazi da žalbenim navodima nije doveden u sumnju pravilan zaključak prvostupanjskog suda da zapisnik o ispitivanju okrivljenika ZD pred Prvostupanjskim sudom u Larisi od 10. listopada 2022., poslovni broj 430/2021, kao ni prijevod navedenog zapisnika, ne predstavljaju nezakonite dokaze koje bi trebalo izdvojiti iz spisa.
+
+8. Slijedom svega navedenog, budući da žalbenim navodima nije dovedena u sumnju pravilnost i zakonitost pobijanog rješenja, a ispitivanjem pobijanog rješenja u skladu s člankom 494. stavkom 4. ZKP/08 nije utvrđeno postojanje povreda na koje drugostupanjski sud pazi po službenoj dužnosti, na temelju članka 494. stavka 3. točke 2. ZKP/08 odlučeno je kao u izreci ovog rješenja.
+
+Vukovar, 20. listopada 2026.
+
+Predsjednik vijeća
+
+Nikola Bešenski
