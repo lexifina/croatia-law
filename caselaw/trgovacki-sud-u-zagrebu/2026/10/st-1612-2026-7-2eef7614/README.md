@@ -1,0 +1,11 @@
+# St-1612/2026-7, Trgovački sud u Zagrebu, 22.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=2eef7614-2ff0-47d4-b31a-8d2dd29f745b
+- Court: Trgovački sud u Zagrebu
+- Decision date: 2026-10-22
+- Publication date on source: 2026-11-07
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: St - Upisnik za stečajeve
+
+Text is the anonymised text as published by the official court-practice portal.
