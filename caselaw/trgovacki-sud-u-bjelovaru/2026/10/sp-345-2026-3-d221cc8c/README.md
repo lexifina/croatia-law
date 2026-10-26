@@ -1,0 +1,11 @@
+# Sp-345/2026-3, Trgovački sud u Bjelovaru, 26.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=d221cc8c-8cfc-44a2-9b93-4cc9c2dc5823
+- Court: Trgovački sud u Bjelovaru
+- Decision date: 2026-10-26
+- Publication date on source: 2026-11-11
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: Sp - Upisnik za stečajeve potrošača
+
+Text is the anonymised text as published by the official court-practice portal.
