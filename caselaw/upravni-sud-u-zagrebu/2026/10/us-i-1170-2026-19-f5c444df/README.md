@@ -1,0 +1,11 @@
+# Us I-1170/2026-19, Upravni sud u Zagrebu, 26.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=f5c444df-6db5-47a4-b757-1728bfeeaffe
+- Court: Upravni sud u Zagrebu
+- Decision date: 2026-10-26
+- Publication date on source: 2026-11-13
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
