@@ -1,0 +1,53 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj: Kž-797/2026-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Županijski sud u Zagrebu, kao drugostupanjski sud, u vijeću sastavljenom od sutkinja tog suda Koraljke Bumči, kao predsjednice vijeća te Gordane Mihele Grahovac i Željke Skomeršić, kao članica vijeća, uz sudjelovanje zapisničarke Kristine Šušilović, u kaznenom predmetu protiv optuženog HU, zbog kaznenog djela protiv zdravlja ljudi – neovlaštenom proizvodnjom i prometom drogama iz članka 190. stavak 1. i 2. Kaznenog zakona („Narodne novine“ broj: 125/11., 144/12., 56/15., 61/15., 101/17., 118/18., 126/19., 84/21. 114/22., 114/23., 36/24. i 136/25. - dalje u tekstu: KZ/11.), odlučujući o žalbi optuženog HU podnesenoj protiv rješenja Općinskog kaznenog suda u Zagrebu, broj: K-705/2026.-33 od 21. rujna 2026., u sjednici vijeća održanoj 27. listopada 2026.,
+
+r i j e š i o j e
+
+Odbija se žalba optuženog HU kao neosnovana.
+
+Obrazloženje
+
+1. Pobijanim rješenjem Općinskog kaznenog suda u Zagrebu broj: K-705/2026.-33 od 21. rujna 2026. odbijen je prijedlog branitelja optuženika da se iz spisa predmeta kao nezakoniti dokazi izdvoje zapisnik o pretrazi doma i drugih prostora sačinjen u Velikoj Gorici, Matici hrvatske 7, od 8. prosinca 2025. (list 27-32 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 33 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 34 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 35 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 36 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 37 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 38 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 39 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 40 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 41 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 42 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 43 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 44 spisa), zapisnik o pretrazi doma i drugih prostora sačinjen u Lekeniku, Brestovska ulica 22a, od 8. prosinca 2025.(list 46-49 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 50 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 51 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 52 spisa),potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 53 spisa), zapisnik o pretrazi doma i drugih prostora sačinjen u Velikoj Gorici, A. G. Matoša B, od 8. prosinca 2025. (list 54-68 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 59 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 60 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 61 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 62 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 63 spisa potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 64 spisa), potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 65 spisa), zapisnik o pretrazi doma i drugih prostora sačinjen u Zagrebu, Praška 6, od 9. prosinca 2025. (list 68 -71 spisa),
+
+potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 72 spisa),
+
+potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 73 spisa),potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 74 spisa),potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 75 spisa),potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 76 spisa),potvrda o privremenom oduzimanju predmeta serijski broj [serijski broj] (list 77 spisa), toksikološki nalaz vještačenja broj 6790 (list 210-211 spisa),toksikološki nalaz vještačenja broj 6792 (list 248-249 spisa),preslika toksikološkog nalaza broj 6787 (list 271-280 spisa),preslika toksikološkog nalaza broj 6754 (list 283-288 spisa),zapisnik o ispitivanju vještaka Ines Gmajnički sastavljen 9. ožujka 2026. u ODO Zagreb (list 291- 295 spisa),preslika toksikološkog nalaza broj 6790 (list 296-314 spisa), zapisnik o toksikološkom vještačenju od 13. ožujka 2026. (list 401-412).
+
+2. Protiv navedenog rješenja žalbu je podnio optuženi HU putem branitelja Andreja Ilića, odvjetnika iz Zagreba, zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja s prijedlogom da drugostupanjski sud ukine pobijano rješenje i vrati predmet prvostupanjskom sudu na ponovno odlučivanje.
+
+3. Odgovor na žalbu nije podnesen.
+
+4. U skladu s odredbom članka 495. u vezi sa člankom 474. stavak 1. ZKP, spis je, prije dostave sucu izvjestitelju, dostavljen Županijskom državnom odvjetništvu u Zagrebu.
+
+5. Žalba nije osnovana.
+
+6. Ispravno je prvostupanjski sud zaključio da su dokazi pobliže označeni u izreci pobijanog rješenja zakoniti dokazi, a za svoje zaključke je dao jasne i razumljive razloge koje u cijelosti prihvaća i ovaj drugostupanjski sud.
+
+7. U odnosu na zapisnik o pretrazi doma i drugih prostora sačinjen u Zagrebu, Praška 6 od 9. prosinca 2025. (list 68-71) žalitelj osporava da bi svjedoci pretrage FU i JU bili prisutni pretrazi tijekom cijele pretrage, odnosno da bi bili u objektivnoj mogućnosti pratiti tijek pretrage, a što zaključuje iz analize snimke videonadzora poslovnog prostora. Kako svjedoci nisu pratili tijek pretrage smatra da sama pretraga i dokazi koji su iz iste proizašli nisu zakoniti.
+
+8. Protivno istaknutim žalbenim navodima prvostupanjski je sud detaljno analizirao snimku videonadzora poslovnog prostora u trgovini Manitou, u Zagrebu, Praška 6 te ispravno zaključio da je pretraga provedena u skladu s odredbom članka 254. stavak 2. ZKP, odnosno da su pretrazi doma i drugih prostora bila prisutna dva punoljetna građanina kao svjedoci. Naime, iz snimke nadzornih kamera i zapisnika o pretrazi proizlazi da se radi o prodajnom prostoru površine 22 m2 u sklopu koje se nalazi wc, dok je nadzorna kamera postavljena iznad ili iza prodajnog pulta, da je usmjerena prema ulaznim vratima, snima prodajni pult i staklene stelaže koje se nalaze s lijeve i desne strane od kamere. Tijekom pretrage u unutrašnjosti trgovine su, osim optuženika i dva svjedoka bila i šestorica policijskih službenika. Analizirajući snimku video nadzora prvostupanjski je sud ispravno zaključio da su svjedoci pretrage tijekom pretrage bili u objektivnoj mogućnosti pratiti tijek pretrage i rad djelatnika policije, uočiti što je gdje nađeno, a što je potom oduzeto potvrdama o privremenom oduzimanju predmeta. Za ocjenu jesu li svjedoci prisutni pretrazi ili ne nije nužno da pogledi svjedoka budu tijekom pretrage cijelo vrijeme usmjereni u rad policijskih službenika i da budu uz njih, već je dostatno da imaju pogled na prostor, preglednost istog, prate njihov rad ne bi li spriječili ikakvu zlouporabu, što je i razlog prisutnosti svjedoka pretrazi. Prvostupanjski je sud ispravno zaključio kako imajući u vidu da policijski službenici sa sobom u trgovinu nisu donijeli nikakve predmete kojima bi eventualno mogli zlouporabiti svoje ovlasti, da se optuženik cijelo vrijeme nalazi pored pulta, da su svjedoci mogli vidjeti policijske službenike kako vade predmete koji se nalaze iza prodajnog pulta, stavljaju na pult, popisuju ih, broje, stavljaju na vagu, fotografiraju, da svjedoci pretrage cijelo vrijeme prate tijek pretrage. Stoga je na ovaj način pribavljen zapisnik o pretrazi zakonit dokaz.
+
+9. U odnosu na prijedlog da se iz spisa predmeta kao nezakoniti dokazi izdvoje zapisnik o pretrazi doma i drugih prostora sačinjen u Velikoj Gorici, Matice hrvatske 7 od 8. prosinca 2025. (list 27-32 spisa) s pri tom nastalim potvrdama o privremenom oduzimanju predmeta, zapisnik o pretrazi doma i drugih prostora sačinjen u Velikoj Gorici, A.G. Matoša B, od 8. prosinca 2025. (list 54-68 spisa) ispravno je prvostupanjski sud na temelju zapisnika o pretragama zaključio da su pretragama ovih prostora prisustvovala dva punoljetna svjedoka, da su optuženik i svjedoci pretrage potpisali zapisnike o pretrazi bez ikakvih primjedbi i da, doista, optuženik u prijedlogu za izdvajanje naznačenih zapisnika o pretrazi ne navodi iz kojih bi to razloga ovi zapisnici o pretrazi bili nezakoniti, stoga je osnovano prvostupanjski sud zaključio da ne postoji niti jedan razlog taksativno naveden u članku 250. stavak 1. ZKP zbog kojeg se ovi zapisnici ne bi mogli upotrijebiti kao dokaz u postupku, odnosno da bi se radilo o nezakonitim dokazima. Za ovaj zaključak nije bilo neophodno ispitati svjedoke pretrage jer ne postoji sumnja da su istima bili nazočni, a s obzirom da žalitelj upire na razlog iz članka 250. stavak 1. točka 5. ZKP o neupotrebljivosti naznačenih zapisnika o pretrazi.
+
+10. Vezano uz pretragu objekta na katastarskoj čestici broj [katastarska čestica] K. O. [katastarska općina] u nalogu za pretragu je naznačeno da se na istoj nalazi sjedište TD WWS Concept d.o.o. u kojem je odgovorna osoba optuženi HU, kao i da je čestica u vlasništvu ČU, a nalog se odnosi na gospodarsku hali u poslovnu zgradu trgovačkog društva zajedno sa pripadajućim objektima na toj čestici pa, dakle, i na kontejnere, što znači da je za pretragu ovih objekata izdan nalog u smislu odredbe članka 242. stavak 1. u vezi sa člankom 252. i člankom 257. ZKP, odnosno pretraga je obavljena u skladu s pisanim nalogom (list 24-25 spisa). Gdje su točno nađeni oduzeti predmeti, jesu li nađeni u građevinskom kontejneru, kontejneru za presvlačenje radnika, tko ih je i kako koristio, a koji objekti se nalaze na čestici naznačenoj u izdanom nalogu za pretragu, bit će predmet ocjene vjerodostojnosti naznačenih dokaza, a ne i njihove zakonitosti.
+
+11. Kako je ispitivanjem pobijanog rješenja po službenoj dužnosti, na temelju članka 494. stavak 4. ZKP, utvrđeno da je rješenje donijelo ovlašteno tijelo i ne postoji povreda odredaba kaznenog postupka iz članka 468. stavak 1. točka 11. ZKP, odnosno na štetu optuženika nije povrijeđen kazneni zakon, na temelju članka 494. stavak 3. točka 2.
+
+ZKP odlučeno je kao u izreci.
+
+U Zagrebu, 27. listopada 2026.
+
+Predsjednica vijeća:
+
+Koraljka Bumči
