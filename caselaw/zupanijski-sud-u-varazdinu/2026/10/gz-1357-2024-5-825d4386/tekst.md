@@ -1,0 +1,85 @@
+Republika Hrvatska
+
+Županijski sud u Varaždinu
+
+Varaždin, Međimurska 26D
+
+Poslovni broj: Gž-1357/2024-5
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Županijski sud u Varaždinu, u vijeću sastavljenom od sutkinja Dijane Hofer predsjednice vijeća, Ivane Požar sutkinje izvjestiteljice i članice vijeća i Tanje Novak- Premec članice vijeća, u pravnoj stvari SGE iz [adresa], OIB: [osobni identifikacijski broj], zastupanog po punomoćniku Anti Ćurkoviću, odvjetniku u Splitu, protiv tuženika Raiffeisenbank Region Fehring eGen, Austrija, Taborstrasse 1, 8350 Fehring, OIB:89515661040, zastupanog po punomoćniku Marku Kallayu, odvjetniku u Odvjetničkom društvu Kallay & partneri u Zagrebu, radi utvrđenja ništetnosti, u povodu žalbe tužitelja izjavljene protiv presude Općinskog suda u Splitu poslovni broj P-2701/2024-4 od 15. srpnja 2024. te protiv dopunske presude istoga suda poslovni broj P-2701/2024-11 od 17. srpnja 2026., na sjednici vijeća održanoj 28. listopada 2026.
+
+p r e s u d i o j e
+
+I. Odbijaju se kao neosnovane žalbe tužitelja te se potvrđuju presuda Općinskog suda u Splitu poslovni broj P-2701/2024-4 od 15. srpnja 2024. i dopunska presuda istoga suda poslovni broj P-2701/2024-11 od 17. srpnja 2026.
+
+II. Odbija se zahtjev tužitelja za naknadu troškova žalbenog postupka.
+
+III. Odbija se zahtjev tuženika za naknadu troška sastava odgovora na žalbu .
+
+Obrazloženje
+
+1. Prvostupanjskom presudom u točki I. odbijen je tužbeni zahtjev da se utvrde ništetnim i bez pravnog učinka Ugovor o zajmu/kreditu br. računa 10.080.133. od 10. travnja 2006., Sporazum o osiguranju novčane tražbine zasnivanjem založnog prava na nekretnini solemniziran po javnom bilježniku Ivanu Bradariću iz Splita dana 20. travnja 2006. pod brojem OU-197/06 zaključeni između pravnog prednika tuženika kao kreditora i tužitelja kao korisnika kredita, Založnica (ispravno Zadužnica) izdana po tužitelju predniku tuženika, kao i Ugovor o jamstvu sklopljen dana 10. travnja 2006. između SG iz [adresa] kao jamca i prednika tuženika kao kreditora, dok je točkom II. izreke naloženo tužitelju naknaditi tuženiku parnični trošak u iznosu od 3.750,00 EUR sa zakonskim zateznim kamatama koje teku od presuđenja do isplate. Dopunskom presudom od 17. srpnja 2026.odbijen je zahtjev tužitelja da se odredi brisanje prava zaloga uknjiženog na teret nekretnine označene kao čest. zgr. [katastarska čestica] upisane u ZU 2105 KO [katastarska općina] radi osiguranja tražbine prednika tuženika u iznosu od 105.000,00 EUR uvećano za ugovorene i zatezne kamate, troškove obrade kredita i ostala sporedna potraživanja, kao i brisanje zabilježbe zabrane daljnjeg raspolaganja i opterećivanja iste nekretnine od strane založnog dužnika.
+
+2. Navedenu presudu i dopunsku presudu pravodobno izjavljenim žalbama pobija tužitelj iz svih žalbenih razloga propisanih člankom 353. stavkom 1. Zakona o parničnom postupku („Narodne novine“ broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07 - Odluka USRH, 84/08, 96/08 – Odluka USRH, 123/08 - ispravak, 57/11, 148/11 - pročišćeni tekst, 25/13, 89/14 – Odluka USRH i 70/19 koji se u ovom postupku primjenjuje na temelju članka 117. stavka 1. Zakona o izmjenama i dopunama Zakona o parničnom postupku – „Narodne Novine“ broj 70/19 uz izuzetke propisane stavkom 2. i 3. istog članka i na temelju članka 107. stavka 1. Zakona o izmjenama i dopunama Zakona o parničnom postupku – „Narodne novine“ broj: 80/22 uz izuzetke propisane stavkom 2., 3., 4. i 5. istog članka - dalje u tekstu: ZPP), uz prijedlog da drugostupanjski sud pobijanu presudu preinači te prihvati zahtjev tužitelja i dosudi mu parnični trošak , podredno ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje. Tuž itelj traži trošak sastava žalbe i sudske pristojbe na žalbu.
+
+3. Odgovor na žalbu podnio je tuženik, u istom u bitnom smatra da je presuda prvostupanjskoga suda osnovana na zakonu i pravno utemeljena, te da ne postoje povrede na koje se žalba poziva, pa predlaže žalbu odbiti kao neosnovanu a prvostupanjsku presudu potvrditi.
+
+4. Žalba tužitelja je neosnovana.
+
+5. Predmet spora je utvrđenje ništetnim Ugovora o zajmu/kreditu od 10. travnja 2006. i Sporazuma o osiguranju novčane tražbine zasnivanjem založnog prava na nekretnini koji su sklopili tužitelj i prednik tuženika, kao i izdane zadužnice i Ugovora o jamstvu, a posljedično tome brisanje zaloga i zabilježbe zabrane raspolaganja i opterećivanja nekretnine tužitelja. Razlog ništetenosti navedenih pravnih poslova tužitelj vidi u tome što su protivni odredbama Zakona o ništetnosti ugovora o kreditu s međunarodnim obilježjima sklopljenih u Republici Hrvatskoj s neovlaštenim vjerovnikom ("Narodne novine" br. 72/17., 131/20.), kao i u činjenici da tuženik nikada nije u Republici Hrvatskoj imao registriranu podružnicu, niti je dobio odobrenje za rad od Hrvatske narodne banke.
+
+6. Prvostupanjski sud na temelju provedenog dokaznog postupka u bitnome utvrđuje :
+
+- da je Ugovor između tužitelja kao korisnika kredita te prednika tuženika kao kreditora sastavljen i potpisan u Hatzenddorfu u Republici Austriji, gdje su 10. travnja 2006. sklopljeni i ugovor o jamstvu jamca SG, kao i zadužnica (prevedena kao „založnica“);
+
+- da je potom 20. travnja 2006. u Splitu sklopljen sporazum o osiguranju novčane tražbine zasnivanjem založenog prava na nekretnini u k. o. [katastarska općina] čest. zgr. [katastarska čestica], ZU 2842, te da je taj sporazum sklopljen u obliku javnobilježničkog akta kako bi se mogao smatrati ovršnom ispravom;
+
+- da je tužitelju u poslovnici prednika tuženika u Austriji isplaćen iznos predmetnog kredita i to 99.000,00 EUR, dok se iznos od 6.000,00 EUR odnosio na naknadu za kredit, porez i ostale troškove kredita;
+
+- da iz dopisa HNB-a (str. 66. spisa) proizlazi da u vrijeme sklapanja predmetnog kredita (10. travnja 2006.) zaduživanje hrvatskih građana u inozemstvu nije bilo zabranjeno, niti je za to bilo potrebno odobrenje HNB-a;
+
+- da je tužitelj predmetni kredit vraćao do 2009. tako da je vratio oko cca 49.000,00 EUR, a nakon toga je prestao s vraćanjem, kao i da je jamac vratio cca 2.000,00 EUR kredita, a ostali iznos kredita ostao je nevraćen,
+
+- da je pravomoćnom presudom Općinskog suda u Šibeniku XIV P -632/2010 od 27. travnja 2011. presuđeno da su AG (sada FG) i SG dužni solidarno platiti tužitelju iznos od 91.519,60 EUR sa zateznim kamatama na ime nepodmirenog dijela predmetnog kredita.
+
+7. Polazeći od gornjih utvrđenja prvostupanjski sud nalazi da je riječ o ugovoru o kreditu sklopljenom na teritoriju Republike Austrije, slijedom čega se ne radi o kreditu s međunarodnim obilježjem sklopljenom u Republici Hrvatskoj, pa nema mjesta primjeni Zakona o bankama („Narodne novine“ br. 84/02, 141/06; dalje: ZB) i Zakona o deviznom poslovanju („Narodne novine“ br. 96/03, 140/05, 132/06; dalje ZDP), a na koje zakone se tužitelj poziva kao razlog ništetnosti. Nadalje, prvostupanjski sud utvrđuje da je odlukom Ustavnog suda Republike Hrvatske broj U-I-3678/2017, U-I-
+
+3699/2017, U-I-4364/2017, U-I-4602/2017, U-I-297/2018, U-I-682/2018, U-I-729/2018, U-I-2092/2018, U-I-2706/2018 od 3. studenoga 2020. ukinut Zakon o ništetnosti ugovora o kreditu s međunarodnim obilježjima sklopljenih u Republici Hrvatskoj s neovlaštenim vjerovnikom, a na koji zakon i njegovu retroaktivnu primjenu se tužitelj također poziva kao razlog za ništetnost, koja je odluka Ustavnog suda RH donesena nakon odluke Suda Europske Unije C-630/17 VG protiv Raiffeisenbank St. Stefan-Jagerberg-Wolfsberg eGen od 14. veljače 2019. prema kojoj su odredbe tog zakona protivne čl. 56. Ugovora o funkcioniranju Europske unije. Uz to prvostupanjski sud zaključuje da niti sporazum radi osiguranja novčane tražbine zasnivanjem založnog prava solemniziran od strane javnog bilježnika nije ništetan budući da u vrijeme sklapanja predmetnog ugovora nije bilo potrebno odobrenje Hrvatske narodne banke da se na temelju ugovora o kreditu zaključenog u Republici Austriji zasnuje založno pravo na nekretninama korisnika kredita odnosno založnog dužnika radi osiguranja novčane tražbine i ishođenja javnobilježničke isprave kao ovršne isprave radi mogućnosti neposrednog pokretanja ovršnog postupka na zalogu . Slijedom svega utvrđenog prvostupanjski sud smatra da nema razloga ništetnosti na koje se tužitelj poziva u tužbi u smislu članka 322. Zakona o obveznim odnosima ("Narodne novine" br. 35/05., 41/08., 125/11., 78/15., 29/18., 126/21., 114/22., 156/22., 145/23., 155/23., 69/26.), ali također i da su svi ugovori dopušteni na području Republike Austrije primjenom paragrafa 1333. Općeg građanskog zakonika Republike Austrije (Allgemeines bürgerliches Gesetzbuch – ABGB; § 988-§1000), u vezi s Zakonom o potrošačkom kreditiranju (Verbraucherkreditgesetz - VKrG), te posljedično odbija zahtjev.
+
+8. U obrazloženju dopunske presude, kojom također odbija zahtjev tužitelja da se odredi brisanje prava zaloga uknjiženog na teret njegove nekretnine, prvostupanjski sud navodi da, s obzirom da je zahtjev za utvrđenjem ništetnosti neosnovan, i u preostalom je dijelu tužbeni zahtjev neosnovan, jer nije došlo do ispunjenja uvjeta prema kojima bi svaka stranka bila dužna drugoj vratiti ono što je temeljem ništetnog ugovora primila.
+
+9. Tužitelj u podnesenoj žalbi navodi da je prvostupanjski sud počinio bitnu povredu odredaba postupka budući je uskratio tužitelju pravo da bude saslušan u svojstvu parnične stranke. Nadalje, smatra da je predmetni Ugovor strankama pročitan u Republici Hrvatskoj, gdje je potpisan i gdje je provedena ovjera potpisa odnosno solemnizacija, pa je dakle protivan propisima Republike Hrvatske i to Zakonu o bankama, Zakonu o kreditnim institucijama i Zakonu o obveznim odnosima. Konačno tužitelj ističe da su navedeni pravni poslovi ništetni čak i ako bi se uzelo da su sklopljeni u Austriji, odnosno ako bi se primijenilo austrijsko pravo, jer tužitelju kao korisniku kredit nije isplaćen u cijelosti već djelomično, a kamata mu se obračunavala na puni iznos kredita, što je protivno paragrafima ( člancima ) 993., 994. i 995. Austrijskog građanskog zakonika, s obzirom da je u vrijeme sklapanja predmetnog Ugovora ugovorena kamata mogla iznositi najviše 5% godišnje, kao i da je zatezna kamata mogla iznositi najviše 4% godišnje.
+
+10. Drugostupanjski je sud na temelju članka 365. stavka 2. ZPP-a ispitao pobijanu presudu u granicama razloga navedenih u žalbi, pazeći po službenoj dužnosti na bitne povrede odredaba parničnog postupka iz članka 354. stavka 2. točaka 2., 4., 8., 9., 11., 13. i 14. ZPP-a i na pravilnu primjenu materijalnog prava.
+
+11. Ispitivanjem pobijane presude i postupka koji je prethodio utvrđeno je da u prvostupanjskom postupku nije ostvarena ni jedna od bitnih povreda na koje ovaj sud povodom žalbe pazi po službenoj dužnosti, pa tako niti da bi bila počinjena bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točke 11. ZPP koju ističe žalba jer presuda nema nedostataka zbog kojih se ne bi mogla ispitati, budući su iznijeti dostatni i neproturječni razlozi o svim odlučnim činjenicama.
+
+12. Prvenstveno valja istaknuti da je tužitelj u žalbi iznio nove činjenice i tvrdnje koje nije iznosio tijekom prvostupanjskog postupka, odnosno istaknuo je da se na predmetni odnos primjenjuju odredbe austrijskog prava, kao i da tužitelju predmetni kredit nije isplaćen u cijelosti već djelomično, a činjenično se pozvao i na razloge ništetnosti vezano za najvišu stopu ugovorne i zatezne kamate prema odredbama austrijskog prava. Naime, tijekom prvostupanjskog postupka tužitelj je tvrdio da se na predmetni odnos primjenjuju isključivo odredbe hrvatskog prava, te da je ugovor ništetan temeljem Zakona o ništetnosti ugovora o kreditu s međunarodnim obilježjima sklopljenih u Republici Hrvatskoj s neovlaštenim vjerovnikom i temeljem Zakona o bankama, i osim toga druge razloge ništetnosti nije isticao.
+
+13. Odredbom članka 352. ZPP-a propisano je da se u žalbi ne mogu iznositi nove činjenice niti predlagati novi dokazi, osim ako se oni odnose na bitne povrede odredaba parničnog postupka zbog kojih se žalba može izjaviti. Kako se dakle radi o novim činjeničnim navodima, koji nisu bili predmetom dokazivanja tijekom prvostupanjskog postupka, a ne odnose se na bitne povrede odredaba parničnog postupka, to iste ovaj drugostupanjski sud nije uzeo u obzir. Pritom valja istaknuti da je u odluci Vrhovnog suda Republike Hrvatske Rev 785/2023-2 od 30. siječnja 2024. izraženo stajalište da sud nije ovlašten ocjenjivati ništetnost ugovora iz razloga na koji se stranke tijekom postupka nisu pozivale niti su ga isticale, odnosno da sud ne može odlučivati o ništetnosti ugovora izvan okvira činjenica iznesenih od strane stranke koja se poziva na ništetnost, osim ako se ne radi o sumnji da stranke idu za tim da raspolažu zahtjevima kojima ne mogu raspolagati. U tom smislu niti prvostupanjski sud, iako pazi na ništetnost po službenoj dužnosti, doista nije imao razloga preispitivati razloge ništetnosti koje tužitelj (po prvi puta) ističe u žalbi, a koji nisu bili izneseni tijekom postupka.
+
+14. Što se tiče žalbenih navoda vezanih za provođenje dokaza saslušanjem tužitelja, valja reći da je tužitelj bio uredno pozvan radi saslušanja na tri ročišta pred prvostupanjskim sudom, te da niti jednom nije dostavio nikakav dokaz na okolnost svoje (navodno poslovne) spriječenosti, pa je prvostupanjski sud osnovano odustao od provođenja tog dokaza primjenom odredbi članka 10. i 220. u svezi s člankom 311. stavkom 2. ZPP-a, te u tom smislu nije počinjena bitna povreda postupka iz članka 354. stavka 2. točke 6. ZPP-a na koju se sadržajno poziva žalba.
+
+15. Nadalje, na temelju potpuno i pravilno utvrđenog činjeničnog stanja ovaj sud prihvaća obrazloženi zaključak prvostupanjskog suda da je predmetni ugovor o kreditu sklopljen u Republici Austriji, na koji se primjenjuje austrijsko materijalno pravo. Za svoj zaključak prvostupanjski sud dao je jasne razloge, koje prihvaća i ovaj sud, i koji razlozi imaju podlogu u provedenim dokazima, dok žalbeni navodi tužitelja kojima se pobija ovakav zaključak prvostupanjskog suda predstavljaju drugačiju ocjenu provedenih dokaza, a ocjena dokaza pridržana je za sud, a ne stranke.
+
+16. Pritom valja istaknuti da, sve da je ugovor sklopljen u Republici Hrvatskoj na čijem području tuženik u vrijeme sklapanja nije imao podružnicu i odobrenje za rad Hrvatske narodne banke u skladu s odredbom članka 51. stavka 1. i 2. i članka 52. stavka 2. Zakona o bankama, odnosno sve i da je bio neovlašteni vjerovnik, isto ne bi samo po sebi ugovor o kreditu činilo ništetnim. Naime, u slučaju da tuženik nema odobrenje na rad u Republici Hrvatskoj izdano od strane Hrvatske narodne banke, a tužitelj je kao državljanin Republike Hrvatske u tom razdoblju mogao sklapati ugovore o kreditu sa stranim bankama i financijskim institucijama, takav ugovor nije ništetan u smislu odredbe čl. 322. st. 1. ZOO-a, niti isto proizlazi iz odredbi Zakona o bankama ili Zakona o deviznom poslovanju („Narodne novine“, broj: 96/03, 150/05, 132/06, 150/08, 92/09, 133/09, 153/09, 245/10, 76/13), jer ugovor ostaje na snazi ako je njegovo sklapanje zabranjeno samo jednoj strani, osim ako u zakonu nije predviđeno što drugo za konkretni slučaj (članak 322. stavak 2. ZOO), a u ovom slučaju nije ništa drugo predviđeno.
+
+17. Stoga, kako su ugovor o kreditu, sporazum o zasnivanju založnog prava , zadužnica i ugovor o jamstvu pravovaljani pravilno je odbijen tužbeni zahtjev za utvrđenje njihove ništetnosti, te je pravilno dopunskom presudom odbijen i zahtjev za brisanje upisanih tereta na temelju navedenih isprava.
+
+18. Slijedom naprijed iznesenog, a kako je prvostupanjski sud na temelju pravilno utvrđenog činjeničnog stanja pravilno primijenio materijalno pravo kada je odbio zahtjev tužitelja, prethodno utvrđujući da ne postoje razlozi ništetnosti na koje se pozvao tužitelj, to je pobijanu presudu i dopunsku presudu suda prvog stupnja valjalo potvrditi temeljem odredbe članka 368. stavak 1. ZPP-a, a žalbe tužitelja i protiv presude i protiv dopunske presude u cijelosti odbiti kao neosnovane.
+
+19. Žalba tužitelja ne sadrži posebne razloge zbog kojih se pobija odluka o troškovima postupka iz točke II. izreke prvostupanjske presude, kojom je naloženo tužitelju naknaditi tuženiku troškove parničnog postupka u iznosu od 3.750,00 EUR, niti su u donošenju te odluke, koja je utemeljena na pravilnoj primjeni članka 154. stavka 1. i članka 155. ZPP-a, počinjene bitne povrede odredaba parničnog postupka na koje drugostupanjski sud pazi po službenoj dužnosti, pa je uz primjenu članka 380. točke 2. ZPP-a odbijena žalba tuženika i potvrđena je odluka o trošku u sklopu prvostupanjske presude.
+
+20. Tužitelj nije uspio sa žalbom pa je njegov zahtjev za naknadu troškova odbijen primjenom odredbi članka 166. stavka 1. u vezi sa člankom 154. stavkom 1. ZPP-a.
+
+21. Tuženiku nije dosuđen trošak sastava odgovora na žalbu, jer sud taj trošak ne smatra potrebnim za vođenje postupka (točka III izreke).
+
+U Varaždinu 28. listopada 2026.
+
+Predsjednica vijeća
+
+Dijana Hofer
