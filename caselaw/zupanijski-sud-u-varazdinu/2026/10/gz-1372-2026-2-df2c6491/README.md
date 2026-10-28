@@ -1,0 +1,11 @@
+# Gž-1372/2026-2, Županijski sud u Varaždinu, 28.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=df2c6491-9281-4a09-a440-edd67b3ad065
+- Court: Županijski sud u Varaždinu
+- Decision date: 2026-10-28
+- Publication date on source: 2026-11-20
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž - Upisnik za drugostupanjske građanske predmete
+
+Text is the anonymised text as published by the official court-practice portal.
