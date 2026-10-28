@@ -1,0 +1,57 @@
+Republika Hrvatska
+
+Županijski sud u Varaždinu
+
+Varaždin, Međimurska 26D
+
+Poslovni broj: Gž Ovr-396/2026-2
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E NJ E
+
+Županijski sud u Varaždinu, po sutkinji Tanji Novak-Premec, kao sucu pojedincu, u pravnoj stvari ovrhovoditelja HEP Elektra d.o.o. Zagreb, Ulica Grada Vukovara 37, OIB: 43965974818, kojeg zastupa punomoćnik Mate Burazin, odvjetnik u Zajedničkom odvjetničkom uredu Josip Janković i Mate Burazin u Zagrebu, protiv ovršenice NO, [adresa], OIB: [osobni identifikacijski broj], radi troškova izravne naplate, odlučujući povodom žalbe ovrhovoditelja izjavljene protiv rješenja Općinskog suda u Karlovcu, Stalne službe u Ogulinu od 4. rujna 2026. poslovni broj: Ovr- 863/2026-2, 28. listopada 2026.,
+
+r i j e š i o j e
+
+Žalba ovrhovoditelja djelomično se odbija kao neosnovana i djelomično se uvažava te se rješenje Općinskog suda u Karlovcu, Stalne službe u Ogulinu poslovni broj: Ovr- 863/2026-2 od 4. rujna 2026.:
+
+- potvrđuje u dijelu u kojim je odbijen zahtjev ovrhovoditelja za naknadu troškova izravne naplate u iznosu od 46,88 EUR
+
+- preinačava u preostalom dijelu i rješava:
+
+Nalaže se ovršenici OO, OIB: [osobni identifikacijski broj], iz [adresa] naknaditi ovrhovoditelju HEP Elektra d.o.o., OIB: 43965974818, Zagreb, Ulica Grada Vukovara 37 troškove izravne naplate u iznosu od 140,62 EUR (slovima: stočetrdeset eura i šezdesetdva centa) sa zakonskom zateznom kamatom na taj iznos od 28. listopada 2026. po stopi koja se određuje za svako polugodište, uvećanjem referentne stope za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine, sve u roku 8 dana.
+
+Obrazloženje
+
+1. Pobijanim rješenjem odbijen je zahtjev ovrhovoditelja za naknadu troškova postupka "izvansudske ovrhe" u iznosu od 187,50 EUR zajedno sa zakonskom zateznom kamatom tekućom od 24. rujna 2026. pa do isplate kao neosnovan.
+
+2. Navedeno rješenje pravodobnom žalbom pobija ovrhovoditelj ne navodeći određene zakonske žalbene razloge dok iz sadržaja žalbe proizlazi da isto pobija zbog pogrešne primjene materijalnog prava. Predlaže prihvatiti žalbu i pobijano rješenje ukinuti i vratiti na ponovni postupak i odlučivanje.
+
+3. Na žalbu nije odgovoreno.
+
+4. Žalba ovrhovoditelja je djelomično osnovana.
+
+5. Obrazlažući pobijano rješenje prvostupanjski sud navodi da je ovrhovoditelj podneskom 27. kolovoza 2026. podnio zahtjev za naknadu troškova ovršnog postupka koji su mu nastali u postupku izravne naplate pred Financijskom agencijom (dalje u tekstu: FINA) na temelju rješenja Općinskog suda u Karlovcu, Stalne službe u Ogulinu posl.br. Ovr-87/2026-2 od 23. siječnja 2026. kojim je ovršenici naloženo isplatiti ovrhovoditelju trošak postupka izvansudske ovrhe u iznosu od 46,88 EUR, a koje prema navodima ovrhovoditelja ovršenica nije dobrovoljno podmirila. Iz sadržaja zahtjeva za naknadu troškova prvostupanjski sud zaključuje da je ovrhovoditelj nakon provedbe ovrhe radi naplate troškova, pokrenuo novi postupak isključivo radi naplate troškova nastalih u postupku naplate prethodnih troškova pri čemu između tih troškova i glavne tražbine više ne postoji stvarna povezanost te nastavno zaključuje da bi prihvaćanjem zahtjeva u ovom postupku i donošenjem još jednog posebnog rješenja o troškovima izravne naplate, koje rješenje bi ovrhovoditelj (nakon pravomoćnosti i ovršnosti) opet mogao uputiti FINA-i, a potom i podnijeti novi zahtjev za naknadu troškova, neprestano generirali troškovi postupka. Ocjenjujući da su troškovi ovršnog postupka po svojoj naravi akcesorno potraživanje koje dijeli pravnu sudbinu glavne tražbine i postoji isključivo radi njezina ostvarenja, nadalje zaključuje da troškovi postupka ne mogu postati samostalna osnova za sukcesivno generiranje novih troškova koji više nisu u funkciji naplate glavnog duga dok bi suprotno shvaćanje dovelo do apsurdne situacije u kojoj bi ovrha izgubila svoju svrhu i pretvorila se u mehanizam proizvodnje dugova. Nastavno prvostupanjski sud smatra da se sukladno članku 6. Ovršnog zakona („Narodne novine“ broj: 112/12., 25/13., 93/14., 55/16. – Odluka USRH, 73/17., 131/20., 114/22. i 6/24. – Odluka US RH – dalje u tekstu: OZ) pri provedbi ovrhe mora voditi računa o dostojanstvu ovršenika i o tome da ovrha za njega bude što manje nepovoljna dok nekontrolirano gomilanje troškova očito dovodi ovršenika u nerazmjerno težak položaj. Poziva se i na odredbu članka 10. Zakona o parničnom postupku („Narodne novine“ broj: 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 2/07. - Odluka USRH, 84/08., 96/08. – Odluka USRH, 123/08. - ispravak, 57/11., 148/11. - pročišćeni tekst, 25/13., 89/14. – Odluka USRH, 70/19., 80/22., 114/22., 155/23. i 146/25. – dalje u tekstu: ZPP) kojom je propisno da su sud i stranke dužni postupak provoditi sa što manje troškova, dok je sud dužan spriječiti svaku zloupotrebu prava. Također se poziva na odredbu članka 3. stavka 3. ZPP -a kojom je propisano da sud neće uvažiti raspolaganje stranaka koja su protivna pisanim propisima i pravilima javnog morala te zaključuje da zahtjev ovrhovoditelja predstavlja upravo takvu zlouporabu procesnih ovlaštenja koje nije spojivo ni s načelom razmjernosti niti s načelom ekonomičnosti postupka te konačno zaključuje da troškovi koji su predmet ovog postupka nisu "potrebni troškovi ovrhe" u smislu članka 14. stavka 4. OZ-a zbog čega odbija zahtjev ovrhovoditelja za naknadu troškova izravne naplate.
+
+6. Osnovano ovrhovoditelj navodi da je prvostupanjski sud odbivši u cijelosti njegov zahtjev za naknadu troškova izravne naplate pogrešno primijenio materijalno pravo.
+
+7. Naime, rješenje Općinskog suda u Karlovcu, Stalne službe u Ogulinu posl.br. Ovr - 87/2026-2 od 23. siječnja 2026. kojim je naloženo ovršenici NO OO naknaditi ovrhovoditelju HEP Elektra d.o.o. troškove izvansudske ovrhe pred Financijskom agencijom u iznosu od 46,88 EUR zajedno sa zakonskom zateznom kamatom tekućom od dana donošenja tog rješenja pa do isplate u roku 8 dana, ovršna je sudska odluka pa stoga ovršna isprava u smislu članka 23. OZ-a. Člankom 209. stavkom 1. OZ-a kojim je uređena izravna naplata, određeno je da će ako ovrhovoditelj izravno zatraži od Agencije da na temelju ovršne odluke domaćeg suda ili upravnog tijela koje imaju potvrdu ovršnosti, ovršne nagodbe sklopljene pred domaćim sudom ili upravnim tijelom, ovršne nagodbe postignute u postupku mirnog rješenja spo ra na temelju članka 186.a Zakona o parničnom postupku, zadužnice, bjanko zadužnice, naloga za plaćanje Hrvatske radiotelevizije s potvrdom o ovršnosti, europskog ovršnog naslova, europskog platnog naloga, a koje glase na ispunjenje određene novčane tražbine ili obračuna poslodavca o neisplati dospjelog iznosa plaće, naknade plaće ili otpremnine provede naplatu te tražbine prijenosom novčanih sredstava s računa koje ovršenik ima kod banaka na ovrhovoditeljev račun kojeg je odredio u zahtjevu za izravnu naplatu, Agencija će postupiti kao u povodu rješenja o ovrsi koje je dostavio sud.
+
+8. Postupajući po naprijed navedenoj odredbi ovrhovoditelj je FINA-i podnio zahtjev za izravnu naplatu novčane tražbine na temelju pravomoćnog i ovršnog rješenja Općinskog suda u Karlovcu, Stalne službe u Ogulinu posl.br. Ovr-87/2026-2 od 23. siječnja 2026. te su mu u vezi te izravne naplate nastali troškovi koji se odnose na pribavu klauzule pravomoćnosti i ovršnosti tog rješenja u iznosu od 50,00 EUR sukladno Tbr. 36. točki 2. Tarife o nagradama i naknadi troškova za rad odvjetnika („Narodne novine“ broj: 138/23. i 107/25. – presuda Visokog upravnog suda RH – dalje u tekstu: Tarifa) obzirom na vrijednost predmeta spora od 46,88 EUR, sastav zahtjeva za izravnu naplatu u iznosu od 50,00 EUR sukladno Tbr. 11. stavku 5. Tarife te sastava zahtjeva za naknadu troškova te izravne naplate u iznosu od 12,50 EUR sukladno Tbr. 11. točke 10. Tarife što uvećano za PDV od 25% na temelju Tbr. 46. Tarife ukupno iznosi 140,62 EUR.
+
+9. Obveza ovršenika da ovrhovoditelju naknadi troškove koji su bili potrebni za ovrhu propisana je člankom 14. stavkom 4. OZ-a. Prema ocjeni ovog suda troškovi ovrhovoditelja navedeni u točki 8. ovog obrazloženja, a protivno stavovima prvostupanjskog suda, bili su potrebni za provedbu ovrhe na novčanim sredstvima ovršenice u postupku izravne naplate kod FINA-e budući ovršenica nije postupila sukladno rješenju Općinskog suda u Karlovcu, Stalne službe u Ogulinu posl.br. Ovr - 87/2026-2 od 23. siječnja 2026.
+
+10. Prisilna naplata tražbine ovrhom na određenom predmetu ovrhe (u konkretnom slučaju na novčanim sredstvima ovršenice) legitiman je način ostvarenja novčane tražbine na temelju ovršne isprave propisan Ovršnim zakon zbog čega se ne mogu prihvatiti pravilnim zaključci prvostupanjskog suda o zlonamjernom postupanju ovrhovoditelja, kao ni raspolaganjem koja su protivna prisilnim propisima i pravilima javnog morala iz članka 3. stavka 3. ZPP-a.
+
+11. Obveza ovršenika da ovrhovoditelju naknadi troškove izravne naplate bila je tema sastanka predsjednika Građanskih odjela županijskih sudova i Građanskog odjela Vrhovnog suda Republike Hrvatske održanom 29. ožujka 2018. te je pod točkom 7. donesen zaključak da se troškovi izravne naplate priznaju kao troškovi ovršnog postupka, a što se sukladno zaključku sa sastanka predsjednika Građanskih odjela županijskih sudova i Građanskog odjela Vrhovnog suda Republike Hrvatske održanom 26. studenog 2021. odnosi i na izravnu naplatu na temelju rješenja kojim je naloženo ovršeniku da naknadi troškove prethodne izvansudske ovrhe na temelju pravomoćnog i ovršnog rješenja o ovrsi javnog bilježnika pokrenutim pred FINA-om u kojem smislu je i usvojen zaključak da se ostaje kod Zaključka br. 7. sa sastanka od 29. ožujka 2018.
+
+12. Ovrhovoditelj neosnovano za sastav zahtjeva za naknadu troškova potražuje naknadu od 50,00 EUR uvećano za PDV od 12,50 ili ukupno 62,50 EUR budući mu primjenom Tbr. 11. točke 10. Tarife za sastav ostalih podnesaka u ovršnom postupku pripada nagrada od 25% iz Tbr. 7. točke 1., 4. i 7. Tarife ali ne više od 250 bodova. Uzimajući u obzir vrijednost predmeta spora od 46,88 EUR, 25% nagrade iz Tbr. 7. točke 1. Tarife iznosi 12,50 EUR odnosno uvećano za PDV ukupno 15,62 EUR.
+
+13. Obzirom na naprijed navedeno valjalo je djelomičnim odbijanjem žalbe primjenom članka 380. točke 2. ZPP-a u vezi članka 21. stavka 2. OZ-a potvrditi prvostupanjsko rješenje u dijelu u kojem je odbijen zahtjev ovrhovoditelja za naknadu troškova izravne naplate u iznosu od 46,88 EUR i na temelju članka 380. točke 3. ZPP -a djelomično uvažiti žalbu ovrhovoditelja i preinačiti prvostupanjsko rješenje u preostalom dijelu i obvezati ovršenicu da ovrhovoditelju naknadi troškova izravne naplate u iznosu od 140,62 EUR zajedno sa zakonskom zateznom kamatom koja se sukladno članku 29. stavku 2. Zakona o obveznim odnosima („Narodne novine“ broj: 35/05., 41/08., 125/11., 78/15., 29/18., 126/21., 114/22., 156/22., 145/23. i 155/23 .) određuje po stopi koja se određuje za svako polugodište, uvećanjem referentne stope za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja te godine. Odluka o obvezi plaćanja zatezne kamate od dana donošenja ovog rješenja donesena je na temelju članka 151. stavka 3. ZPP-a.
+
+U Varaždinu 28. listopada 2026.
+
+Sutkinja
+
+Tanja Novak-Premec
