@@ -1,0 +1,12 @@
+# Revd-3317/2026-4, Vrhovni sud Republike Hrvatske, 28.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=4f225059-1028-4936-aedd-710f649d104f
+- Court: Vrhovni sud Republike Hrvatske
+- Decision date: 2026-10-28
+- Publication date on source: 2026-12-05
+- ECLI: ECLI:HR:VSRH:2026:5542
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Revd - Upisnik za postupak o dopuštenosti revizije
+
+Text is the anonymised text as published by the official court-practice portal.
