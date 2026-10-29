@@ -1,0 +1,11 @@
+# Povrv-122/2026-12, Trgovački sud u Dubrovniku, 29.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e7a582e6-0af3-4944-b877-54c1da952fef
+- Court: Trgovački sud u Dubrovniku
+- Decision date: 2026-10-29
+- Publication date on source: 2026-11-15
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Povrv - Upisnik predmeta proslijeđenih od javnog bilježnika po prigovoru na rješenje o ovrsi na temelju vjerodostojne isprave
+
+Text is the anonymised text as published by the official court-practice portal.
