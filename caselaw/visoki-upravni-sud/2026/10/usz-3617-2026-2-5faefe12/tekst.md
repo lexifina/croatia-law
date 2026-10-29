@@ -1,0 +1,65 @@
+Poslovni broj: Usž-3617/2026-2
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga suda, dr. sc. Sanje Otočan, predsjednice vijeća, Mire Kovačić i Radmile Bolanča Vuković, članica vijeća, te sudske savjetnice Marijane Ivanišević, zapisničarke, u upravnom sporu tužitelja JF, državljanina Savezne Demokratske Republike Nepal, [adresa], kojeg zastupa opunomoćenik Milan Banić, odvjetnik u Zagrebu, Tratinska ulica 62, protiv tuženika Ministarstva unutarnjih poslova Republike Hrvatske, Uprave za imigraciju, državljanstvo i upravne poslove, Sektora za međunarodnu zaštitu, Službe za međunarodnu zaštitu, Ilica 335, Zagreb, OIB: 36162371878, radi međunarodne zaštite, odlučujući o žalbi tužitelja izjavljenoj protiv točaka I. i III. izreke presude Upravnog suda u Zagrebu, poslovni broj: Us I-2912/2026-11 od 6. srpnja 2026 na sjednici vijeća održanoj 29. listopada 2026.
+
+p r e s u d i o j e
+
+I. Žalba se odbija i potvrđuju točke I. i III. izreke presude Upravnog suda u Zagrebu, poslovni broj: Us I-2912/2026-11 od 6. srpnja 2026.
+
+II. Odbija se zahtjev tužitelja za naknadu troška žalbenog postupka.
+
+Obrazloženje
+
+1. Prvostupanjskom presudom, točkom I. izreke, odbijen je tužbeni zahtjev za poništavanje rješenja Ministarstva unutarnjih poslova, Uprave za imigraciju, državljanstvo i upravne poslove, Sektora za međunarodnu zaštitu, Službe za međunarodnu zaštitu, KLASA: UP/I-216-03/26-06/2893, URBROJ: 511-01-212-26-11 od 8. svibnja 2026. Točkom II. izreke presude odobrena je tužitelju besplatna pravna pomoć u postupku međunarodne zaštite te se tuženiku nalaže da u roku od 15 dana pružatelju besplatne pravne pomoći, odvjetniku Milanu Baniću iz Zagreba, nadoknadi troškove upravnog spora u iznosu od 1.250,00 eura, a točkom III. izreke presude odbijen je zahtjev tužitelja u vezi naknade daljnjeg troška od 625,00 eura.
+
+2. Rješenjem tuženika od 8. svibnja 2026. odbijen je, kao očito neosnovan, zahtjev za međunarodnu zaštitu u Republici Hrvatskoj kojeg je podnio JF, rođen **.**.1989. u mjestu [adresa], Savezna Demokratska Republika Nepal, državljanin Savezne Demokratske Republike Nepal.
+
+3. Protiv točaka I. i III. izreke presude prvostupanjskog suda žalbu je izjavio tužitelj radi bitne povrede odredaba postupka, pogrešno i nepotpuno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava. Navodi u bitnome da ga sud nije saslušao na raspravi te da o održavanju rasprave nije obavijestio Prihvatni centar za strance u kojem se nalazio zbog ograničenja slobode kretanja, a niti je obrazložio zašto je odbio dokazni prijedlog. Smatra da mu je time onemogućeno da iznese činjenice koje se odnose na razloge napuštanja Nepala, prijetnje kojima je bio izložen, fizičke napade koje je pretrpio, političku zaštitu osoba koje su mu prijetile te okolnosti zbog kojih nije mogao ostvariti zaštitu državnih tijela Nepala te da je odluka želi li nazočiti raspravi na tužitelju, a ne na sudu. Navodi da je u postupcima međunarodne zaštite osobni iskaz tužitelja jedan od najvažnijih dokaza, a ocjena vjerodostojnosti ne može se pravilno izvršiti na temelju upravnog spisa bez neposrednog saslušan ja osobe koja traži međunarodnu zaštitu. Ističe da je tijekom postupka dosljedno navodio da je Nepal napustio zbog ozbiljnih prijetnji koje su uslijedile nakon što se javno usprotivio ilegalnom iskapanju pijeska i šljunka koje je uzrokovalo značajnu štetu okolišu i lokalnoj zajednici, pa je postao meta organizirane skupine osoba koje su prema njegovim navodima imale političku zaštitu i značajan društveni utjecaj. Navodi da je više puta bio fizički napadnut, da su njemu i njegovoj obitelji upućivane prijetnje smrću i da mu je poručeno da će biti ubijen ako se vrati u Nepal, a na što sud nije odgovorio
+
+. Ističe da je sud zanemario da je nakon odlaska iz Nepala radio u Saudijskoj Arabiji i Iraku isključivo radi egzistencije, a razlozi zbog kojih je napustio Nepal nisu prestali postojati. Ističe da se vratio 2015. godine u Nepal radi posljedica razornog potresa u kojem je uništen obiteljski dom, da pomogne roditeljima, da se skrivao od osoba koje su mu prijetile. Navodi da sud nije cijenio podneskom dostavljenu osobnu pisanu izjavu, fotografije, službene dokumente, dokaz o školovanju kojima se potvrđuje njegov identitet i vjerodostojnost njegovih navoda, a što nije mogao ranije pribaviti jer se nalazio u Prihvatnom centru za strance te da nije mogao osigurati prijevod dokumentacije jer je bez financijskih sredstava, pa je predložio da se prijevod osigura putem sustava besplatne pravne pomoći. Prigovara odluci o trošku iz točke III. izreke presude jer je sud pogrešno zaključio da podnesak kojim je dostavio naprijed navedeno nije bio potreban za vođenje postupka, iako je tim podneskom dostavio nove dokazne prijedloge. Predlaže usvojiti žalbu i tužbeni zahtjev u cijelosti ili predmet vratiti sudu na ponovni postupak. Potražuje trošak za sastav žalbe.
+
+4. Tuženik u odgovoru na žalbu izjavljenu protiv presude prvostupanjskog suda od 6. srpnja 2026. navodi da tužitelj u žalbi ne iznosi nove činjenice, pa zaključuje da žalbu podnosi radi nezadovoljstva presudom. Navodi da je činjenično stanje točno i potpuno utvrđeno i pravilno primijenjen odgovarajući propis. Ostaje kod shvaćanja iznesenih u obrazloženju osporenog rješenja i odgovoru na tužbu te predlaže žalbu odbiti.
+
+5. Tužitelj je u ovosudnom predmetu poslovni broj:Usž-3396/2026 izjavio žalbu protiv rješenja Upravnog suda u Zagrebu , poslovni broj:UsI-2912/2026-5 od 2. lipnja 2026. i žalbu protiv točaka I. i III. izreke presude Upravnog suda u Zagrebu, poslovni broj:UsI-2912/2026-11 od 6. srpnja 2026.
+
+6. O žalbi podnesenoj protiv rješenja odlučeno je u predmetu poslovni broj:Usž- 3396/2026, a o žalbi podnesenoj protiv točaka I. i III. izreke presude od 6. srpnja 2026. odlučeno je u ovosudnom predmetu poslovni broj:Usž-3617/2026.
+
+7. Žalba nije osnovana.
+
+8. Ispitujući presudu Upravnog suda u granicama žalbenih razloga sukladno članku 134. stavku 1. Zakona o upravnim sporovima ("Narodne novine“ 36/24. i 39/26.- odluka Ustavnog suda Republike Hrvatske, - ZUS), Sud žalbene razloge u odnosu na točke I. i III. izreke presude ocjenjuje neosnovanim.
+
+9. Naime, suprotno navodima tužitelja, prvostupanjski je sud pravilno i potpuno utvrdio činjenice koje su odlučne za rješavanje predmetne upravne stvari, uzimajući u obzir činjenice utvrđene u postupku donošenja osporene odluke tuženika kao i činjenice koje je sam utvrdio u sporu, na temelju priloženih dokaza i navoda tužitelja iznesenih u tužbi. Sud je, ocjenjujući provedene dokaze, na utvrđeno činjenično stanje primijenio mjerodavne odredbe članaka 20., 21., 38. i 41. Zakona o međunarodnoj i privremenoj zaštiti („Narodne novine“ 70/15. , 127/17. , 33/23. i 17/25.- Zakon). Upravni sud je odluku donio na temelju razmatranja relevantnih pravnih i činjeničnih pitanja i za istu dao dostatno obrazloženje, ocjenjujući pri tome sve navode tužbe.
+
+10. S obzirom na postojeće podatke spisa, prema ocjeni ovog Suda, prilikom odlučivanja o osnovanosti zahtjeva tuženik je proveo detaljan postupak procjene vjerodostojnosti iskaza i valjanosti dokaza, procjene budućeg rizika te je, s obzirom na dokaze koje je iznio tužitelj u upravnom postupku (saslušan na zapisnik 10. travnja 2026. i 7. svibnja 2026.) i prikupljena izvješća i opće informacije o zemlji podrijetla tužitelja, pravilno ocijenjeno da u konkretnom slučaju nisu dokazani ključni elementi u smislu djela proganjanja, progonitelja i razloga proganjanja koji bi ukazivali na postojanje osnovanog straha u smislu odredbe članka 20. Zakona. Naime, sud je kao i tuženik, s obzirom na postojeća izvješća osnovano zaključio da se stanje u zemlji podrijetla tužitelja ne može okarakterizirati kao stanje opće nesigurnosti te je , imajući na umu sigurnosnu i političku situaciju u zemlji i osobne okolnosti koje tužitelj iznosi u postupku i u tužbi , svoju odluku obrazložio u smislu mjerodavnih članaka 20., 38. i 41. Zakona.
+
+11. Iz obrazloženja rješenja tuženika i presude prvostupanjskog suda proizlazi da je tužitelj u Republiku Hrvatsku ušao legalno 17. srpnja 2023. na temelju izdane dozvole za boravak i rad za razdoblje od 5. svibnja 2023. do 30. travnja 2024., ishodio je novu dozvolu s rokom važenja od 16. srpnja 2024. do 10. listopada 2024 . te mu je izdana i nova dozvola za sezonski rad za razdoblje od 7. ožujka 2025. do 31. svibnja 2025. koja je istekla, boravio je nezakonito u Republici Hrvatskoj sve do 4. rujna 2025. kada mu je uručeno rješenje o protjerivanu Policijske postaje Crikvenica kojim rješenjem mu je određena zabrana ulaska i boravku u EGP-u u trajanju od šest mjeseci te je bio dužan napusti Republiku Hrvatsku najkasnije do 11. listopada 2025. Međutim tužitelj je nastavio nezakonito boraviti u Republici Hrvatskoj do 25. ožujka 2026. kada je priveden u Policijsku postaju Zaprešić i doneseno je novo rješenje o protjerivanju kojim mu se određuje zabrana ulaska i boravka u EGP-u u trajanju od jedne godine, a rješenjem Policijske postaje Zaprešić od 26. ožujka 2026. smješten je u Prihvatni centar gdje je 1. travnja 2026. izrazio namjeru podnošenja zahtjeva za međunarodnu zaštitu.
+
+12. Tuženik je osporeno rješenje donio sukladno članku 41. stavku 1. točkama 1., 6. i 7. Zakona prema kojem Ministarstvo donosi odluku u ubrzanom postupku najkasnije roku od 2 mjeseca od dana podnošenja zahtjeva ili dopuštenog zahtjeva, ako provodeći cjelokupni postupak sukladno odredbama Odjeljka III. glave III. Zakona utvrdi da je tražitelj iznio samo one podatke koji nisu važni za procjenu osnovanosti zahtjeva te je duže boravio na području Republike Hrvatske i bez opravdanog razloga nije prije izrazio namjeru te je izrazio namjeru s očitom namjerom da odgodi ili spriječi izvršenje odluke koja bi imala kao posljedicu njegovo prisilno udaljenje iz Republike Hrvatske.
+
+13. Prema podacima spisa, obrazloženja rješenja tuženika i prvostupanjskog suda proizlazi da je tužitelj 10. travnja 2026. u Prihvatnom centru za strance podnio zahtjev za međunarodnu zaštitu u Republici Hrvatskoj, navodeći da je zemlju podrijetla napustio prije otprilike tri godine, da je u Republiku Hrvatsku došao s dozvolom za boravak i rad. Naveo je da su njegovi problemi u zemlji podrijetla započeli 2010. ili 2011. godine kada je primijetio ilegalno iskapanje šljunka koje je uništavalo okoliš i infrastrukturu, pokušao je upozoriti na te nezakonite aktivnosti , ali je zbog toga počeo imati probleme te je jednom prilikom bio fizički napadnut, dobio je udarac u glavu i slomljena rebra, ali ne posjeduje liječničku dokumentaciju. Nakon toga, po savjetu roditelja, napustio je zemlju podrijetla, a njegovim roditeljima govorili su da će ga ubiti ako se vrati ( zapisnik od 10. travnja 2026.). Saslušan na zapisnik 7. svibnja 2026. naveo je da su problemi nastali zbog oštećenja ceste uslijed odvoženja velikih količina pijeska, zbog čega su se u selu događale prometne nesreće te da je bio optužen za paljenje vozila kojim se prevozio pijesak. Nadalje je izjavio da je 2012. otišao raditi u Saudijsku Arabiju gdje je boravio oko dvije i pol godine, nakon toga se vratio u Nepal, pa je otišao u Irak gdje je radio oko šest godina te se vratio u Nepal gdje je boravio oko šest mjeseci i čekao izdavanje dozvole za boravak i rad u Republici Hrvatskoj. Izjavio je da tijekom posljednjeg boravka u Nepalu nije imao nikakvih sigurnosnih problema te da u zemlji podrijetla osim problema koji datiraju iz 2010. godine nema drugih razloga zbog kojih traži međunarodnu zaštitu.
+
+14. Odluke i tuženika i prvostupanjskog suda su donesene i obrazložene prema u konkretnom slučaju mjerodavnim odredbama materijalnog prava . Prvostupanjski je sud na raspravnom ročištu odbio prijedlog za saslušanje tužitelja jer je ocijenio da njegovi navodi istaknuti u upravnom postupku ne prolaze test opće vjerodostojnosti , imajući na umu kontekst u kojem je tužitelj međunarodnu zaštitu tražio tek nakon duljeg nezakonitog boravka u Republici Hrvatskoj odnosno nakon što mu je je zbog toga ograničena sloboda kretanja, što u konkretnom slučaju, imajući na umu predmet u cjelini, žalbene navode kojima u bitnome ponavlja navode iz upravnog postupka, ovaj Sud ocjenjuje dostatnim za odbijanje prijedloga za saslušanje tužitelja. Slijedom navedenog, žalbeni navodi u odnosu na točku I. izreke presude ocijenjeni su neosnovanim.
+
+15. Prvostupanjski je sud pravilno ocijenio da naknadni podnesak tužitelja od 10. lipnja 2026. nije bitan za rješavanje ove upravne stvari, pa ni žalbeni navodi u odnosu na točku III. izreke presude nisu osnovani.
+
+16. Kako je žalba odbijena, tužitelj nema pravo na naknadu troška za sastav žalbe ( članak 147. stavak 1. ZUS-a).
+
+17. Stoga je, na temelju članka 135. stavka 1. i članka 147. stavka 1. ZUS-a, odlučeno kao u izreci ove presude.
+
+U Zagrebu 29. listopada 2026.
+
+Predsjednica vijeća:
+
+dr. sc. Sanja Otočan
