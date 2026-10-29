@@ -1,0 +1,69 @@
+Poslovni broj: Usž-363/2026-5
+
+REPUBLIKA HRVATSKA
+
+VISOKI UPRAVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Frankopanska 16
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Visoki upravni sud Republike Hrvatske u vijeću sastavljenom od sudaca toga suda, Silvija Čovića, predsjednika vijeća, Sanje Štefan i Ljiljane Karlovčan-Đurović, članica vijeća te sudske savjetnice Katarine Skrbinac, zapisničarke, u upravnom sporu tužitelja HB iz [adresa], OIB: [osobni identifikacijski broj], protiv tuženika Hrvatske regulatorne agencije za mrežne djelatnosti, Zagreb, Roberta Frangeša Mihanovića 9, OIB: 87950783661, uz sudjelovanje zainteresirane osobe HP- Hrvatska pošta d.d. Velika Gorica, Poštanska ulica 9, OIB: 87311810356, zastupana po opunomoćeniku Ivanu Močiću, odvjetniku u Splitu, radi rješavanja spora između korisnika i davatelja poštanske usluge, odlučujući o žalbi tuž itelja protiv presude Upravnog suda u Splitu, poslovni broj: Us l-3625/2023-10 od 19. veljače 2025. i žalbi zainteresirane osobe protiv dopunske presude Upravnog suda u Splitu, poslovni broj: Us l-3625/2023-18 od 20. svibnja 2026., na sjednici vijeća održanoj 29. listopada 2026.
+
+p r e s u d i o j e
+
+I. Odbija se žalba tužitelja i potvrđuje se presuda Upravnog suda u Splitu, poslovni broj: Us l-3625/2023-10 od 19. veljače 2025.
+
+II. Odbija se žalba zainteresirane osobe i potvrđuje se dopunska presuda Upravnog suda u Splitu, poslovni broj: Us l-3625/2023-10 od 20. svibnja 2026.
+
+III. Odbija se zahtjev zainteresirane osobe za naknadu troškova
+
+Obrazloženje
+
+1. Presudom Upravnog suda u Splitu, poslovni broj: Us l-3625/2023-10 od 19. veljače 2025. odbijen je tužbeni zahtjev za poništenje rješenja tuženika, KLASA: UP/I- 344-08/23-02/127, URBROJ: 376-04-23-5 od 23. studenoga 2023.
+
+2. Protiv navedene presude tužitelj je podnio žalbu iz svih zakonom propisanih razloga. Navodi da je pobijana presuda nezakonita jer je prvostupanjski sud promašio razlog vođenja predmetnog spora te se odbio očitovati o tome je li obavijest o prispijeću pošiljke u konkretnom slučaju sukladna s odredbom članka 49. stavak 4. Općih uvjeta za obavljanje univerzalne usluge HP – Hrvatska pošta d.d. od 1. siječnja 2022. (dalje: Opći uvjeti). Ističe da je osporavao pobijano rješenje jer se istim dopušta zainteresiranoj osobi da bez ikakvih pravnih posljedica tiska i koristi nezakonitu i nestandardnu obavijest o prispijeću pošiljke RG260295495HR od 9. veljače 2023., inače sudskog pismena koje mu je trebalo biti dostavljeno sukladno odredbama članka 38. Zakona o poštanskim uslugama („Narodne novine“, 144/12., 153/13., 78/15. i 110/19. - dalje: ZPU) i članka 85. stavaka 2. i 3. Zakona o općem upravnom postupku („Narodne novine“, 47/09. i 110/21., dalje: ZUP). Smatra da je navedena obavijest o prispijeću pošiljke nezakonita jer nije sadržavala nikakve podatke o vrsti pošiljke, što da je u suprotnosti s odredbom tada važećeg članka 49. stavak 4. Općih uvjeta . Dodaje da je tuženik u svom podnesku od 20. veljače 2024. manipulirao i početnim slovom „R“ u prijemnom broju pošiljke. Mišljenja je kako zainteresirana osoba u ovoj pravnoj stvari nije mogla obaviti cjelovitu poštansku uslugu tiskajući i koristeći nestandardnu, ali i nezakonitu obavijest o prispijeću pošiljke te da ispunjenje temeljne svrhe dostave - činjenica da je pošiljka uručena primatelju, ne može biti izlika zainteresiranoj osobi da bez ikakvih posljedica tiska i koristi nezakonite i nestandardne obavijesti o prispijeću pošiljke, na štetu tužitelja i uz kršenje odredbi Općih uvjeta.
+
+3. Tuženik, iako uredno pozvan, nije dostavio odgovor na žalbu.
+
+4. U odgovoru na žalbu zainteresirana osoba navodi kako smatra pobijanu presudu zakonitom. Ističe i da tužitelj nije jasno postavio tužbeni zahtjev, odnosno da se tužiteljevi zahtjevi ne mogu podvesti pod odredbe članka 3. Zakona o upravnim sporovima („Narodne novine“, 36/24.) kojim je određeno što može biti predmet upravnog spora, niti pod odredbe članka 38. stavak 2. istog Zakona kojim je propisano što se može zahtijevati tužbom, pa smatra da je u konkretnom slučaju bilo i razloga za odbacivanje tužbe. Naglašava da se u konkretnoj situaciji nisu ostvarili uvjeti da bi druga dostava bila obavezna te da je davatelj poštanskih usluga uslugu cjelovito obavio budući da je tužitelju pismeno osobno uručeno u poštanskom uredu, stoga da su tuženik i prvostupanjski sud pravilno zaključili odbivši zahtjev tužitelja. Suglasan je sa stajalištem prvostupanjskog suda vezano za navode tužitelja o nezakonitosti obavijesti o prispjeću predmetne pošiljke od 9. veljače 2023. Predlaže odbiti žalbu tužitelja. Predlaže donošenje dopunske presude kojom će se odlučiti o zahtjevu zainteresirane osobe za naknadom troškova upravnog spora postavljenog na ročištu 23. siječnja 2025. uz dodatni trošak sastava odgovora na žalbu u pobliže naznačenom iznosu, uvećano za PDV.
+
+5. Dopunskom presudom Upravnog suda u Splitu, poslovni broj: Us l-3625/2023- 10 od 20. svibnja 2026. odbijen je zahtjev zainteresirane osobe za naknadom troškova upravnog spora.
+
+6. Protiv navedene dopunske presude, žalbu je podnijela zainteresirana osoba. Osporava zaključak prvostupanjskog suda da zainteresirana osoba, kao davatelj univerzalne poštanske usluge, obavlja javnu ovlast pa da se u tom smislu smatra javnopravnim tijelom kojem ne pripada pravo na naknadu troškova zastupanja po odvjetniku. Mišljenja je da je takav zaključak preširok, jer da zanemaruje konkretni položaj zainteresirane osobe i konkretnu ulogu koju je zainteresirana osoba imala u ovom predmetu. Smatra da, sama činjenica da zainteresirana osoba ima zakonom određeno pravo i obvezu obavljanja univerzalne usluge, ne znači da se svaka njezina procesna radnja u svakom upravnom sporu automatski smatra radnjom javnopravnog tijela. Ukazuje da Zakon o upravnim sporovima („Narodne novine“, 36/24. i 39/26. – Odluka Ustavnog suda Republike Hrvatske; dalje - ZUS), razlikuje tuženika i zainteresiranu osobu, a da u ovom predmetu HP- Hrvatska pošta d.d. nije nastupala kao tuženik, već da je u spor uključena zato što se zahtjevi i činjenične tvrdnje tužitelja izravno odnose na način postupanja zainteresirane osobe, na n jezine obavijesti o prispjeću pošiljaka, na njezino poslovanje i na obveze koje je tužitelj tražio nametnuti upravo njoj, stoga da je sudjelovanje zainteresirane osobe bilo opravdano i nužno. Smatra da sud nije prvo mogao priznati zainteresiranoj osobi položaj stranke, a onda joj uskratiti trošak uz općenitu tvrdnju da je riječ o javnopravnom tijelu. Smatra i da prvostupanjski sud u konkretnom slučaju nije imao osnove primijeniti stajališta izražena u odlukama Ustavnog suda Republike Hrvatske broj: U-III-575/2020 i U-III- 7441/2021 te naglašava da uloga zainteresirane osobe nije bila uloga javnopravnog tijela koje brani zakonitost vlastitog upravnog akta, nego uloga stranke koja štiti vlastiti pravni interes od zahtjeva koje je tužitelj izravno usmjerio prema njoj. Ističe i da prvostupanjski sud nije dao dostatne razloge o odlučnim činjenicama te da dano obrazloženje ne objašnjava zašto bi upravo u ovom predmetu trošak odvjetničkog zastupanja bio neopravdan ili nepotreban. Smatra de je sud pogrešno primijenio odredbe ZUS-a kada je odbio zahtjev zainteresirane osobe za naknadu troškova. Ukazuje i na očitu pogrešku u pisanju jer se u završnom dijelu obrazloženja navodi datum 20. svibnja 2025., dok se u uvodu presude navodi datum 20. svibnja 2026. Predlaže Visokom upravnom sudu Republike Hrvatske da poništi pobijenu dopunsku presudu i riješi stvar na način da tužitelju naloži da zainteresiranoj osobi nadoknadi već zatraženi trošak upravnog spora, uvećano za trošak sastava predmetne žalbe u pobliže naznačenom iznosu, sve uvećano za PDV, zajedno sa zateznim kamatama od dana donošenja odluke o troškovima do isplate.
+
+7. Žalba tužitelja nije osnovana.
+
+8. Žalba zainteresirane osobe nije osnovana.
+
+9. Ispitujući prvostupanjsku presudu i dopunsku presudu u granicama propisanim člankom 134. stavka 1. ZUS-a, ovaj Sud je utvrdio da ne postoje razlozi zbog kojih se presuda i dopunska presuda pobijaju, a niti razlozi na koje Sud pazi po službenoj dužnosti.
+
+10. U odnosu na presudu Upravnog suda u Splitu, poslovni broj: Us l-3625/2023- 10 od 19. veljače 2025., treba reći da je prvostupanjski sud detaljno i iscrpno odgovorio na sve prigovore tužitelja koje ponavlja i u žalbi. Dao je razložno obrazloženje koje ovaj Sud u cijelosti prihvaća, uvažavajući razloge koje su javnopravna tijela i prvostupanjski sud već naveli i obrazložili. Sud nije dužan obrazlagati svaki navod tužitelja, već pravno relevantne razloge, a čemu je u konkretnom slučaju udovoljeno. Stoga je obrazloženje pobijane presude sukladno odredbi članka 119. stavak 5. ZUS-a.
+
+11. Iz podataka spisa proizlazi da je tužitelj podnio tuženiku zahtjev za rješavanje spora s davateljem poštanskih usluga HP-Hrvatska pošta d.d., ovdje zainteresiranom osobom, u vezi necjelovito obavljane poštanske usluge odnosno necjelovitog uručenja preporučene pošiljke broj: RG260295492HR, pri čemu se napominje da u žalbi tužitelj pogrešno navodi broj pošiljke RG260295495HR. Prema navodima tužitelja, radilo se o pismenu Visokog upravnog suda Republike Hrvatske, dostava kojeg je trebala biti obavljena u skladu s člankom 85. stavaka 2. i 3. ZUP-a, pa umjesto da je tužitelju ostavljena obavijest kako je propisano navedenom zakonskom odredbom, ostavljena mu je obavijest u kojoj je bilo navedeno da primatelj pošiljku može preuzeti u poštanskom uredu u Splitu, Hercegovačka 1, u roku od pet radnih dana poštanskog ureda. Iz podataka spisa razvidno je da je pošiljka tužitelju uručena 14. veljače 2023. u prostorijama zainteresirane osobe, što je među strankama nesporno.
+
+11.1. Postupajući po predmetnom zahtjevu tužitelja za rješavanje spora, tuženik je, sukladno članku 55. ZPU-a, donio osporenu odluku KLASA: UP/I-344-08/23-02/127, URBROJ: 376-04-23-5 od 23. studenoga 2023. kojom je odbijen kao neosnovan predmetni zahtjev za rješenje spora s obrazloženjem da se u konkretnom slučaju radilo o „običnoj“ preporučenoj pošiljci iz članka 15. stavak 2. ZPU detaljnije definiranoj odredbom članka 7. Općih uvjeta za koju je korištena dopunska usluga povratnica iz članka 14. Općih uvjeta te da je konkretna pošiljka uručena ovdje tužitelju kao primatelju 14. veljače 2023.
+
+12. U obrazloženju pobijane presude, prvostupanjski sud je utvrdio da je predmetna pošiljka broj: RG260295492HR predstavljala sudsko pismeno te da je na omotnici bilo jasno naznačeno da se radi o upravnom sporu, stoga da je nedvojbeno trebala biti obavljena druga dostava na adresu tužitelja, odnosno da je obavijest koja je ostavljena u situaciji kada tužitelj nije zatečen prilikom prvog pokušaja dostave trebala sadržavati napomenu o datumu i satu ponovnog pokušaja dostave, a što je u konkretnom slučaju izostalo. Uvažavajući među strankama nespornu činjenicu, da je tužitelju pošiljka RG260295492HR ipak uručena osobno na način da je tužitelj predmetnu preporučenu pošiljku osobno preuzeo u naznačenom poštanskom uredu, te vlastoručno potpisao primitak iste, a nakon što mu je ostavljena obavijest o prispijeću pošiljke u poštanskom sandučiću, prvostupanjski sud je ocijenio da je predmetna poštanska usluga izvršena u cijelosti. Stoga su neosnovani prigovori i tužbeni navodi tužitelja da se rad i o necjelovitoj poštanskoj usluzi.
+
+13. Naime, uručenjem pošiljke tužitelju osobno, ostvarena je temeljna zakonom propisana svrha osobne dostave, pa je osnovan zaključak prvostupanjskog suda da pobijanom odlukom tuženika nije povrijeđen zakon na štetu tužitelja.
+
+14. Prema ocjeni ovog suda, prvostupanjski sud je na pravilno i potpuno utvrđeno činjenično stanje pravilno primijenio materijalno pravo, a tijekom upravnog spora nije počinio propuste koji bi utjecali na donošenje zakonite odluke . Stoga je, na temelju članka 135. stavka 1. ZUS- a, odlučeno kao pod točkom I. izreke ove presude.
+
+15. U odnosu na dopunsku presudu Upravnog suda u Splitu, poslovni broj: Us l- 3625/2023-10 od 20. svibnja 2026., prvostupanjski sud je dao dostatno i razložno obrazloženje koje ovaj Sud u cijelosti prihvaća.
+
+16. Predmet ovog spora je bilo pitanje izvršenja osobne dostave sukladno odredbama članka 85. ZUP-a. Prema odredbi članka 67. ZPU-a, HP- Hrvatska pošta d.d. je davatelj univerzalne usluge i na temelju toga Zakona ima pravo i obvezu obavljati tu uslugu. Prema odredbi članka 3. ZPU-a, obavljanje univerzalne usluge od interesa je za Republiku Hrvatsku. Stoga, budući da se u konkretnom slučaju radi o segmentu poslovanja zainteresirane osobe koji se odnosi na ZUP-om izričito regulirani postupak uručenja pismena u upravnim stvarima, odnosno o izvršenju javnih ovlasti zainteresirane osobe, pravilno je ocijenio prvostupanjski sud da zainteresirana osoba predstavlja javnopravno tijelo u smislu članka 2. stavak 2. ZUS-a. Stoga, trošak zastupanja zainteresirane osobe po odvjetniku kao opunomoćeniku, nije opravdani izdatak u smislu odredbe članka 144. stavak 1. ZUS-a. Takvo stajalište izrazio je i Ustavni sud Republike Hrvatske u više svojih odluka, uključujući i odluke broj: U-III- 575/2020 od 16. rujna 2021. i U-III-7441/21 od 4. srpnja 2024. na koje se poziva prvostupanjski sud u obrazloženju pobijane dopunske presude.
+
+17. Prema ocjeni ovog Suda, prvostupanjski sud je na pravilno i potpuno utvrđeno činjenično stanje pravilno primijenio materijalno pravo, a tijekom odlučivanja o troškovima spora nije počinio propuste koji bi utjecali na donošenje zakonite odluke . Stoga je, na temelju odredbe članka 135. stavka 1. ZUS- a, ovaj Sud odlučio kao u točki II. izreke ove presude.
+
+18. Kako zainteresirana osoba nije uspjela u žalbenom postupku, nije osnovan niti njezin zahtjev za naknadu troškova sastava žalbe pa je zahtjev ovaj Sud pozivom na članak 147. stavak 1. ZUS-a odbio (točka III. izreke presude).
+
+U Zagrebu 29. listopada 2026.
+
+Predsjednik vijeća
+
+Silvio Čović
