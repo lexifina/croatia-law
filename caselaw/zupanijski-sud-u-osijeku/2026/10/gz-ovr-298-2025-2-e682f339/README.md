@@ -1,0 +1,11 @@
+# Gž Ovr-298/2025-2, Županijski sud u Osijeku, 30.10.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=e682f339-a9f5-431d-903f-29603fcab6b4
+- Court: Županijski sud u Osijeku
+- Decision date: 2026-10-30
+- Publication date on source: 2026-12-10
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
