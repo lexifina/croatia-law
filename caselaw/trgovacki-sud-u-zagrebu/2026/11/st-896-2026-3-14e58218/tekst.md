@@ -1,0 +1,47 @@
+Poslovni broj : St-896/2026
+
+REPUBLIKA HRVATSKA
+
+TRGOVAČKI SUD U ZAGREBU
+
+Zagreb, Trg Johna Fitzgeralda Kennedyja 11
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Trgovački sud u Zagrebu po sucu tog suda Mariji Krajnović u skraćenom stečajnom postupku pokrenutim nad dužnikom M&S-LIFT društvo s ograničenom odgovornošću za graditeljstvo i usluge, Budinščina 69, Budinščina, OIB: 65913873519, dana 2. studenog 2026.
+
+r i j e š i o j e
+
+Odbacuje se kao nedopušten zahtjev za provedbu skraćenog stečajnog postupka nad dužnikom dužnikom M&S-LIFT društvo s ograničenom odgovornošću za graditeljstvo i usluge, Budinščina 69, Budinščina, OIB: 65913873519.
+
+Obrazloženje
+
+1. Financijska agencija podnijela je ovom sudu, temeljem odredbe čl. 429. st. Stečajnog zakona ("Narodne novine" broj: 71/15, 104/17, 36/22, 27/24. - dalje: SZ), zahtjev za provedbu skraćenog stečajnog postupka nad dužnikom dužnikom M&S- LIFT društvo s ograničenom odgovornošću za graditeljstvo i usluge, BUDINŠČINA 69, OIB: 65913873519.
+
+2. Uvidom u stečajni spis St-2283/2025 sud je utvrdio da je rješenjem od 10. srpnja 2026. nad dužnikom otvoren stečajni postupak. Navedeno rješenje o otvaranju stečaja objavljeno je na mrežnoj stranici e-oglasna ploča ovog suda istog dana.
+
+3. Stečajni postupak je izvanparnični postupak koji se vodi prema odredbama Stečajnog zakona te u smislu odredbe čl. 10. SZ-a i na odgovarajući način primjenom odredbi Zakona o parničnom postupku (''Narodne novine'' broj: 53/91, 91/92, 112/99, 88/01, 117/03, 88/05, 2/07, 84/08, 123/08, 57/11, 25/13, 28/13, 89/14, 70/19, 80/22, 114/22, 155/23, 146/25 – dalje: ZPP)
+
+4. Nakon što je ovaj sud donio rješenje o otvaranju stečajnog postupka u predmetu koji se vodi pod poslovnim brojem St-2283/2025, nema nikakve pravne osnove ponovno ocjenjivati novi prijedlog za otvaranje stečajnoga postupka nad istim dužnikom obzirom da je nad istim stečajnim dužnikom moguće pokrenuti i otvoriti samo jedan stečajni postupak u kojemu svi vjerovnici mogu ostvarivati svoje tražbine po pravilima koja propisuje SZ. Naime, prema odredbi čl. 2. SZ-a stečaj se provodi radi skupnog namirenja vjerovnika stečajnog dužnika unovčenjem njegove imovine i podjelom prikupljenih sredstava vjerovnicima. Stoga po prirodi stvari nije moguće istovremeno provoditi više stečajnih postupaka nad istim dužnikom jer bi se time onemogućilo skupno namirenje vjerovnika.
+
+5. Slijedom navedenog valjalo je u konkretnom slučaju primjenom odredbe čl. 194. st. 3. ZPP-a, u vezi s čl. 10. SZ-a, zahtjev za provedbu skraćenog stečajnog postupka odbaciti kao nedopušten te je odlučeno kao u izreci ovog rješenja.
+
+U Zagrebu 2. studenog 2026.
+
+Sudac:
+
+Marija Krajnović
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja dopuštena je žalba Visokom trgovačkom sudu Republike Hrvatske u roku od 8 dana od dana dostave rješenja, koja se podnosi putem ovog suda u 3 primjerka.
+
+Dostava se smatra izvršenom istekom osmog dana od dana objave rješenja na mrežnoj stranici e-Oglasna ploča sudova.
+
+DNA:
+
+- podnositelju zahtjeva
+
+- e-oglasna ploča
