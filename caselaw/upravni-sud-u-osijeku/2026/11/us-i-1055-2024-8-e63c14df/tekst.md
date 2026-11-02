@@ -1,0 +1,81 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U OSIJEKU
+
+Poslovni broj: Us I-1055/2024-8
+
+Osijek, Vukovarska cesta 31
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Osijeku, po sutkinji Valentini Grgić Smoljo, uz sudjelovanje zapisničarke Zdenke Raiz, u upravnom sporu tužitelja NH iz [adresa], OIB: [osobni identifikacijski broj], kojeg zastupa Branimir Ždravac , odvjetnik u Zagrebu, Radnička cesta 32, protiv tuženika Ministarstva financija Republike Hrvatske, Samostalnog sektora za drugostupanjski upravni postupak, Katančićeva 5, Zagreb, OIB: 18683136487, kojeg zastupa službena osoba IH, radi ocjene zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela, 2. studenog 2026.,
+
+p r e s u d i o j e
+
+I. Odbija se kao neosnovan tužbeni zahtjev kojim tužitelj traži da Sud naredi tuženiku da odluči o njegovoj žalbi od 15. svibnja 2024. izjavljenoj zbog ne donošenja rješenja o prijedlogu tužitelja od 22. veljače 2024. za obnovu ovršnog postupka vođenog pred prvostupanjskim tijelom pod brojem KLASA: UP/I-415-02/2023- 001/01067, URBROJ: 513-007-14/2023-03.
+
+II. Odbija se zahtjev tužitelja za naknadom troška upravnog spora.
+
+Obrazloženje
+
+1. Tužitelj je podnio tužbu ovom Sudu 5. kolovoza 2024. protiv uvodno označenog tuženika radi radi ocjene zakonitosti propuštanja donošenja pojedinačne odluke u skladu s člankom 3. stavkom 1. točkom 3. i člankom 38. stavkom 2. točkom 2. Zakona o upravnim sporovima (Narodne novine, broj 36/24., dalje: ZUS).
+
+1.1. Iz tužbe proizlazi da je tužitelj dana 22. veljače 2024. prvostupanjskom poreznom tijelu – Ministarstvu financija, Poreznoj upravi, Područnom uredu Osijek, u zakonom propisanom roku podnio prijedlog radi obnove postupka koji se pred tim tijelom vodio kao ovršni postupak pod poslovnim brojem KLASA: UP/I-415-02/2023- 001/01067, URBROJ: 513-007-14/2023-03. Budući da prvostupanjsko tijelo u rokovima propisanima Zakonom o općem upravnom postupku (Narodne novine, broj 47/09. i 110/21., dalje: ZUP) nije odlučilo o navedenom zahtjevu, tužitelj je izjavio tuženiku 15. svibnja 2024. žalbu zbog „šutnje uprave“. Nadalje, tužitelj ističe da je člankom 121. ZUP-a propisana obveza drugostupanjskog tijela da rješenje o žalbi donese i dostavi stranci putem prvostupanjskog tijela što je prije moguće, a najkasnije u roku od 60 dana od dana predaje uredne žalbe , a koji rok je protekao. Slijedom navedenog, predlaže Sudu održati usmenu raspravu, usvojiti tužbu te naložiti tuženiku da u roku od najkasnije 60 dana donese i dostavi tužitelju rješenje povodom žalbe od 15. svibnja 2024. Ujedno potražuje naknadu troškova upravnog spora za sastav tužbe u iznosu od 1.250,00 eura, zajedno sa zateznim kamatama.
+
+2. Tuženik u odgovoru obrazlažući činjenično i pravno stanje, ističe da je Ministarstvo financija – Porezna uprava, Područni ured Osijek, rješenjem KLASA: UP/I-471-02/22-01/66, UR.BROJ: 513-07-14-0203/013-24-40 od 5. ožujka 2024., ukinuo pravomoćnost i izvršnost poreznog rješenja od 19. rujna 2022. (uručenog tužitelju 7. ožujka 2024.), čime je poništena ovršna isprava. Slijedom navedenog, budući da je rješenje o ovrsi KLASA: UP/I-415-02/2023-001/01067, UR.BROJ: 513- 007-14/2023-03 od 6. srpnja 2023. bilo doneseno na temelju te ovršne isprave, prvostupanjsko porezno tijelo je po službenoj dužnosti donijelo rješenje KLASA: UP/I- 415-02/2023-001/01067, UR.BROJ: 513-007-14/2024-09 od 11. ožujka 2024., kojim je obustavilo postupak ovrhe radi naplate poreza i drugih javnih davanja protiv ovršenika NH, izvršno s danom donošenja.
+
+2.1. Nadalje, tuženik navodi da je povodom zahtjeva za obnovu postupka te potom podnesene žalbe tužitelja od 15. svibnja 2024. donio rješenje KLASA: UP/II- 415-01/24-01/202, UR.BROJ: 513-04-24-9 od 30. kolovoza 2024., kojim je žalbeni postupak obustavljen na temelju odredbe članka 46. stavka 5. ZUP-a, s obzirom na to da je ovršni postupak prethodno već bio obustavljen. Ističe kako se to drugostupanjsko rješenje, čije je donošenje tužitelj zahtijevao tužbom, u trenutku podnošenja odgovora na tužbu dostavlja tužitelju, odnosno njegovu opunomoćeniku, prema pravilima o osobnoj dostavi iz Općeg poreznog zakona.
+
+2.2. Naposljetku, tuženik upućuje na ranije dostavljene odgovore na tužbe u predmetima poslovnih brojeva: Us I-766/2024, Us I-767/2024, Us I-768/2024 i Us I- 374/2024, kao i na predmete poslovnih brojeva Us I-1057/2024, Us I-1058/2024, Us I- 1059/2024 i Us I-1060/2024, ukazujući da se navedeni sporovi temelje na istoj činjeničnoj i pravnoj osnovi te predlaže Sudu njihovo eventualno spajanje radi zajedničkog raspravljanja primjenom članka 107. stavka 1. ZUS-a. Predlaže Sudu odbiti tužbeni zahtjev.
+
+3. S obzirom na izričito traženje tužitelja u tužbi, Sud je u ovom sporu morao održati raspravu, iako tužitelj osporava samo primjenu prava, te su činjenice nesporne, pa bi u suprotnome bili ispunjeni uvjeti iz članka 98. stavka 1. točke 4. ZUS-a.
+
+3.1. Iako je izričito zahtijevao održavanje rasprave, zlorabeći propisano člankom 98. stavkom 1. točkom 4. ZUS-a inzistiranjem na istoj na koju nije pristupio, Sud je održao raspravu u odsutnosti tužitelja prema članku 91. stavku 3. ZUS -a. K tome, opunomoćenik tužitelja je dostavio Sudu u 08.54 sati neposredno prije početka rasprave (9.00 sati) podnesak elektroničkom komunikacijom u kojem je naveo da je iznenada obolio bez dostavljanja dokaza u vidu medicinskog nalaza te je predložio odgoditi ročište i zakazati novo, a u slučaju da Sud ne udovolji traženome, ostao je kod tužbe i tužbenog zahtjeva. Sud je odbio prijedlog tužitelja za odgodom ročišta, imajući u vidu ne dostavljanje dokaza o spriječenosti dolaska, starost predmeta, činjenicu ne postojanja dokaznih prijedloga i spornost samo primjene materijalnog prava, kao i načelo učinkovitosti iz članka 8. ZUS-a prema kojem će Sud upravni spor provesti brzo i bez odugovlačenja, uz izbjegavanje nepotrebnih radnji i troškova, onemogućit će zlouporabu prava stranaka i drugih sudionika u sporu te će odluku donijeti u razumnom roku.
+
+3.2. Opunomoćenik tuženika prisutan na ročištu je ostao kod navoda iz odgovora na tužbu te je istaknuo kako tužitelj vodi pred ovim Sudom oko 30-tak sporova te da je nakon podnošenja prijedloga za obnovu postupka tužitelj zaprimio rješenje od 5. ožujka 2024. kojim je ukinuta klauzula pravomoćnosti i ovršnosti poreznog rješenja od 22. rujna 2022., a u podnesku (žalba na rješenje o ovrsi od 6. srpnja 2023) se izričito odrekao prava na žalbu na rješenje od 5. ožujka 2024. Naveo je i kako je to rješenje predmetom također ocjene zakonitosti propuštanja donošenja pojedinačne odluke koji predmet se vodi pred ovim Sudom pod poslovnim brojem: Us- 767/2024. Smatra da tužitelj nema pravni interes za vođenje ovog spora te da se radi o zlouporabi. U predanom očitovanju obrazlaže postupanje tužitelja s obzirom na veliki broj postupaka koje vodi pred ovim sudom, nedostatak pravnog interesa te zlouporabu prava. U istome je navedeno kako je predmeta tužba radi propuštanja donošenja odluke u cijelosti pravno i činjenično promašena. Navodi da je rješenjem Porezne uprave, Područnog ureda Osijek od 5. ožujka 2024. ukinuta pravomoćnost i izvršnost poreznog rješenja od 19. rujna 2022. kao ovršne isprave, slijedom čega je prvostupanjsko tijelo 11. ožujka 2024. po službenoj dužnosti u cijelosti obustavilo postupak ovrhe po rješenju o ovrsi od 6. srpnja 2023. Stoga smatra da u trenutku podnošenja žalbe zbog šutnje uprave (15. svibnja 2024.), kao i u trenutku pokretan ja ovog upravnog spora, ovršni postupak čiju obnovu tužitelj zahtijeva više uopće nije bio u tijeku, čime je tužitelj izgubio svaki pravno zaštićeni interes za vođenje spora. Nadalje, tuženik pojašnjava da je svojim rješenjem od 30. kolovoza 2024. obustavio žalbeni postupak na temelju članka 46. stavka 5. ZUP-a upravo zbog ranije obustave ovrhe. Ukazuje na to da je tužitelj, nakon uredne dostave tog rješenja, odbio postupiti po člancima 99. i 100. stavku 1. ZUS-a i proširiti tužbeni zahtjev, već je podnio novu zasebnu tužbu pod poslovnim brojem: Us I-1221/2024 s namjerom kumuliranja novih troškova u iznosu od 1.250,00 eura. Pozivajući se na članak 161. stavak 5. ZUP-a, tuženik navodi da javnopravno tijelo snosi troškove postupka pokrenutog po službenoj dužnosti samo kada je postupak okončan povoljno za stranku, dok u konkretnom slučaju porezni nadzor nije okončan u meritumu niti je porezni dug poništen, jer je obustava ovrhe bila tek procesna posljedica ukidanja izvršnosti poreznog akta radi ponovnog vođenja nadzora. Slijedom toga drži da je zahtjev za naknadu troška sastavljanja žalbe od 4.055,00 eura pravilno odbijen. Tuženik posebno naglašava da niz predmeta pred istim Sudom (predmeti poslovni broj Us I-1116/2024 sa spojenim Us I-1308/2024, Us I-1168/2024, Us I-1169/2024, Us I-821/2025, Us I-1170/2024 i Us I-822/2025) proizlaze iz identičnog činjeničnog supstrata te da tužitelj jedno rješenje o ukidanju potvrde pravomoćnosti i izvršnosti od 5. ožujka 2024. nedopušteno napada uz desetke zahtjeva isključivo radi gomilanja odvjetničkih nagrada. Pritom se poziva na praksu Visokog upravnog suda Republike Hrvatske izraženu u rješenju poslovni broj: Usž-2708/25-2 od 18. veljače 2026., prema kojoj podnošenje zasebnih tužbi umjesto proširenja zahtjeva te vođenje više od 30 istovrsnih sporova predstavlja zlouporabu procesnih ovlaštenja u smislu članka 147. stavka 8. ZUS-a, kao i na rješenje Upravnog suda u Osijeku poslovni broj: Us I-927/2026-9 od 22. rujna 2026. u kojemu je utvrđen identičan obrazac postupanja. Zbog navedenog, tuženik ističe prigovor zlouporabe procesnih ovlaštenja te predlaže da Sud tužbeni zahtjev odbije u cijelosti kao neosnovan, kao i zahtjev tužitelja za naknadu troškova upravnog spora.
+
+4. Tužbeni zahtjev nije osnovan.
+
+5. Predmet spora je ocjena zakonitosti propuštanja tuženika da u zakonskom roku donese odluku o tužiteljevoj žalbi podnesenoj zbog šutnje uprave prvostupanjskog tijela po prijedlogu za obnovu ovršnog postupka. Stranke se spore je li tuženik u nezakonitoj šutnji uprave te postoji li uopće pravni interes tužitelja za vođenje spora s obzirom na to da je ovršni postupak u međuvremenu obustavljen, a tuženik je naknadno donio rješenje o obustavi žalbenog postupka.
+
+6. Iz podataka spisa proizlazi da je tužitelj 22. veljače 2024. podnio prvostupanjskom poreznom tijelu prijedlog za obnovu ovršnog postupka koji se vodio pod KLASA: UP/I-415-02/2023-001/01067, URBROJ: 513-007-14/2023-03.
+
+6.1. Porezna uprava, Područni ured Osijek donijela je 5. ožujka 2024. rješenje KLASA: UP/I-471-02/22-01/66, URBROJ: 513-07-14-0203/013-24-40 kojim je ukinula pravomoćnost i izvršnost poreznog rješenja od 19. rujna 2022., a koje je tužitelju uručeno 7. ožujka 2024.
+
+6.2. Nadalje, prvostupanjsko porezno tijelo donijelo je 11. ožujka 2024. rješenje KLASA: UP/I-415-02/2023-001/01067, URBROJ: 513-007-14/2024-09 kojim je po službenoj dužnosti obustavilo postupak ovrhe pokrenut rješenjem o ovrsi od 6. srpnja 2023., u skladu s člankom 147. stavkom 1. točkom 4. Općeg poreznog zakona (Narodne novine, broj 115/16., 106/18., 121/19., 32/20, 42/20. i 114/22., dalje: OPZ). Tom odredbom je predviđeno da će se ovrha obustaviti po službenoj dužnosti ili na prijedlog ovršenika ako je ovršna isprava nakon pravomoćno dovršenog postupka preinačena, ukinuta ili poništena, a koji uvjet je u konkretnom slučaju ispunjen.
+
+6.3. Dakle, ovršni postupak čiju obnovu je tužitelj zatražio je nesporno pravomoćno obustavljen, a tužitelj se odrekao prava na žalbu protiv te obustave, iz čega proizlazi da je ishod ovršnog postupka okončan za njega povoljnim ishodom, pa ne postoji pravni interes inzistirati na obnovi takvog postupka.
+
+6.4. Ali, usprkos tome, tužitelj, s obzirom da je 22. veljače 2024. podnio prvostupanjskom tijelu prijedlog za obnovu postupka nastavlja inzistirati na formalnom odlučivanju o obnovi postupka ovrhe te iako je 11. ožujka 2024. pravomoćno obustavljena ovrha, podnosi 15. svibnja 2024. tuženiku žalbu zbog „šutnje uprave“.
+
+6.5. Potom je tuženik, 30. kolovoza 2024. donio rješenje KLASA: UP/II-415- 01/24-01/202, URBROJ: 513-04-24-9 kojim je obustavio žalbeni postupak na temelju članka 46. stavka 5. ZUP-a. Tim člankom je propisano da kad se tijekom postupka utvrdi da više ne postoje pravne pretpostavke za vođenje postupka, rješenjem će se obustaviti postupak. To rješenje o obustavi predstavlja odluku o procesnom završetku žalbenog postupka, pa činjenica da nije meritorno odlučeno u korist tužitelja sama po sebi ne znači da tuženik i dalje nije donio nikakvu odluku.
+
+6.6. Protiv tog rješenja, radi ocjene zakonitosti obustave žalbenog postupka iniciranog žalbom tužitelja od 15. svibnja 2024. koja je predmet ovog spora, tužitelj zastupan po opunomoćeniku je također podnio tužbu ovom Sudu te je spor u tijeku i vodi se pod poslovnim brijem Us I-1221/2024.
+
+7. Slijedom iznesenoga, iako o žalbi tužitelja od 15. svibnja 2024. nije odlučeno rješenjem u smislu članka 119. ZUP-a, na čemu inzistira tužitelj, iz razloga što nema osnove za obnovu postupka ovrhe koji je pravomoćno obustavljen rješenjem prvostupanjskog tijela KLASA: UP/I-415-02/2023-001/01067, URBROJ: 513-007- 14/2024-09 od 11. ožujka 2024. tuženiku nije preostalo ništa drugo nego obustaviti i žalbeni postupak radi „šutnje“, te je stoga na taj način odlučio o žalbi tužitelja, a tužitelj nema pravni interes inzistirati na odluci o njegovoj žalbi, osim ako na formalnom odlučivanju u skladu s člankom 119. ZUP-a ustraje isključivo radi ostvarivanja troškova zastupanja, što predstavlja zlouporabu.
+
+8. K tome, iz podataka eSpisa, razvidno je da tužitelj zastupan po istom opunomoćeniku vodi pred ovim Sudom 37 sporova protiv istog tuženika, Ministarstva financija, od kojih se 27 tužbi odnosi na isto porezno rješenja od 19. rujna 2022. (KLASA: UP/I-471-02/22-01/66, porezni nadzor za 2020.) i ovrhe provedene na temelju njega. Pri tome, tužitelj višestruko u tim predmetima, potražuje troškove zastupanja, pa tako u predmetu poslovni broj: Us I-1171/2024 traži trošak žalbe zbog šutnje o ukidanju klauzule poreznog rješenja; u predmetu pos lovni broj: Us I- 1170/2024 trošak druge žalbe zbog šutnje, one povezane s obustavom izvršenja poreznog rješenja, u predmetu poslovni broj: Us I-1116/2024 traži trošak sastavljanja zahtjeva za ispravak pogreške u rješenju, nakon kojeg je tražena dopunska odluka o tim troškovima, a u predmetu poslovni broj: Us I-822/2025 traži naknadu troškova povezanih s uspješnom žalbom protiv poreznog rješenja od 6. prosinca 2024. U svim predmetima, predmet spora je opravdanost zahtjeva za naknadu troška postupka zastupanja po opunomoćeniku, što je upravo i konkretan slučaj budući da tužitelj po opunomoćeniku na ime troškova odvjetničkog zastupanja potražuje trošak sastavljanja zahtjeva za izdavanje potvrde pravomoćnosti i ovršnosti od 3.244,00 eura te sastava žalbe radi „šutnje“ od 4.055,00 eura-a, pa se postavlja pitanje zlouporabe i svrhe ulaganja brojnih zahtjeva i pravnih lijekova u istom poreznom postupku koji nije niti okončan i upitna je svrhovitost, odnosno cilj ulaganja istih.
+
+9. Slijedom iznesenoga, tužbeni zahtjev tužitelja postavljen u smislu članka 38. stavka 2. točke 2. ZUS-a, odnosno radi donošenje odluke koja nije donesena u propisanom roku je neosnovan, a postupak okončan radi „šutnje“ rješenjem tuženika KLASA: UP/II-415-01/24-01/202, URBROJ: 513-04-24-9 o 30. kolovoza 2024. će biti premetom ocjene u sporu pod poslovnim brojem: Us I-1221/2024.
+
+10. Stoga je na temelju članka čl 116. stavka 1. ZUS-a odlučeno kao u izreci presude pod točkom I. i tužbeni zahtjev je u cijelosti odbijen.
+
+11. U odnosu na troškove spora odlučeno je primjenom odredbe članka 147. stavka 1. ZUS-a kojom je propisano da stranka koja izgubi spor u cijelosti snosi sve troškove spora, ako zakonom nije drugačije propisano. Stoga je odlučeno kao pod točkom II. izreke presude.
+
+U Osijeku 2. studenog 2026.
+
+Sutkinja
+
+Valentina Grgić Smoljo
+
+Uputa o pravnom lijeku:
+
+Protiv ove presude dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovog suda, u dovoljnom broju primjeraka za sud i sve stranke u sporu, u roku od 15 dana od dana dostave presude. Žalba odgađa izvršenje pobijane presude (članak 126. stavak 6. ZUS-a).
+
+DNA:
+
+1. Tužitelju, po opunomoćeniku
+
+2. Tuženiku
