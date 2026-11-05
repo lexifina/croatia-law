@@ -1,0 +1,79 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U OSIJEKU
+
+Osijek, Vukovarska cesta 31
+
+Poslovni broj: Us I-1229/2023-18
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Osijeku, po sucu Tomislavu Artukoviću, uz sudjelovanje zapisničarke Tamare Golub, u upravnom sporu tužitelja IŠ, OIB: [osobni identifikacijski broj], [adresa], kojega zastupa opunomoćenik Dražen Štivić, odvjetnik u Županji, Veliki kraj 54, protiv tuženika Ministarstva financija Republike Hrvatske, Samostalnog sektora za drugostupanjski upravni postupak, OIB: 18683136487, Katančićeva 5, Zagreb, radi zastare prava na naplatu poreza i drugih javnih davanja, 5. studenoga 2026.,
+
+p r e s u d i o j e
+
+I. Poništava se rješenje Ministarstva financija Republike Hrvatske, Samostalnog sektora za drugostupanjski upravni postupak, KLASA: UP/II-410-23/22-01/215, URBROJ: 513-04-23-2 od 8. rujna 2023.
+
+II. Poništava se rješenje Ministarstva financija Republike Hrvatske, Porezne uprave, Područnog ureda Vukovar, KLASA: UP/I-416-02/2022-006/36, URBROJ: 513- 07-16/22-02 od 1. prosinca 2022. i predmet vraća prvostupanjskom tijelu na ponovan postupak u kojem je prvostupanjsko tijelo dužno postupiti u skladu s pravnim shvaćanjima i primjedbama suda izraženima u obrazloženju ove presude.
+
+III. Nalaže se tuženiku naknaditi tužitelju trošak upravnog spora u iznosu od 2.500,00 eura, u roku od 60 dana.
+
+IV. Odbija se zahtjev tužitelja za naknadu troškova upravnog spora u preostalom iznosu od 2.500,00 eura.
+
+Obrazloženje
+
+1. Osporavanim rješenjem odbijena je žalba tužitelja izjavljena protiv rješenja Ministarstva financija, Porezne uprave, Područnog ureda Vukovar, KLASA: UP/I-416- 02/2022-006/36, URBROJ: 513-07-16/22-02 od 1. prosinca 2022., kojim je odbijen zahtjev tužitelja za utvrđenje zastare prava na naplatu poreznog duga .
+
+2. Tužitelj osporava zakonitost pobijanog rješenja u dijelu koji se odnosi na prihod od naplate poreznog duga plaćenog po rješenju o reprogramiranju (šifra -7560) te troškove prisilne naplate novčanih kazni za prekršaje (šifra-4448). U tužbi, u odnosu na prihod od naplate poreznog duga po rješenju o reprogramiranju (šifra-7560), tužitelj navodi da je Republika Hrvatska kao ovrhovoditelj protiv njega podnijela prijedlog za ovrhu Općinskom sudu u Vinkovcima, pod brojem Ovr-545/2021 (spojen s Ovr 698/2021), radi naplate tražbine u iznosu od 301.059,82 kn sa zateznim kamatama od dana podnošenja prijedloga, prodajom nekretnina u njegovu vlasništvu. Prijedlog za ovrhu temelji se na dvije ovršne isprave – rješenjima poreznog tijela od 25. siječnja 2016. i 24. travnja 2019., uz koje je priložen zahtjev od 28. svibnja 2021. s obračunom duga na dan 28. svibnja 2021., dok se prijedlog za ovrhu ne temelji na predstečajnoj nagodbi odobrenoj rješenjem Trgovačkog suda u Osijeku poslovni broj Stpn -96/14-7 od 18. travnja 2014. Tužitelj ističe pravnu kontradikciju postojanja više ovršnih isprava za isto potraživanje, naglašavajući da u pravnom sustavu Republike Hrvatske ne može egzistirati više ovršnih isprava za istu tražbinu. Nadalje, tužitelj navodi da je predstečajnom nagodbom utvrđena tražbina u iznosu od 246.399,41 kn uz kamatnu stopu od 4,5% i rok otplate od 36 mjeseci, s dospijećem prve rate u roku od 30 dana od pravomoćnosti (3. svibnja 2014.). S obzirom na to da je zadnju ratu trebalo isplatiti 3. svibnja 2017., od tog datuma računa se tijek zastare koji nije prekinut podnošenjem prijedloga za ovrhu. Smatra da rok zastare za predmetnu tražbinu iznosi šest godina te da je istekao 3. svibnja 2023. čime je potraživanje prestalo. Tužitelj se protivi stajalištu tuženika o primjeni zastarnog roka od 10 godina iz članka 233. stavka 1. Zakona o obveznim odnosima (''Narodne novine'', br. 35/05., 41/08., 125/11., 78/15., 29/18., 126/21., 114/22., 156/22. i 155/23. – dalje: ZOO) te se poziva na ustaljenu sudsku praksu i pravna shvaćanja Vrhovnog suda Republike Hrvatske (odluke broj Rev-1777/2018-2 od 8. lipnja 2021., Rev-2260/2012 od 9. lipnja 2015., Rev-73/09, Rev-2846/14 od 4. svibnja 2016. i Rev-3035/14 od 30. ožujka 2016.). Prema tim shvaćanjima, na tražbine nastale iz porezno-dužničkog odnosa prvenstveno se primjenjuju odredbe Općeg poreznog zakona o apsolutnom roku zastare od šest godina (članci 24., 90. i 92. OPZ-a), dok se ZOO primjenjuje tek podredno, pa prava iz poreznog odnosa protekom apsolutnog roka prestaju. U odnosu na troškove prisilne naplate novčanih kazni za prekršaje (šifra-4448), tužitelj osporava zaključak poreznih tijela prema kojem je zastara obveze utvrđene rješenjem od 4. ožujka 2014., koja je počela teći 25. ožujka 2014., spriječena upisom hipoteke od 16. ožujka 2016. Poziva se na članak 109. stavak 11. OPZ-a, kojim je propisano da se na zastaru izvršenja prekršajnih sankcija primjenjuju odredbe Prekršajnog zakona. Budući da članak 14. stavak 1. Prekršajnog zakona propisuje da se izrečena prekršajnopravna sankcija ne može izvršiti protekom tri godine od pravomoćnosti odluke kojom je izrečena, tužitelj drži da je nastupila zastara izvršenja te da se sankcija ne može izvršavati neovisno o upisanom založnom pravu. Uz to, tužitelj iznosi i poseban prigovor u odnosu na cjelokupnu visinu poreznog duga. Navodi da porezno tijelo iznosi međusobno nesuglasne i kontradiktorne podatke, čime se krši načelo vladavine prava, pravne sigurnosti i pravo na pošteno suđenje. Ukazuje na nesrazmjere u spisima i evidencijama: u ovršnom postupku pred Općinskim sudom u Vinkovcima potražuje se 301.059,82 kn s kamatama tekućim od 28. svibnja 2021., u zemljišnim knjigama upisane su tri hipoteke (na temelju rješenja od 29. svibnja 2008. na iznos od 176.454,22 kn, rješenja od 25. siječnja 2016. na iznos od 163.674,19 kn te rješenja od 25. travnja 2019. na iznos od 150.145,82 kn, što ukupno iznosi 490.274,23 kn glavnice (sa zateznim kamatama), dok prema dopisu Porezne uprave od 5. prosinca 2022. ukupan dug iznosi 520.645,51 kn, uz tvrdnju da dug osiguran zalogom iznosi 310.862,12 kn (što je za 179.412,11 kn manje od iznosa upisanih hipoteka). Također, zakonski zastupnik Republike Hrvatske je na ročištu dana 16. ožujka 2023. u predmetu Ovr-545/2021 iskazao da dug na dan 9. siječnja 2023. iznosi 69.920,62 EUR (526.816,91 kn), od čega je glavnica 49.885,72 EUR (375.863,95 kn). Tužitelj ističe da je bio spreman podmiriti iznos ovrhe od 301.059,82 kn, ali je odustao jer je Porezna uprava uvjetovala izdavanje brisovnog očitovanja namirenjem iznosa od 520.645,51 kn. Predlaže provođenje financijsko-knjigovodstvenog vještačenja radi točnog utvrđenja stanja duga, dospijeća, analize dvostrukih upisa i stanja na dan 28. svibnja 2021. (dan podnošenja prijedloga za ovrhu). Slijedom toga, tužitelj predlaže sudu poništiti osporeno, kao i prvostupanjsko rješenje, uz utvrđenje nastupa zastare te uz naknadu troškova upravnog spora.
+
+3. Tuženik u odgovoru na tužbu ostaje kod razloga iz osporenog rješenja te predlaže sudu odbiti tužbeni zahtjev.
+
+4. U provedenom dokaznom postupku sud je izvršio uvid u spis i spis upravnog postupka te je održao ročišta za raspravu dana 27. lipnja 2024. i 8. listopada 2026. kako bi strankama, u skladu s člankom 6. stavkom 1. Zakona o upravnim sporovima (''Narodne novine", br. 36/24. - dalje: ZUS), prije donošenja presude, bila pružena mogućnost izjasniti se o navodima protivne stranke te o svim činjenicama i pravnim pitanjima koja su predmet upravnog spora. Prvo ročište je odgođeno na prijedlog opunomoćenika tužitelja koji je ročište predložio odgoditi jer je u tijeku parnični postupak radi nedopuštenosti ovrhe, a financijsko vještačenje iz te parnice je važno i za odluku u ovome sporu. Na drugo ročište održano 8. listopada 2016. pristupila je zamjenica opunomoćenika tužitelja koja je ostala kod navoda iz tužbe te je predložila sudu usvojiti tužbeni zahtjev i poništiti osporena rješenja poreznih tijela . Ni na jedno ročište za tuženika nije nitko pristupio.
+
+5. Tužbeni zahtjev je osnovan.
+
+6. Iz podataka spisa, dostavljenog sudu uz odgovor na tužbu, proizlazi da je predmetni upravni postupak pokrenut zahtjevom tužitelja od 28. studenoga 2022. za utvrđenje zastare prava na naplatu poreznog duga. Iz sadržaja navedenog zahtjeva proizlazi da se isti odnosi na porezni dug koji Republika Hrvatska prisilno naplaćuje na tužiteljevim nekretninama u ovršnom postupku Općinskog suda u Vinkovcima broj Ovr- 545/2021 (spojen s predmetom broj Ovr-698/2021).
+
+7. Nakon što je utvrdilo da nije nastupila zastara prava na naplatu poreznog duga prvostupanjsko je tijelo rješenjem KLASA: UP/I-416-02/2022-006/36, URBROJ: 513-07-16/22-02 od 1. prosinca 2022. predmetni zahtjev odbilo, a tuženik je osporenim rješenjem potvrdio zakonitost tog rješenja.
+
+8. Iz podataka spisa proizlazi de je prije određivanja ovrhe, na tužiteljevim nekretninama, u postupku osiguranja, prisilno zasnovano založno pravo. Tako je rješenjem Općinskog suda u Županji broj Ovr-837/08-4 od 12. rujna 2008. određeno osiguranje uknjižbom založnog prava na nekretnini tužitelja, na temelju rješenja o ovrsi Ministarstva financija, Porezne uprave, Područnog ureda u Vukovaru , KLASA: UP/I- 415-02/2008-001/00241, URBROJ: 513-007-16/2008-01 od 29. svibnja 2008.
+
+9. Nadalje je Općinski sud u Vukovaru rješenjem broj Ovr-533/2016-2 od 11. ožujka 2016. odredio osiguranje prisilnim zasnivanjem založnog prava na nekretninama tužitelja, na temelju rješenja o ovrsi Ministarstva financija, Porezne uprave, Područnog ureda Slavonija i Baranja, KLASA: UP/I-415-02/2016-001/00471, URBROJ: 513-007-27-01/2016-02 od 25. siječnja 2016. i rješenja istog tijela KLASA: UP/I-415-02/2016-001/00471, URBROJ: 513-007-27-01/2016-01 od 25. siječnja 2016.
+
+10. Također je i Općinski sud u Vinkovcima rješenjem broj Ovr-944/2019-2 od 16. kolovoza 2019. odredio osiguranje uknjižbom založnog prava na nekretninama tužitelja - na temelju rješenja Ministarstva financija, Porezne uprave, Područnog ureda
+
+Vukovar, KLASA: UP/I-415-02/2019-001/00639, URBROJ: 513-007-16/2019-01 od 25. travnja 2019.
+
+11. Iz spomenutog rješenja KLASA: UP/I-415-02/2016-001/00471, URBROJ: 513-007-27-01/2016-01 od 25. siječnja 2016., kao i iz rješenja KLASA: UP/I-415- 02/2019-001/00639, URBROJ: 513-007-16/2019-01 od 25. travnja 2019., proizlazilo bi da se u oba rješenja dugovanje, između ostalog, temelji i na rješenju Trgovačkog suda u Osijeku broj Stpn-96/14-8 od 18. travnja 2014. (predstečajnoj nagodbi).
+
+12. Nije sporno da ako je porezni dug, u odnosu na koji je podnesen zahtjev za utvrđivanje nastupa zastare, osiguran prisilnim zasnivanjem založnog prava, kako navode porezna tijela, tada se u odnosu na taj dug ne može utvrditi zastara, što je dugogodišnji stav upravno-sudske prakse, a što proizlazi i iz članka 109. stavka 10. Općeg poreznog zakona (''Narodne novine'', br. 115/16., 106/18., 121/19., 32/20., 42/20., 114/22. i 152/24.). Stoga je ovdje ponajprije potrebno utvrditi i dokazati da je dug, u odnosu na koji je podnesen zahtjev za utvrđivanje zastare, doista osiguran založnim pravom. S obzirom na navedeno, sud nije smatrao nužnim u ovome sporu provoditi financijsko vještačenje, na način kako je to tužitelj predložio. Naime, vještačenje je u biti predloženo kako bi se utvrdilo za koji je točno iznos nedopuštena ovrha određena rješenjem o ovrsi Općinskog suda u Vinkovcima broj Ovr-545/2021. Međutim, okolnosti koje se odnose na visinu duga (i njegova eventualna dupliciranja), predmet su ocjene u parničnom postupku Općinskog suda u Vinkovcima, Stalne službe u Županji broj P-129/2023. Na te je okolnosti već određeno provođenje financijskog vještačenja.
+
+13. Prvostupanjsko tijelo u obrazloženju rješenja od 1. prosinca 2022. navodi da je rješenjem Trgovačkog suda u Osijeku broj Stpn-96/14-8 od 18. travnja 2014. odobreno sklapanje predstečajne nagodbe za tražbinu u iznosu od 246.399,41 kn s kamatnom stopom od 4,5 % na rok od 36 mjeseci. Iako se iz podataka spisa može zaključiti da je porezni dug sadržan u predstečajnoj nagodbi, (dijelom) već osiguran založnim pravom još 2008. (što znači da se zastara u odnosu na taj dug uopće ne može utvrditi), prvostupanjsko tijelo navodi da je zastara prava na naplatu tog duga počela teći protekom roka za isplatu odnosno istekom zadnjeg dospjelog anuiteta predviđenog sklopljenom predstečajnom nagodbom, i to 3. svibnja 2017., pa stoga ovaj dug zastarijeva za deset godina sukladno članku 233. stavku 1. ZOO-a.
+
+14. U odnosu na navedeno valja reći da je ovdje riječ o poreznom dugu, koji sklapanjem predstečajne nagodbe nije promijenio svoju poreznu, javnopravnu narav, što znači da su u odnosu na taj dug, uključujući i njegovu zastaru, primarno mjerodavne odredbe OPZ-a, a ne ZOO-a. U tom smislu sklopljena predstečajna nagodba i postupak pred sudom mogu proizvoditi učinak zastoja zastare za razdoblje u kojem vjerovnik nije mogao provoditi prisilnu naplatu (članak 108. stavak 6. OPZ-a).
+
+15. Već zbog navedenih razloga i uočenih nejasnoća, sud na temelju podataka koji su mu dostavljeni, ni osporeno ni prvostupanjsko rješenje nije mogao ocijeniti zakonitim, pa je stoga valjalo na temelju članka 117. stavka 1. ZUS -a poništiti oba rješenja i predmet vratiti prvostupanjskom tijelu na ponovan postupak (točke I. i II. izreke ove presude). U postupku povodom ove presude prvostupanjsko tijelo će prilikom odlučivanja o zahtjevu tužitelja poći od činjenice da se tužiteljev zahtjev odnosi na dug koji se prisilno naplaćuje u ovršnom postupku. U tom smislu prvostupanjsko tijelo će precizno utvrditi koji se točno dug u ovršnom postupku prisilno naplaćuje (po vrstama poreza), koliko ukupno iznosi porezni dug koji se naplaćuje u ovršnom postupku pred Općinskim sudom u Vinkovcima, kojim je rješenjem pojedini porez utvrđen (jednom ili više puta), te je li osiguran založnim pravom (jednom ili više puta). Tek nakon toga prvostupanjsko tijelo će donijeti novo, zakonito i valjano obrazloženo rješenje.
+
+16. Odlučujući o zahtjevu tužitelja za naknadu troškova upravnog spora sud je odluku utemeljio na članku 144. i članku 147. stavku 1. ZUS-a, a sama visina troškova određena je u skladu s Tarifom o nagradama i naknadi troškova za rad odvjetnika (''Narodne novine'', br. 138/23. – dalje: Tarifa). Tako je tužitelju priznat trošak sastava tužbe i zastupanja po odvjetniku na ročištu održanom 8. listopada 2026. u iznosu od 2.000,00 eura (Tbr. 27. toč. 1. i 2. Tarife), što uvećano za pripadajući porez na dodanu vrijednost iznosi 2.500.00 eura. Slijedom toga, odlučeno je kao pod točkom III. izreke ove presude.
+
+17. Bez obzira na to što je uspio u sporu tužitelju nije priznat trošak zastupanja na ročištu održanom 27. lipnja 2024. jer je odgodu tog ročišta zatražio sam opunomoćenik tužitelja, a dokaze koje se obvezao dostaviti nije dostavio, pa zbog toga sud smatra da je taj trošak sam prouzročio svojoj krivnjom (članak 147. stavak 4. ZUS- a). Tužitelju nije priznat ni trošak sastava podneska od 24. srpnja 2026., jer se u tom podnesku dijelom ponavljaju navodi tužbe, a dijelom iznose razlozi koji se odnose na visinu ukupnoga poreznog duga, odnosno na parnični postupak radi nedopuštenosti ovrhe. Prema tome, ovaj podnesak nije bio nužan za donošenje odluke o tužbenom zahtjevu, niti je riječ o podnesku kakvog ima u vidu Tbr. 27. toč. 1. Tarife. Stoga je u dijelu pod točkom IV. izreke odbijen zahtjev tužitelja za naknadu troškova upravnog spora u iznosu od 2.500,00 eura (od dosuđenih 2.500,00 eura do zatraženih 5.000,00 eura).
+
+U Osijeku 5. studenoga 2026.
+
+Sudac
+
+Tomislav Artuković
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv dijela ove presude pod točkama I. i II. izreke žalba nije dopuštena (članak 127. stavak 1. ZUS-a).
+
+Protiv odluke o troškovima upravnog spora (točke III. i IV. izreke) dopuštena je žalba Visokom upravnom sudu Republike Hrvatske. Žalba se podnosi putem ovoga suda, u dovoljnom broju primjeraka za sud i sve stranke u sporu, u roku od 15 dana od dana dostave presude.
+
+DNA:
+
+1. Tužitelju – po opun.,
+
+2. Tuženiku – uz spis upravnog postupka
