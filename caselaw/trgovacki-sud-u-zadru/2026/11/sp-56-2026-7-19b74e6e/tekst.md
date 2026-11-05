@@ -1,0 +1,111 @@
+Republika Hrvatska
+
+Trgovački sud u Zadru
+
+Zadar, Dr. Franje Tuđmana 35
+
+Poslovni broj: Sp-56/2026-7
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Trgovački sud u Zadru, po višoj sudskoj savjetnici Anamariji Kovačić Milković, u jednostavnom postupku stečaja nad imovinom potrošača PR iz [adresa], OIB: [osobni identifikacijski broj], odlučujući o prijedlogu Financijske agencije za provedbu jednostavnog postupka stečaja nad imovinom potrošača, 5. studenog 2026.
+
+r i j e š i o j e
+
+I. Otvara se jednostavni postupak stečaja nad imovinom potrošača PR iz [adresa], OIB: [osobni identifikacijski broj].
+
+II. Zaključuje se jednostavni postupak stečaja nad imovinom potrošača PR iz [adresa], OIB: [osobni identifikacijski broj].
+
+III. Oslobađa se PR iz [adresa], OIB: [osobni identifikacijski broj], od preostalih obveza u odnosu na slijedeće vjerovnike:
+
+1. osnova broj UP/I-363-01/24-08/164, izdavatelja GRAD/OPĆINA, GRAD ZADAR, ZADAR
+
+- vjerovnik (1) GRAD ZADAR, Narodni trg 1, Zadar, Hrvatska, OIB: 09933651854 zaprimljena 23.10.2024., glavnica: 191,22 EUR, kamata: 65,66 EUR, trošak: 26,54 EUR,
+
+2. osnova broj OVRV-534/19, izdavatelja JAVNI BILJEŽNIK, GRDOVIĆ SILVANA, ZADAR
+
+- vjerovnik (1) EOS MATRIX d.o.o., HORVATOVA ULICA 82, ZAGREB, Hrvatska, OIB: 76674680107 zaprimljena 20.08.2026., glavnica: 334,33 EUR, kamata:
+
+227,75 EUR, trošak: 226,13 EUR,
+
+3. osnova broj Ovrv-7072/2025, izdavatelja OPĆINSKI SUD, OPĆINSKI SUD U ZADRU, ZADAR
+
+- vjerovnik (1) OPĆA BOLNICA ZADAR, ULICA BOŽE PERIČIĆA 5, ZADAR, Hrvatska, OIB: 11854878552 zaprimljena 01.10.2025., glavnica: 511,14 EUR, kamata: 113,84 EUR, trošak: 44,91 EUR.
+
+4. Temeljem osnova za plaćanje od 1. do 1. Financijska agencija, Ulica grada Vukovara 70 OIB: 85821130368 je vjerovnik po osnovi naknade za provedbu/izvršenje osnova za plaćanje u ukupnom iznosu od 19,91 EUR:
+
+- Osnova broj UP/I-363-01/24-08/164 iznos 19,91 EUR.
+
+Obrazloženje
+
+1. Financijska agencija (dalje u tekstu: FINA) podnijela je ovom sudu prijedlog za provedbu jednostavnog postupka stečaja nad imovinom potrošača PR iz [adresa], OIB: [osobni identifikacijski broj] (dalje u tekstu: potrošač). Uz svoj prijedlog FINA je dostavila dokaz o slanju poziva potrošaču na dostavu očitovanja za provedbu jednostavnog postupka stečaja potrošača, presliku povratnice za potrošača i poziv na očitovanje.
+
+2. Odredbom čl. 79.c. st. 2. Zakona o stečaju potrošača ("Narodne novine", broj: 100/15, 67/18, 36/22 i 69726, dalje u tekstu: ZSP) propisano je da ako se potrošač ne očituje u roku od 15 dana od dana dostave poziva ili dostavi popis imovine, smatrat će se da je suglasan da se može provesti jednostavni postupak stečaja potrošača nad njegovom imovinom.
+
+3. Uvidom u očitovanje potrošača, sud je utvrdio da se potrošač nije očitovao po pozivu FINE pa se smatra da je suglasan da se može provesti jednostavni postupak stečaja potrošača nad njegovom imovinom.
+
+4. Odredbom čl. 79.a. st. 2. ZSP-a propisano je da se jednostavni postupak stečaja potrošača može provesti nad imovinom potrošača ako:
+
+– u Očevidniku redoslijeda osnova za plaćanje koji vodi FINA na dan otvaranja jednostavnog postupka stečaja potrošača ima jednu ili više evidentiranih neizvršenih osnova za plaćanje radi prisilnog ostvarenja tražbina u iznosu do 2.650,00 EUR s osnova glavnice i
+
+– je razdoblje u kojem je potrošač imao jednu ili više evidentiranih neizvršenih osnova za plaćanje neprekinuto trajalo duže od tri godine.
+
+5. Nadalje, odredbom čl. 79.a st. 3. ZSP-a propisano je da će se jednostavni postupak stečaja potrošača provesti i radi namirenja vjerovnika čije osnove za plaćanje na dan otvaranja jednostavnog postupka stečaja potrošača nisu evidentirane u Očevidniku redoslijeda osnova za plaćanje ako ih je FINA brisala iz tog Očevidnika istekom roka prema posebnom zakonu i ako:
+
+- nakon brisanja osnova za plaćanje u Očevidniku redoslijeda osnova za plaćanje nema evidentiranih neizvršenih osnova za plaćanje, a tražbine vjerovnika koje je FINA brisala s osnove glavnice ne prelaze iznos od 2.650,00 EUR ili
+
+- tražbine vjerovnika iz osnova za plaćanje koje je FINA brisala iz Očevidnika redoslijeda osnova za plaćanje zajedno s tražbinama vjerovnika čije osnove za plaćanje su evidentirane u tom Očevidniku s osnove glavnice ne prelaze iznos od 2.650,00 EUR.
+
+6. Sud je službenim putem od FINE pribavio podatke iz Očevidnika redoslijeda osnova za plaćanje koji vodi FINA, kao i podatke o imovini potrošača.
+
+7. Uvidom u podatke iz Očevidnika redoslijeda osnova za plaćanje koji vodi FINA utvrđeno je da potrošač ima evidentirane tražbine radi prisilnog ostvarenja opisane pod točkom III. izreke rješenja, uz napomenu da se radi o osnovama iz čl .
+
+79.a. st. 2. ZSP-a (glavnica iznosi 1.036,69 EUR) te da potrošač ima evidentirano 4276 dana neprekinute blokade.
+
+8. Prema odredbi čl. 79.g st. 1. ZSP-a sud će po službenoj dužnosti donijeti rješenje o otvaranju i zaključenju jednostavnog postupka stečaja potrošača ako utvrdi da je vrijednost imovine potrošača koja bi se mogla unovčiti kao stečajna masa jednaka ili manja od 1.330,00 EUR.
+
+9. Potrošač nije dostavio popis svoje imovine.
+
+10. Vjerovnici potrošača nisu u povodu poziva iz oglasa objavljenog na mrežnoj stanici e-Oglasna ploča sudova obavijestili sud o postojanju druge imovine koja bi se mogla unovčiti kao stečajna masa.
+
+11. Sud je službenim putem primjenom odredbe čl. 79.f st. 2. ZSP-a pribavio podatke o imovini potrošača te je tako uvidom u Evidenciju dohodaka i primitaka od 5. studenog 2026. utvrdio da potrošač u 2023. godini, 2024. godini i 2025. godini nije imao novčanih primanja, dok je u 2026. godini imao ukupan dohodak s osnova plaće u iznosu od 2.672,59 EUR te neoporezive primitke u iznosu od 209,93 EUR i to iznos od 129,54 EUR s osnova novčane paušalne naknade za podmirivanje troškova smještaja i prehrane radnika, do propisanog iznosa, iznos od 80,39 EUR s osnova nagrade za radne rezultate i druge oblike dodatnog nagrađivanja radnika (dodatna plaća, dodatak uz mjesečnu plaću i sl.).
+
+12. Od ostale imovine potrošač nema ništa.
+
+13. Međutim, uzimajući u obzir da je potrošač 4276 dana u neprekinutoj blokadi, ovaj sud zaključuje da potrošač iako je u posljednje tri godine ostvarivao novčana primanja, nema slobodnih sredstava, odnosno zbog postojanja dugotrajne blokade, nema sredstava koja bi mogla ući u stečajnu masu i biti predmetom unovčenja u ovom postupku.
+
+14. S obzirom na navedeno, u ovom su slučaju ispunjene zakonske pretpostavke za otvaranje jednostavnog postupka stečaja nad imovinom potrošača, a kako je vrijednost imovine potrošača koja bi se mogla unovčiti kao stečajna masa manja od 1.330,00 EUR, to postoje uvjeti iz odredbe čl. 79.g st. 1. ZSP-a za otvaranje i istovremeno zaključenje jednostavnog stečajnog postupka nad imovinom potrošača.
+
+15. Pritom valja reći da potrošač u Očevidniku redoslijeda osnova za plaćanje ima evidentirane i osnove koje je FINA prestala izvršavati sukladno odredbi čl . 12. Zakona o provedbi ovrhe na novčanim sredstvima ("Narodne novine", broj: 68/18, 2720, 46/20 i 47/20). Međutim, te osnove zajedno sa osnovama iz čl. 79.a st. 2. ZSP- a, prelaze iznos od 2.650,00 EUR (glavnica zajedno iznosi 14.996,47 EUR), radi čega na te osnove nije mogla biti primijenjena odredba čl. 79.g st. 4. ZSP-a.
+
+16. Napominje se da u Očevidniku redoslijeda osnova za plaćanje nema evidentiranih osnova koje je FINA prestala izvršavati sukladno zahtjevu ovrhovoditelj/odluci nadležnog tijela (osnove povučene s izvršenja nakon slanja poziva potrošaču).
+
+17. Slijedom navedenoga, odlučeno je kao u izreci rješenja.
+
+U Zadru 5. studenog 2026.
+
+Viša sudska savjetnica
+
+Anamarija Kovačić Milković
+
+UPUTA O PRAVNOM LIJEKU:
+
+Protiv ovog rješenja pravo na žalbu ima potrošač i vjerovnici (čl. 79. g st. 5. ZSP) u roku od 15 dana računajući od proteka osmoga dana od dana objave rješenja na mrežnoj stranici e-oglasna ploča sudova.
+
+Žalba se podnosi ovom sudu, a o žalbi odlučuje Visoki trgovački sud Republike Hrvatske.
+
+DNA:
+
+1. e-oglasna ploča – svim sudionicima,
+
+2. potrošaču – poštom,
+
+3. GRAD ZADAR, Zadar, Narodni trg 1 – e-Komunikacijom,
+
+4. EOS MATRIX d.o.o., Zagreb, Horvatova ulica 82 – e-Komunikacijom,
+
+5. OPĆA BOLNICA ZADAR, Zadar, Ulica Bože Perinčića 5 – e-Komunikacijom,
+
+6. FINA – web servisom, nakon pravomoćnosti.
