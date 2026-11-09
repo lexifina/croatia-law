@@ -1,0 +1,57 @@
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U ZAGREBU
+
+Avenija Dubrovnik 6, Zagreb
+
+Poslovni broj: Us I-6420/2026-3
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E NJ E
+
+Upravni sud u Zagrebu, po sucu Ivanu Šumanoviću, uz sudjelovanje Dajane Mihelčić, zapisničarke, u upravnom sporu tužiteljice HPB, Birkenwerderstrasse 8, 16562 Hohen Neuendorf OT Bergfelde, Savezna Republika Njemačka, OIB: [osobni identifikacijski broj], koju zastupa opunomoćenik Franjo Matković, odvjetnik u Rijeci, protiv tuženika Vlade Republike Hrvatske, Zagreb, Trg sv. Marka 2, OIB: 64434885131, radi koncesije, 9. studenoga 2026.,
+
+r i j e š i o j e
+
+I. Ovaj sud se oglašava mjesno nenadležnim.
+
+II. Tužba se ustupa nadležnom Upravnom sudu u Rijeci.
+
+Obrazloženje
+
+1. Tužiteljica je podnijela ovom sudu tužbu protiv odluke Vlade Republike Hrvatske, KLASA: UP/I-022-03/26-04/19, URBROJ: 50301-27/27-26-2 od 1. listopada 2026. („Narodne novine‟, broj 112/26), kojom je izmijenjena Odluka o koncesiji pomorskog dobra u svrhu gospodarskog korištenja luke posebne namjene – luke nautičkog turizma Supetarska Draga.
+
+2. Tužiteljica u tužbi navodi da je ovaj sud mjesno nadležan na temelju čl. 13. st. 2. Zakona o upravnim sporovima („Narodne novine‟, broj: 36/24 i 39/26; dalje: ZUS), jer nema prebivalište i boravište u [adresa], a tuženik ima sjedište u [adresa]. Pritom se poziva i na uputu o pravnom lijeku sadržanu u osporavanoj odluci, prema kojoj se upravni spor može pokrenuti pred Upravnim sudom u Zagrebu.
+
+3. Prema čl. 13. st. 2. ZUS-a, ako tužitelj nema prebivalište, boravište ili sjedište u [adresa], mjesno je nadležan upravni sud na području kojeg javnopravno tijelo koje je donijelo odluku u prvom stupnju ili je postupilo ima sjedište.
+
+3.1. No, odredbom čl. 13. st. 4. ZUS-a propisano je da je u sporovima koji se odnose na nekretninu ili na pravno pitanje koje je povezano s nekim mjestom mjesno nadležan upravni sud na području kojeg se nalazi ta nekretnina ili mjesto s kojim je povezano to pravno pitanje.
+
+4. U konkretnom slučaju predmet upravnog spora je ocjena zakonitosti pojedinačne odluke Vlade Republike Hrvatske kojom je produljeno trajanje koncesije za gospodarsko korištenje pomorskog dobra luke nautičkog turizma Supetarska Draga do 10. studenoga 2058. te su izmijenjeni obuhvat koncesioniranog područja, koncesijska naknada, investicijske obveze i drugi uvjeti koncesije. Osporavana odluka odnosi se na točno određeno područje pomorskog dobra u Supetarskoj Dragi, ukupne površine 55.567 m², čije su granice utvrđene koordinatama navedenima u toj odluci.
+
+4.1. Predmet spora nije ocjena zakonitosti upravnog ugovora ni njegova izvršavanja, nego ocjena zakonitosti pojedinačne odluke o koncesiji. Stoga je pravno pitanje koje je predmet ovog spora neposredno povezano s određenim mjestom, zbog čega se mjesna nadležnost određuje prema posebnom pravilu iz čl. 13. st. 4. ZUS-a, a ne prema pravilu iz st. 2. istoga članka. Na takav zaključak ne utječe okolnost što tužiteljica nema prebivalište ni boravište u [adresa], kao ni uputa o pravnom lijeku sadržana u osporavanoj odluci, jer se mjesna nadležnost suda određuje zakonom.
+
+5. Navedeno pravno shvaćanje u skladu je i s rješenjem Visokog upravnog suda Republike Hrvatske, poslovni broj UsII-101/2024-2 od 21. svibnja 2024., kojim se taj sud oglasio nenadležnim za odlučivanje o tužbi protiv odluke Vlade Republike Hrvatske o koncesiji na pomorskom dobru za luku posebne namjene – sportsku luku Špinut te tužbu ustupio Upravnom sudu u Splitu, čiju je mjesnu nadležnost utvrdio prema položaju nekretnine, u skladu s čl. 13. st. 4. tada važećeg ZUS-a.
+
+6. Budući da se luka nautičkog turizma Supetarska Draga nalazi na području Primorsko-goranske županije, za koju je prema čl. 8. Zakona o područjima i sjedištima sudova („Narodne novine‟, broj: 67/18 i 21/22) nadležan Upravni sud u Rijeci, taj je sud mjesno nadležan za odlučivanje u ovom upravnom sporu.
+
+7. Slijedom navedenoga, na temelju čl. 44. st. 2. ZUS-a, odlučeno je kao u izreci ovog rješenja.
+
+U Zagrebu 9. studenoga 2026.
+
+Sudac:
+
+Ivan Šumanović
+
+Uputa o pravnom lijeku:
+
+Protiv ovog rješenja nije dopuštena žalba (čl. 128. ZUS-a).
+
+DNA:
+
+1. Upravni sud u Rijeci, uz ovosudni spis Us I-6420/2026
+
+2. Odvjetnik Franjo Matković – elektroničkim putem
+
+3. U spis
