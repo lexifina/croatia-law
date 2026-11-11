@@ -1,0 +1,77 @@
+Republika Hrvatska
+
+Županijski sud u Varaždinu
+
+Stalna služba u Koprivnici
+
+Koprivnica, Hrvatske državnosti 5
+
+Poslovni broj: Gž-1388/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+I
+
+R J E Š E N J E
+
+Županijski sud u Varaždinu, Stalna služba u Koprivnici kao sud drugog stupnja, u vijeću sastavljenom od sudaca Tatjane Kučić kao predsjednice vijeća te Veljka Kučekovića kao člana vijeća i suca izvjestitelja i Vesne Rep kao članice vijeća, u pravnoj stvari tužiteljice JF, OIB: [osobni identifikacijski broj], iz [adresa] i tužitelja AF, OIB: [osobni identifikacijski broj], iz [adresa], koje zastupa punomoćnica Sanja Bukić, odvjetnica iz Šibenika, protiv tuženika Katoličke crkve, Župe Gospe od zdravlja, OIB: 19413544020, Jezera, Gornji put 3, koju kao zakonski zastupnik zastupa ŠF, župnik, a njega punomoćnica dr.sc. Nada Mikulandra, odvjetnica iz Šibenika, radi utvrđenja prava vlasništva i uknjižbe, odlučujući o žalbi tuženika protiv presude Općinskog suda u Šibeniku poslovni broj P-86/2022-21 od 17. kolovoza 2026., na nejavnoj sjednici vijeća održanoj 11. studenoga 2026.,
+
+p r e s u d i o j e
+
+Odbija se žalba tuženika kao neosnovana i potvrđuje se presuda Općinskog suda u Šibeniku poslovni broj P-86/2022-21 od 17. kolovoza 2026. u točkama I., II., III. i u dijelu točke IV. izreke kojom je tuženiku naloženo da tužiteljima naknadi parnični trošak u iznosu od 1.363,09 EUR (tisuću tristo šezdeset tri eura i devet centi)
+
+i r i j e š i o j e
+
+Odbija se zahtjev tuženika za naknadu parničnog troška drugostupanjskog postupka u iznosu od 312,50 EUR (tristo dvanaest eura i pedeset centi) sa zakonskim zateznim kamatama.
+
+Obrazloženje
+
+1. Prvostupanjski sud donio je presudu čija izreka glasi:
+
+«I. Utvrđuje se da je tužitelj ad. 2.) AF, OIB: [osobni identifikacijski broj], vlasnik za cijelo nekretnine zemljišnoknjižne oznake kat. čest. [katastarska čestica] Z. U. [broj ZK uloška] K. O. [katastarska općina], pa se isti ovlašćuje da na temelju ove presude zatraži i postigne uknjižbu prava vlasništva prethodno navedene nekretnine, na svoje ime i za cijelo, uz istodoban izbris tog prava s imena: Crkva Katolička Apoštolska Rimska Župne B.D.M. od Zdravlja u Jezerima.
+
+II. Utvrđuje se da su tužiteljica ad. 1.) JF, OIB: [osobni identifikacijski broj] i tužitelj ad. 2.) AF, OIB: [osobni identifikacijski broj], suvlasnici fizičkog dijela nekretnine zemljišnoknjižno označene kao kat. čest. [katastarska čestica] Z. U. [broj ZK uloška] K. O. [katastarska općina], koji fizički dio je grafički prikazan na Skici mjesta očevida stalnog sudskog vještaka mjernika Maria Jurasa ing. geod., zaprimljena na Sudu dana 31. ožujka 2026. godine (koja Skica predstavlja sastavni dio ove presude), brojevima: 7-8-9-10-11-12-13-14-7 (rezerviran broj čestice [katastarska čestica] K. O. [katastarska općina]) površine 1.683 m2, svaki za 1/2 suvlasničkog dijela.
+
+III. Ovlašćuju se tužitelji ad. 1.) i ad. 2.) na temelju ove presude zatražiti i postići uknjižbu prava vlasništva nekretnine buduće oznake kat. čest. [katastarska čestica] K. O. [katastarska općina], koja je parcelacijom formirana od fizičkog dijela kat. čest. [katastarska čestica] K. O. [katastarska općina], opisanog u točki II. ove presude, na svoje ime i svaki za 1/2 suvlasničkog dijela, uz istodobno brisanje dosadašnjeg upisa prava vlasništva s imena: Crkva Katolička Apostolska Rimska Blažene Djevice Marije od Zdravlja u Jezerima.
+
+IV. Nalaže se tuženici da tužiteljima u roku od 15 dana nadoknadi parnični trošak u iznosu od 1.363,09 EUR sa zakonskim zateznim kamatama koje od donošenja ove presude (17. kolovoza 2026.) do isplate teku po stopi koja se određuje, za svako polugodište, uvećanjem referentne stope (kamatne stope koju je Europska središnja banka primijenila na svoje posljednje glavne operacije refinanciranja ili granična kamatna stopa proizašla iz natječajnih postupaka za varijabilnu stopu za posljednje glavne operacije refinanciranja Europske središnje banke) za tri postotna poena, pri čemu se za prvo polugodište primjenjuje referentna stopa koja je na snazi na dan 1. siječnja, a za drugo polugodište referentna stopa koja je na snazi na dan 1. srpnja, dok se odbija zahtjev tužitelja za nadoknadu parničnog troška u preostalom potraživanom dijelu u visini od 506,91 EUR uvećano za pripadajuće zakonske zatezne kamate od presuđenja do isplate.»
+
+2. Protiv presude žali se tuženik zbog svih žalbenih razloga iz članka 353. stavka 1. Zakona o parničnom postupku („Narodne novine“ broj: 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 2/07. - Odluka USRH, 84/08., 96/08. – Odluka USRH, 123/08. - ispravak, 57/11., 148/11. - pročišćeni tekst, 25/13., 89/14. – Odluka USRH i 70/19.; dalje: ZPP) i predlaže da se pobijani dio presude preinači, a podredno da se ukine i predmet vrati prvostupanjskom sudu na ponovno suđenje.
+
+2.1. Iako je tuženik u žalbi naznačio da se žali protiv cijele presude, iz obrazloženja presude ne proizlazi da se žali protiv dijela točke IV. izreke presude kojim je odbijen dio zahtjeva tužitelja za naknadu parničnog troška, dakle protiv dijela kojim je tuženik uspio u postupku. Stoga je ovaj sud primjenom članka 365. stavak 1. ZPP -a uzeo da se tuženik žali samo protiv dijela kojim nije uspio u sporu, dakle protiv točke I., II., III. i dijela točke IV. izreke presude kojom je tuženiku naloženo da tužiteljima naknadi parnični trošak u iznosu od 1.363,09 eura.
+
+3. Odgovor na žalbu nije podnesen.
+
+4. Žalba nije osnovana.
+
+5. Suprotno žalbenim navodima, pobijana presuda je valjano obrazložena i neproturječna te se može ispitati pa nije počinjena bitna povreda odredaba parničnog postupka iz članka 354. stavka 2. točka 11. ZPP-a, a niti koja od drugih bitnih povreda odredaba parničnog postupka na koje ovaj sud pazi po službenoj dužnosti na temelju članka 365. stavak 2. ZPP-a.
+
+6. Tužitelji su protiv tuženika podnijeli tužbu u kojoj su naveli da je tužitelj AF (dalje: tužitelj) vlasnik kčbr. [katastarska čestica] iz zk. ul. br. [broj ZK uloška] k. o. [katastarska općina], a da su tužitelj i tužiteljica JF (dalje: tužiteljica) suvlasnici svaki u ½ dijela određenog fizičkog dijela kčbr. [katastarska čestica] iz zk. ul. br. [broj ZK uloška] k. o. [katastarska općina] koje su u zemljišnoj knjizi upisane kao vlasništvo tuženika. Tužitelji tvrde da su navedeno vlasništvo, odnosno suvlasništvo, stekli nasljeđivanjem iza svoje bake, pokojne AFH rođene J koja je bila izvanknjižna vlasnica predmetnih nekretnina te su tužbenim zahtjevom zatražili da se utvrdi da je tužitelj vlasnik kčbr. [katastarska čestica], a da su tužitelj i tužiteljica suvlasnici određenog dijela kčbr. [katastarska čestica], svaki u ½ dijela, i da ih se ovlasti da to svoje vlasništvo, odnosno suvlasništvo upišu u zemljišnu knjigu uz istovremeno brisanje upisa tuženika kao vlasnika.
+
+6.1. Prvostupanjski sud je utvrdio da su tužitelji naslijedili svoju baku i pravnu prednicu, a ovaj sud na temelju članka 373.a stavak 1. ZPP-a utvrđuje da iz rješenja o nasljeđivanju iza pokojne AFH, bake stranaka, proizlazi da su kao ostavinska imovina iza nje utvrđene predmetne nekretnine kao izvanknjižno vlasništvo i da je kčbr. [katastarska čestica] naslijedio tužitelj, a kčbr. [katastarska čestica] su naslijedili tužitelji, svaki u ½ dijela.
+
+6.2. Očevidom na licu mjesta utvrđeno je da kčbr. [katastarska čestica] u naravi predstavlja maslinik na kojem je zatečeno devet starih uređenih maslina te koji je u cijelosti suhozidima vidno odijeljen od susjednih nekretnina, a odgovarajući realni dio kčbr. [katastarska čestica] k. o. [katastarska općina] u naravi predstavlja maslinik s devet maslina koji je suhozidima vidno odijeljen od susjednih nekretnina.
+
+6.3. U tijeku dokaznog postupka su kao svjedoci saslušani BF rođen 1964. koji je vlasnik susjednih nekretnina, KF rođen 1970. koji je vlasnik nekretnine susjedne kčbr. [katastarska čestica] k. o. [katastarska općina], ŠFH rođen 1932. koji je na predjele na kojima se nalaze predmetne nekretnine pristupao od djetinjstva dolazeći na nekretnine susjedne predmetnima, EF rođena 1947. koja je također od djetinjstva dolazila na predjele na kojima se nalaze predmetne nekretnine dolazeći na svoje obiteljske parcele susjedne predmetnima i LF rođen 1954. vlasnik nekretnine susjedne kčbr. [katastarska čestica] k. o. [katastarska općina]. Na temelju iskaza tih svjedoka, kao i na temelju ostalih izvedenih dokaza, prvostupanjski sud je utvrdio da je baka stranaka bila u kontinuiranom samostalnom i poštenom posjedu predmetnih nekretnina počevši od druge polovice 50-tih godina prošlog stoljeća na način da ih je koristila za poljoprivredne svrhe te je na taj način izvanrednom dosjelošću stekla pravo vlasništva tih nekretnina, a to vlasništvo su naslijedili tužitelji na gore opisani način. Slijedom tih utvrđenja prvostupanjski sud je pobijanom presudom prihvatio tužbeni zahtjev i tuženiku je naložio da tužiteljima naknadi parnični trošak u iznosu od 1.363,09 eura.
+
+6.4. Tuženik se žali osporavajući u žalbi pravilnost utvrđenja prvostupanjskog suda da je baka tužitelja kao njihova pravna prednica dosjelošću stekla vlasništvo predmetnih nekretnina.
+
+6.5. Člankom 159. stavak 1. Zakona o vlasništvu i drugim stvarnim pravima ("Narodne novine" broj 91/96., 68/98., 137/99., 22/00., 73/00., 114/01., 79/06., 141/06., 146/08., 38/09., 153/09., 90/10., 143/12., 94/17. - službeni pročišćeni tekst, 152/14., 81/15. - službeni pročišćeni tekst; dalje: ZV) propisano je da se dosjelošću stječe vlasništvo stvari samostalnim posjedom te stvari ako taj ima zakonom određenu kakvoću i neprekidno traje zakonom određeno vrijeme, a posjednik je sposoban da bude vlasnikom te stvari, stavkom 2. propisano je da samostalni posjednik čiji je posjed pokretne stvari zakonit, istinit i pošten, stječe je dosjelošću u vlasništvo protekom tri godine, a takav posjednik nekretnine protekom deset godina neprekidnoga samostalnog posjedovanja, stavkom 3. propisano je da samostalni posjednik pokretne stvari kojemu je posjed barem pošten stječe je dosjelošću u vlasništvo protekom deset godina, a takav posjednik nekretnine protekom dvadeset godina neprekidnoga samostalnog posjedovanja, a stavkom 4. propisano je da samostalni posjednik stvari u vlasništvu Republike Hrvatske, županija i jedinica lokalne samouprave i jedinica područne (regionalne) samouprave i s njima izjednačenih pravnih osoba, kao i stvari u vlasništvu crkve ili drugih pravnih osoba koje ne traže za sebe dobitak nego služe za dobrotvorne ili druge općekorisne svrhe, steći će dosjelošću vlasništvo tih stvari tek pošto je njegov zakonit, istinit i pošten, ili barem pošten, samostalni posjed neprekidno trajao dvostruko vrijeme od onoga iz stavaka 2. i 3. ovoga članka.
+
+6.6. Iz citiranih zakonskih odredbi proizlazi da je baka stranaka dosjelošću mogla steći vlasništvo predmetnih nekretnina ukoliko je posjedovala predmetne nekretnine u razdoblju od 40 godina kao samostalni i pošteni posjednik. Baka stranaka je umrla **.**.2016. što znači da je njezin posjed mogao trajati najkasnije do 31. kolovoza 2016., a morao je početi najkasnije 1. rujna 1976. Budući da je svjedok ŠFH rođen 1932., svjedokinja EF je rođena 1947., a svjedok LF je rođen 1954., ti svjedoci su 1976. godine bili dovoljno stari da se mogu sjećati tko je posjedovao predmetne nekretnine. Kako su ti svjedoci iskazali da su predmetne nekretnine bile u posjedu bake tužitelja koja ih je i obrađivala te kako su ti iskazi suglasni iskazima ostalih svjedoka koji su mlađi i koji možda ne pamte kakvo je bilo posjedovno stanje 70-tih godina prošlog stoljeća, ali su dovoljno stari da pamte kakvo je bilo posjedovno stanje 80-tih godina prošlog stoljeća, a koji su također iskazali da je u posjedu predmetnih nekretnina bila baka tužitelja, prvostupanjski sud je pravilno utvrdio da je baka tužitelja kao njihova pravna prednica najkasnije dan prije svoje smrti, dakle 31. kolovoza 2016., stekla dosjelošću pravo vlasništva predmetnih nekretnina i da su tužitelji naslijedili te nekretnine na gore opisani način.
+
+6.7. Tuženik se žali navodeći da prvostupanjski sud na utvrđeno činjenično stanje primjenjuje isključivo članak 159. stavak 4. ZV-a, a pritom istodobno tvrdi da je 40- godišnji rok dovršen do vremena neposredno nakon stupanja na snagu ZV -a koji je stupio na snagu 1. siječnja 1997. što znači da se je dosjedanje u cijelosti ili gotovo u cijelosti odvijalo prije stupanja ZV-a na snagu. Tuženik smatra da je time prekršena odredba članka 388. stavak 1. ZV-a koja propisuje da se stjecanje, promjena, pravni učinci i prestanak stvarnih prava od stupanja na snagu ovoga Zakona prosuđuju se prema njegovim odredbama, ako ovim prijelaznim i završnim odredbama ili posebnim zakonom nije drukčije određeno. Međutim, u ovom postupku nije bitno utvrditi točan datum kada je prednica tužitelja stekla vlasništvo predmetnih nekretnina dosjelošću, već je bitno utvrditi da li ga je stekla prije svoje smrti jer, ako ga je stekla, tada su tužitelji mogli naslijediti to pravo. Već je gore rečeno da je prvostupanjski sud pravilno utvrdio da je prednica tužitelja dosjelošću stekla pravo vlasništva pa stoga taj žalbeni razlog nije osnovan.
+
+6.8. Što se tiče žalbenih tvrdnji da je izreka pobijane presude nerazumljiva jer se u točki III. izreke ovlašćuje tužitelje na uknjižbu prava vlasništva na katastarskoj čestici koja u trenutku presuđenja ne postoji i to na nekretnini „buduće oznake kat. čest. [katastarska čestica] k. o. [katastarska općina]“ dakle na tek rezerviranom broju zbog čega je takva izreka neprovediva, treba reći da točku III. izreke presude treba dovesti u vezu sa točkom II. izreke presude gdje je jasno naznačen fizički odvojen dio postojeće kčbr. [katastarska čestica] na kojem su tužitelji stekli suvlasništvo, a kako je već izvršena rezervacija broja tog fizički odvojenog dijela kao nove katastarske čestice, u točki III. izreke se je mogla naznačiti ta nova katastarska čestica i navesti da je formirana od dijela kčbr. [katastarska čestica] zbog čega je izreka presude razumljiva i nema zapreka provođenju te presude u zemljišnoj knjizi.
+
+6.9. Tuženik se također žali navodeći da je prvostupanjski sud pogrešno utvrdio da je prednica tužitelja bila poštena posjednica jer se predmnjeva poštenja primjenjuje paralelno s primjenom načela javnosti i povjerenja u zemljišne knjige iz članka 122. i 124. ZV-a i nitko se ne može pozivati na to da mu upisano stanje u zemljišnim knjigama nije bilo poznato pa se stoga ni prednica tužitelja nije mog la pozivati na to da joj nije poznato da su predmetne nekretnine u zemljišnoj knjizi uknjižene kao vlasništvo tuženika. Međutim, poštenje posjeda se na temelju članka 18. stavak 5. ZV -a presumira tako da je tuženik u ovom postupku bio dužan dokazati da prednica tužitelja nije bila poštena posjednica. Prvostupanjski sud je pravilno zaključio da to nije dokazano, a činjenica da su predmetne nekretnine u zemljišnoj knjizi bile uknjižene kao vlasništvo tuženika ne čini prednicu tužitelja nepoštenom posjednicom ukoliko za to nije znala, a nije dokazano da je znala. Zbog tih razloga taj žalbeni razlog nije osnovan.
+
+7. Zbog navedenih razloga žalba tuženika je na temelju članka 368. stavak 1. i članka 373.a stavak 1. ZPP-a odbijena kao neosnovana i potvrđen je pobijani dio prvostupanjske presude. Zbog toga je odgovarajućom primjenom članka 154. stavak 1. ZPP-a odbijen tuženikov zahtjev za naknadu parničnog troška sastava žalbe u iznosu od 312,50 eura.
+
+Koprivnica, 11. studenoga 2026.
+
+Predsjednica vijeća
+
+Tatjana Kučić
