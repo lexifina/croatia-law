@@ -1,0 +1,11 @@
+# Sp-121/2026-3, Trgovački sud u Bjelovaru, 11.11.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8b695715-d2e6-475f-a584-46022a114e92
+- Court: Trgovački sud u Bjelovaru
+- Decision date: 2026-11-11
+- Publication date on source: 2026-11-27
+- Decision type: Rješenje
+- Finality: Nepravomoćna odluka
+- Registry: Sp - Upisnik za stečajeve potrošača
+
+Text is the anonymised text as published by the official court-practice portal.
