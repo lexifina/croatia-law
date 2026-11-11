@@ -1,0 +1,11 @@
+# Gž Ovr-149/2026-3, Županijski sud u Karlovcu, 11.11.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=9f8142b8-8930-455c-95a3-6bb487fc7827
+- Court: Županijski sud u Karlovcu
+- Decision date: 2026-11-11
+- Publication date on source: 2026-11-27
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
