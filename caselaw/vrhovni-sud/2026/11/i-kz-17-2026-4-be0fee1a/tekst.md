@@ -1,0 +1,65 @@
+REPUBLIKA HRVATSKA
+
+VRHOVNI SUD REPUBLIKE HRVATSKE
+
+Z A G R E B
+
+Broj: I Kž-17/2026-4
+
+R E P U B L I K A H R V A T S K A
+
+R J E Š E N J E
+
+Vrhovni sud Republike Hrvatske, u Vijeću sastavljenom od sudaca Dražena Tripala, kao predsjednika Vijeća te Perice Rosandića i Melite Božičević-Grbić, kao članova Vijeća, uz sudjelovanje više sudske savjetnice-specijalistice Marijane Kutnjak Ćaleta, kao zapisničarke, u kaznenom predmetu protiv izručenika SLN zbog kaznenog djela iz članka 268. stavka 3. u vezi sa stavkom 1. i u vezi s člankom 23. stavkom 2. Krivičnog zakonika Crne Gore (dalje: KZCG), odlučujući o žalbi izručenika podnesenoj protiv rješenja Županijskog suda u Puli-Pola od 11. rujna 2026. broj Kv I-358/2026-33, u sjednici održanoj 11. studenog 2026.,
+
+r i j e š i o j e:
+
+Odbija se žalba izručenika SLN kao neosnovana.
+
+Obrazloženje
+
+1. Rješenjem Županijskog suda u Puli-Pola od 11. rujna 2026. broj Kv I-358/2026-33 pod točkom I. izreke, na temelju članaka 4. i 7. Ugovora između Republike Hrvatske i Crne Gore o izručenju („Narodne novine“ broj 6/2021.; dalje Ugovor) i članka 56. stavka 1. u vezi s člancima 33., 34. i 36. Zakona o međunarodnoj pravnoj pomoći u kaznenim stvarima („Narodne novine“ broj 178/04.; dalje: ZOMP) utvrđeno je da su ispunjene zakonske pretpostavke za izručenje Crnoj Gori izručenika SLN, državljanina [adresa], radi vođenja kaznenog postupka na temelju naloga Visokog suda u Podgorici, Crna Gora poslovni broj Kris.br. 39/26 od 5. svibnja 2026. zbog kaznenog djela pranja novca iz članka 268. stavka 3. u vezi sa stavkom 1. i u vezi s člankom 23. stavkom 2. KZCG.
+
+1.1. Pod točkom II. izreke, na temelju članka 37. ZOMP-a, odlučeno je da se izručenik ne može izručiti trećoj državi radi kaznenog progona ili izvršenja kazne zatvora za djelo počinjeno prije izručenja niti se može ograničiti u njegovim osobnim pravima iz razloga koji nije nastao u vezi s izručenjem te se ne može izvesti pred izvanredni sud.
+
+1.2. Pod točkom III. izreke, na temelju članka 49. stavka 1. ZOMP-a, odlučeno je da mjera istražnog zatvora određena izručeniku ostaje na snazi u tijeku cijelog postupka izručenja do isteka roka za izvršenje rješenja o izručenju.
+
+2. Protiv tog rješenja žalbu je podnio izručenik po branitelju Matiji Milošu, odvjetniku u Puli, zbog „bitnih povreda odredaba kaznenog postupka (čl. 468. st. 1. toč. 11. i 12. ZKP/08) i pogrešno i nepotpuno utvrđenog činjeničnog stanja (čl. 470. st. 2. i 3. ZKP/08)“, s prijedlogom da Vrhovni sud Republike Hrvatske „prihvati ovu žalbu te pobijano Rješenje preinači na način da se utvrđuje da temeljem čl. 35. st. 1. toč. 7. u vezi sa čl. 43. st. 1. toč. 3. ZOMP-a nisu ispunjene pretpostavke za izručenje Republici Crnoj Gori te da se ukine istražni zatvor, a podredno da se pobijano Rješenje ukine i predmet vrati na ponovni postupak zbog ostvarenih povreda iz citiranih žalbenih osnova“.
+
+2.2. Izručenik je podnio žalbu i po braniteljici Veri Glasnović Gjoni, odvjetnici u Puli, zbog „povrede odredaba kaznenog postupka (postupka izručenja)“ te zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, s prijedlogom Vrhovnom sudu Republike Hrvatske da „preinači pobijano rješenje na način da se utvrđuje da nisu ispunjene zakonske pretpostavke za izručenje Republici Crnoj Gori izručenika SLN, državljanina [adresa], te da se odbija njegovo izručenje Republici Crnoj Gori radi vođenja kaznenog postupka zbog kaznenog djela pranja novca iz čl. 268. st. 3. u vezi s st. 1. i čl. 23. st. 2. Kaznenog zakonika Crne Gore, temeljem naloga Visokog suda u Podgorici, Crna Gora poslovni broj Kris.br. 39/26 od 5. svibnja 2026. te da se izručeniku ukine istražni zatvor i odmah ga pusti na slobodu.“
+
+2.3. S obzirom da se žalbe izručenika, podnesene po oba branitelja, odnose na iste žalbene osnove, razmatrat će se kao jedna žalba izručenika.
+
+3. Postupajući u skladu s odredbom članka 474. stavka 1. u vezi s člankom 495. Zakona o kaznenom postupku („Narodne novine“ broj 152/08., 76/09., 80/11., 121/11. - pročišćeni tekst, 91/12.-odluka Ustavnog suda Republike Hrvatske,143/12., 56/13., 145/13., 152/14., 70/17., 126/19., 130/20.- odluka Ustavnog suda Republike Hrvatske, 80/22., 36/24., 72/25. i 13/26.; dalje: ZKP) i člankom 81. ZOMP -a spis je dostavljen Državnom odvjetništvu Republike Hrvatske na dužno razgledanje.
+
+4. Žalba nije osnovana.
+
+5. Žalitelj u žalbi tvrdi da „u pogledu postojanja osnovane sumnje i dostave dokumentacije za isto, sud nije iznio razloge“, odnosno da „ne postoji osnovana sumnja da bi izručenik počinio kazneno djelo pranja novca iz članka 268. stavka 3. u vezi sa stavkom 1. i u vezi s člankom 23. stavkom 2. Krivičnog zakonika Crne Gore za koje se tereti Naredbom o sprovođenju istrage“. Također navodi da sud nije iznio dostatne i relevantne razloge „u odnosu na postojanje uvjeta dvostruke kažnjivosti“, smatrajući pritom da u konkretnom slučaju nije ispunjen uvjet dvostruke kažnjivosti iz članka 34. ZOMP-a i članka 12. Ugovora.
+
+6. Protivno žalbenom prigovoru, prvostupanjski sud je iznio jasne, potpune i razumne razloge o svim činjenicama odlučnim za ispunjavanje zakonskih pretpostavki za izručenje izručenika SLN i pravilno zaključio da su u konkretnom slučaju ispunjene sve zakonske pretpostavke za izručenje izručenika Crnoj Gori radi kaznenog progona zbog postojanja osnovane sumnje na počinjenje kaznenog djela pranja novca iz članka 268. stavka 3. u vezi sa stavkom 1. i u vezi s člankom 23. stavkom 2. KZCG. Stoga nije počinjena bitna povreda odredaba kaznenog postupka iz članka 468. stavka 1. točke 11. ZKP-a, niti je u konkretnom slučaju činjenično stanje pogrešno i nepotpuno utvrđeno, kako to neosnovano tvrdi žalitelj.
+
+6.1. Odredbom članka 1. stavka 1. ZOMP-a propisano je da se tim zakonom uređuje međunarodna pravna pomoć u kaznenim stvarima, ako međunarodnim ugovorom nije drukčije određeno. Međunarodni ugovori, ratificirani u državama ugovornicama, postaju sastavni dio unutarnjeg pravnog poretka tih država i po pravnoj su snazi iznad zakona u skladu s člankom 134. Ustava Republike Hrvatske („Narodne novine“ broj 56/90., 135/97., 8/98.-pročišćeni tekst, 113/00., 124/00. -pročišćeni tekst, 28/01., 41/2001.-pročišćeni tekst, 55/01.-ispravak, 76/10., 85/10.-pročišćeni tekst i 5/14.; dalje: Ustav). Stoga se u konkretnom slučaju na postupak izručenja primjenjuje Ugovor između Republike Hrvatske i Crne Gore o izručenju od 1. listopada 2010., osim u slučaju kad pojedina pitanja međunarodne pravne pomoći nisu regulirana međunarodnim ugovorom, u kojem slučaju se primjenjuju odredbe ZOMP-a.
+
+6.2. Odredbom članka 4. stavka 3. Ugovora propisano je da uz zahtjev za izručenje država moliteljica mora priložiti optužnicu ili presudu ili odluku o pritvoru ili koji drugi akt istog pravnog značaja u ovjerenom prijepisu ili ovjerenoj preslici izvornika u koj im aktima mora biti navedeno: ime i prezime osobe čije se izručenje traži i drugi podaci koji su potrebni za utvrđivanje njegove istovjetnosti, opis djela i zakonski naziv kaznenog djela. Dakle, iz sadržaja citiranog članka Ugovora, pod pretpostavkom da je država moliteljica uz zamolbu za izručenje dostavila i akt na temelju kojeg se traži izručenje, a što je u konkretnom slučaju Naredba o sprovođenju istrage broj Kti-S broj 4/26 od 8. travnja 2026. (dalje: Naredba), ne proizlazi da bi država moliteljica bila u obvezi prilagati dokaze iz kojih bi proizlazila osnovana sumnja na počinjenje kaznenog djela zbog kojeg se izručenje traži. Slijedom iznijetoga, već i samo navođenje dokaza, kao što je to u konkretnom slučaju i učinjeno u Naredbi, dovoljno je za zaključak o postojanju osnovane sumnje na počinjenje kaznenog djela zbog kojeg se izručenje traži, a što je u skladu s načelima uzajamnog povjerenja u pravni sustav država ugovornica. Stoga je pozivanje izručenika na odluku Vrhovnog suda Republike Hrvatske broj II-8 Kr-5/2025 od 1. travnja 2025. potpuno promašeno jer se u citiranoj odluci radilo o situaciji kada dokumentaciji priloženoj uz zamolbu za izručenje nije navedena „niti jedna naznaka konkretnog dokaza iz kojeg bi proizlazila osnovana sumnja da je izručenik počinio kaznena djela“ zbog kojih je traženo izručenje, a što u ovom konkretnom predmetu nije slučaj.
+
+6.3. S obzirom da se prvostupanjski sud u obrazloženju pobijanog rješenja u dijelu u kojem govori o ispunjavanju zakonskih pretpostavki za izručenje, unatoč tome što izrijekom ne obrazlaže postojanje osnovane sumnje na počinjenje kaznenog djela za koje se izručenje traži, pozvao na Naredbu u kojoj su, uz činjenični opis kaznenog djela za koje se izručenje traži (koji je reproduciran i u obrazloženju pobijanog rješenja), navedeni i materijalni i „elektronski“ dokazi na kojima se temelji osnovana sumnja na počinjenje kaznenog djela, a vodeći računa i o odredbi članka 4. stavka 3. Ugovora, pobijano rješenje može se ispitati pa nije počinjena bitna povreda odredaba kaznenog postupka iz članka 468. stavka 1. točke 11. ZKP-a.
+
+7. Žalitelj nadalje smatra da je uz citiranu bitnu povredu odredaba kaznenog postupka i činjenično stanje nepotpuno i pogrešno utvrđeno, jer da je sud „samo načelom apstraktne usporedbe pravne norme donio zaključak da je u konkretnom slučaju ispunjen uvjet dvostruke kažnjivosti“. Po mišljenju žalitelja takvo zaključivanje je pogrešno i „ne zadovoljava uvjete načela konkretnosti prema kojemu je ovdje bilo nužno utvrditi da je ispunjen uvjet dvostruke kažnjivosti iz čl. 12. Ugovora i čl. 34. ZOMP-a u svezi sa čl. 35. st. 1. toč. 3. ZOMP-a.“, pozivajući se pritom i na odluku Vrhovnog suda Republike Hrvatske broj I Kž-6/2024 od 29. veljače 2024.
+
+7.1. Suprotno tvrdnjama žalitelja, prvostupanjski sud je pravilno utvrdio da kazneno djelo pranja novca iz članka 268. stavka 3. u vezi sa stavkom 1. i člankom 23. stavkom 2. KZCG, činjenično opisano u ranije navedenoj Naredbi, po svojim bitnim obilježjima odgovara kaznenom djelu pranja novca iz članka 265. stavka 5. u vezi sa stavkom 1. Kaznenog zakona („Narodne novine“ broj 125/11., 144/12., 56/15., 61/15. - ispravak, 101/17., 118/18. i 126/19.; dalje: KZ/11). Pri tome treba reći da je prvostupanjski sud u obrazloženju pobijanog rješenja reproducirao činjenični opis kaznenog djela iz Naredbe te pravilno zaključio da se činjenični opis kaznenog djela pranja novca po zakonu države moliteljice može podvesti pod bitna obilježja kaznenog djela pranja novca po domaćem pravu. Stoga je pozivanje žalitelja na odluku Vrhovnog suda Republike Hrvatske broj I Kž-6/2024 od 29. veljače 2024. potpuno promašeno, jer je tom odlukom prvostupanjsko rješenje ukinuto zbog bitne povrede odredaba kaznenog postupka iz članka 468. stavka 1. točke 11. ZKP-a iz razloga što rješenje nije sadržavalo činjenični opis kaznenog djela pranja novca prema zakonu države moliteljice pa se pobijano rješenje nije moglo ispitati, a što nije slučaj u konkretnom predmetu.
+
+7.2. Pritom žalitelju treba skrenuti pozornost na to da se, za ispunjavanje zakonskih pretpostavki za izručenje iz članka 34. stavka 2. ZOMP-a, pravno relevantne činjenice koje se odnose na bitna obilježja kaznenog djela iz zamolbe strane države ne moraju u potpunosti poklapati za zakonskim opisom kaznenog djela u pravu zamoljene države, već je dovoljno da u bitnom odgovaraju smislu i sadržaju nekog kaznenog djela u pravu zamoljene države.
+
+7.2.1. U konkretnom slučaju izručeniku se u bitnom stavlja na teret da je, zajedno sa ostalim u činjeničnom opisu navedenim osobama, u periodu od 5. rujna 2020. do 9. rujna 2020., svjestan svoga djela i „zajedništva“ s ostalim osobama, vozilom marke „Citroen registarskih oznaka [registarska oznaka] novac iz Kraljevine Nizozemske u iznosu od 780.000,00 eura (od ukupno 1.040.000,00 eura) prenio preko Bosne i Hercegovine u Crnu Goru do Budve gdje ga je preuzeo SL, znajući da je novac pribavljen kriminalnom djelatnošću, odnosno izvršenjem kaznenog djela neovlaštene proizvodnje, držanja i stavljanja u promet opojnih droga iz članka 300. KZCG i u namjeri da se prikrije porijeklo novca. Tako opisani način počinjenja u bitnom odgovara bitnim obilježjima kaznenog djela pranja novca iz članka 265. stavaka 1. i 5. KZ/11 jer zakonski opis tog kaznenog djela čini više modaliteta počinjenja djela, među kojima je i prenošenje imovinske koristi ostvarene kaznenim djelom s namjerom prikrivanja ili lažnog prikazivanja njezina nezakonitog porijekla, a u konkretnom slučaju radi se o imovinskoj koristi velike vrijednosti.
+
+7.3. Slijedom iznijetoga, neosnovana je žalba izručenika i iz žalbene osnove pogrešno i nepotpuno utvrđenog činjeničnog stanja.
+
+8. Ispitujući pobijano rješenje po službenoj dužnosti, sukladno odredbi članka 494. stavka 4. ZKP-a u vezi s člankom 81. ZOMP-a, Vrhovni sud Republike Hrvatske, kao drugostupanjski sud, utvrdio je da prvostupanjski sud nije počinio povredu zakona na koju je drugostupanjski sud dužan paziti po službenoj dužnosti.
+
+9. Slijedom iznijetoga, trebalo je odbiti žalbu izručenika kao neosnovanu i odlučiti kao u izreci, na temelju odredbe članka 494. stavka 3. točke 2. ZKP-a u vezi s člankom 81. ZOMP-a.
+
+Zagreb, 11. studenog 2026.
+
+Predsjednik vijeća:
+
+Dražen Tripalo
