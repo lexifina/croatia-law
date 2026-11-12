@@ -1,0 +1,81 @@
+Poslovni broj: UsI-1236/2026-14
+
+REPUBLIKA HRVATSKA
+
+UPRAVNI SUD U SPLITU
+
+Put Supavla 1
+
+U I M E R E P U B L I K E H R V A T S K E
+
+P R E S U D A
+
+Upravni sud u Splitu, po sutkinji toga suda Mireli Valjan-Harambašić, sucu pojedincu, uz sudjelovanje zapisničarke Nataše Rogošić, u upravnom sporu tužitelja SD iz [adresa], OIB [osobni identifikacijski broj] protiv tuženika Ministarstva rada, mirovinskoga sustava, obitelji i socijalne politike Republike Hrvatske, OIB: 53969486500, Zagreb, Ulica grada Vukovara 78, radi prava na inkluzivni dodatak, 12 studenoga 2026.,
+
+p r e s u d i o j e
+
+Poništava se rješenje tuženika Ministarstva rada, mirovinskoga sustava, obitelji i socijalne politike Republike Hrvatske, KLASA: UP/II-551-09/25-01/335, URBROJ: 524-11-02/5-26-5 od 30. ožujka 2026. i predmet se vraća na ponovni postupak.
+
+Obrazloženje
+
+1. Osporenim rješenjem tuženika, KLASA: UP/II-551-09/25-01/335, URBROJ: 524-11- 02/5-26-5 od 30. ožujka 2026. odbijena je žalba tužitelja izjavljena protiv rješenja Hrvatskog zavoda za socijalni rad, Područnog ureda Brač - Supetar, KLASA: UP/I - 551-06/24-09/911, URBROJ: 139-005-03/1-24-11 od 19. studenoga 2024., kojim je u točki I. izreke utvrđeno da tužitelj ne ispunjava uvjete za priznavanje prava na inkluzivni dodatak, a točkom II. izreke ukinuto je rješenje Područnog ureda Brač - Supetar, KLASA: UP/I-551-07/18-01/308, URBROJ: 2104-10-03/3-18-4 od 24. svibnja 2018. kojim je tužitelju priznato pravo na doplatak za pomoć i njegu s prvim danom idućeg mjeseca od mjeseca u kojem je to rješenje postalo izvršno.
+
+2. Tužitelj je podnio tužbu protiv osporenog rješenja pobijajući zakonitost istog zbog pogrešno i nepotpuno utvrđenog činjeničnog stanja, zbog pogrešne primjene materijalnog prava i zbog bitne povrede pravila postupka. Navodi da je u predmetnom upravnom postupku postupljeno protivno Zakonu o Inkluzivnom dodatku ("Narodne novine“, 156/23.) i Zakonu o općem upravnom postupku ("Narodne novine", 47/09. i 110/21.- dalje: ZUP) te navodi kronologiju predmetnog upravnog postupka . Ističe da mu je 2004. priznato pravo na invalidsku mirovinu, a iste godine i pravo na tuđu pomoć i njegu, nakon čega su obavljani kontrolni pregledi i vještačenja , kojima su te odluke potvrđene, te naglašava da se njegovo zdravstveno stanje pogoršava. Navodi da se rješenje temelji na manjkavom medicinskom i socijalno ekonomskom vještačenju i da se ne obraća pažnja na pravni aspekt rješenja koje se u potpunosti zanemaruje, ističući da isto nije u skladu s člankom 19. Zakona o inkluzivnom dodatku i člancima 101. i 105. stavku 2. ZUP-a, radi čega je ništavo i pravno neprovedivo. Navodi da umjesto da je tuženik postupio po žalbenim navodima u odnosu na nepravilnost i nezakonitost zbog tzv. šutnja administracije, da je donio nezakonito rješenje protekom roka iz članka 121. ZUP-a. Naglašava da je nakon stupanja na snagu Zakona o inkluzivnom dodatku najmanje dva puta mjesečno kontaktirao prvostupanjsko tijelo da bi se informirao, da je postavljao upite treba li nešto napraviti ili dostaviti i da je svaki put dostavljao svoj mail, broj mobitela i adresu boravišta na kojoj se nalazi radi zdravstvenih i ekonomskih razloga, tražeći da ga na navedene načine kontaktiraju u slučaju bilo kakve potrebe . Navodi da mu je unatoč tome prvostupanjsko tijelo obavijest o početku postupka poslalo na adresu prebivališta u kojoj traži određenu dokumentaciju te Barthelov indeks, a što je saznao polovicom lipnja 2024. u telefonskom razgovoru s tadašnjom voditeljicom. Tvrdi da mu je ona nekoliko mjeseci prije donošenja prvostupanjskog rješenja i prije dostave traženih dokumenata - Barthelovog indeksa rekla da će mu pravo na doplatak za pomoć i njegu ukinuti i da neće dobiti inkluzivni dodatak. Nadalje ukazuje na višegodišnje manjkavosti u postupanju prvostupanjskog tijela prema njemu, te ukazuje na to da je socio - ekonomska anamneza rađena neprofesionalno na osnovu starih i neutvrđenih podataka, a i bešćutno s obzirom o kojoj se kategoriji korisnika radi. Ističe da u nalazu i mišljenju vještaka Zavoda za vještečenje, profesionalnu rehabilitaciju i zapošljavanje osoba s invaliditetom, Područnog ureda Split, uz sve ostale priložene nalaze, nisu uzeti u obzir nalazi navedeni kao bitni (neurološki iz 06/2024., Barthelov indeks (48) te mišljenje specijalista obiteljske medicine) te iskazuje sumnju u pravilnost navedenog nalaza i mišljenja, te u kompetentnost i profesionalnost osoba uključenih u predmetni postupak jer su zanemareni bitni nalazi i mišljenja. Navodi i da je tuženik zanemario sve navedeno te smatra da su rješenja nezakonita i ništava.
+
+3. Tuženik, uredno pozvan, nije dostavio odgovor na tužbu.
+
+4. Tijekom spora održana je rasprava 20. listopada 2026. na kojoj je strankama dana mogućnost izjasniti se o zahtjevima i navodima drugih stranaka te o svim činjeničnim i pravnim pitanjima koja su predmet ovog upravnog spora. S tim u vezi treba reći da nisu ispunjeni uvjeti za donošenje presude bez rasprave sukladno članku 98. točki 4. ZUS-a, jer su u predmetnom upravnom sporu sporne činjenice, a ne primjena materijalnog prava.
+
+5. Nakon razmatranja svih pravnih i činjeničnih pitanja, u skladu s člankom 114. stavkom 3. Zakona o upravnim sporovima ("Narodne novine", 36/24. i 39/26. - dalje: ZUS), sud je ocijenio da je tužbeni zahtjev tužitelja osnovan, iz razloga koji će se navesti u obrazloženju ove presude.
+
+6. Prije svega ovaj sud ističe da se neosnovano tužitelj poziva na protek rokova iz članka 19. Zakona o inkluzivnom dodatku i članaka 101., 105. stavka 2. i 121. ZUP-a, jer predmetni upravni spor nije pokrenut zbog šutnje uprave, odnosno ne donošenja rješenja u rokovima propisanim navedenim zakonima, već je sukladno članku 3. stavku 1. točki 1. ZUS-a predmet ovog upravnog spora ocjena zakonitosti rješenja tuženika, KLASA: UP/II-551-09/25-01/335, URBROJ: 524-1102/5-26-5 od 30. ožujka 2026., kojim je odbijena žalba tužitelja izjavljena protiv prvostupanjskog rješenja. Neovisno o tome, sud napominje da navedeni rokovi nisu prekluzivni, a ne donošenje rješenja u zakonskim rokovima nema za posljedicu ništavost rješenja.
+
+7. Predmetni postupak koji je prethodio donošenju osporenog rješenja pokrenut je po službenoj dužnosti radi utvrđivanja uvjeta za priznavanje prava na inkluzivni dodatak tužitelju, ranijem korisniku prava na doplatak za pomoć i njegu. Nakon provedenog prvostupanjskog medicinskog vještačenja, na temelju nalaza i mišljenja Vijeća vještaka, evidencijski broj vještačenja: 1118923 od 30. rujna 2024., doneseno je prvostupanjsko rješenje od 19. studenoga 2024. kojim tužitelju nije priznato pravo na inkluzivni dodatak uz istodobno ukidanje ranijeg rješenja od 24. svibnja 2018. kojim mu je bilo priznato pravo na doplatak za pomoć i njegu.
+
+8. Člankom 10. stavkom 2. točkom 1. Zakona o inkluzivnom dodatku, koji je stupio na snagu 1. siječnja 2024., propisano je da se pravo na inkluzivni dodatak u iznosu iz članka 11. stavka 1. točaka 4. i 5. ovoga Zakona ne priznaje osobi koja ima u vlasništvu drugi stan ili kuću, osim stana ili kuće koju koristi za stanovanje, a koji može otuđiti ili iznajmiti i time osigurati sredstva za puno i učinkovito sudjelovanje u društvu na ravnopravnoj osnovi s drugima.
+
+9. Člankom 11. stavkom 1. Zakona o inkluzivnom dodatku propisano je da se inkluzivni dodatak utvrđuje prema određenoj razini potpore i iznosi: 1. 600 % osnovice za prvu razinu potpore, 2. 400 % osnovice za drugu razinu potpore, 3. 360 % osnovice za treću razinu potpore, 4. 135 % osnovice za četvrtu razinu potpore i 5. 115 % osnovice za petu razinu potpore.
+
+10. Prema članku 13. Zakona o inkluzivnom dodatku potpora iz članka 11. ovoga Zakona razvrstava se u pet razina na temelju Liste vrste i težine invaliditeta − oštećenja funkcionalnih sposobnosti definirane propisima kojima se uređuje vještačenje i metodologija vještačenja, pri čemu sukladno točki 3. j) treću razinu potpore iz članka 11. stavka 1. točke 3. ovoga Zakona mogu ostvariti odrasle osobe s tjelesnim oštećenjem III. stupnja s Barthelovim indeksom 36 - 60.
+
+11. Člankom 40. stavkom 5. Zakona o inkluzivnom dodatku propisano je da korisnik prava na osobnu invalidninu priznatog na temelju Zakona o socijalnoj skrbi (»Narodne novine«, br. 18/22., 46/22., 119/22. i 71/23.) i korisnik prava na doplatak za pomoć i njegu priznatog na temelju Zakona o socijalnoj skrbi (»Narodne novine«, br. 157/13., 152/14., 99/15., 52/16., 16/17., 130/17., 98/19., 64/20. i 138/20.) odnosno Zakona o socijalnoj skrbi ("Narodne novine", 18/22., 46/22., 119/22. i 71/23.) ostvaruju priznato pravo i nakon stupanja na snagu ovoga Zakona, dok Zavod rješenjem ne utvrdi ispunjavaju li uvjete za priznavanje prava na inkluzivni dodatak po ovom Zakonu.
+
+12. Člankom 40. stavkom 6. Zakona o inkluzivnom dodatku propisano je da je za korisnike prava iz stavka 5. ovoga članka Zavod dužan po službenoj dužnosti provesti postupak radi utvrđivanja ispunjavaju li uvjete za priznavanje prava na inkluzivni dodatak na temelju ovoga Zakona najkasnije do 31. prosinca 2024., a prema stavku 8. navedenog članka Zakona, za korisnika prava iz stavka 5. ovoga članka kojem nakon provedenog postupka iz stavka 6. ovoga članka nije priznato pravo na inkluzivni dodatak, Zavod će ukinuti rješenje kojim je priznato pravo na osobnu invalidninu odnosno pravo na doplatak za pomoć i njegu s prvim danom idućeg mjeseca od mjeseca u kojem je rješenje Zavoda doneseno u postupku propisanom stavkom 6. ovoga članka postalo izvršno.
+
+13. Iz obrazloženja prvostupanjskog rješenja, koje je tužitelj dostavio uz tužbu, proizlazi da je nalazom i mišljenjem Zavoda za vještačenje, profesionalnu rehabilitaciju i zapošljavanje osoba s invaliditetom, Područnog ureda Sp lit od 30. rujna 2024. prema Listi težine i vrste invaliditeta Uredbe o metodologijama vještačenja ("Narodne novine", 96/23.). tužitelju utvrđena kronična bolest II. stupnja i tjelesno oštećenje II. stupnja i da kod njega postoji trajna promjena u zdravstvenom stanju te prijeka potreba privremene pomoći i njege u smanjenom opsegu, uz obrazloženje da kod tužitelja postoji oštećenje funkcionalnih sposobnosti II. stupnja, koje oštećenje funkcionalnih sposobnosti predstavlja uvjet za ostvarivanje prava na četvrtu razinu potpore inkluzivnog dodatka, ali s obzirom da je utvrđeno da tužitelj ima u vlasništvu drugi stan, odnosno kuću, da postoji zapreka iz članka 10. stavka 2. točke 1. Zakona o inkluzivnom dodatku za priznavanje prava na inkluzivnu dodatak, protiv kojeg rješenja je tužitelj izjavio žalbu.
+
+14. Iz obrazloženja osporenog rješenja proizlazi da je tuženik pribavio nalaz i mišljenje Vijeća viših vještaka Središnjeg ureda za vještačenje. profesionalnu rehabilitaciju i zapošljavanje osoba s invaliditetom, KLASA: 551-01/24-01/55369, URBROJ: 426-5- 1/28-25-5 od 2. listopada 2025., koje je utvrdilo da kod tužitelja prema Listi težine i vrste invaliditeta Uredbe o metodologijama vještačenja posto je kronične bolesti odrasli
+
+- II stupanj i tjelesno oštećenje - II. stupanj, odnosno da postoji II stupanj težine invaliditeta - oštećenja funkcionalnih sposobnosti. uz obrazloženje da je tužitelju potrebna povremena pomoć pri provođenju svakodnevnih životnih aktivnosti trajno, jer se s obzirom na narav bolesnih stanja ne očekuje promjena u funkcioniranju odnosno stupnju oštećenja funkcionalnih sposobnosti. Također se navodi da je utvrđeno da priloženi Barthelov indeks od 48 ne odgovara tjelesnom oštećenju 3. stupnja Liste II. Uredbe o metodologijama vještačenja. Tuženik je nadalje naveo da je uvidom u podatke Državne geodetske uprave utvrđeno da tužitelj u vlasništvu ima kuću u [adresa] na moru i stan u [adresa] u kojem živi i da spisu prileže izvaci iz zemljišnih knjiga iz kojih proizlazi da je tužitelj vlasnik kuće na adresi prebivališta u [adresa] na moru, [adresa], sagrađene na k. č. [katastarska čestica], upisanoj u zk. ul. [broj ZK uloška] k. o. [katastarska općina] i da je vlasnik stana u prizemlju na adresi boravišta u [adresa], koji se nalazi u stambenoj zgradi izgrađenoj na k. č. [katastarska čestica], upisanoj u zk. ul. [broj ZK uloška] k. o. [katastarska općina], te je potvrdio zakonitost prvostupanjskog rješenja, ukazujući na zapreku iz članka 10. stavka 2. točku 1. Zakona o inkluzivnom dodatku za ostvarivanje prava na inkluzivni dodatak.
+
+15. Ovaj sud je izvršio uvid u Zajednički informacijski sustav zemljišnih knjiga i katastra te su u spis priloženi zemljišnoknjižni ulošci broj: [broj ZK uloška], k. o. [katastarska općina], zemljišnoknjižnog odjela Supetar, zemljišnoknjižni uložak [broj ZK uloška], k. o. [katastarska općina], zemljišnoknjižnog odjela Supetar i zemljišnoknjižni uložak [broj ZK uloška], k. o. [katastarska općina], zemljišnoknjižnog odjela [adresa], a iz kojih nesporno proizlazi da je tužitelj vlasnik stambene zgrade u [adresa] na moru, [adresa] i etažnog dijela stambene zgrade na adresi: [adresa] i to idealnog dijela cjeline povezanog sa stambenom jedinicom oznake S 6, ukupne površine 85,06 m[2] .
+
+16. Imajući na umu da je tužitelju rješenjem Područnog ureda Brač - Supetar, KLASA: UP/I-551-07/18-01/308, URBROJ: 2104-10-03/3-18-4 od 24. svibnja 2018. bilo priznato pravo na doplatak za pomoć i njegu, prvostupanjsko tijelo u predmetnom upravnom postupku postupilo je sukladno obvezi iz članka 40. stavka 6. Zakona o inkluzivnom dodatku.
+
+17. Međutim, treba reći da je prema članku 10. stavku 2. točki 1. Zakona o inkluzivnom dodatku zapreka za priznavanje prava na inkluzivni dodatak vlasništvo drugog stana ili kuće samo ako je utvrđeno da osoba ispunjava uvjet za ostvarivanje prava na četvrtu ili petu razinu potpore inkluzivnog dodatka (članak 11. stavak 1. točke 4. i 5.), ali ne i ako ispunjava uvjet za ostvarivanje prava na inkluzivni dodatak za prvu, drugu ili treću razinu potpore.
+
+18. Rješenjem ovog suda, poslovni broj: UsI-1236/2026-2 od 10. lipnja 2026. i požurnicom od 15. rujna 2026. sud je pozvao tuženika da dostavi odgovor na tužbu sa svim spisima koji se odnose na predmet spora, a po kojem traženju tuženik u ostavljenom roku niti do održavanja ročišta nije postupio.
+
+19. S obzirom na to da je tužitelju, kako to proizlazi iz obrazloženja prvostupanjskog rješenja, nakon provedenog vještačenja u upravnom postupku utvrđena težina invaliditeta - oštećenje funkcionalnih sposobnosti koje predstavlja uvjet za ostvarivanje prava na četvrtu razinu potpore inkluzivnog dodatka, koju pravilnost utvrđenja tužitelj osporava, dok tuženik ovom sudu nije dostavio spis upravnog tijela, pa tako ni medicinsku dokumentaciju na osnovu koje je provedeno predmetno vještačenje, ovaj sud nije mogao otkloniti prigovor tužitelja da mu je pogrešno utvrđena težina invaliditeta - stupanj funkcionalnog oštećenja, odnosno nije mogao otkloniti prigovor tužitelja da mu je s obzirom na stupanj funkcionalnog oštećenja trebalo utvrditi treću razinu potpore, a u kojem slučaju vlasništvo druge nekretnine ne bi bilo zapreka za priznavanje prava na inkluzivni dodatak. S tim u vezi, imajući na umu članak 11. stavak 1. točku 3. Zakona o inkluzivnom dodatku, ovaj sud ističe da nije razvidno na temelju čega je tuženik potvrdio pravilnim nalaz vještaka Zavoda koji su zaključili da Barthelov indeks od 48 ne odgovora tjelesnom oštećenju III. stupnja.
+
+20. Slijedom navedenog, ovaj sud je stajališta da nije u mogućnosti ispitati zakonitost donesene odluke, otkloniti prigovore tužbe, niti ocijeniti zakonitom donesenu odluku , budući da tuženik nije dostavio upravni spis koji se odnosi na predmet spora (članak 48. stavak 4. ZUS-a).
+
+21. U izloženom, a budući da osporeno rješenje tuženika nije zakonito , valjalo je na temelju članka 117. stavka 1. ZUS-a, poništiti osporeno rješenje tuženika i predmet vratiti tuženiku na ponovni postupak i odlučivanje, a kako je odlučeno u izreci presude , dok ovaj sud nije našao da je osporeno rješenje ništavo.
+
+22. U ponovnom postupku tuženik je dužan pribaviti novi nalaz i mišljenje vještaka Zavoda, te ponovno odlučiti o žalbi tužitelja, pridržavajući se pritom izloženih pravnih shvaćanja i primjedaba ovog suda, u skladu s člankom 151. stavkom 2. ZUS-a.
+
+U Splitu 12 studenoga 2026.
+
+S U T K I N J A:
+
+Mirela Valjan-Harambašić
+
+UPUTA O PRAVNOM LIJEKU: Protiv ove presude žalba nije dopuštena.
+
+DNA:
+
+- tužitelju, e - komunikacijom
+
+- tuženiku, e - komunikacijom
+
+- u spis
