@@ -1,0 +1,11 @@
+# Gž Ovr-1355/2026-2, Županijski sud u Zagrebu, 25.11.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=8f3d97d4-797b-4f82-a0b4-ba04256a88da
+- Court: Županijski sud u Zagrebu
+- Decision date: 2026-11-25
+- Publication date on source: 2026-12-12
+- Decision type: Rješenje
+- Finality: Pravomoćna odluka
+- Registry: Gž Ovr - Upisnik za drugostupanjske ovršne predmete
+
+Text is the anonymised text as published by the official court-practice portal.
