@@ -1,0 +1,11 @@
+# Us I-392/2026-11, Upravni sud u Splitu, 26.11.2026.
+
+- Source: https://sudskapraksa.csp.vsrh.hr/Document/View?id=db19c1fa-3036-4751-83b4-57a72815ed21
+- Court: Upravni sud u Splitu
+- Decision date: 2026-11-26
+- Publication date on source: 2026-12-12
+- Decision type: Presuda
+- Finality: Nepravomoćna odluka
+- Registry: Us I - Upisnik za ocjenu zakonitosti pojedinačne odluke javnopravnog tijela i ocjenu zakonitosti propuštanja donošenja pojedinačne odluke javnopravnog tijela
+
+Text is the anonymised text as published by the official court-practice portal.
