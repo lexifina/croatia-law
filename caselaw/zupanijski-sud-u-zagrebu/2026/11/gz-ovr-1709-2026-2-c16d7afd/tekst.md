@@ -1,0 +1,53 @@
+Republika Hrvatska
+
+Županijski sud u Zagrebu
+
+Trg Nikole Šubića Zrinskog 5
+
+Poslovni broj: Gž Ovr-1709/2026-2
+
+U I M E R E P U B L I K E H R V A T S K E
+
+R J E Š E N J E
+
+Županijski sud u Zagrebu, kao sud drugog stupnja, po sutkinji Jadranki Travaš kao sucu pojedincu, u ovršnom predmetu ovrhovoditelja KOMUNALAC d.o.o., Bjelovar, F. Livadića 14a, OIB:27962400486, kojeg zastupa punomoćnik Predrag Kralik, odvjetnik u Bjelovaru, protiv ovršenice IK iz [adresa], OIB: [osobni identifikacijski broj], radi ovrhe, odlučujući o žalbi ovrhovoditelja protiv rješenja Općinskog suda u Bjelovaru, Stalne službe u Pakracu, poslovni broj Ovr-1567/2026- 2 od 4. rujna 2026., dana 26. studenog 2026.,
+
+r i j e š i o j e
+
+I. Odbija se žalba ovrhovoditelja KOMUNALAC d.o.o. kao neosnovana i potvrđuje rješenje Općinskog suda u Bjelovaru, Stalne službe u Pakracu, poslovni broj Ovr-1567/2026-2 od 4. rujna 2026. pod stavkom II. izreke.
+
+II. Odbija se zahtjev ovrhovoditelja KOMUNALAC d.o.o. za naknadu troška sastava žalbe kao neosnovan.
+
+Obrazloženje
+
+1. Rješenjem Općinskog suda u Bjelovaru, Stalne službe u Pakracu, poslovni broj Ovr- 1567/2026-2 od 4. rujna 2026. pod stavkom I. izreke ovršenici je naloženo naknaditi ovrhovoditelju trošak postupka u iznosu od 109,38 EUR zajedno s pripadajućom zakonskom zateznom kamatom tekućom od 4. rujna 2026. pa do isplate. Stavkom II. izreke odbijen je zahtjev ovrhovoditelja iznad dosuđenog iznosa od 109,38 EUR do zatraženog iznosa od 171,88 EUR (za iznos od 62,50 EUR) kao neosnovan.
+
+2. Protiv navedenog rješenja pod stavkom II. izreke žali se ovrhovoditelj zbog žalbenih razloga iz čl. 353. st. 1. toč. 1. i 3. Zakona o parničnom postupku („Narodne novine“, broj: 53/91., 91/92., 112/99., 88/01., 117/03., 88/05., 02/07., 84/08., 123/08., 57/11., 25/13., 89/14., 70/19., 80/22., 114/22., 155/23. i 146/25., dalje: ZPP), u svezi čl. 21. st. 1. Ovršnog zakona („Narodne novine“, broj: 112/12., 25/13., 93/14., 55/16., 73/17., 131/20., 114/22. i 6/24., dalje: OZ). Predlaže rješenje u pobijanom dijelu preinačiti u smislu žalbenih navoda, uz naknadu troška sastava žalbe u iznosu od 250,00 EUR, a podredno ukinuti i predmet vratiti prvostupanjskom sudu na ponovno odlučivanje.
+
+3. Žalba ovrhovoditelja je neosnovana.
+
+4. Suprotno žalbenim navodima ovrhovoditelja, rješenje prvostupanjskog suda u pobijanom dijelu može se ispitati, izreka rješenja je razumljiva, ne proturječi sama sebi niti razlozima rješenja, a razlozi o svim odlučnim činjenicama jasni su i neproturječni, slijedom čega su neosnovani žalbeni navodi ovrhovoditelja koji sadržajno upućuju na to da je prvostupanjski sud prilikom donošenja pobijanog dijela rješenja počinio bitnu povredu odredaba postupka iz čl. 354. st. 2. toč. 11. ZPP-a, u svezi čl. 381. ZPP-a i čl. 21. st. 1. OZ-a.
+
+5. Prilikom ispitivanja pobijanog dijela rješenja prvostupanjskog suda i postupka koji mu je prethodio, utvrđeno je da nisu počinjene ni ostale bitne povrede odredaba postupka iz čl. 354. st. 2. ZPP-a, u svezi čl. 21. st. 1. OZ-a, a na koje ovaj sud pazi po službenoj dužnosti na temelju odredbe iz čl. 365. st. 2. ZPP -a, u svezi čl. 381. ZPP-a i čl. 21. st. 1. OZ-a.
+
+6. Pobijanim rješenjem pod stavkom II. izreke ovrhovoditelju nije priznat trošak pribave klauzule pravomoćnosti i ovršnosti rješenja o ovrsi na temelju vjerodostojne isprave Mladena Čopa, javnog bilježnika u Daruvaru, poslovni broj Ovrv-10490/2024 od 22. listopada 2024. u iznosu od 62,50 EUR, s obrazloženjem da javni bilježnik bez zahtjeva ovrhovoditelja stavlja potvrdu pravomoćnosti i ovršnosti na rješenje koje je donio ako u roku od 15 dana od isteka roka za prigovor ne zaprimi prigovor na rješenje, a rješenje s potvrdom dostavlja ovrhovoditelju sukladno čl. 283. st. 1. i 4. OZ-a, pa da stoga navedeni trošak nije bio potreban za provođenje ovrhe.
+
+7. Suprotno žalbenim navodima ovrhovoditelja, prvostupanjski sud je pravilno postupio kada ovrhovoditelju nije priznao pravo na naknadu troška pribave klauzule pravomoćnosti i ovršnosti rješenja o ovrsi od 22. listopada 2024. u iznosu od 62,50 EUR.
+
+8. Naime, odredbama iz čl. 283. st. 1. i 4. OZ-a propisano je da će javni bilježnik bez zahtjeva ovrhovoditelja staviti potvrdu pravomoćnosti i ovršnosti na rješenje o ovrsi koje je donio ako u roku od 15 dana od isteka roka za prigovor ne zaprimi prigovor te potvrdu dostaviti ovrhovoditelju, a što je javn i bilježnik u konkretnom slučaju i učinio. Dakle, sukladno spomenutoj odredbi javni bilježnik izdaje potvrdu pravomoćnosti i ovršnosti na rješenje o ovrsi i isto dostavlja ovrhovoditelju po službenoj dužnosti, te je tako i postupljeno u konkretnom predmetu.
+
+9. Dakle, za eventualno ponovno pribavljanje iste potvrde pravomoćnosti i ovršnosti po punomoćniku ovrhovoditelja (iako mu je potvrda već dostavljena po javnom bilježniku) nije bilo potrebe, niti ovrhovoditelj tvrdi da ju je pribavljao i na drugi način.
+
+10. S obzirom na navedeno, trošak pribave potvrde pravomoćnosti i ovršnosti nije bio potreban za provedbu predmetne ovrhe i ne može biti priznat ovrhovoditelju, sukladno odredbi čl. 14. st. 4. OZ-a, prema kojoj ovrhovoditelj ima pravo tražiti (samo) naknadu troškova koji su mu bili potrebni za ovrhu, kako to pravilno zaključuje i prvostupanjski sud.
+
+11. U odnosu na žalbene navode ovrhovoditelja u kojima on ističe da je prvostupanjski sud u potpunosti zanemario ustaljenu sudsku praksu Vrhovnog suda Republike Hrvatske koja potvrđuje pravo ovrhovoditelja na naknadu troška pribave klauzule pravomoćnosti i ovršnosti, valja reći da je na sastanku predsjednika Građanskih odjela županijskih sudova i Građanskog odjela Vrhovnog suda Republike Hrvatske održanom 23. travnja 2026. donesen zaključak da, u postupku izravne naplate, u povodu rješenja o ovrsi na temelju vjerodostojne isprave koje donosi javni bilježnik , koji se vodi prema Zakonu o provedbi ovrhe na novčanim sredstvima („Narodne novine“, broj: 68/18., 2/20., 46/20, 47/20), ovrhovoditelj kojeg zastupa odvjetnik nema pravo na naknadu troškova pribave klauzule pravomoćnosti i ovršnosti u tom postupku.
+
+12. Slijedom svega navedenog, primjenom odredbe iz čl. 380. toč. 2. ZPP-a, u svezi čl. 21. st. 1. OZ-a, valjalo je odlučiti kao pod stavkom I. izreke ove odluke.
+
+13. Zahtjev ovrhovoditelja za naknadu troška sastava žalbe je odbijen na temelju čl. 166. st. 1. ZPP-a, u svezi čl. 154. st. 1. i čl. 381. ZPP-a te čl. 21. st. 1. OZ-a, slijedom čega je odlučeno kao pod stavkom II. izreke ove odluke.
+
+U Zagrebu, 26. studenog 2026.
+
+Sutkinja:
+
+Jadranka Travaš
