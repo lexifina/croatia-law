@@ -100,7 +100,7 @@ Zagreb on that day; the time-zone rule (CET, CEST from the last Sunday of March 
 ## What an AI model did
 
 The build tools (`build.py`, `check_repo.py`, `test_repo.py`, `reproduce.py`, `ustav.py`) and the README were written by an AI
-agent (Claude Sonnet 5.5, model id `claude-sonnet-5-5`, in Claude Code), who also chose the sources and read the dates from the
+agent, who also chose the sources and read the dates from the
 acts' wording. No AI model wrote any legal text, and no model runs when the repository is built. The two derived versions use
 only words that appear in the official acts, and the check confirms that.
 
